@@ -1,0 +1,844 @@
+{
+  "trial_id": "NCT00000492",
+  "original_variables": [
+    "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+    "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture",
+    "trial_helps_monitor_heart_disease_inthefuture",
+    "trial_helps_monitor_myocardial_ischemia_inthefuture",
+    "trial_helps_monitor_ventricular_fibrillation_inthefuture",
+    "trial_helps_prevent_myocardial_infarction_inthefuture",
+    "trial_includes_procedure_double_blind_clinical_trial_inthefuture",
+    "trial_measures_incidence_of_disorder_of_coronary_artery_inthefuture",
+    "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+    "trial_measures_incidence_of_sudden_cardiac_death_inthefuture",
+    "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+    "trial_uses_propranolol_containing_product"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_uses_adrenergic_receptor_antagonist_containing_product",
+      "base_name": "trial_uses_adrenergic_receptor_antagonist_containing_product",
+      "conceptId": "1002243003",
+      "preferred_term": "Adrenergic receptor antagonist-containing product",
+      "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_autonomic_agent",
+      "base_name": "trial_uses_autonomic_agent",
+      "conceptId": "85417000",
+      "preferred_term": "Autonomic agent",
+      "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product",
+      "base_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "base_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "source_variable": "trial_uses_propranolol_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_alcohol_containing_product",
+      "base_name": "trial_uses_alcohol_containing_product",
+      "conceptId": "333164008",
+      "preferred_term": "Alcohol-containing product",
+      "source_variable": "trial_uses_propranolol_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "base_name": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "conceptId": "33252009",
+      "preferred_term": "Beta adrenergic receptor antagonist-containing product",
+      "source_variable": "trial_uses_propranolol_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "base_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "source_variable": "trial_uses_propranolol_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_helps_prevent_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_prevent_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_myocardial_necrosis_inthefuture",
+      "base_name": "trial_helps_prevent_myocardial_necrosis",
+      "conceptId": "251061000",
+      "preferred_term": "Myocardial necrosis",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_necrosis_of_anatomical_site_inthefuture",
+      "base_name": "trial_helps_prevent_necrosis_of_anatomical_site",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_prevent_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_myocardial_lesion_inthefuture",
+      "base_name": "trial_helps_prevent_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_prevent_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_chest_injury_inthefuture",
+      "base_name": "trial_helps_prevent_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_prevent_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disease_inthefuture",
+      "base_name": "trial_helps_prevent_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_myocardial_disease_inthefuture",
+      "base_name": "trial_helps_prevent_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_heart_disease_inthefuture",
+      "base_name": "trial_helps_prevent_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_prevent_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_myocardial_necrosis_inthefuture",
+      "base_name": "trial_measures_incidence_of_myocardial_necrosis",
+      "conceptId": "251061000",
+      "preferred_term": "Myocardial necrosis",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_measures_incidence_of_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_necrosis_of_anatomical_site_inthefuture",
+      "base_name": "trial_measures_incidence_of_necrosis_of_anatomical_site",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_measures_incidence_of_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_myocardial_lesion_inthefuture",
+      "base_name": "trial_measures_incidence_of_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_cardiovascular_injury_inthefuture",
+      "base_name": "trial_measures_incidence_of_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_chest_injury_inthefuture",
+      "base_name": "trial_measures_incidence_of_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_measures_incidence_of_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_trunk_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thorax_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_measures_incidence_of_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_heart_inthefuture",
+      "base_name": "trial_measures_incidence_of_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_myocardial_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_heart_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_trunk_inthefuture",
+      "base_name": "trial_measures_incidence_of_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_includes_procedure_clinical_trial_inthefuture",
+      "base_name": "trial_includes_procedure_clinical_trial",
+      "conceptId": "110465008",
+      "preferred_term": "Clinical trial",
+      "source_variable": "trial_includes_procedure_double_blind_clinical_trial_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_includes_procedure_research_administrative_procedure_inthefuture",
+      "base_name": "trial_includes_procedure_research_administrative_procedure",
+      "conceptId": "308364004",
+      "preferred_term": "Research administrative procedure",
+      "source_variable": "trial_includes_procedure_double_blind_clinical_trial_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_includes_procedure_administrative_procedure_inthefuture",
+      "base_name": "trial_includes_procedure_administrative_procedure",
+      "conceptId": "14734007",
+      "preferred_term": "Administrative procedure",
+      "source_variable": "trial_includes_procedure_double_blind_clinical_trial_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_heart_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_acute_heart_disease",
+      "conceptId": "127337006",
+      "preferred_term": "Acute heart disease",
+      "source_variable": "trial_measures_incidence_of_sudden_cardiac_death_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_disease_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_acute_disease_of_cardiovascular_system",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_sudden_cardiac_death_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_acute_disease",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_measures_incidence_of_sudden_cardiac_death_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_heart_disease_inthefuture",
+      "base_name": "trial_helps_monitor_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disease_inthefuture",
+      "base_name": "trial_helps_monitor_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_artery_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_artery",
+      "conceptId": "359557001",
+      "preferred_term": "Disorder of artery",
+      "source_variable": "trial_measures_incidence_of_disorder_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_vascular_disorder_inthefuture",
+      "base_name": "trial_measures_incidence_of_vascular_disorder",
+      "conceptId": "27550009",
+      "preferred_term": "Vascular disorder",
+      "source_variable": "trial_measures_incidence_of_disorder_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_soft_tissue_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_soft_tissue",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_measures_incidence_of_disorder_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_monitor_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_myocardial_lesion_inthefuture",
+      "base_name": "trial_helps_monitor_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_monitor_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_monitor_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chest_injury_inthefuture",
+      "base_name": "trial_helps_monitor_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_monitor_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_myocardial_disease_inthefuture",
+      "base_name": "trial_helps_monitor_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_monitor_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiac_arrest_inthefuture",
+      "base_name": "trial_helps_monitor_cardiac_arrest",
+      "conceptId": "410429000",
+      "preferred_term": "Cardiac arrest",
+      "source_variable": "trial_helps_monitor_ventricular_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_ventricular_arrhythmia_inthefuture",
+      "base_name": "trial_helps_monitor_ventricular_arrhythmia",
+      "conceptId": "44103008",
+      "preferred_term": "Ventricular arrhythmia",
+      "source_variable": "trial_helps_monitor_ventricular_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_fibrillation_inthefuture",
+      "base_name": "trial_helps_monitor_fibrillation",
+      "conceptId": "40593004",
+      "preferred_term": "Fibrillation",
+      "source_variable": "trial_helps_monitor_ventricular_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "base_name": "trial_helps_monitor_cardiac_arrhythmia",
+      "conceptId": "698247007",
+      "preferred_term": "Cardiac arrhythmia",
+      "source_variable": "trial_helps_monitor_ventricular_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 12,
+    "entailed_count": 82,
+    "total_count": 94
+  }
+}

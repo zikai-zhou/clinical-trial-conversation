@@ -1,0 +1,584 @@
+{
+  "trial_id": "NCT02372461",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_antibiotic_therapy_inthefuture": {
+        "conceptId": "281789004",
+        "preferred_term": "Antibiotic therapy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "antibiotic_therapy"
+      },
+      "trial_helps_treat_pneumonia_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_helps_treat_tachypnea_inthefuture": {
+        "conceptId": "271823003",
+        "preferred_term": "Tachypnea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tachypnea"
+      },
+      "trial_helps_treat_drug_therapy_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_helps_treat_administration_of_antibiotic_inthefuture": {
+        "conceptId": "68322007",
+        "preferred_term": "Administration of antibiotic",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_antibiotic"
+      },
+      "trial_helps_treat_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_treat_administration_of_medication_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_helps_treat_administration_of_anti_infective_agent_inthefuture": {
+        "conceptId": "47943005",
+        "preferred_term": "Administration of anti-infective agent",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_anti_infective_agent"
+      },
+      "trial_helps_treat_introduction_procedure_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_helps_treat_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_antibiotic_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_treat_pneumonitis_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_helps_treat_infectious_disease_of_lung_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_helps_treat_respiratory_tract_infection_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_helps_treat_finding_of_respiratory_rate_inthefuture": {
+        "conceptId": "301283003",
+        "preferred_term": "Finding of respiratory rate",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiratory_rate"
+      },
+      "trial_helps_treat_respiratory_measurements_finding_inthefuture": {
+        "conceptId": "366147009",
+        "preferred_term": "Respiratory measurements - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_measurements_finding"
+      },
+      "trial_helps_treat_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_helps_treat_vital_signs_finding_inthefuture": {
+        "conceptId": "118227000",
+        "preferred_term": "Vital signs finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vital_signs_finding"
+      },
+      "trial_helps_treat_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_tuberculosis_inthefuture": {
+        "conceptId": "56717001",
+        "preferred_term": "Tuberculosis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tuberculosis"
+      },
+      "trial_helps_treat_unable_to_eat_inthefuture": {
+        "conceptId": "288885009",
+        "preferred_term": "Unable to eat",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "unable_to_eat"
+      },
+      "trial_helps_treat_seizure_inthefuture": {
+        "conceptId": "91175000",
+        "preferred_term": "Seizure",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "seizure"
+      },
+      "trial_helps_treat_decreased_level_of_consciousness_inthefuture": {
+        "conceptId": "443371007",
+        "preferred_term": "Decreased level of consciousness",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "decreased_level_of_consciousness"
+      },
+      "trial_helps_treat_mycobacteriosis_inthefuture": {
+        "conceptId": "88415009",
+        "preferred_term": "Mycobacteriosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mycobacteriosis"
+      },
+      "trial_helps_treat_bacterial_infectious_disease_inthefuture": {
+        "conceptId": "87628006",
+        "preferred_term": "Bacterial infectious disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_infectious_disease"
+      },
+      "trial_helps_treat_infectious_disease_inthefuture": {
+        "conceptId": "40733004",
+        "preferred_term": "Infectious disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease"
+      },
+      "trial_helps_treat_finding_related_to_ability_to_eat_inthefuture": {
+        "conceptId": "364787006",
+        "preferred_term": "Finding related to ability to eat",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_unable_to_eat_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_ability_to_eat"
+      },
+      "trial_helps_treat_eating_abilities_finding_inthefuture": {
+        "conceptId": "364786002",
+        "preferred_term": "Eating abilities - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_unable_to_eat_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_abilities_finding"
+      },
+      "trial_helps_treat_eating_feeding_and_drinking_abilities_finding_inthefuture": {
+        "conceptId": "364777007",
+        "preferred_term": "Eating, feeding and drinking abilities - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_unable_to_eat_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_feeding_and_drinking_abilities_finding"
+      },
+      "trial_helps_treat_eating_finding_inthefuture": {
+        "conceptId": "225525008",
+        "preferred_term": "Eating finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_unable_to_eat_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_finding"
+      },
+      "trial_helps_treat_seizure_related_finding_inthefuture": {
+        "conceptId": "313287004",
+        "preferred_term": "Seizure related finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_seizure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "seizure_related_finding"
+      },
+      "trial_helps_treat_finding_of_brain_inthefuture": {
+        "conceptId": "299718000",
+        "preferred_term": "Finding of brain",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_seizure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_brain"
+      },
+      "trial_helps_treat_neurological_finding_inthefuture": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_seizure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neurological_finding"
+      },
+      "trial_helps_treat_head_finding_inthefuture": {
+        "conceptId": "406122000",
+        "preferred_term": "Head finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_seizure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "head_finding"
+      },
+      "trial_helps_treat_central_nervous_system_finding_inthefuture": {
+        "conceptId": "246556002",
+        "preferred_term": "Central nervous system finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_seizure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "central_nervous_system_finding"
+      },
+      "trial_helps_treat_disturbance_of_consciousness_inthefuture": {
+        "conceptId": "3006004",
+        "preferred_term": "Disturbance of consciousness",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_decreased_level_of_consciousness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disturbance_of_consciousness"
+      },
+      "trial_helps_treat_level_of_consciousness_finding_inthefuture": {
+        "conceptId": "365931003",
+        "preferred_term": "Level of consciousness - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_decreased_level_of_consciousness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "level_of_consciousness_finding"
+      },
+      "trial_helps_treat_consciousness_related_finding_inthefuture": {
+        "conceptId": "106167005",
+        "preferred_term": "Consciousness related finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_decreased_level_of_consciousness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "consciousness_related_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_recurrent_disease_inthefuture2weeks": {
+        "conceptId": "58184002",
+        "preferred_term": "Recurrent disease",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2weeks",
+        "entity_canonical_form": "recurrent_disease"
+      }
+    },
+    "adverse_effect": {
+      "trial_may_increase_risk_of_drug_resistance_to_antibacterial_agent_unknown_inthefuture": {
+        "conceptId": "713728002",
+        "preferred_term": "Drug resistance to antibacterial agent",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_resistance_to_antibacterial_agent"
+      },
+      "trial_may_increase_risk_of_drug_resistance_{likelihood}_inthefuture": {
+        "conceptId": "31438003",
+        "preferred_term": "Drug resistance",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_drug_resistance_to_antibacterial_agent_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_resistance"
+      }
+    },
+    "comparator_intervention": {
+      "trial_compares_amoxicillin_to_test_control": {
+        "conceptId": "372687004",
+        "preferred_term": "Amoxicillin",
+        "is_original": true,
+        "template": "trial_compares_{entity_canonical_form}",
+        "entity_canonical_form": "amoxicillin_to_test_control"
+      },
+      "trial_compares_aminopenicillin": {
+        "conceptId": "373298001",
+        "preferred_term": "Aminopenicillin",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_amoxicillin_to_test_control",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "aminopenicillin"
+      },
+      "trial_compares_broad_spectrum_penicillin": {
+        "conceptId": "373217005",
+        "preferred_term": "Broad spectrum penicillin",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_amoxicillin_to_test_control",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "broad_spectrum_penicillin"
+      },
+      "trial_compares_penicillin": {
+        "conceptId": "764146007",
+        "preferred_term": "Penicillin",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_amoxicillin_to_test_control",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "penicillin"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 26,
+      "original_variables": 3,
+      "entailed_variables": 23
+    },
+    "secondary_goal": {
+      "total_variables": 19,
+      "original_variables": 4,
+      "entailed_variables": 15
+    },
+    "endpoint": {
+      "total_variables": 1,
+      "original_variables": 1,
+      "entailed_variables": 0
+    },
+    "adverse_effect": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    },
+    "comparator_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

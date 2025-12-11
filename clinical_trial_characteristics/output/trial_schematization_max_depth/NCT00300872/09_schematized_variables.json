@@ -1,0 +1,166 @@
+{
+  "trial_id": "NCT00300872",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_rate_of_blood_pressure_inthefuture3months": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_vascular_endothelial_growth_factor_inthefuture3months": {
+        "conceptId": "417324009",
+        "preferred_term": "Vascular endothelial growth factor",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "vascular_endothelial_growth_factor"
+      },
+      "trial_measures_rate_of_cardiovascular_measure_inthefuture3months": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_blood_pressure_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_rate_of_cardiovascular_observable_inthefuture3months": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_blood_pressure_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_rate_of_clinical_history_examination_observable_inthefuture3months": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_blood_pressure_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_growth_factor_inthefuture3months": {
+        "conceptId": "81286007",
+        "preferred_term": "Growth factor",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_vascular_endothelial_growth_factor_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "growth_factor"
+      },
+      "trial_measures_change_in_growth_substance_inthefuture3months": {
+        "conceptId": "417176000",
+        "preferred_term": "Growth substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_vascular_endothelial_growth_factor_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "growth_substance"
+      },
+      "trial_measures_change_in_biological_substance_inthefuture3months": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_vascular_endothelial_growth_factor_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "biological_substance"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_continuous_positive_airway_pressure_ventilation_treatment": {
+        "conceptId": "47545007",
+        "preferred_term": "Continuous positive airway pressure ventilation treatment",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "continuous_positive_airway_pressure_ventilation_treatment"
+      },
+      "trial_uses_continuous_mandatory_ventilation": {
+        "conceptId": "1222606000",
+        "preferred_term": "Continuous mandatory ventilation",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "continuous_mandatory_ventilation"
+      },
+      "trial_uses_respiratory_tract_procedure": {
+        "conceptId": "387662008",
+        "preferred_term": "Respiratory tract procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "respiratory_tract_procedure"
+      },
+      "trial_uses_regimes_and_therapies": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "regimes_and_therapies"
+      },
+      "trial_uses_procedure_on_respiratory_system": {
+        "conceptId": "118669005",
+        "preferred_term": "Procedure on respiratory system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_respiratory_system"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    },
+    "active_intervention": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

@@ -1,0 +1,1177 @@
+{
+  "trial_id": "NCT01253486",
+  "original_variables": [
+    "trial_helps_monitor_reading_inthefuture",
+    "trial_helps_monitor_writing_inthefuture",
+    "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+    "trial_helps_treat_ischemic_heart_disease_inthefuture",
+    "trial_helps_treat_obese_inthefuture",
+    "trial_helps_treat_patient_in_hospital_inthefuture",
+    "trial_measures_change_in_body_mass_index_inthefuture1year",
+    "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+    "trial_measures_change_in_ldl_cholesterol_inthefuture1year",
+    "trial_measures_change_in_metabolic_equivalent_of_task_inthefuture1year",
+    "trial_measures_incidence_of_obesity_inthefuture1year",
+    "trial_measures_incidence_of_symptoms_of_depression_inthefuture1year",
+    "trial_measures_score_on_beck_depression_inventory_ii_score_inthefuture1year",
+    "trial_measures_score_on_beck_depression_inventory_score_inthefuture1year",
+    "trial_uses_writing"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_treat_high_body_weight_inthefuture",
+      "base_name": "trial_helps_treat_high_body_weight",
+      "conceptId": "840358001",
+      "preferred_term": "High body weight",
+      "source_variable": "trial_helps_treat_obese_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_body_measurement_finding_inthefuture",
+      "base_name": "trial_helps_treat_body_measurement_finding",
+      "conceptId": "365605003",
+      "preferred_term": "Body measurement finding",
+      "source_variable": "trial_helps_treat_obese_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_weight_finding_inthefuture",
+      "base_name": "trial_helps_treat_weight_finding",
+      "conceptId": "107647005",
+      "preferred_term": "Weight finding",
+      "source_variable": "trial_helps_treat_obese_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_patient_temporarily_left_inthefuture",
+      "base_name": "trial_helps_treat_patient_temporarily_left",
+      "conceptId": "184087005",
+      "preferred_term": "Patient temporarily left",
+      "source_variable": "trial_helps_treat_patient_in_hospital_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_registration_status_inthefuture",
+      "base_name": "trial_helps_treat_registration_status",
+      "conceptId": "307827002",
+      "preferred_term": "Registration status",
+      "source_variable": "trial_helps_treat_patient_in_hospital_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_administrative_statuses_inthefuture",
+      "base_name": "trial_helps_treat_administrative_statuses",
+      "conceptId": "307824009",
+      "preferred_term": "Administrative statuses",
+      "source_variable": "trial_helps_treat_patient_in_hospital_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_patient_registration_status_inthefuture",
+      "base_name": "trial_helps_treat_patient_registration_status",
+      "conceptId": "184061005",
+      "preferred_term": "Patient registration status",
+      "source_variable": "trial_helps_treat_patient_in_hospital_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture",
+      "base_name": "trial_helps_treat_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_rehabilitation_procedure_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_rehabilitation_procedure",
+      "conceptId": "49763002",
+      "preferred_term": "Cardiovascular rehabilitation procedure",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_care_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_care",
+      "conceptId": "718348005",
+      "preferred_term": "Cardiovascular care",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiac_care_inthefuture",
+      "base_name": "trial_helps_treat_cardiac_care",
+      "conceptId": "385715006",
+      "preferred_term": "Cardiac care",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_procedure_by_site_inthefuture",
+      "base_name": "trial_helps_treat_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_therapy_inthefuture",
+      "base_name": "trial_helps_treat_therapy",
+      "conceptId": "276239002",
+      "preferred_term": "Therapy",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_regimes_and_therapies_inthefuture",
+      "base_name": "trial_helps_treat_regimes_and_therapies",
+      "conceptId": "243120004",
+      "preferred_term": "Regimes and therapies",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_care_regime_inthefuture",
+      "base_name": "trial_helps_treat_care_regime",
+      "conceptId": "225365006",
+      "preferred_term": "Care regime",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_procedure_on_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_procedure_on_cardiovascular_system",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_procedure_on_body_system_inthefuture",
+      "base_name": "trial_helps_treat_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_rehabilitation_therapy_inthefuture",
+      "base_name": "trial_helps_treat_rehabilitation_therapy",
+      "conceptId": "52052004",
+      "preferred_term": "Rehabilitation therapy",
+      "source_variable": "trial_helps_treat_cardiac_rehabilitation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture1year",
+      "base_name": "trial_measures_incidence_of_disease_1year",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_obesity_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_use_of_language_inthefuture",
+      "base_name": "trial_helps_monitor_use_of_language",
+      "conceptId": "285835004",
+      "preferred_term": "Use of language",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_communication_function_inthefuture",
+      "base_name": "trial_helps_monitor_communication_function",
+      "conceptId": "1148960009",
+      "preferred_term": "Communication function",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_speech_observable_inthefuture",
+      "base_name": "trial_helps_monitor_speech_observable",
+      "conceptId": "363918005",
+      "preferred_term": "Speech observable",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_speech_and_language_observable_inthefuture",
+      "base_name": "trial_helps_monitor_speech_and_language_observable",
+      "conceptId": "363915008",
+      "preferred_term": "Speech and language observable",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_communication_speech_and_language_observable_inthefuture",
+      "base_name": "trial_helps_monitor_communication_speech_and_language_observable",
+      "conceptId": "363912006",
+      "preferred_term": "Communication speech and language observable",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_clinical_history_examination_observable_inthefuture",
+      "base_name": "trial_helps_monitor_clinical_history_examination_observable",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_function_inthefuture",
+      "base_name": "trial_helps_monitor_function",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_nervous_system_function_inthefuture",
+      "base_name": "trial_helps_monitor_nervous_system_function",
+      "conceptId": "18373002",
+      "preferred_term": "Nervous system function",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cerebral_function_inthefuture",
+      "base_name": "trial_helps_monitor_cerebral_function",
+      "conceptId": "4605009",
+      "preferred_term": "Cerebral function",
+      "source_variable": "trial_helps_monitor_reading_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_general_purpose_physical_activity_inthefuture",
+      "base_name": "trial_helps_monitor_general_purpose_physical_activity",
+      "conceptId": "288325001",
+      "preferred_term": "General purpose physical activity",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_active_movement_inthefuture",
+      "base_name": "trial_helps_monitor_active_movement",
+      "conceptId": "35897007",
+      "preferred_term": "Active movement",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_physiologic_motion_inthefuture",
+      "base_name": "trial_helps_monitor_physiologic_motion",
+      "conceptId": "417205008",
+      "preferred_term": "Physiologic motion",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_process_inthefuture",
+      "base_name": "trial_helps_monitor_process",
+      "conceptId": "415178003",
+      "preferred_term": "Process",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_musculoskeletal_observable_inthefuture",
+      "base_name": "trial_helps_monitor_musculoskeletal_observable",
+      "conceptId": "364561008",
+      "preferred_term": "Musculoskeletal observable",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_movement_observable_inthefuture",
+      "base_name": "trial_helps_monitor_movement_observable",
+      "conceptId": "363847004",
+      "preferred_term": "Movement observable",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_gross_motor_functions_inthefuture",
+      "base_name": "trial_helps_monitor_gross_motor_functions",
+      "conceptId": "282716004",
+      "preferred_term": "Gross motor functions",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_activity_inthefuture",
+      "base_name": "trial_helps_monitor_activity",
+      "conceptId": "257733005",
+      "preferred_term": "Activity",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_activity_of_daily_living_inthefuture",
+      "base_name": "trial_helps_monitor_activity_of_daily_living",
+      "conceptId": "129025006",
+      "preferred_term": "Activity of daily living",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_musculoskeletal_function_inthefuture",
+      "base_name": "trial_helps_monitor_musculoskeletal_function",
+      "conceptId": "106029005",
+      "preferred_term": "Musculoskeletal function",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_muscle_function_inthefuture",
+      "base_name": "trial_helps_monitor_muscle_function",
+      "conceptId": "78718001",
+      "preferred_term": "Muscle function",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_motor_function_inthefuture",
+      "base_name": "trial_helps_monitor_motor_function",
+      "conceptId": "52479005",
+      "preferred_term": "Motor function",
+      "source_variable": "trial_helps_monitor_writing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_general_purpose_physical_activity",
+      "base_name": "trial_uses_general_purpose_physical_activity",
+      "conceptId": "288325001",
+      "preferred_term": "General purpose physical activity",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_use_of_language",
+      "base_name": "trial_uses_use_of_language",
+      "conceptId": "285835004",
+      "preferred_term": "Use of language",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_active_movement",
+      "base_name": "trial_uses_active_movement",
+      "conceptId": "35897007",
+      "preferred_term": "Active movement",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_communication_function",
+      "base_name": "trial_uses_communication_function",
+      "conceptId": "1148960009",
+      "preferred_term": "Communication function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_physiologic_motion",
+      "base_name": "trial_uses_physiologic_motion",
+      "conceptId": "417205008",
+      "preferred_term": "Physiologic motion",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_process",
+      "base_name": "trial_uses_process",
+      "conceptId": "415178003",
+      "preferred_term": "Process",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_musculoskeletal_observable",
+      "base_name": "trial_uses_musculoskeletal_observable",
+      "conceptId": "364561008",
+      "preferred_term": "Musculoskeletal observable",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_speech_observable",
+      "base_name": "trial_uses_speech_observable",
+      "conceptId": "363918005",
+      "preferred_term": "Speech observable",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_speech_and_language_observable",
+      "base_name": "trial_uses_speech_and_language_observable",
+      "conceptId": "363915008",
+      "preferred_term": "Speech and language observable",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_communication_speech_and_language_observable",
+      "base_name": "trial_uses_communication_speech_and_language_observable",
+      "conceptId": "363912006",
+      "preferred_term": "Communication speech and language observable",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_movement_observable",
+      "base_name": "trial_uses_movement_observable",
+      "conceptId": "363847004",
+      "preferred_term": "Movement observable",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_clinical_history_examination_observable",
+      "base_name": "trial_uses_clinical_history_examination_observable",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_gross_motor_functions",
+      "base_name": "trial_uses_gross_motor_functions",
+      "conceptId": "282716004",
+      "preferred_term": "Gross motor functions",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_activity",
+      "base_name": "trial_uses_activity",
+      "conceptId": "257733005",
+      "preferred_term": "Activity",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_function",
+      "base_name": "trial_uses_function",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_activity_of_daily_living",
+      "base_name": "trial_uses_activity_of_daily_living",
+      "conceptId": "129025006",
+      "preferred_term": "Activity of daily living",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_musculoskeletal_function",
+      "base_name": "trial_uses_musculoskeletal_function",
+      "conceptId": "106029005",
+      "preferred_term": "Musculoskeletal function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_muscle_function",
+      "base_name": "trial_uses_muscle_function",
+      "conceptId": "78718001",
+      "preferred_term": "Muscle function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_motor_function",
+      "base_name": "trial_uses_motor_function",
+      "conceptId": "52479005",
+      "preferred_term": "Motor function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_nervous_system_function",
+      "base_name": "trial_uses_nervous_system_function",
+      "conceptId": "18373002",
+      "preferred_term": "Nervous system function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_cerebral_function",
+      "base_name": "trial_uses_cerebral_function",
+      "conceptId": "4605009",
+      "preferred_term": "Cerebral function",
+      "source_variable": "trial_uses_writing",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_measures_score_on_assessment_score_inthefuture1year",
+      "base_name": "trial_measures_score_on_assessment_score_1year",
+      "conceptId": "782487009",
+      "preferred_term": "Assessment score",
+      "source_variable": "trial_measures_score_on_beck_depression_inventory_ii_score_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_psychological_symptom_inthefuture1year",
+      "base_name": "trial_measures_incidence_of_psychological_symptom_1year",
+      "conceptId": "25618008",
+      "preferred_term": "Psychological symptom",
+      "source_variable": "trial_measures_incidence_of_symptoms_of_depression_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_functional_finding_inthefuture1year",
+      "base_name": "trial_measures_incidence_of_functional_finding_1year",
+      "conceptId": "118228005",
+      "preferred_term": "Functional finding",
+      "source_variable": "trial_measures_incidence_of_symptoms_of_depression_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_psychological_finding_inthefuture1year",
+      "base_name": "trial_measures_incidence_of_psychological_finding_1year",
+      "conceptId": "116367006",
+      "preferred_term": "Psychological finding",
+      "source_variable": "trial_measures_incidence_of_symptoms_of_depression_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_psychological_sign_or_symptom_inthefuture1year",
+      "base_name": "trial_measures_incidence_of_psychological_sign_or_symptom_1year",
+      "conceptId": "81659004",
+      "preferred_term": "Psychological sign or symptom",
+      "source_variable": "trial_measures_incidence_of_symptoms_of_depression_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_score_on_mental_state_behavior_psychosocial_function_observable_inthefuture1year",
+      "base_name": "trial_measures_score_on_mental_state_behavior_psychosocial_function_observable_1year",
+      "conceptId": "363870007",
+      "preferred_term": "Mental state, behavior / psychosocial function observable",
+      "source_variable": "trial_measures_score_on_beck_depression_inventory_score_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_score_on_clinical_history_examination_observable_inthefuture1year",
+      "base_name": "trial_measures_score_on_clinical_history_examination_observable_1year",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_score_on_beck_depression_inventory_score_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_body_measure_inthefuture1year",
+      "base_name": "trial_measures_change_in_body_measure_1year",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "source_variable": "trial_measures_change_in_body_mass_index_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nutritional_status_inthefuture1year",
+      "base_name": "trial_measures_change_in_nutritional_status_1year",
+      "conceptId": "87276001",
+      "preferred_term": "Nutritional status",
+      "source_variable": "trial_measures_change_in_body_mass_index_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nutritional_observable_inthefuture1year",
+      "base_name": "trial_measures_change_in_nutritional_observable_1year",
+      "conceptId": "364393001",
+      "preferred_term": "Nutritional observable",
+      "source_variable": "trial_measures_change_in_body_mass_index_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_general_characteristic_of_patient_inthefuture1year",
+      "base_name": "trial_measures_change_in_general_characteristic_of_patient_1year",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "source_variable": "trial_measures_change_in_body_mass_index_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture1year",
+      "base_name": "trial_measures_change_in_clinical_history_examination_observable_1year",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_change_in_body_mass_index_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cholesterol_inthefuture1year",
+      "base_name": "trial_measures_change_in_cholesterol_1year",
+      "conceptId": "84698008",
+      "preferred_term": "Cholesterol",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_high_density_lipoprotein_inthefuture1year",
+      "base_name": "trial_measures_change_in_high_density_lipoprotein_1year",
+      "conceptId": "9422000",
+      "preferred_term": "High density lipoprotein",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_cyclic_compound_inthefuture1year",
+      "base_name": "trial_measures_change_in_organic_cyclic_compound_1year",
+      "conceptId": "767844004",
+      "preferred_term": "Organic cyclic compound",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nitrogen_and_or_nitrogen_compound_inthefuture1year",
+      "base_name": "trial_measures_change_in_nitrogen_and_or_nitrogen_compound_1year",
+      "conceptId": "767307008",
+      "preferred_term": "Nitrogen and/or nitrogen compound",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_protein_and_or_protein_derivative_inthefuture1year",
+      "base_name": "trial_measures_change_in_protein_and_or_protein_derivative_1year",
+      "conceptId": "735252001",
+      "preferred_term": "Protein and/or protein derivative",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chemical_inthefuture1year",
+      "base_name": "trial_measures_change_in_chemical_1year",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_polycyclic_compound_inthefuture1year",
+      "base_name": "trial_measures_change_in_polycyclic_compound_1year",
+      "conceptId": "417174002",
+      "preferred_term": "Polycyclic compound",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substituted_amide_inthefuture1year",
+      "base_name": "trial_measures_change_in_substituted_amide_1year",
+      "conceptId": "415664003",
+      "preferred_term": "Substituted amide",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chemical_categorized_by_structure_inthefuture1year",
+      "base_name": "trial_measures_change_in_chemical_categorized_by_structure_1year",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substance_categorized_by_structure_inthefuture1year",
+      "base_name": "trial_measures_change_in_substance_categorized_by_structure_1year",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_lipoprotein_inthefuture1year",
+      "base_name": "trial_measures_change_in_lipoprotein_1year",
+      "conceptId": "301861005",
+      "preferred_term": "Lipoprotein",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_amide_and_or_amide_derivative_inthefuture1year",
+      "base_name": "trial_measures_change_in_amide_and_or_amide_derivative_1year",
+      "conceptId": "299987008",
+      "preferred_term": "Amide and/or amide derivative",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_nitrogen_compound_inthefuture1year",
+      "base_name": "trial_measures_change_in_organic_nitrogen_compound_1year",
+      "conceptId": "299979007",
+      "preferred_term": "Organic nitrogen compound",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_lysosomal_storage_disease_marker_inthefuture1year",
+      "base_name": "trial_measures_change_in_lysosomal_storage_disease_marker_1year",
+      "conceptId": "259428003",
+      "preferred_term": "Lysosomal storage disease marker",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_lipoprotein_and_neutral_lipid_disorder_marker_inthefuture1year",
+      "base_name": "trial_measures_change_in_lipoprotein_and_neutral_lipid_disorder_marker_1year",
+      "conceptId": "259417002",
+      "preferred_term": "Lipoprotein and neutral lipid disorder marker",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_inborn_errors_of_metabolism_marker_inthefuture1year",
+      "base_name": "trial_measures_change_in_inborn_errors_of_metabolism_marker_1year",
+      "conceptId": "259357003",
+      "preferred_term": "Inborn errors of metabolism marker",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_steroid_inthefuture1year",
+      "base_name": "trial_measures_change_in_steroid_1year",
+      "conceptId": "116566001",
+      "preferred_term": "Steroid",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_biological_substance_inthefuture1year",
+      "base_name": "trial_measures_change_in_biological_substance_1year",
+      "conceptId": "115668003",
+      "preferred_term": "Biological substance",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_body_substance_inthefuture1year",
+      "base_name": "trial_measures_change_in_body_substance_1year",
+      "conceptId": "91720002",
+      "preferred_term": "Body substance",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_protein_inthefuture1year",
+      "base_name": "trial_measures_change_in_protein_1year",
+      "conceptId": "88878007",
+      "preferred_term": "Protein",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_polypeptide_inthefuture1year",
+      "base_name": "trial_measures_change_in_polypeptide_1year",
+      "conceptId": "70354003",
+      "preferred_term": "Polypeptide",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_lipid_inthefuture1year",
+      "base_name": "trial_measures_change_in_lipid_1year",
+      "conceptId": "70106000",
+      "preferred_term": "Lipid",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_compound_inthefuture1year",
+      "base_name": "trial_measures_change_in_organic_compound_1year",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_sterol_inthefuture1year",
+      "base_name": "trial_measures_change_in_sterol_1year",
+      "conceptId": "16136003",
+      "preferred_term": "Sterol",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nitrogen_compound_inthefuture1year",
+      "base_name": "trial_measures_change_in_nitrogen_compound_1year",
+      "conceptId": "11257001",
+      "preferred_term": "Nitrogen compound",
+      "source_variable": "trial_measures_change_in_hdl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_low_density_lipoprotein_inthefuture1year",
+      "base_name": "trial_measures_change_in_low_density_lipoprotein_1year",
+      "conceptId": "22244007",
+      "preferred_term": "Low density lipoprotein",
+      "source_variable": "trial_measures_change_in_ldl_cholesterol_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_metabolic_observable_inthefuture1year",
+      "base_name": "trial_measures_change_in_metabolic_observable_1year",
+      "conceptId": "364392006",
+      "preferred_term": "Metabolic observable",
+      "source_variable": "trial_measures_change_in_metabolic_equivalent_of_task_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 15,
+    "entailed_count": 115,
+    "total_count": 130
+  }
+}

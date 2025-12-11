@@ -1,0 +1,94 @@
+{
+  "trial_id": "NCT00797953",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_change_in_total_exercise_time_inthefuture12weeks": {
+        "conceptId": "252130009",
+        "preferred_term": "Total exercise time",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "total_exercise_time"
+      },
+      "trial_measures_procedure_exercise_tolerance_test_inthefuture12weeks": {
+        "conceptId": "165079009",
+        "preferred_term": "Exercise tolerance test",
+        "is_original": true
+      },
+      "trial_measures_change_in_test_time_inthefuture12weeks": {
+        "conceptId": "252127002",
+        "preferred_term": "Test time",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_total_exercise_time_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "test_time"
+      },
+      "trial_measures_change_in_procedure_milestone_inthefuture12weeks": {
+        "conceptId": "397788003",
+        "preferred_term": "Procedure milestone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_total_exercise_time_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "procedure_milestone"
+      },
+      "trial_measures_change_in_observation_parameter_inthefuture12weeks": {
+        "conceptId": "252116004",
+        "preferred_term": "Observation parameter",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_total_exercise_time_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "observation_parameter"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture12weeks": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_total_exercise_time_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_procedure_related_observable_inthefuture12weeks": {
+        "conceptId": "416342005",
+        "preferred_term": "Procedure related observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_total_exercise_time_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "procedure_related_observable"
+      },
+      "trial_measures_change_in_temporal_observable_inthefuture12weeks": {
+        "conceptId": "364713004",
+        "preferred_term": "Temporal observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_total_exercise_time_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "temporal_observable"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    }
+  }
+}

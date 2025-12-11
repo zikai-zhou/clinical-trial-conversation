@@ -1,0 +1,696 @@
+{
+  "trial_id": "NCT02271568",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_morbid_obesity_inthefuture": {
+        "conceptId": "238136002",
+        "preferred_term": "Morbid obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "morbid_obesity"
+      },
+      "trial_helps_treat_metabolic_syndrome_x_inthefuture": {
+        "conceptId": "237602007",
+        "preferred_term": "Metabolic syndrome X",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_syndrome_x"
+      },
+      "trial_helps_monitor_renal_function_inthefuture": {
+        "conceptId": "11953005",
+        "preferred_term": "Renal function",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_function"
+      },
+      "trial_helps_monitor_blood_pressure_inthefuture": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_helps_treat_type_2_diabetes_mellitus_inthefuture": {
+        "conceptId": "44054006",
+        "preferred_term": "Type 2 diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "trial_helps_treat_dyslipidemia_inthefuture": {
+        "conceptId": "370992007",
+        "preferred_term": "Dyslipidemia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyslipidemia"
+      },
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_end_stage_renal_disease_inthefuture": {
+        "conceptId": "46177005",
+        "preferred_term": "End-stage renal disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "end_stage_renal_disease"
+      },
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morbid_obesity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_metabolic_syndrome_x_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_monitor_urinary_system_function_inthefuture": {
+        "conceptId": "1149388004",
+        "preferred_term": "Urinary system function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_function_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "urinary_system_function"
+      },
+      "trial_helps_monitor_urogenital_function_inthefuture": {
+        "conceptId": "302249008",
+        "preferred_term": "Urogenital function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_function_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "urogenital_function"
+      },
+      "trial_helps_monitor_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_function_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_monitor_cardiovascular_measure_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_helps_monitor_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_treat_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_treat_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_treat_disorder_of_lipoprotein_and_or_lipid_metabolism_inthefuture": {
+        "conceptId": "48286001",
+        "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyslipidemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lipoprotein_and_or_lipid_metabolism"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_end_stage_organ_failure_inthefuture": {
+        "conceptId": "153611000112104",
+        "preferred_term": "End stage organ failure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "end_stage_organ_failure"
+      },
+      "trial_helps_treat_chronic_renal_failure_inthefuture": {
+        "conceptId": "90688005",
+        "preferred_term": "Chronic renal failure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_renal_failure"
+      },
+      "trial_helps_treat_organ_dysfunction_syndrome_inthefuture": {
+        "conceptId": "238147009",
+        "preferred_term": "Organ dysfunction syndrome",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organ_dysfunction_syndrome"
+      },
+      "trial_helps_treat_chronic_kidney_disease_inthefuture": {
+        "conceptId": "709044004",
+        "preferred_term": "Chronic kidney disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_kidney_disease"
+      },
+      "trial_helps_treat_renal_failure_syndrome_inthefuture": {
+        "conceptId": "42399005",
+        "preferred_term": "Renal failure syndrome",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_failure_syndrome"
+      },
+      "trial_helps_treat_renal_impairment_inthefuture": {
+        "conceptId": "236423003",
+        "preferred_term": "Renal impairment",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_impairment"
+      },
+      "trial_helps_treat_chronic_disease_of_genitourinary_system_inthefuture": {
+        "conceptId": "128290005",
+        "preferred_term": "Chronic disease of genitourinary system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_end_stage_renal_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease_of_genitourinary_system"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_blood_pressure_inthefuture12months": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_24_hour_blood_pressure_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_glomerular_filtration_rate_inthefuture12months": {
+        "conceptId": "80274001",
+        "preferred_term": "Glomerular filtration rate",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "glomerular_filtration_rate"
+      },
+      "trial_measures_change_in_left_ventricular_function_inthefuture12months": {
+        "conceptId": "250907009",
+        "preferred_term": "Left ventricular function",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "left_ventricular_function"
+      },
+      "trial_measures_change_in_24_hour_blood_pressure_inthefuture12months": {
+        "conceptId": "314463006",
+        "preferred_term": "24 hour blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "24_hour_blood_pressure"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture12months": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture12months": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture12months": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_kidney_filtration_status_inthefuture12months": {
+        "conceptId": "405004009",
+        "preferred_term": "Kidney filtration status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_glomerular_filtration_rate_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "kidney_filtration_status"
+      },
+      "trial_measures_change_in_measure_of_kidney_inthefuture12months": {
+        "conceptId": "364183002",
+        "preferred_term": "Measure of kidney",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_glomerular_filtration_rate_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "measure_of_kidney"
+      },
+      "trial_measures_change_in_kidney_feature_inthefuture12months": {
+        "conceptId": "364180004",
+        "preferred_term": "Kidney feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_glomerular_filtration_rate_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "kidney_feature"
+      },
+      "trial_measures_change_in_feature_of_left_ventricle_inthefuture12months": {
+        "conceptId": "364080001",
+        "preferred_term": "Feature of left ventricle",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_left_ventricular_function_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "feature_of_left_ventricle"
+      },
+      "trial_measures_change_in_cardiac_function_inthefuture12months": {
+        "conceptId": "86185002",
+        "preferred_term": "Cardiac function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_left_ventricular_function_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "cardiac_function"
+      },
+      "trial_measures_change_in_cardiac_feature_inthefuture12months": {
+        "conceptId": "364072008",
+        "preferred_term": "Cardiac feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_left_ventricular_function_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "cardiac_feature"
+      },
+      "trial_measures_change_in_cardiovascular_function_inthefuture12months": {
+        "conceptId": "70337006",
+        "preferred_term": "Cardiovascular function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_left_ventricular_function_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "cardiovascular_function"
+      },
+      "trial_measures_change_in_feature_of_anatomical_entity_inthefuture12months": {
+        "conceptId": "414236006",
+        "preferred_term": "Feature of anatomical entity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_left_ventricular_function_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "feature_of_anatomical_entity"
+      },
+      "trial_measures_change_in_function_inthefuture12months": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_left_ventricular_function_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "function"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_bariatric_operative_procedure": {
+        "conceptId": "430715008",
+        "preferred_term": "Bariatric operative procedure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "bariatric_operative_procedure"
+      },
+      "trial_uses_bypass_of_stomach": {
+        "conceptId": "442338001",
+        "preferred_term": "Bypass of stomach",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "bypass_of_stomach"
+      },
+      "trial_uses_operative_procedure_on_digestive_system": {
+        "conceptId": "107907001",
+        "preferred_term": "Operative procedure on digestive system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operative_procedure_on_digestive_system"
+      },
+      "trial_uses_surgical_procedure": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_procedure_on_digestive_system": {
+        "conceptId": "118673008",
+        "preferred_term": "Procedure on digestive system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_digestive_system"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_uses_anastomosis_of_stomach": {
+        "conceptId": "128400002",
+        "preferred_term": "Anastomosis of stomach",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anastomosis_of_stomach"
+      },
+      "trial_uses_bypass_graft": {
+        "conceptId": "48537004",
+        "preferred_term": "Bypass graft",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "bypass_graft"
+      },
+      "trial_uses_construction_of_anastomosis": {
+        "conceptId": "78817002",
+        "preferred_term": "Construction of anastomosis",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "construction_of_anastomosis"
+      },
+      "trial_uses_gastrointestinal_anastomosis_procedure": {
+        "conceptId": "274026006",
+        "preferred_term": "Gastrointestinal anastomosis procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gastrointestinal_anastomosis_procedure"
+      },
+      "trial_uses_repair_of_stomach": {
+        "conceptId": "3041000",
+        "preferred_term": "Repair of stomach",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "repair_of_stomach"
+      },
+      "trial_uses_repair_of_abdomen": {
+        "conceptId": "120173009",
+        "preferred_term": "Repair of abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "repair_of_abdomen"
+      },
+      "trial_uses_gastrointestinal_tract_repair": {
+        "conceptId": "118153004",
+        "preferred_term": "Gastrointestinal tract repair",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gastrointestinal_tract_repair"
+      },
+      "trial_uses_operation_on_stomach": {
+        "conceptId": "16453004",
+        "preferred_term": "Operation on stomach",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operation_on_stomach"
+      },
+      "trial_uses_gastrointestinal_and_digestive_anastomosis": {
+        "conceptId": "280478004",
+        "preferred_term": "Gastrointestinal and digestive anastomosis",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gastrointestinal_and_digestive_anastomosis"
+      },
+      "trial_uses_construction": {
+        "conceptId": "410614008",
+        "preferred_term": "Construction",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "construction"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_medical_therapy_inthefuture": {
+        "conceptId": "243121000",
+        "preferred_term": "Medical therapy",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medical_therapy"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 30,
+      "original_variables": 8,
+      "entailed_variables": 22
+    },
+    "endpoint": {
+      "total_variables": 16,
+      "original_variables": 3,
+      "entailed_variables": 13
+    },
+    "active_intervention": {
+      "total_variables": 17,
+      "original_variables": 2,
+      "entailed_variables": 15
+    },
+    "comparator_intervention": {
+      "total_variables": 1,
+      "original_variables": 1,
+      "entailed_variables": 0
+    }
+  }
+}

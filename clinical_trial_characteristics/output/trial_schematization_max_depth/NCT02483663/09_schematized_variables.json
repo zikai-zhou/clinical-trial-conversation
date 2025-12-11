@@ -1,0 +1,134 @@
+{
+  "trial_id": "NCT02483663",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_monitor_food_appetite_inthefuture": {
+        "conceptId": "33911006",
+        "preferred_term": "Food appetite",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "food_appetite"
+      },
+      "trial_helps_monitor_eating_drinking_and_or_feeding_function_inthefuture": {
+        "conceptId": "288844004",
+        "preferred_term": "Eating, drinking and/or feeding function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_function"
+      },
+      "trial_helps_monitor_nervous_system_function_inthefuture": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_helps_monitor_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_monitor_digestive_system_function_inthefuture": {
+        "conceptId": "106079008",
+        "preferred_term": "Digestive system function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digestive_system_function"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_food_appetite_now": {
+        "conceptId": "33911006",
+        "preferred_term": "Food appetite",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "food_appetite"
+      },
+      "trial_measures_change_in_eating_drinking_and_or_feeding_function_now": {
+        "conceptId": "288844004",
+        "preferred_term": "Eating, drinking and/or feeding function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_food_appetite_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_function"
+      },
+      "trial_measures_change_in_nervous_system_function_now": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_food_appetite_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_measures_change_in_function_now": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_food_appetite_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_change_in_digestive_system_function_now": {
+        "conceptId": "106079008",
+        "preferred_term": "Digestive system function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_food_appetite_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "digestive_system_function"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 6,
+      "original_variables": 2,
+      "entailed_variables": 4
+    },
+    "endpoint": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    }
+  }
+}

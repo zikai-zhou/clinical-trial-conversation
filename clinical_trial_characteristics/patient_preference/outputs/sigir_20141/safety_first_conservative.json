@@ -1,0 +1,266 @@
+{
+  "primary_goal": [
+    {
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_monitor_acute_coronary_syndrome_now",
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "rationale": "My top priority is to have my condition closely monitored to ensure that no harm occurs and that any changes are detected early. This aligns with my cautious approach and desire to avoid unnecessary interventions or risks.",
+      "conceptID": "394659003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ],
+  "secondary_goal": [
+    {
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_diagnose_acute_coronary_syndrome_now",
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "rationale": "While monitoring is most important for immediate safety, I also want a clear and accurate diagnosis to avoid overtreatment or missing a serious problem. Diagnostic clarity helps guide safe, conservative management.",
+      "conceptID": "394659003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ],
+  "endpoint": [
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_cardiac_troponin_i_inthefuture48hours",
+      "entity_canonical_form": "cardiac_troponin_i",
+      "rationale": "Serial measurement of cardiac troponin I helps detect myocardial injury early and guides safe, conservative management. I want to know if my heart is at risk without jumping to aggressive treatments.",
+      "conceptID": "116886006",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_rate_of_bleeding_foradurationof3months",
+      "entity_canonical_form": "bleeding",
+      "rationale": "I am very concerned about bleeding risks, especially with medications or procedures. Measuring the rate of bleeding events is crucial for my decision-making.",
+      "conceptID": "131148009",
+      "preference_label": 1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "template": "trial_can_prevent_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_prevent_myocardial_infarction_common_inthefuture3months",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Preventing a heart attack is important, but I want this to be achieved through safe, low-risk means. I am only interested if the benefit is common and the approach is conservative.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_reduce_chest_pain_common_inthefuture48hours",
+      "entity_canonical_form": "chest_pain",
+      "rationale": "Reducing chest pain quickly is attractive, but only if the intervention is safe and does not introduce new risks.",
+      "conceptID": "29857009",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "common"
+    }
+  ],
+  "adverse_effect": [
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_bleeding_uncommon_foradurationof3months",
+      "entity_canonical_form": "bleeding",
+      "rationale": "Even uncommon bleeding is a major concern for me, especially with anticoagulants or invasive procedures. I want to avoid any intervention with this risk.",
+      "conceptID": "131148009",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "uncommon"
+    },
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_hypotensive_episode_uncommon_foradurationof3months",
+      "entity_canonical_form": "hypotensive_episode",
+      "rationale": "Low blood pressure can make things worse and lead to other complications. I am wary of medications or procedures that could cause this, even if the risk is uncommon.",
+      "conceptID": "67763001",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "uncommon"
+    },
+    {
+      "template": "trial_may_result_in_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_may_result_in_clinical_infection_rare_foradurationof3months",
+      "entity_canonical_form": "clinical_infection",
+      "rationale": "I am concerned about infection risk from invasive procedures, even if rare, because I want to avoid making my situation worse.",
+      "conceptID": "63459005",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "rare"
+    },
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_allergic_reaction_rare_foradurationof3months",
+      "entity_canonical_form": "allergic_reaction",
+      "rationale": "I am cautious about new medications or contrast agents due to the risk of allergic reactions, even if rare.",
+      "conceptID": "419076005",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "rare"
+    }
+  ],
+  "active_intervention": [
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_troponin_measurement",
+      "entity_canonical_form": "troponin_measurement",
+      "rationale": "I actively want serial troponin measurements because they are non-invasive and help monitor for heart injury without introducing risk.",
+      "conceptID": "105000003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_electrocardiographic_procedure",
+      "entity_canonical_form": "electrocardiographic_procedure",
+      "rationale": "I prefer repeat EKGs to monitor for changes. This is safe, non-invasive, and helps guide conservative management.",
+      "conceptID": "29303009",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_echocardiography",
+      "entity_canonical_form": "echocardiography",
+      "rationale": "I am willing to accept an echocardiogram if recommended, as it is non-invasive and can clarify my cardiac function, but I prefer to avoid unnecessary tests.",
+      "conceptID": "40701008",
+      "preference_label": 0,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_plain_x_ray_of_chest",
+      "entity_canonical_form": "plain_x_ray_of_chest",
+      "rationale": "A chest X-ray is low risk and can help rule out other causes of chest pain, fitting my cautious approach.",
+      "conceptID": "399208008",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_aspirin_containing_product",
+      "entity_canonical_form": "aspirin_containing_product",
+      "rationale": "I am willing to accept aspirin if truly indicated, but I am cautious about bleeding risks and want to avoid unnecessary medication.",
+      "conceptID": "7947003",
+      "preference_label": 0,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "entity_canonical_form": "beta_adrenergic_receptor_antagonist_containing_product",
+      "rationale": "I am willing to accept a beta-blocker if my blood pressure or heart rate needs control, but only if the risk of hypotension is low.",
+      "conceptID": "33252009",
+      "preference_label": 0,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_anticoagulant",
+      "entity_canonical_form": "anticoagulant",
+      "rationale": "I prefer to avoid anticoagulants unless absolutely necessary due to my high concern for bleeding risk.",
+      "conceptID": "372862008",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_angiography_of_coronary_artery_inthefuture48hours",
+      "entity_canonical_form": "angiography_of_coronary_artery",
+      "rationale": "I prefer to avoid invasive procedures like coronary angiography unless there is clear, urgent need. The risks outweigh the benefits for me unless absolutely necessary.",
+      "conceptID": "33367005",
+      "preference_label": -1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_percutaneous_coronary_intervention_inthefuture48hours",
+      "entity_canonical_form": "percutaneous_coronary_intervention",
+      "rationale": "I am very cautious about interventions like PCI and would only consider them if my life is at immediate risk and all conservative options have been exhausted.",
+      "conceptID": "415070008",
+      "preference_label": -1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_modification_of_nutritional_regime_foradurationof6months",
+      "entity_canonical_form": "modification_of_nutritional_regime",
+      "rationale": "I actively prefer dietary modification for weight and blood pressure management, as it is safe and aligns with my conservative values.",
+      "conceptID": "445341000124100",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_aerobic_exercises_foradurationof6months",
+      "entity_canonical_form": "aerobic_exercises",
+      "rationale": "I prefer safe, supervised aerobic exercise to improve my health without medication risks.",
+      "conceptID": "229072005",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_stress_management_foradurationof6months",
+      "entity_canonical_form": "stress_management",
+      "rationale": "I actively want stress management interventions, as they are safe and may help reduce cardiac risk without side effects.",
+      "conceptID": "226060000",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    }
+  ],
+  "comparator_intervention": [
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_conservative_therapy_foradurationof3months",
+      "entity_canonical_form": "conservative_therapy",
+      "rationale": "I am most interested in trials comparing conservative management to aggressive intervention, as I want evidence that conservative approaches are safe and effective.",
+      "conceptID": "281131004",
+      "preference_label": 1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_troponin_measurement_foradurationof48hours",
+      "entity_canonical_form": "troponin_measurement",
+      "rationale": "I prefer comparisons of different diagnostic strategies, especially non-invasive ones like serial troponin measurement, to ensure accurate diagnosis with minimal risk.",
+      "conceptID": "105000003",
+      "preference_label": 1,
+      "timeframe": "foradurationof48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_medical_therapy_foradurationof3months",
+      "entity_canonical_form": "medical_therapy",
+      "rationale": "I am interested in trials that compare novel approaches to established therapies, but only if the established therapy is included as a comparator to ensure safety.",
+      "conceptID": "243121000",
+      "preference_label": 1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    }
+  ]
+}

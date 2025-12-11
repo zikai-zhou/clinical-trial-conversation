@@ -1,0 +1,172 @@
+{
+  "trial_id": "NCT02518633",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture": {
+        "conceptId": "78275009",
+        "preferred_term": "Obstructive sleep apnea syndrome",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obstructive_sleep_apnea_syndrome"
+      },
+      "trial_helps_understand_respiratory_obstruction_inthefuture": {
+        "conceptId": "79688008",
+        "preferred_term": "Respiratory obstruction",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_obstruction"
+      },
+      "trial_helps_understand_sleep_apnea_inthefuture": {
+        "conceptId": "73430006",
+        "preferred_term": "Sleep apnea",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep_apnea"
+      },
+      "trial_helps_understand_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_understand_breathing_related_sleep_disorder_inthefuture": {
+        "conceptId": "111489007",
+        "preferred_term": "Breathing-related sleep disorder",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breathing_related_sleep_disorder"
+      },
+      "trial_helps_understand_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_understand_sleep_disorder_inthefuture": {
+        "conceptId": "39898005",
+        "preferred_term": "Sleep disorder",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_obstructive_sleep_apnea_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep_disorder"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_understand_risk_of_cardiovascular_disease_inthefuture": {
+        "conceptId": "827181004",
+        "preferred_term": "Risk of cardiovascular disease",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "risk_of_cardiovascular_disease"
+      },
+      "trial_helps_understand_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_understand_hypoxia_inthefuture": {
+        "conceptId": "389086002",
+        "preferred_term": "Hypoxia",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypoxia"
+      },
+      "trial_helps_understand_use_of_steroids_inthefuture": {
+        "conceptId": "71691000146104",
+        "preferred_term": "Use of steroids",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "use_of_steroids"
+      },
+      "trial_helps_understand_risk_level_inthefuture": {
+        "conceptId": "1255619009",
+        "preferred_term": "Risk level",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_risk_of_cardiovascular_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "risk_level"
+      },
+      "trial_helps_understand_finding_related_to_substance_use_inthefuture": {
+        "conceptId": "409069009",
+        "preferred_term": "Finding related to substance use",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_use_of_steroids_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_substance_use"
+      },
+      "trial_helps_understand_health_related_behavior_finding_inthefuture": {
+        "conceptId": "365949003",
+        "preferred_term": "Health-related behavior finding",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_use_of_steroids_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "health_related_behavior_finding"
+      },
+      "trial_helps_understand_behavior_finding_inthefuture": {
+        "conceptId": "844005",
+        "preferred_term": "Behavior finding",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_use_of_steroids_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavior_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    },
+    "secondary_goal": {
+      "total_variables": 8,
+      "original_variables": 4,
+      "entailed_variables": 4
+    }
+  }
+}

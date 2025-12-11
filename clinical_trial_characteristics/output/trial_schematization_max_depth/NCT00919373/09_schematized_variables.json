@@ -1,0 +1,200 @@
+{
+  "trial_id": "NCT00919373",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_ventricular_tachycardia_inthefuture": {
+        "conceptId": "25569003",
+        "preferred_term": "Ventricular tachycardia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ventricular_tachycardia"
+      },
+      "trial_helps_treat_left_ventricular_cardiac_dysfunction_inthefuture": {
+        "conceptId": "429589006",
+        "preferred_term": "Left ventricular cardiac dysfunction",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "left_ventricular_cardiac_dysfunction"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ventricular_tachycardia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ventricular_tachycardia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ventricular_tachycardia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ventricular_tachycardia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ventricular_tachycardia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_disorder_of_left_cardiac_ventricle_inthefuture": {
+        "conceptId": "415993000",
+        "preferred_term": "Disorder of left cardiac ventricle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_left_ventricular_cardiac_dysfunction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_left_cardiac_ventricle"
+      },
+      "trial_helps_treat_myocardial_dysfunction_inthefuture": {
+        "conceptId": "233928007",
+        "preferred_term": "Myocardial dysfunction",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_left_ventricular_cardiac_dysfunction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_dysfunction"
+      },
+      "trial_helps_treat_disorder_of_cardiac_ventricle_inthefuture": {
+        "conceptId": "415991003",
+        "preferred_term": "Disorder of cardiac ventricle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_left_ventricular_cardiac_dysfunction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiac_ventricle"
+      },
+      "trial_helps_treat_myocardial_disease_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_left_ventricular_cardiac_dysfunction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_ventricular_tachycardia_inthefuture2years": {
+        "conceptId": "25569003",
+        "preferred_term": "Ventricular tachycardia",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "ventricular_tachycardia"
+      },
+      "trial_measures_rate_of_heart_disease_inthefuture2years": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ventricular_tachycardia_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_rate_of_disorder_of_cardiovascular_system_inthefuture2years": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ventricular_tachycardia_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_rate_of_disorder_of_mediastinum_inthefuture2years": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ventricular_tachycardia_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_rate_of_disorder_of_body_system_inthefuture2years": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ventricular_tachycardia_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_rate_of_disorder_of_thorax_inthefuture2years": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ventricular_tachycardia_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "disorder_of_thorax"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 11,
+      "original_variables": 2,
+      "entailed_variables": 9
+    },
+    "endpoint": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

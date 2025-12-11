@@ -1,0 +1,1069 @@
+{
+  "trial_id": "NCT01139632",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_diagnose_phospholipase_a2_inthefuture": {
+        "conceptId": "69298008",
+        "preferred_term": "Phospholipase A>2<",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phospholipase_a2"
+      },
+      "trial_helps_diagnose_coronary_artery_atheroma_inthefuture": {
+        "conceptId": "67682002",
+        "preferred_term": "Coronary artery atheroma",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "coronary_artery_atheroma"
+      },
+      "trial_helps_diagnose_metabolic_dysfunction_associated_steatotic_liver_disease_inthefuture": {
+        "conceptId": "1231824009",
+        "preferred_term": "Metabolic dysfunction-associated steatotic liver disease",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_dysfunction_associated_steatotic_liver_disease"
+      },
+      "trial_helps_diagnose_coronary_arteriosclerosis_inthefuture": {
+        "conceptId": "53741008",
+        "preferred_term": "Coronary arteriosclerosis",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "coronary_arteriosclerosis"
+      },
+      "trial_helps_diagnose_phospholipase_inthefuture": {
+        "conceptId": "304245003",
+        "preferred_term": "Phospholipase",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_phospholipase_a2_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phospholipase"
+      },
+      "trial_helps_diagnose_triacylglycerol_lipase_inthefuture": {
+        "conceptId": "72993008",
+        "preferred_term": "Triacylglycerol lipase",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_phospholipase_a2_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "triacylglycerol_lipase"
+      },
+      "trial_helps_diagnose_protein_inthefuture": {
+        "conceptId": "88878007",
+        "preferred_term": "Protein",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_phospholipase_a2_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protein"
+      },
+      "trial_helps_diagnose_hydrolase_inthefuture": {
+        "conceptId": "74628008",
+        "preferred_term": "Hydrolase",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_phospholipase_a2_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hydrolase"
+      },
+      "trial_helps_diagnose_disorder_of_coronary_artery_inthefuture": {
+        "conceptId": "414024009",
+        "preferred_term": "Disorder of coronary artery",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_coronary_artery"
+      },
+      "trial_helps_diagnose_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_diagnose_atheroma_of_artery_inthefuture": {
+        "conceptId": "50808002",
+        "preferred_term": "Atheroma of artery",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atheroma_of_artery"
+      },
+      "trial_helps_diagnose_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_diagnose_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_diagnose_vascular_degeneration_inthefuture": {
+        "conceptId": "280871000",
+        "preferred_term": "Vascular degeneration",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_degeneration"
+      },
+      "trial_helps_diagnose_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_diagnose_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_diagnose_degenerative_disorder_inthefuture": {
+        "conceptId": "362975008",
+        "preferred_term": "Degenerative disorder",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "degenerative_disorder"
+      },
+      "trial_helps_diagnose_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_artery_atheroma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_diagnose_steatotic_liver_disease_inthefuture": {
+        "conceptId": "197321007",
+        "preferred_term": "Steatotic liver disease",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_metabolic_dysfunction_associated_steatotic_liver_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "steatotic_liver_disease"
+      },
+      "trial_helps_diagnose_steatosis_inthefuture": {
+        "conceptId": "1187537008",
+        "preferred_term": "Steatosis",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_metabolic_dysfunction_associated_steatotic_liver_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "steatosis"
+      },
+      "trial_helps_diagnose_disease_of_liver_inthefuture": {
+        "conceptId": "235856003",
+        "preferred_term": "Disease of liver",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_metabolic_dysfunction_associated_steatotic_liver_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_liver"
+      },
+      "trial_helps_diagnose_disorder_of_liver_and_or_biliary_tract_inthefuture": {
+        "conceptId": "1290917001",
+        "preferred_term": "Disorder of liver and/or biliary tract",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_metabolic_dysfunction_associated_steatotic_liver_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_liver_and_or_biliary_tract"
+      },
+      "trial_helps_diagnose_arteriosclerotic_vascular_disease_inthefuture": {
+        "conceptId": "72092001",
+        "preferred_term": "Arteriosclerotic vascular disease",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_coronary_arteriosclerosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "arteriosclerotic_vascular_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_chest_pain_inthefuture": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture": {
+        "conceptId": "419545005",
+        "preferred_term": "CT angiography of coronary artery with contrast",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_angiography_of_coronary_artery_with_contrast"
+      },
+      "trial_measures_incidence_of_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_measures_cardiovascular_stress_testing_inthefuture": {
+        "conceptId": "76746007",
+        "preferred_term": "Cardiovascular stress testing",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_stress_testing"
+      },
+      "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture": {
+        "conceptId": "394659003",
+        "preferred_term": "Acute coronary syndrome",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "trial_measures_segment_deviation_ecg_inthefuture": {
+        "conceptId": "251243000",
+        "preferred_term": "Segment deviation (ECG)",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "segment_deviation_ecg"
+      },
+      "trial_measures_electrocardiographic_procedure_inthefuture": {
+        "conceptId": "29303009",
+        "preferred_term": "Electrocardiographic procedure",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrocardiographic_procedure"
+      },
+      "trial_measures_incidence_of_myocardial_ischemia_inthefuture": {
+        "conceptId": "414795007",
+        "preferred_term": "Myocardial ischemia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_ischemia"
+      },
+      "trial_measures_incidence_of_hemodynamic_instability_inthefuture": {
+        "conceptId": "422773005",
+        "preferred_term": "Hemodynamic instability",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemodynamic_instability"
+      },
+      "trial_measures_incidence_of_pain_of_truncal_structure_inthefuture": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_measures_incidence_of_finding_of_region_of_thorax_inthefuture": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_incidence_of_finding_of_upper_trunk_inthefuture": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_incidence_of_finding_of_trunk_structure_inthefuture": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_incidence_of_pain_finding_at_anatomical_site_inthefuture": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_by_site_inthefuture": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_incidence_of_pain_inthefuture": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_ct_of_heart_with_contrast_inthefuture": {
+        "conceptId": "764579002",
+        "preferred_term": "CT of heart with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_heart_with_contrast"
+      },
+      "trial_measures_angiography_using_contrast_inthefuture": {
+        "conceptId": "446030004",
+        "preferred_term": "Angiography using contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography_using_contrast"
+      },
+      "trial_measures_ct_angiography_of_thorax_with_contrast_inthefuture": {
+        "conceptId": "426730003",
+        "preferred_term": "CT angiography of thorax with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_angiography_of_thorax_with_contrast"
+      },
+      "trial_measures_angiography_of_coronary_artery_inthefuture": {
+        "conceptId": "33367005",
+        "preferred_term": "Angiography of coronary artery",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography_of_coronary_artery"
+      },
+      "trial_measures_imaging_of_heart_inthefuture": {
+        "conceptId": "441985002",
+        "preferred_term": "Imaging of heart",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_heart"
+      },
+      "trial_measures_angiography_of_blood_vessel_of_trunk_inthefuture": {
+        "conceptId": "303827001",
+        "preferred_term": "Angiography of blood vessel of trunk",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography_of_blood_vessel_of_trunk"
+      },
+      "trial_measures_angiography_of_artery_inthefuture": {
+        "conceptId": "129118002",
+        "preferred_term": "Angiography of artery",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography_of_artery"
+      },
+      "trial_measures_procedure_on_coronary_arteries_inthefuture": {
+        "conceptId": "118806004",
+        "preferred_term": "Procedure on coronary arteries",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_coronary_arteries"
+      },
+      "trial_measures_ct_angiography_of_chest_with_contrast_inthefuture": {
+        "conceptId": "411251000119104",
+        "preferred_term": "CT angiography of chest with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_angiography_of_chest_with_contrast"
+      },
+      "trial_measures_imaging_of_heart_with_contrast_inthefuture": {
+        "conceptId": "1351641001",
+        "preferred_term": "Imaging of heart with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_heart_with_contrast"
+      },
+      "trial_measures_ct_of_mediastinum_with_contrast_inthefuture": {
+        "conceptId": "430441001",
+        "preferred_term": "CT of mediastinum with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_mediastinum_with_contrast"
+      },
+      "trial_measures_cardiac_ct_inthefuture": {
+        "conceptId": "241547009",
+        "preferred_term": "Cardiac CT",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_ct"
+      },
+      "trial_measures_ct_angiography_with_contrast_inthefuture": {
+        "conceptId": "418272005",
+        "preferred_term": "CT angiography with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_angiography_with_contrast"
+      },
+      "trial_measures_ct_of_thorax_with_contrast_inthefuture": {
+        "conceptId": "75385009",
+        "preferred_term": "CT of thorax with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_thorax_with_contrast"
+      },
+      "trial_measures_procedure_on_artery_inthefuture": {
+        "conceptId": "118805000",
+        "preferred_term": "Procedure on artery",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_artery"
+      },
+      "trial_measures_angiography_inthefuture": {
+        "conceptId": "77343006",
+        "preferred_term": "Angiography",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography"
+      },
+      "trial_measures_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_measures_imaging_of_cardiovascular_system_inthefuture": {
+        "conceptId": "1337998006",
+        "preferred_term": "Imaging of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_cardiovascular_system"
+      },
+      "trial_measures_chest_imaging_inthefuture": {
+        "conceptId": "413815006",
+        "preferred_term": "Chest imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_imaging"
+      },
+      "trial_measures_procedure_on_heart_inthefuture": {
+        "conceptId": "118797008",
+        "preferred_term": "Procedure on heart",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_heart"
+      },
+      "trial_measures_ct_with_contrast_inthefuture": {
+        "conceptId": "1331946003",
+        "preferred_term": "CT with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_with_contrast"
+      },
+      "trial_measures_imaging_of_thorax_with_contrast_inthefuture": {
+        "conceptId": "303792008",
+        "preferred_term": "Imaging of thorax with contrast",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_thorax_with_contrast"
+      },
+      "trial_measures_ct_of_chest_inthefuture": {
+        "conceptId": "169069000",
+        "preferred_term": "CT of chest",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_chest"
+      },
+      "trial_measures_ct_of_intrathoracic_cardiovascular_structures_inthefuture": {
+        "conceptId": "303669000",
+        "preferred_term": "CT of intrathoracic cardiovascular structures",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_intrathoracic_cardiovascular_structures"
+      },
+      "trial_measures_procedure_on_artery_of_thorax_inthefuture": {
+        "conceptId": "118810001",
+        "preferred_term": "Procedure on artery of thorax",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_artery_of_thorax"
+      },
+      "trial_measures_ct_of_mediastinum_inthefuture": {
+        "conceptId": "241543008",
+        "preferred_term": "CT of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_mediastinum"
+      },
+      "trial_measures_ct_of_cardiovascular_system_inthefuture": {
+        "conceptId": "303680000",
+        "preferred_term": "CT of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_ct_angiography_of_coronary_artery_with_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ct_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_measures_incidence_of_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_measures_incidence_of_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_cardiac_function_testing_inthefuture": {
+        "conceptId": "55574009",
+        "preferred_term": "Cardiac function testing",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_cardiovascular_stress_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_function_testing"
+      },
+      "trial_measures_cardiovascular_investigation_inthefuture": {
+        "conceptId": "276341003",
+        "preferred_term": "Cardiovascular investigation",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_cardiovascular_stress_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_investigation"
+      },
+      "trial_measures_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_cardiovascular_stress_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_cardiovascular_stress_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_acute_ischemic_heart_disease_inthefuture": {
+        "conceptId": "413439005",
+        "preferred_term": "Acute ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_acute_heart_disease_inthefuture": {
+        "conceptId": "127337006",
+        "preferred_term": "Acute heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_heart_disease"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_acute_disease_of_cardiovascular_system_inthefuture": {
+        "conceptId": "128487001",
+        "preferred_term": "Acute disease of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease_of_cardiovascular_system"
+      },
+      "trial_measures_ecg_complex_characteristic_inthefuture": {
+        "conceptId": "251202000",
+        "preferred_term": "ECG complex characteristic",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_segment_deviation_ecg_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ecg_complex_characteristic"
+      },
+      "trial_measures_ecg_feature_inthefuture": {
+        "conceptId": "364068009",
+        "preferred_term": "ECG feature",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_segment_deviation_ecg_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ecg_feature"
+      },
+      "trial_measures_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_segment_deviation_ecg_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_measures_procedure_on_mediastinum_inthefuture": {
+        "conceptId": "118696008",
+        "preferred_term": "Procedure on mediastinum",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_mediastinum"
+      },
+      "trial_measures_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_measures_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_measures_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_measures_incidence_of_myocardial_lesion_inthefuture": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_ischemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_measures_incidence_of_myocardial_disease_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_ischemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_ischemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_ischemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_incidence_of_cardiovascular_finding_inthefuture": {
+        "conceptId": "106063007",
+        "preferred_term": "Cardiovascular finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hemodynamic_instability_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 23,
+      "original_variables": 4,
+      "entailed_variables": 19
+    },
+    "endpoint": {
+      "total_variables": 76,
+      "original_variables": 10,
+      "entailed_variables": 66
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "trial_id": "NCT00383357",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_wakes_up_during_night_inthefuture": {
+        "conceptId": "713822005",
+        "preferred_term": "Wakes up during night",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "wakes_up_during_night"
+      },
+      "trial_helps_prevent_falls_inthefuture": {
+        "conceptId": "161898004",
+        "preferred_term": "Falls",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "falls"
+      },
+      "trial_helps_monitor_sleep_inthefuture": {
+        "conceptId": "258158006",
+        "preferred_term": "Sleep",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep"
+      },
+      "trial_helps_monitor_finding_related_to_sleep_inthefuture": {
+        "conceptId": "106168000",
+        "preferred_term": "Finding related to sleep",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_wakes_up_during_night_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_sleep"
+      },
+      "trial_helps_prevent_finding_related_to_falls_inthefuture": {
+        "conceptId": "298343000",
+        "preferred_term": "Finding related to falls",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_falls_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_falls"
+      },
+      "trial_helps_monitor_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_sleep_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_finding_of_walking_balance_inthefuture": {
+        "conceptId": "298307006",
+        "preferred_term": "Finding of walking balance",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_walking_balance"
+      },
+      "trial_measures_change_in_cognitive_functions_inthefuture": {
+        "conceptId": "311465003",
+        "preferred_term": "Cognitive functions",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cognitive_functions"
+      },
+      "trial_measures_change_in_finding_of_balance_inthefuture": {
+        "conceptId": "298304004",
+        "preferred_term": "Finding of balance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_finding_of_walking_balance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_balance"
+      },
+      "trial_measures_change_in_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_finding_of_walking_balance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_measures_change_in_mental_function_inthefuture": {
+        "conceptId": "285231000",
+        "preferred_term": "Mental function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cognitive_functions_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_function"
+      },
+      "trial_measures_change_in_nervous_system_function_inthefuture": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cognitive_functions_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_measures_change_in_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cognitive_functions_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      }
+    },
+    "adverse_effect": {
+      "trial_has_side_effect_impairment_of_balance_unknown_inthefuture": {
+        "conceptId": "387603000",
+        "preferred_term": "Impairment of balance",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "impairment_of_balance"
+      },
+      "trial_has_side_effect_finding_of_balance_{likelihood}_inthefuture": {
+        "conceptId": "298304004",
+        "preferred_term": "Finding of balance",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_impairment_of_balance_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_balance"
+      },
+      "trial_has_side_effect_functional_finding_{likelihood}_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_impairment_of_balance_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_hypnotic_agent": {
+        "conceptId": "372585002",
+        "preferred_term": "Hypnotic agent",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "hypnotic_agent"
+      },
+      "trial_uses_hypnotic_and_or_sedative": {
+        "conceptId": "439304005",
+        "preferred_term": "Hypnotic AND/OR sedative",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypnotic_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypnotic_and_or_sedative"
+      },
+      "trial_uses_anxiolytic_sedative_and_or_hypnotic": {
+        "conceptId": "373209002",
+        "preferred_term": "Anxiolytic, sedative AND/OR hypnotic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypnotic_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anxiolytic_sedative_and_or_hypnotic"
+      },
+      "trial_uses_psychotropic_agent": {
+        "conceptId": "418183005",
+        "preferred_term": "Psychotropic agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypnotic_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "psychotropic_agent"
+      },
+      "trial_uses_psychoactive_substance": {
+        "conceptId": "418149003",
+        "preferred_term": "Psychoactive substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypnotic_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "psychoactive_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 6,
+      "original_variables": 3,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "adverse_effect": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "active_intervention": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    }
+  }
+}

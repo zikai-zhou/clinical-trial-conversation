@@ -1,0 +1,55 @@
+{
+  "trial_id": "NCT01879293",
+  "schematization_version": "1.1",
+  "families": {
+    "active_intervention": {
+      "trial_uses_metformin_containing_product": {
+        "conceptId": "109081006",
+        "preferred_term": "Metformin-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "metformin_containing_product"
+      },
+      "trial_uses_biguanide_containing_product": {
+        "conceptId": "109082004",
+        "preferred_term": "Biguanide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_metformin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "biguanide_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_metformin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_metformin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      }
+    }
+  },
+  "stats": {
+    "active_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

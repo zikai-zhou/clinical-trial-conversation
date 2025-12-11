@@ -1,0 +1,1467 @@
+{
+  "trial_id": "NCT01260259",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_ischemic_preconditioning_inthefuture": {
+        "conceptId": "816078002",
+        "preferred_term": "Ischemic preconditioning",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_preconditioning"
+      },
+      "trial_helps_treat_operation_on_heart_inthefuture": {
+        "conceptId": "64915003",
+        "preferred_term": "Operation on heart",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_heart"
+      },
+      "trial_helps_treat_cardiopulmonary_bypass_operation_inthefuture": {
+        "conceptId": "63697000",
+        "preferred_term": "Cardiopulmonary bypass operation",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiopulmonary_bypass_operation"
+      },
+      "trial_helps_treat_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_helps_treat_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_preconditioning_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_helps_treat_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_preconditioning_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_treat_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_preconditioning_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_treat_operation_on_mediastinum_inthefuture": {
+        "conceptId": "386765006",
+        "preferred_term": "Operation on mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_mediastinum"
+      },
+      "trial_helps_treat_procedure_on_heart_inthefuture": {
+        "conceptId": "118797008",
+        "preferred_term": "Procedure on heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_heart"
+      },
+      "trial_helps_treat_cardiovascular_surgical_procedure_inthefuture": {
+        "conceptId": "112802009",
+        "preferred_term": "Cardiovascular surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_surgical_procedure"
+      },
+      "trial_helps_treat_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_treat_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_helps_treat_procedure_on_mediastinum_inthefuture": {
+        "conceptId": "118696008",
+        "preferred_term": "Procedure on mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_mediastinum"
+      },
+      "trial_helps_treat_surgical_procedure_on_thorax_inthefuture": {
+        "conceptId": "385487005",
+        "preferred_term": "Surgical procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure_on_thorax"
+      },
+      "trial_helps_treat_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_treat_operation_on_trunk_inthefuture": {
+        "conceptId": "74943008",
+        "preferred_term": "Operation on trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_trunk"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_congenital_heart_disease_inthefuture": {
+        "conceptId": "13213009",
+        "preferred_term": "Congenital heart disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_heart_disease"
+      },
+      "trial_helps_treat_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_treat_acute_kidney_injury_inthefuture": {
+        "conceptId": "14669001",
+        "preferred_term": "Acute kidney injury",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_kidney_injury"
+      },
+      "trial_helps_treat_acute_lung_injury_inthefuture": {
+        "conceptId": "315345002",
+        "preferred_term": "Acute lung injury",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_lung_injury"
+      },
+      "trial_helps_treat_congenital_anomaly_of_thorax_inthefuture": {
+        "conceptId": "363035006",
+        "preferred_term": "Congenital anomaly of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_thorax"
+      },
+      "trial_helps_treat_congenital_anomaly_of_cardiovascular_structure_of_trunk_inthefuture": {
+        "conceptId": "363028003",
+        "preferred_term": "Congenital anomaly of cardiovascular structure of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_cardiovascular_structure_of_trunk"
+      },
+      "trial_helps_treat_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_treat_congenital_anomaly_of_upper_trunk_inthefuture": {
+        "conceptId": "363037003",
+        "preferred_term": "Congenital anomaly of upper trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_upper_trunk"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_congenital_anomaly_of_trunk_inthefuture": {
+        "conceptId": "78626001",
+        "preferred_term": "Congenital anomaly of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_trunk"
+      },
+      "trial_helps_treat_congenital_anomaly_of_cardiovascular_system_inthefuture": {
+        "conceptId": "9904008",
+        "preferred_term": "Congenital anomaly of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_helps_treat_congenital_malformation_inthefuture": {
+        "conceptId": "276654001",
+        "preferred_term": "Congenital malformation",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_malformation"
+      },
+      "trial_helps_treat_disorder_of_trunk_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_helps_treat_congenital_cardiovascular_disorder_inthefuture": {
+        "conceptId": "762228008",
+        "preferred_term": "Congenital cardiovascular disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_cardiovascular_disorder"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congenital_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_treat_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_treat_chest_injury_inthefuture": {
+        "conceptId": "262525000",
+        "preferred_term": "Chest injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_injury"
+      },
+      "trial_helps_treat_injury_of_internal_organ_inthefuture": {
+        "conceptId": "105612003",
+        "preferred_term": "Injury of internal organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_internal_organ"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_injury_of_trunk_inthefuture": {
+        "conceptId": "48125009",
+        "preferred_term": "Injury of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_injury_of_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_trunk"
+      },
+      "trial_helps_treat_acute_nephropathy_inthefuture": {
+        "conceptId": "58574008",
+        "preferred_term": "Acute nephropathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_nephropathy"
+      },
+      "trial_helps_treat_renal_failure_syndrome_inthefuture": {
+        "conceptId": "42399005",
+        "preferred_term": "Renal failure syndrome",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_failure_syndrome"
+      },
+      "trial_helps_treat_renal_impairment_inthefuture": {
+        "conceptId": "236423003",
+        "preferred_term": "Renal impairment",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_impairment"
+      },
+      "trial_helps_treat_acute_genitourinary_disorder_inthefuture": {
+        "conceptId": "175176000",
+        "preferred_term": "Acute genitourinary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_genitourinary_disorder"
+      },
+      "trial_helps_treat_kidney_disease_inthefuture": {
+        "conceptId": "90708001",
+        "preferred_term": "Kidney disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "kidney_disease"
+      },
+      "trial_helps_treat_disorder_of_the_genitourinary_system_inthefuture": {
+        "conceptId": "42030000",
+        "preferred_term": "Disorder of the genitourinary system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_genitourinary_system"
+      },
+      "trial_helps_treat_acute_disease_inthefuture": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_helps_treat_disorder_of_retroperitoneum_inthefuture": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_helps_treat_disorder_of_kidney_and_or_ureter_inthefuture": {
+        "conceptId": "443820000",
+        "preferred_term": "Disorder of kidney and/or ureter",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_kidney_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_kidney_and_or_ureter"
+      },
+      "trial_helps_treat_injury_of_lung_inthefuture": {
+        "conceptId": "316358009",
+        "preferred_term": "Injury of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_lung"
+      },
+      "trial_helps_treat_acute_respiratory_disease_inthefuture": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_injury_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "282446002",
+        "preferred_term": "Injury of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_injury_of_respiratory_system_inthefuture": {
+        "conceptId": "127275008",
+        "preferred_term": "Injury of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_lung_injury_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_respiratory_system"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_injury_of_heart_inthefuture72hours": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours": {
+        "conceptId": "14669001",
+        "preferred_term": "Acute kidney injury",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "acute_kidney_injury"
+      },
+      "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours": {
+        "conceptId": "315345002",
+        "preferred_term": "Acute lung injury",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "acute_lung_injury"
+      },
+      "trial_measures_change_in_creatinine_measurement_serum_inthefuture72hours": {
+        "conceptId": "113075003",
+        "preferred_term": "Creatinine measurement, serum",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "creatinine_measurement_serum"
+      },
+      "trial_measures_resource_use_artificial_ventilation_inthefuture72hours": {
+        "conceptId": "40617009",
+        "preferred_term": "Artificial ventilation",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "artificial_ventilation"
+      },
+      "trial_measures_resource_use_inpatient_care_inthefuture": {
+        "conceptId": "394656005",
+        "preferred_term": "Inpatient care",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inpatient_care"
+      },
+      "trial_measures_change_in_cytokine_inthefuture72hours": {
+        "conceptId": "75777003",
+        "preferred_term": "Cytokine",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "cytokine"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture72hours": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture72hours": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture72hours": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_chest_injury_inthefuture72hours": {
+        "conceptId": "262525000",
+        "preferred_term": "Chest injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "chest_injury"
+      },
+      "trial_measures_incidence_of_injury_of_internal_organ_inthefuture72hours": {
+        "conceptId": "105612003",
+        "preferred_term": "Injury of internal organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_internal_organ"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture72hours": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture72hours": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture72hours": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture72hours": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture72hours": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_injury_of_trunk_inthefuture72hours": {
+        "conceptId": "48125009",
+        "preferred_term": "Injury of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_heart_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_trunk"
+      },
+      "trial_measures_incidence_of_acute_nephropathy_inthefuture72hours": {
+        "conceptId": "58574008",
+        "preferred_term": "Acute nephropathy",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "acute_nephropathy"
+      },
+      "trial_measures_incidence_of_renal_failure_syndrome_inthefuture72hours": {
+        "conceptId": "42399005",
+        "preferred_term": "Renal failure syndrome",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "renal_failure_syndrome"
+      },
+      "trial_measures_incidence_of_renal_impairment_inthefuture72hours": {
+        "conceptId": "236423003",
+        "preferred_term": "Renal impairment",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "renal_impairment"
+      },
+      "trial_measures_incidence_of_acute_genitourinary_disorder_inthefuture72hours": {
+        "conceptId": "175176000",
+        "preferred_term": "Acute genitourinary disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "acute_genitourinary_disorder"
+      },
+      "trial_measures_incidence_of_kidney_disease_inthefuture72hours": {
+        "conceptId": "90708001",
+        "preferred_term": "Kidney disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "kidney_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_the_genitourinary_system_inthefuture72hours": {
+        "conceptId": "42030000",
+        "preferred_term": "Disorder of the genitourinary system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_the_genitourinary_system"
+      },
+      "trial_measures_incidence_of_acute_disease_inthefuture72hours": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_retroperitoneum_inthefuture72hours": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_measures_incidence_of_disorder_of_kidney_and_or_ureter_inthefuture72hours": {
+        "conceptId": "443820000",
+        "preferred_term": "Disorder of kidney and/or ureter",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_kidney_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_kidney_and_or_ureter"
+      },
+      "trial_measures_incidence_of_injury_of_lung_inthefuture72hours": {
+        "conceptId": "316358009",
+        "preferred_term": "Injury of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_lung"
+      },
+      "trial_measures_incidence_of_acute_respiratory_disease_inthefuture72hours": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_respiratory_system_inthefuture72hours": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_injury_of_lower_respiratory_tract_inthefuture72hours": {
+        "conceptId": "282446002",
+        "preferred_term": "Injury of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_lower_respiratory_tract"
+      },
+      "trial_measures_incidence_of_disorder_of_lung_inthefuture72hours": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture72hours": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_measures_incidence_of_injury_of_respiratory_system_inthefuture72hours": {
+        "conceptId": "127275008",
+        "preferred_term": "Injury of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lung_injury_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "injury_of_respiratory_system"
+      },
+      "trial_measures_change_in_measurement_of_level_of_substance_in_blood_inthefuture72hours": {
+        "conceptId": "785673007",
+        "preferred_term": "Measurement of level of substance in blood",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_creatinine_measurement_serum_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "measurement_of_level_of_substance_in_blood"
+      },
+      "trial_measures_change_in_creatinine_measurement_inthefuture72hours": {
+        "conceptId": "70901006",
+        "preferred_term": "Creatinine measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_creatinine_measurement_serum_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "creatinine_measurement"
+      },
+      "trial_measures_change_in_measurement_of_substance_in_specimen_inthefuture72hours": {
+        "conceptId": "433441002",
+        "preferred_term": "Measurement of substance in specimen",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_creatinine_measurement_serum_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "measurement_of_substance_in_specimen"
+      },
+      "trial_measures_change_in_measurement_of_substance_inthefuture72hours": {
+        "conceptId": "430925007",
+        "preferred_term": "Measurement of substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_creatinine_measurement_serum_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "measurement_of_substance"
+      },
+      "trial_measures_change_in_measurement_inthefuture72hours": {
+        "conceptId": "122869004",
+        "preferred_term": "Measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_creatinine_measurement_serum_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "measurement"
+      },
+      "trial_measures_assisted_breathing_inthefuture72hours": {
+        "conceptId": "266700009",
+        "preferred_term": "Assisted breathing",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_artificial_ventilation_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "assisted_breathing"
+      },
+      "trial_measures_regimes_and_therapies_inthefuture72hours": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_artificial_ventilation_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "regimes_and_therapies"
+      },
+      "trial_measures_respiratory_therapy_inthefuture72hours": {
+        "conceptId": "53950000",
+        "preferred_term": "Respiratory therapy",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_artificial_ventilation_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "respiratory_therapy"
+      },
+      "trial_measures_procedure_on_respiratory_system_inthefuture72hours": {
+        "conceptId": "118669005",
+        "preferred_term": "Procedure on respiratory system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_artificial_ventilation_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "procedure_on_respiratory_system"
+      },
+      "trial_measures_care_provision_regime_inthefuture": {
+        "conceptId": "225351009",
+        "preferred_term": "Care provision regime",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_inpatient_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_provision_regime"
+      },
+      "trial_measures_care_regime_inthefuture": {
+        "conceptId": "225365006",
+        "preferred_term": "Care regime",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_inpatient_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_regime"
+      },
+      "trial_measures_regimes_and_therapies_inthefuture": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_resource_use_inpatient_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "regimes_and_therapies"
+      },
+      "trial_measures_change_in_glycoprotein_inthefuture72hours": {
+        "conceptId": "59804006",
+        "preferred_term": "Glycoprotein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "glycoprotein"
+      },
+      "trial_measures_change_in_mediator_of_immune_response_inthefuture72hours": {
+        "conceptId": "44719008",
+        "preferred_term": "Mediator of immune response",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "mediator_of_immune_response"
+      },
+      "trial_measures_change_in_protein_inthefuture72hours": {
+        "conceptId": "88878007",
+        "preferred_term": "Protein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "protein"
+      },
+      "trial_measures_change_in_mediator_of_immune_response_and_inflammation_inthefuture72hours": {
+        "conceptId": "767722000",
+        "preferred_term": "Mediator of immune response and inflammation",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "mediator_of_immune_response_and_inflammation"
+      },
+      "trial_measures_change_in_protein_and_or_protein_derivative_inthefuture72hours": {
+        "conceptId": "735252001",
+        "preferred_term": "Protein and/or protein derivative",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "protein_and_or_protein_derivative"
+      },
+      "trial_measures_change_in_polypeptide_inthefuture72hours": {
+        "conceptId": "70354003",
+        "preferred_term": "Polypeptide",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "polypeptide"
+      },
+      "trial_measures_change_in_immunomodulator_inthefuture72hours": {
+        "conceptId": "372558009",
+        "preferred_term": "Immunomodulator",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "immunomodulator"
+      },
+      "trial_measures_change_in_immunologic_substance_inthefuture72hours": {
+        "conceptId": "106181007",
+        "preferred_term": "Immunologic substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cytokine_inthefuture72hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture72hours",
+        "entity_canonical_form": "immunologic_substance"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_ischemic_preconditioning": {
+        "conceptId": "816078002",
+        "preferred_term": "Ischemic preconditioning",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "ischemic_preconditioning"
+      },
+      "trial_uses_induction_of_general_anesthesia": {
+        "conceptId": "241687005",
+        "preferred_term": "Induction of general anesthesia",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "induction_of_general_anesthesia"
+      },
+      "trial_uses_systolic_blood_pressure": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_uses_surgical_procedure": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_uses_administration_of_general_anesthetic": {
+        "conceptId": "50697003",
+        "preferred_term": "Administration of general anesthetic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_induction_of_general_anesthesia",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_general_anesthetic"
+      },
+      "trial_uses_procedure_on_cardiovascular_system": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ischemic_preconditioning",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ischemic_preconditioning",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_uses_procedure_by_site": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ischemic_preconditioning",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_uses_administration_of_anesthesia": {
+        "conceptId": "399097000",
+        "preferred_term": "Administration of anesthesia",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_induction_of_general_anesthesia",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_anesthesia"
+      },
+      "trial_uses_administration_of_anesthesia_and_or_sedation": {
+        "conceptId": "410011004",
+        "preferred_term": "Administration of anesthesia AND/OR sedation",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_induction_of_general_anesthesia",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_anesthesia_and_or_sedation"
+      },
+      "trial_uses_vascular_measure": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_systolic_blood_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_uses_blood_pressure": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_systolic_blood_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_uses_blood_vessel_feature": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_systolic_blood_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_uses_cardiovascular_measure": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_systolic_blood_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_uses_cardiovascular_observable": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_systolic_blood_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_uses_anesthesia_and_or_sedation_procedure": {
+        "conceptId": "1263452006",
+        "preferred_term": "Anesthesia and/or sedation procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_of_general_anesthetic",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anesthesia_and_or_sedation_procedure"
+      },
+      "trial_uses_administration_of_medication": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_of_general_anesthetic",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_medication"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_tourniquet_cuff_deflation_inthefuture": {
+        "conceptId": "241738003",
+        "preferred_term": "Tourniquet cuff deflation",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tourniquet_cuff_deflation"
+      },
+      "trial_uses_control_tourniquet_release_inthefuture": {
+        "conceptId": "241737008",
+        "preferred_term": "Tourniquet release",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_tourniquet_cuff_deflation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tourniquet_release"
+      },
+      "trial_uses_control_limb_operation_inthefuture": {
+        "conceptId": "363187007",
+        "preferred_term": "Limb operation",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_tourniquet_cuff_deflation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "limb_operation"
+      },
+      "trial_uses_control_tourniquet_procedure_inthefuture": {
+        "conceptId": "241730005",
+        "preferred_term": "Tourniquet procedure",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_tourniquet_cuff_deflation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tourniquet_procedure"
+      },
+      "trial_uses_control_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_tourniquet_cuff_deflation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_uses_control_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_tourniquet_cuff_deflation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_control_procedure_on_extremity_inthefuture": {
+        "conceptId": "118949002",
+        "preferred_term": "Procedure on extremity",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_tourniquet_cuff_deflation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_extremity"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 16,
+      "original_variables": 3,
+      "entailed_variables": 13
+    },
+    "secondary_goal": {
+      "total_variables": 41,
+      "original_variables": 4,
+      "entailed_variables": 37
+    },
+    "endpoint": {
+      "total_variables": 54,
+      "original_variables": 7,
+      "entailed_variables": 47
+    },
+    "active_intervention": {
+      "total_variables": 17,
+      "original_variables": 4,
+      "entailed_variables": 13
+    },
+    "comparator_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    }
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "trial_id": "NCT00163709",
+  "original_variables": [
+    "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+    "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+    "trial_helps_diagnose_dyspnea_inthefuture",
+    "trial_helps_diagnose_heart_failure_inthefuture",
+    "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+    "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+    "trial_measures_incidence_of_dyspnea_inthefuture",
+    "trial_measures_incidence_of_heart_failure_inthefuture",
+    "trial_measures_resource_use_inpatient_stay_inthefuture",
+    "trial_measures_resource_use_loop_diuretic_inthefuture",
+    "trial_uses_brain_natriuretic_peptide_measurement"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_diagnose_hormone_measurement_inthefuture",
+      "base_name": "trial_helps_diagnose_hormone_measurement",
+      "conceptId": "122445005",
+      "preferred_term": "Hormone measurement",
+      "source_variable": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_measurement_of_substance_inthefuture",
+      "base_name": "trial_helps_diagnose_measurement_of_substance",
+      "conceptId": "430925007",
+      "preferred_term": "Measurement of substance",
+      "source_variable": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_evaluation_procedure_inthefuture",
+      "base_name": "trial_helps_diagnose_evaluation_procedure",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "source_variable": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_by_method_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_measurement_inthefuture",
+      "base_name": "trial_helps_diagnose_measurement",
+      "conceptId": "122869004",
+      "preferred_term": "Measurement",
+      "source_variable": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_hormone_measurement",
+      "base_name": "trial_uses_hormone_measurement",
+      "conceptId": "122445005",
+      "preferred_term": "Hormone measurement",
+      "source_variable": "trial_uses_brain_natriuretic_peptide_measurement",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_measurement_of_substance",
+      "base_name": "trial_uses_measurement_of_substance",
+      "conceptId": "430925007",
+      "preferred_term": "Measurement of substance",
+      "source_variable": "trial_uses_brain_natriuretic_peptide_measurement",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_evaluation_procedure",
+      "base_name": "trial_uses_evaluation_procedure",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "source_variable": "trial_uses_brain_natriuretic_peptide_measurement",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_by_method",
+      "base_name": "trial_uses_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_uses_brain_natriuretic_peptide_measurement",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_measurement",
+      "base_name": "trial_uses_measurement",
+      "conceptId": "122869004",
+      "preferred_term": "Measurement",
+      "source_variable": "trial_uses_brain_natriuretic_peptide_measurement",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_difficulty_breathing_inthefuture",
+      "base_name": "trial_helps_diagnose_difficulty_breathing",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_ease_of_respiration_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_ease_of_respiration_finding",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_respiration_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_respiration",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_respiratory_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_respiratory_finding",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_difficulty_breathing_inthefuture",
+      "base_name": "trial_measures_incidence_of_difficulty_breathing",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_ease_of_respiration_finding_inthefuture",
+      "base_name": "trial_measures_incidence_of_ease_of_respiration_finding",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_finding_of_respiration_inthefuture",
+      "base_name": "trial_measures_incidence_of_finding_of_respiration",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_respiratory_finding_inthefuture",
+      "base_name": "trial_measures_incidence_of_respiratory_finding",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_heart_failure_inthefuture",
+      "base_name": "trial_helps_diagnose_heart_failure",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiac_function_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiac_function",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_disease_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_acute_disease_of_cardiovascular_system",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_affecting_entire_cardiovascular_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_disease_affecting_entire_cardiovascular_system",
+      "conceptId": "105980002",
+      "preferred_term": "Disease affecting entire cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_shock_inthefuture",
+      "base_name": "trial_measures_incidence_of_shock",
+      "conceptId": "27942005",
+      "preferred_term": "Shock",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_acute_disease",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_heart_failure_inthefuture",
+      "base_name": "trial_measures_incidence_of_heart_failure",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_trunk_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thorax_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiac_function",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_heart_disease_inthefuture",
+      "base_name": "trial_measures_incidence_of_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_measures_incidence_of_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_diuretic_inthefuture",
+      "base_name": "trial_measures_diuretic",
+      "conceptId": "372695000",
+      "preferred_term": "Diuretic",
+      "source_variable": "trial_measures_resource_use_loop_diuretic_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_drug_or_medicament_inthefuture",
+      "base_name": "trial_measures_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "source_variable": "trial_measures_resource_use_loop_diuretic_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_admission_statuses_inthefuture",
+      "base_name": "trial_measures_admission_statuses",
+      "conceptId": "308277006",
+      "preferred_term": "Admission statuses",
+      "source_variable": "trial_measures_resource_use_inpatient_stay_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_administrative_statuses_inthefuture",
+      "base_name": "trial_measures_administrative_statuses",
+      "conceptId": "307824009",
+      "preferred_term": "Administrative statuses",
+      "source_variable": "trial_measures_resource_use_inpatient_stay_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 11,
+    "entailed_count": 48,
+    "total_count": 59
+  }
+}

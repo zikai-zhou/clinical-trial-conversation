@@ -1,0 +1,1560 @@
+{
+  "trial_id": "NCT01172925",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_non_small_cell_lung_cancer_inthefuture": {
+        "conceptId": "254637007",
+        "preferred_term": "Non-small cell lung cancer",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "non_small_cell_lung_cancer"
+      },
+      "trial_helps_treat_carcinoma_of_lung_inthefuture": {
+        "conceptId": "448993007",
+        "preferred_term": "Carcinoma of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "carcinoma_of_lung"
+      },
+      "trial_helps_treat_malignant_epithelial_neoplasm_inthefuture": {
+        "conceptId": "722688002",
+        "preferred_term": "Malignant epithelial neoplasm",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_epithelial_neoplasm"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture": {
+        "conceptId": "363358000",
+        "preferred_term": "Malignant neoplasm of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_lung"
+      },
+      "trial_helps_treat_malignant_neoplastic_disease_inthefuture": {
+        "conceptId": "363346000",
+        "preferred_term": "Malignant neoplastic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplastic_disease"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "430621000",
+        "preferred_term": "Malignant neoplasm of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_thorax_inthefuture": {
+        "conceptId": "188361007",
+        "preferred_term": "Malignant neoplasm of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_thorax"
+      },
+      "trial_helps_treat_neoplasm_of_lung_inthefuture": {
+        "conceptId": "126713003",
+        "preferred_term": "Neoplasm of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_non_small_cell_lung_cancer_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_lung"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_morphine_inthefuture": {
+        "conceptId": "373529000",
+        "preferred_term": "Morphine",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "morphine"
+      },
+      "trial_helps_treat_oxygen_inthefuture": {
+        "conceptId": "24099007",
+        "preferred_term": "Oxygen",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "oxygen"
+      },
+      "trial_helps_treat_morphinan_opioid_inthefuture": {
+        "conceptId": "373699000",
+        "preferred_term": "Morphinan opioid",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "morphinan_opioid"
+      },
+      "trial_helps_treat_analgesic_inthefuture": {
+        "conceptId": "373265006",
+        "preferred_term": "Analgesic",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "analgesic"
+      },
+      "trial_helps_treat_central_depressant_inthefuture": {
+        "conceptId": "9680003",
+        "preferred_term": "Central depressant",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "central_depressant"
+      },
+      "trial_helps_treat_psychoactive_substance_inthefuture": {
+        "conceptId": "418149003",
+        "preferred_term": "Psychoactive substance",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychoactive_substance"
+      },
+      "trial_helps_treat_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_helps_treat_morphinan_inthefuture": {
+        "conceptId": "766762007",
+        "preferred_term": "Morphinan",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "morphinan"
+      },
+      "trial_helps_treat_opioid_receptor_agonist_inthefuture": {
+        "conceptId": "404642006",
+        "preferred_term": "Opioid receptor agonist",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "opioid_receptor_agonist"
+      },
+      "trial_helps_treat_morphinane_alkaloid_inthefuture": {
+        "conceptId": "766763002",
+        "preferred_term": "Morphinane alkaloid",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "morphinane_alkaloid"
+      },
+      "trial_helps_treat_isoquinoline_inthefuture": {
+        "conceptId": "438701005",
+        "preferred_term": "Isoquinoline",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "isoquinoline"
+      },
+      "trial_helps_treat_central_nervous_system_agent_inthefuture": {
+        "conceptId": "372752008",
+        "preferred_term": "Central nervous system agent",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "central_nervous_system_agent"
+      },
+      "trial_helps_treat_receptor_agonist_inthefuture": {
+        "conceptId": "771380003",
+        "preferred_term": "Receptor agonist",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_morphine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "receptor_agonist"
+      },
+      "trial_helps_treat_blood_gas_inthefuture": {
+        "conceptId": "1230106003",
+        "preferred_term": "Blood gas",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_gas"
+      },
+      "trial_helps_treat_chemical_element_inthefuture": {
+        "conceptId": "57795002",
+        "preferred_term": "Chemical element",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chemical_element"
+      },
+      "trial_helps_treat_blood_material_inthefuture": {
+        "conceptId": "256906008",
+        "preferred_term": "Blood material",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_material"
+      },
+      "trial_helps_treat_gaseous_substance_inthefuture": {
+        "conceptId": "74947009",
+        "preferred_term": "Gaseous substance",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "gaseous_substance"
+      },
+      "trial_helps_treat_chemical_categorized_by_structure_inthefuture": {
+        "conceptId": "312415009",
+        "preferred_term": "Chemical categorized by structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chemical_categorized_by_structure"
+      },
+      "trial_helps_treat_chemical_inthefuture": {
+        "conceptId": "441900009",
+        "preferred_term": "Chemical",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chemical"
+      },
+      "trial_helps_treat_biological_substance_inthefuture": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_helps_treat_substance_categorized_by_physical_state_inthefuture": {
+        "conceptId": "115669006",
+        "preferred_term": "Substance categorized by physical state",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_categorized_by_physical_state"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_dyspnea_inthefuture6weeks": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_measures_change_in_forced_expired_volume_in_one_second_forced_vital_capacity_ratio_inthefuture6weeks": {
+        "conceptId": "251944000",
+        "preferred_term": "Forced expired volume in one second/forced vital capacity ratio",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "forced_expired_volume_in_one_second_forced_vital_capacity_ratio"
+      },
+      "trial_measures_change_in_forced_expired_volume_in_1_second_inthefuture6weeks": {
+        "conceptId": "59328004",
+        "preferred_term": "Forced expired volume in 1 second",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "forced_expired_volume_in_1_second"
+      },
+      "trial_measures_change_in_forced_vital_capacity_inthefuture6weeks": {
+        "conceptId": "50834005",
+        "preferred_term": "Forced vital capacity",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "forced_vital_capacity"
+      },
+      "trial_measures_incidence_of_difficulty_breathing_inthefuture6weeks": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_measures_incidence_of_ease_of_respiration_finding_inthefuture6weeks": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_measures_incidence_of_finding_of_respiration_inthefuture6weeks": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_change_in_respiratory_ratio_inthefuture6weeks": {
+        "conceptId": "251942001",
+        "preferred_term": "Respiratory ratio",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_forced_expired_volume_in_one_second_forced_vital_capacity_ratio_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "respiratory_ratio"
+      },
+      "trial_measures_change_in_respiratory_measure_inthefuture6weeks": {
+        "conceptId": "251880004",
+        "preferred_term": "Respiratory measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_forced_expired_volume_in_one_second_forced_vital_capacity_ratio_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "respiratory_measure"
+      },
+      "trial_measures_change_in_respiration_observable_inthefuture6weeks": {
+        "conceptId": "364062005",
+        "preferred_term": "Respiration observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_forced_expired_volume_in_one_second_forced_vital_capacity_ratio_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "respiration_observable"
+      },
+      "trial_measures_change_in_forced_expired_volume_inthefuture6weeks": {
+        "conceptId": "165041004",
+        "preferred_term": "Forced expired volume",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_forced_expired_volume_in_1_second_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "forced_expired_volume"
+      },
+      "trial_measures_change_in_dynamic_lung_volume_inthefuture6weeks": {
+        "conceptId": "251909002",
+        "preferred_term": "Dynamic lung volume",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_forced_expired_volume_in_1_second_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "dynamic_lung_volume"
+      },
+      "trial_measures_change_in_respiratory_volume_inthefuture6weeks": {
+        "conceptId": "251908005",
+        "preferred_term": "Respiratory volume",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_forced_expired_volume_in_1_second_inthefuture6weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6weeks",
+        "entity_canonical_form": "respiratory_volume"
+      }
+    },
+    "adverse_effect": {
+      "trial_may_increase_risk_of_pneumonia_unknown_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_may_increase_risk_of_heart_failure_unknown_inthefuture": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_may_increase_risk_of_heart_rate_unknown_inthefuture": {
+        "conceptId": "364075005",
+        "preferred_term": "Heart rate",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_rate"
+      },
+      "trial_may_increase_risk_of_tuberculosis_unknown_inthefuture": {
+        "conceptId": "56717001",
+        "preferred_term": "Tuberculosis",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tuberculosis"
+      },
+      "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture": {
+        "conceptId": "281789004",
+        "preferred_term": "Antibiotic therapy",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "antibiotic_therapy"
+      },
+      "trial_may_increase_risk_of_ipratropium_unknown_inthefuture": {
+        "conceptId": "372518007",
+        "preferred_term": "Ipratropium",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ipratropium"
+      },
+      "trial_may_increase_risk_of_oxitropium_unknown_inthefuture": {
+        "conceptId": "395993006",
+        "preferred_term": "Oxitropium",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "oxitropium"
+      },
+      "trial_may_increase_risk_of_atropine_unknown_inthefuture": {
+        "conceptId": "372832002",
+        "preferred_term": "Atropine",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atropine"
+      },
+      "trial_may_increase_risk_of_asthma_unknown_inthefuture": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_may_increase_risk_of_glaucoma_unknown_inthefuture": {
+        "conceptId": "23986001",
+        "preferred_term": "Glaucoma",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "glaucoma"
+      },
+      "trial_may_increase_risk_of_hemoglobin_unknown_inthefuture": {
+        "conceptId": "38082009",
+        "preferred_term": "Hemoglobin",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemoglobin"
+      },
+      "trial_may_increase_risk_of_weight_loss_unknown_inthefuture": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_may_increase_risk_of_pregnancy_unknown_inthefuture": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_may_increase_risk_of_pneumonitis_{likelihood}_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_may_increase_risk_of_infectious_disease_of_lung_{likelihood}_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_may_increase_risk_of_inflammation_of_specific_body_organs_{likelihood}_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_may_increase_risk_of_inflammatory_disorder_of_lower_respiratory_tract_{likelihood}_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_may_increase_risk_of_disorder_of_lung_{likelihood}_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_may_increase_risk_of_lower_respiratory_tract_infection_{likelihood}_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_may_increase_risk_of_disorder_of_lower_respiratory_system_{likelihood}_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_may_increase_risk_of_disorder_of_thorax_{likelihood}_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_may_increase_risk_of_inflammation_of_specific_body_structures_or_tissue_{likelihood}_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_may_increase_risk_of_respiratory_tract_infection_{likelihood}_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_may_increase_risk_of_inflammatory_disorder_of_the_respiratory_tract_{likelihood}_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_may_increase_risk_of_disorder_of_cardiac_function_{likelihood}_inthefuture": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_failure_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_may_increase_risk_of_heart_disease_{likelihood}_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_failure_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_may_increase_risk_of_disorder_of_cardiovascular_system_{likelihood}_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_failure_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_may_increase_risk_of_disorder_of_mediastinum_{likelihood}_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_failure_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_may_increase_risk_of_ischemic_heart_disease_{likelihood}_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_may_increase_risk_of_myocardial_necrosis_{likelihood}_inthefuture": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_may_increase_risk_of_structural_disorder_of_heart_{likelihood}_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_may_increase_risk_of_injury_of_heart_{likelihood}_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_may_increase_risk_of_necrosis_of_anatomical_site_{likelihood}_inthefuture": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_may_increase_risk_of_myocardial_lesion_{likelihood}_inthefuture": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_may_increase_risk_of_myocardial_disease_{likelihood}_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_may_increase_risk_of_traumatic_or_non_traumatic_injury_{likelihood}_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_may_increase_risk_of_injury_of_intrathoracic_organ_{likelihood}_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_may_increase_risk_of_cardiovascular_injury_{likelihood}_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_may_increase_risk_of_cardiac_feature_{likelihood}_inthefuture": {
+        "conceptId": "364072008",
+        "preferred_term": "Cardiac feature",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_rate_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_feature"
+      },
+      "trial_may_increase_risk_of_cardiovascular_measure_{likelihood}_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_rate_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_may_increase_risk_of_feature_of_anatomical_entity_{likelihood}_inthefuture": {
+        "conceptId": "414236006",
+        "preferred_term": "Feature of anatomical entity",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_rate_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_anatomical_entity"
+      },
+      "trial_may_increase_risk_of_cardiovascular_observable_{likelihood}_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_rate_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_may_increase_risk_of_clinical_history_examination_observable_{likelihood}_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_rate_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_may_increase_risk_of_feature_of_entity_{likelihood}_inthefuture": {
+        "conceptId": "414237002",
+        "preferred_term": "Feature of entity",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_heart_rate_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_entity"
+      },
+      "trial_may_increase_risk_of_mycobacteriosis_{likelihood}_inthefuture": {
+        "conceptId": "88415009",
+        "preferred_term": "Mycobacteriosis",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_tuberculosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mycobacteriosis"
+      },
+      "trial_may_increase_risk_of_bacterial_infectious_disease_{likelihood}_inthefuture": {
+        "conceptId": "87628006",
+        "preferred_term": "Bacterial infectious disease",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_tuberculosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_infectious_disease"
+      },
+      "trial_may_increase_risk_of_infectious_disease_{likelihood}_inthefuture": {
+        "conceptId": "40733004",
+        "preferred_term": "Infectious disease",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_tuberculosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease"
+      },
+      "trial_may_increase_risk_of_drug_therapy_{likelihood}_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_may_increase_risk_of_administration_of_antibiotic_{likelihood}_inthefuture": {
+        "conceptId": "68322007",
+        "preferred_term": "Administration of antibiotic",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_antibiotic"
+      },
+      "trial_may_increase_risk_of_therapeutic_procedure_{likelihood}_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_may_increase_risk_of_administration_of_medication_{likelihood}_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_may_increase_risk_of_administration_of_anti_infective_agent_{likelihood}_inthefuture": {
+        "conceptId": "47943005",
+        "preferred_term": "Administration of anti-infective agent",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_anti_infective_agent"
+      },
+      "trial_may_increase_risk_of_introduction_procedure_{likelihood}_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_may_increase_risk_of_procedure_by_intent_{likelihood}_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_antibiotic_therapy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_may_increase_risk_of_tropane_{likelihood}_inthefuture": {
+        "conceptId": "419693009",
+        "preferred_term": "Tropane",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tropane"
+      },
+      "trial_may_increase_risk_of_muscarinic_receptor_antagonist_{likelihood}_inthefuture": {
+        "conceptId": "372679000",
+        "preferred_term": "Muscarinic receptor antagonist",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "muscarinic_receptor_antagonist"
+      },
+      "trial_may_increase_risk_of_bronchodilator_{likelihood}_inthefuture": {
+        "conceptId": "372580007",
+        "preferred_term": "Bronchodilator",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bronchodilator"
+      },
+      "trial_may_increase_risk_of_quaternary_ammonium_anticholinergic_{likelihood}_inthefuture": {
+        "conceptId": "108659006",
+        "preferred_term": "Quaternary ammonium anticholinergic",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "quaternary_ammonium_anticholinergic"
+      },
+      "trial_may_increase_risk_of_azabicyclo_compound_{likelihood}_inthefuture": {
+        "conceptId": "441193001",
+        "preferred_term": "Azabicyclo compound",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "azabicyclo_compound"
+      },
+      "trial_may_increase_risk_of_heterocyclic_compound_{likelihood}_inthefuture": {
+        "conceptId": "116280007",
+        "preferred_term": "Heterocyclic compound",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heterocyclic_compound"
+      },
+      "trial_may_increase_risk_of_acetylcholine_receptor_antagonist_{likelihood}_inthefuture": {
+        "conceptId": "373246003",
+        "preferred_term": "Acetylcholine receptor antagonist",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acetylcholine_receptor_antagonist"
+      },
+      "trial_may_increase_risk_of_quaternary_ammonium_compound_{likelihood}_inthefuture": {
+        "conceptId": "301712000",
+        "preferred_term": "Quaternary ammonium compound",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "quaternary_ammonium_compound"
+      },
+      "trial_may_increase_risk_of_respiratory_system_agent_{likelihood}_inthefuture": {
+        "conceptId": "373272007",
+        "preferred_term": "Respiratory system agent",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_system_agent"
+      },
+      "trial_may_increase_risk_of_organic_cyclic_compound_{likelihood}_inthefuture": {
+        "conceptId": "767844004",
+        "preferred_term": "Organic cyclic compound",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_cyclic_compound"
+      },
+      "trial_may_increase_risk_of_organic_nitrogen_compound_{likelihood}_inthefuture": {
+        "conceptId": "299979007",
+        "preferred_term": "Organic nitrogen compound",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_nitrogen_compound"
+      },
+      "trial_may_increase_risk_of_aza_compound_{likelihood}_inthefuture": {
+        "conceptId": "439718001",
+        "preferred_term": "Aza compound",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "aza_compound"
+      },
+      "trial_may_increase_risk_of_drug_or_medicament_{likelihood}_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_may_increase_risk_of_receptor_antagonist_{likelihood}_inthefuture": {
+        "conceptId": "771382006",
+        "preferred_term": "Receptor antagonist",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "receptor_antagonist"
+      },
+      "trial_may_increase_risk_of_autonomic_agent_{likelihood}_inthefuture": {
+        "conceptId": "373289004",
+        "preferred_term": "Autonomic agent",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_ipratropium_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autonomic_agent"
+      },
+      "trial_may_increase_risk_of_tropane_alkaloid_{likelihood}_inthefuture": {
+        "conceptId": "419961004",
+        "preferred_term": "Tropane alkaloid",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_atropine_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tropane_alkaloid"
+      },
+      "trial_may_increase_risk_of_antidote_{likelihood}_inthefuture": {
+        "conceptId": "372892004",
+        "preferred_term": "Antidote",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_atropine_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "antidote"
+      },
+      "trial_may_increase_risk_of_antiarrhythmic_agent_{likelihood}_inthefuture": {
+        "conceptId": "372813008",
+        "preferred_term": "Antiarrhythmic agent",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_atropine_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "antiarrhythmic_agent"
+      },
+      "trial_may_increase_risk_of_cardiovascular_agent_{likelihood}_inthefuture": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_atropine_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_may_increase_risk_of_alkaloid_{likelihood}_inthefuture": {
+        "conceptId": "419001004",
+        "preferred_term": "Alkaloid",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_atropine_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "alkaloid"
+      },
+      "trial_may_increase_risk_of_disorder_of_respiratory_system_{likelihood}_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_asthma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_may_increase_risk_of_disorder_of_body_system_{likelihood}_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_asthma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_may_increase_risk_of_disorder_of_eye_{likelihood}_inthefuture": {
+        "conceptId": "371405004",
+        "preferred_term": "Disorder of eye",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_glaucoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_eye"
+      },
+      "trial_may_increase_risk_of_disorder_of_sensory_organ_{likelihood}_inthefuture": {
+        "conceptId": "1279550006",
+        "preferred_term": "Disorder of sensory organ",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_glaucoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_sensory_organ"
+      },
+      "trial_may_increase_risk_of_disorder_of_eye_region_{likelihood}_inthefuture": {
+        "conceptId": "371409005",
+        "preferred_term": "Disorder of eye region",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_glaucoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_eye_region"
+      },
+      "trial_may_increase_risk_of_visual_system_disorder_{likelihood}_inthefuture": {
+        "conceptId": "128127008",
+        "preferred_term": "Visual system disorder",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_glaucoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "visual_system_disorder"
+      },
+      "trial_may_increase_risk_of_disorder_of_head_{likelihood}_inthefuture": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_glaucoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_may_increase_risk_of_binding_protein_{likelihood}_inthefuture": {
+        "conceptId": "304372009",
+        "preferred_term": "Binding protein",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_hemoglobin_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "binding_protein"
+      },
+      "trial_may_increase_risk_of_protein_{likelihood}_inthefuture": {
+        "conceptId": "88878007",
+        "preferred_term": "Protein",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_hemoglobin_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protein"
+      },
+      "trial_may_increase_risk_of_protein_and_or_protein_derivative_{likelihood}_inthefuture": {
+        "conceptId": "735252001",
+        "preferred_term": "Protein and/or protein derivative",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_hemoglobin_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protein_and_or_protein_derivative"
+      },
+      "trial_may_increase_risk_of_polypeptide_{likelihood}_inthefuture": {
+        "conceptId": "70354003",
+        "preferred_term": "Polypeptide",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_hemoglobin_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "polypeptide"
+      },
+      "trial_may_increase_risk_of_weight_loss_amount_{likelihood}_inthefuture": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_weight_loss_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_may_increase_risk_of_weight_change_{likelihood}_inthefuture": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_weight_loss_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_may_increase_risk_of_weight_trend_{likelihood}_inthefuture": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_weight_loss_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend"
+      },
+      "trial_may_increase_risk_of_finding_related_to_pregnancy_{likelihood}_inthefuture": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pregnancy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_may_increase_risk_of_pregnancy_childbirth_and_puerperium_finding_{likelihood}_inthefuture": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_may_increase_risk_of_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_may_increase_risk_of_pregnancy_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_tiotropium": {
+        "conceptId": "409169006",
+        "preferred_term": "Tiotropium",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "tiotropium"
+      },
+      "trial_uses_muscarinic_receptor_antagonist": {
+        "conceptId": "372679000",
+        "preferred_term": "Muscarinic receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "muscarinic_receptor_antagonist"
+      },
+      "trial_uses_bronchodilator": {
+        "conceptId": "372580007",
+        "preferred_term": "Bronchodilator",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "bronchodilator"
+      },
+      "trial_uses_quaternary_ammonium_anticholinergic": {
+        "conceptId": "108659006",
+        "preferred_term": "Quaternary ammonium anticholinergic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "quaternary_ammonium_anticholinergic"
+      },
+      "trial_uses_acetylcholine_receptor_antagonist": {
+        "conceptId": "373246003",
+        "preferred_term": "Acetylcholine receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "acetylcholine_receptor_antagonist"
+      },
+      "trial_uses_quaternary_ammonium_compound": {
+        "conceptId": "301712000",
+        "preferred_term": "Quaternary ammonium compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "quaternary_ammonium_compound"
+      },
+      "trial_uses_respiratory_system_agent": {
+        "conceptId": "373272007",
+        "preferred_term": "Respiratory system agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "respiratory_system_agent"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_organic_nitrogen_compound": {
+        "conceptId": "299979007",
+        "preferred_term": "Organic nitrogen compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "organic_nitrogen_compound"
+      },
+      "trial_uses_receptor_antagonist": {
+        "conceptId": "771382006",
+        "preferred_term": "Receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "receptor_antagonist"
+      },
+      "trial_uses_autonomic_agent": {
+        "conceptId": "373289004",
+        "preferred_term": "Autonomic agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tiotropium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "autonomic_agent"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    },
+    "secondary_goal": {
+      "total_variables": 21,
+      "original_variables": 2,
+      "entailed_variables": 19
+    },
+    "endpoint": {
+      "total_variables": 13,
+      "original_variables": 4,
+      "entailed_variables": 9
+    },
+    "adverse_effect": {
+      "total_variables": 91,
+      "original_variables": 14,
+      "entailed_variables": 77
+    },
+    "active_intervention": {
+      "total_variables": 11,
+      "original_variables": 1,
+      "entailed_variables": 10
+    }
+  }
+}

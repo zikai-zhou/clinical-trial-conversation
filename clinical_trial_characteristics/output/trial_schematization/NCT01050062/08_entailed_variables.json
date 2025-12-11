@@ -1,0 +1,492 @@
+{
+  "trial_id": "NCT01050062",
+  "original_variables": [
+    "trial_helps_treat_hypertensive_disorder_inthefuture",
+    "trial_measures_change_in_blood_pressure_inthefuture52weeks",
+    "trial_measures_change_in_diastolic_blood_pressure_inthefuture52weeks",
+    "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+    "trial_measures_incidence_of_adverse_reaction_to_drug_inthefuture52weeks",
+    "trial_measures_incidence_of_cerebrovascular_disease_inthefuture52weeks",
+    "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+    "trial_measures_incidence_of_diabetes_mellitus_inthefuture52weeks",
+    "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+    "trial_measures_rate_of_blood_pressure_within_reference_range_inthefuture52weeks"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_adverse_reaction_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_adverse_reaction_52weeks",
+      "conceptId": "281647001",
+      "preferred_term": "Adverse reaction",
+      "source_variable": "trial_measures_incidence_of_adverse_reaction_to_drug_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disease_52weeks",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_adverse_reaction_to_drug_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_vascular_measure_inthefuture52weeks",
+      "base_name": "trial_measures_change_in_vascular_measure_52weeks",
+      "conceptId": "252059006",
+      "preferred_term": "Vascular measure",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_blood_pressure_inthefuture52weeks",
+      "base_name": "trial_measures_change_in_blood_pressure_52weeks",
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_blood_vessel_feature_inthefuture52weeks",
+      "base_name": "trial_measures_change_in_blood_vessel_feature_52weeks",
+      "conceptId": "364087003",
+      "preferred_term": "Blood vessel feature",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiovascular_observable_inthefuture52weeks",
+      "base_name": "trial_measures_change_in_cardiovascular_observable_52weeks",
+      "conceptId": "364066008",
+      "preferred_term": "Cardiovascular observable",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture52weeks",
+      "base_name": "trial_measures_change_in_clinical_history_examination_observable_52weeks",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiovascular_measure_inthefuture52weeks",
+      "base_name": "trial_measures_change_in_cardiovascular_measure_52weeks",
+      "conceptId": "310611001",
+      "preferred_term": "Cardiovascular measure",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_52weeks",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_cerebrovascular_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_body_system_52weeks",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_incidence_of_cerebrovascular_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_endocrine_system_52weeks",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_glucose_metabolism_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_glucose_metabolism_52weeks",
+      "conceptId": "126877002",
+      "preferred_term": "Disorder of glucose metabolism",
+      "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_metabolic_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_metabolic_disease_52weeks",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_52weeks",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_renal_impairment_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_renal_impairment_52weeks",
+      "conceptId": "236423003",
+      "preferred_term": "Renal impairment",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_chronic_disease_of_genitourinary_system_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_chronic_disease_of_genitourinary_system_52weeks",
+      "conceptId": "128290005",
+      "preferred_term": "Chronic disease of genitourinary system",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_abdominopelvic_segment_of_trunk_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_abdominopelvic_segment_of_trunk_52weeks",
+      "conceptId": "822988000",
+      "preferred_term": "Disorder of abdominopelvic segment of trunk",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_retroperitoneum_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_retroperitoneum_52weeks",
+      "conceptId": "734045002",
+      "preferred_term": "Disorder of retroperitoneum",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_kidney_and_or_ureter_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_kidney_and_or_ureter_52weeks",
+      "conceptId": "443820000",
+      "preferred_term": "Disorder of kidney and/or ureter",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_urinary_system_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_urinary_system_52weeks",
+      "conceptId": "128606002",
+      "preferred_term": "Disorder of urinary system",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_trunk_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_trunk_52weeks",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_abdomen_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_abdomen_52weeks",
+      "conceptId": "118948005",
+      "preferred_term": "Disorder of abdomen",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_kidney_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_kidney_disease_52weeks",
+      "conceptId": "90708001",
+      "preferred_term": "Kidney disease",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_the_genitourinary_system_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_the_genitourinary_system_52weeks",
+      "conceptId": "42030000",
+      "preferred_term": "Disorder of the genitourinary system",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_chronic_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_chronic_disease_52weeks",
+      "conceptId": "27624003",
+      "preferred_term": "Chronic disease",
+      "source_variable": "trial_measures_incidence_of_chronic_kidney_disease_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_ischemic_heart_disease_52weeks",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_myocardial_necrosis_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_myocardial_necrosis_52weeks",
+      "conceptId": "251061000",
+      "preferred_term": "Myocardial necrosis",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_injury_of_intrathoracic_organ_52weeks",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_52weeks",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_necrosis_of_anatomical_site_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_necrosis_of_anatomical_site_52weeks",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_52weeks",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_myocardial_lesion_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_myocardial_lesion_52weeks",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_cardiovascular_injury_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_cardiovascular_injury_52weeks",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_chest_injury_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_chest_injury_52weeks",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_structural_disorder_of_heart_52weeks",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thorax_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_thorax_52weeks",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_internal_organ_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_injury_of_internal_organ_52weeks",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_heart_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_injury_of_heart_52weeks",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_myocardial_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_myocardial_disease_52weeks",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_heart_disease_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_heart_disease_52weeks",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_disorder_of_mediastinum_52weeks",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_trunk_inthefuture52weeks",
+      "base_name": "trial_measures_incidence_of_injury_of_trunk_52weeks",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_blood_pressure_finding_inthefuture52weeks",
+      "base_name": "trial_measures_rate_of_blood_pressure_finding_52weeks",
+      "conceptId": "392570002",
+      "preferred_term": "Blood pressure finding",
+      "source_variable": "trial_measures_rate_of_blood_pressure_within_reference_range_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_vital_signs_finding_inthefuture52weeks",
+      "base_name": "trial_measures_rate_of_vital_signs_finding_52weeks",
+      "conceptId": "118227000",
+      "preferred_term": "Vital signs finding",
+      "source_variable": "trial_measures_rate_of_blood_pressure_within_reference_range_inthefuture52weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 10,
+    "entailed_count": 47,
+    "total_count": 57
+  }
+}

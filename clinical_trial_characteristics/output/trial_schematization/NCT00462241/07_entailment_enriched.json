@@ -1,0 +1,817 @@
+{
+  "trial_id": "NCT00462241",
+  "original_count": 4,
+  "enriched_count": 32,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "conceptId": "102587001",
+      "preferred_term": "Acute chest pain",
+      "fully_specified_name": "Acute chest pain (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acute_chest_pain",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "274663001",
+          "preferred_term": "Acute pain",
+          "fully_specified_name": "Acute pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "699697007",
+          "preferred_term": "Finding of sensation by site",
+          "fully_specified_name": "Finding of sensation by site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301366005",
+          "preferred_term": "Pain of truncal structure",
+          "fully_specified_name": "Pain of truncal structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "279001004",
+          "preferred_term": "Pain finding at anatomical site",
+          "fully_specified_name": "Pain finding at anatomical site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276435006",
+          "preferred_term": "Pain / sensation finding",
+          "fully_specified_name": "Pain / sensation finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "274663001",
+          "preferred_term": "Acute pain",
+          "fully_specified_name": "Acute pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106147001",
+          "preferred_term": "Sensory nervous system finding",
+          "fully_specified_name": "Sensory nervous system finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "102957003",
+          "preferred_term": "Neurological finding",
+          "fully_specified_name": "Neurological finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "22253000",
+          "preferred_term": "Pain",
+          "fully_specified_name": "Pain (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "conceptId": "102587001",
+      "preferred_term": "Acute chest pain",
+      "fully_specified_name": "Acute chest pain (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acute_chest_pain",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "274663001",
+          "preferred_term": "Acute pain",
+          "fully_specified_name": "Acute pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "699697007",
+          "preferred_term": "Finding of sensation by site",
+          "fully_specified_name": "Finding of sensation by site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301366005",
+          "preferred_term": "Pain of truncal structure",
+          "fully_specified_name": "Pain of truncal structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "279001004",
+          "preferred_term": "Pain finding at anatomical site",
+          "fully_specified_name": "Pain finding at anatomical site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276435006",
+          "preferred_term": "Pain / sensation finding",
+          "fully_specified_name": "Pain / sensation finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "274663001",
+          "preferred_term": "Acute pain",
+          "fully_specified_name": "Acute pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106147001",
+          "preferred_term": "Sensory nervous system finding",
+          "fully_specified_name": "Sensory nervous system finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "102957003",
+          "preferred_term": "Neurological finding",
+          "fully_specified_name": "Neurological finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "22253000",
+          "preferred_term": "Pain",
+          "fully_specified_name": "Pain (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_hospital_admission_inthefuture",
+      "conceptId": "32485007",
+      "preferred_term": "Hospital admission",
+      "fully_specified_name": "Hospital admission (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hospital_admission",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "305335007",
+          "preferred_term": "Admission to establishment",
+          "fully_specified_name": "Admission to establishment (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "305335007",
+          "preferred_term": "Admission to establishment",
+          "fully_specified_name": "Admission to establishment (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "305056002",
+          "preferred_term": "Admission procedure",
+          "fully_specified_name": "Admission procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "14734007",
+          "preferred_term": "Administrative procedure",
+          "fully_specified_name": "Administrative procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_diagnosis_inthefuture",
+      "conceptId": "439401001",
+      "preferred_term": "Diagnosis",
+      "fully_specified_name": "Diagnosis (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diagnosis",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "243814003",
+          "preferred_term": "Interpretation of findings",
+          "fully_specified_name": "Interpretation of findings (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "243814003",
+          "preferred_term": "Interpretation of findings",
+          "fully_specified_name": "Interpretation of findings (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_acute_pain_inthefuture",
+      "conceptId": "274663001",
+      "preferred_term": "Acute pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acute_pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chest_pain_inthefuture",
+      "conceptId": "29857009",
+      "preferred_term": "Chest pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chest_pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_finding_of_sensation_by_site_inthefuture",
+      "conceptId": "699697007",
+      "preferred_term": "Finding of sensation by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_sensation_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_finding_of_upper_trunk_inthefuture",
+      "conceptId": "609623002",
+      "preferred_term": "Finding of upper trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_upper_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_finding_of_trunk_structure_inthefuture",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_trunk_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_pain_of_truncal_structure_inthefuture",
+      "conceptId": "301366005",
+      "preferred_term": "Pain of truncal structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain_of_truncal_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_finding_of_region_of_thorax_inthefuture",
+      "conceptId": "298705000",
+      "preferred_term": "Finding of region of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_region_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_pain_finding_at_anatomical_site_inthefuture",
+      "conceptId": "279001004",
+      "preferred_term": "Pain finding at anatomical site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain_finding_at_anatomical_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_pain_sensation_finding_inthefuture",
+      "conceptId": "276435006",
+      "preferred_term": "Pain / sensation finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain_sensation_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_sensory_nervous_system_finding_inthefuture",
+      "conceptId": "106147001",
+      "preferred_term": "Sensory nervous system finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "sensory_nervous_system_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neurological_finding_inthefuture",
+      "conceptId": "102957003",
+      "preferred_term": "Neurological finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neurological_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_pain_inthefuture",
+      "conceptId": "22253000",
+      "preferred_term": "Pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_acute_pain_inthefuture",
+      "conceptId": "274663001",
+      "preferred_term": "Acute pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acute_pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_chest_pain_inthefuture",
+      "conceptId": "29857009",
+      "preferred_term": "Chest pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chest_pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_finding_of_sensation_by_site_inthefuture",
+      "conceptId": "699697007",
+      "preferred_term": "Finding of sensation by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_sensation_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_finding_of_upper_trunk_inthefuture",
+      "conceptId": "609623002",
+      "preferred_term": "Finding of upper trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_upper_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_finding_of_trunk_structure_inthefuture",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_trunk_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_pain_of_truncal_structure_inthefuture",
+      "conceptId": "301366005",
+      "preferred_term": "Pain of truncal structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain_of_truncal_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_finding_of_region_of_thorax_inthefuture",
+      "conceptId": "298705000",
+      "preferred_term": "Finding of region of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_region_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_pain_finding_at_anatomical_site_inthefuture",
+      "conceptId": "279001004",
+      "preferred_term": "Pain finding at anatomical site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain_finding_at_anatomical_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_pain_sensation_finding_inthefuture",
+      "conceptId": "276435006",
+      "preferred_term": "Pain / sensation finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain_sensation_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_sensory_nervous_system_finding_inthefuture",
+      "conceptId": "106147001",
+      "preferred_term": "Sensory nervous system finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "sensory_nervous_system_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_neurological_finding_inthefuture",
+      "conceptId": "102957003",
+      "preferred_term": "Neurological finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neurological_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_rate_of_pain_inthefuture",
+      "conceptId": "22253000",
+      "preferred_term": "Pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_rate_of_acute_chest_pain_inthefuture",
+      "source_conceptId": "102587001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_admission_to_establishment_inthefuture",
+      "conceptId": "305335007",
+      "preferred_term": "Admission to establishment",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "admission_to_establishment",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hospital_admission_inthefuture",
+      "source_conceptId": "32485007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_admission_procedure_inthefuture",
+      "conceptId": "305056002",
+      "preferred_term": "Admission procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "admission_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hospital_admission_inthefuture",
+      "source_conceptId": "32485007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_administrative_procedure_inthefuture",
+      "conceptId": "14734007",
+      "preferred_term": "Administrative procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "administrative_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hospital_admission_inthefuture",
+      "source_conceptId": "32485007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_interpretation_of_findings_inthefuture",
+      "conceptId": "243814003",
+      "preferred_term": "Interpretation of findings",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "interpretation_of_findings",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_diagnosis_inthefuture",
+      "source_conceptId": "439401001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "trial_id": "NCT00067691",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture": {
+        "conceptId": "363358000",
+        "preferred_term": "Malignant neoplasm of lung",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_lung"
+      },
+      "trial_helps_treat_neoplasm_of_lung_inthefuture": {
+        "conceptId": "126713003",
+        "preferred_term": "Neoplasm of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_lung"
+      },
+      "trial_helps_treat_neoplasm_of_breast_inthefuture": {
+        "conceptId": "126926005",
+        "preferred_term": "Neoplasm of breast",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_breast"
+      },
+      "trial_helps_treat_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_helps_treat_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_helps_treat_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_helps_treat_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "430621000",
+        "preferred_term": "Malignant neoplasm of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_thorax_inthefuture": {
+        "conceptId": "188361007",
+        "preferred_term": "Malignant neoplasm of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_thorax"
+      },
+      "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_helps_treat_malignant_neoplasm_of_respiratory_system_inthefuture": {
+        "conceptId": "449096009",
+        "preferred_term": "Malignant neoplasm of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_respiratory_system"
+      },
+      "trial_helps_treat_tumor_of_respiratory_system_inthefuture": {
+        "conceptId": "448708002",
+        "preferred_term": "Tumor of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tumor_of_respiratory_system"
+      },
+      "trial_helps_treat_neoplasm_and_or_hamartoma_inthefuture": {
+        "conceptId": "399981008",
+        "preferred_term": "Neoplasm and/or hamartoma",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_and_or_hamartoma"
+      },
+      "trial_helps_treat_malignant_neoplastic_disease_inthefuture": {
+        "conceptId": "363346000",
+        "preferred_term": "Malignant neoplastic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplastic_disease"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_lesion_of_lung_inthefuture": {
+        "conceptId": "301232003",
+        "preferred_term": "Lesion of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_lung"
+      },
+      "trial_helps_treat_neoplasm_of_thorax_inthefuture": {
+        "conceptId": "255058005",
+        "preferred_term": "Neoplasm of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_thorax"
+      },
+      "trial_helps_treat_neoplasm_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "254618003",
+        "preferred_term": "Neoplasm of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_trunk_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_helps_treat_neoplasm_of_respiratory_tract_inthefuture": {
+        "conceptId": "126667002",
+        "preferred_term": "Neoplasm of respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_respiratory_tract"
+      },
+      "trial_helps_treat_neoplasm_of_intrathoracic_organs_inthefuture": {
+        "conceptId": "126638003",
+        "preferred_term": "Neoplasm of intrathoracic organs",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_intrathoracic_organs"
+      },
+      "trial_helps_treat_neoplasm_of_trunk_inthefuture": {
+        "conceptId": "126637008",
+        "preferred_term": "Neoplasm of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_trunk"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_disease_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_helps_treat_neoplastic_disease_inthefuture": {
+        "conceptId": "55342001",
+        "preferred_term": "Neoplastic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplastic_disease"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_lesion_of_breast_inthefuture": {
+        "conceptId": "290073004",
+        "preferred_term": "Lesion of breast",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_neoplasm_of_breast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_breast"
+      },
+      "trial_helps_treat_disorder_of_breast_inthefuture": {
+        "conceptId": "79604008",
+        "preferred_term": "Disorder of breast",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_neoplasm_of_breast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_breast"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_measures_change_in_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_measures_change_in_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_measures_change_in_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_change_in_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      }
+    },
+    "adverse_effect": {
+      "trial_has_side_effect_pneumonia_unknown_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_has_side_effect_obesity_unknown_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_has_side_effect_anemia_unknown_inthefuture": {
+        "conceptId": "271737000",
+        "preferred_term": "Anemia",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anemia"
+      },
+      "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture": {
+        "conceptId": "14040001000004109",
+        "preferred_term": "Uncontrolled pain",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "uncontrolled_pain"
+      },
+      "trial_has_side_effect_pneumonitis_{likelihood}_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_has_side_effect_infectious_disease_of_lung_{likelihood}_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_has_side_effect_disorder_of_thoracic_segment_of_trunk_{likelihood}_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_has_side_effect_inflammatory_disorder_of_the_respiratory_system_{likelihood}_inthefuture": {
+        "conceptId": "373405005",
+        "preferred_term": "Inflammatory disorder of the respiratory system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_system"
+      },
+      "trial_has_side_effect_inflammatory_disorder_of_the_respiratory_tract_{likelihood}_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_has_side_effect_inflammation_of_specific_body_systems_{likelihood}_inthefuture": {
+        "conceptId": "363171009",
+        "preferred_term": "Inflammation of specific body systems",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_systems"
+      },
+      "trial_has_side_effect_inflammation_of_specific_body_structures_or_tissue_{likelihood}_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_has_side_effect_inflammation_of_specific_body_organs_{likelihood}_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_has_side_effect_disorder_of_body_system_{likelihood}_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_has_side_effect_respiratory_tract_infection_{likelihood}_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_has_side_effect_inflammatory_disorder_of_lower_respiratory_tract_{likelihood}_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_has_side_effect_disorder_of_lower_respiratory_system_{likelihood}_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_has_side_effect_inflammatory_disorder_{likelihood}_inthefuture": {
+        "conceptId": "128139000",
+        "preferred_term": "Inflammatory disorder",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder"
+      },
+      "trial_has_side_effect_disorder_of_trunk_{likelihood}_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_has_side_effect_disorder_of_thorax_{likelihood}_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_has_side_effect_disease_{likelihood}_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_has_side_effect_lower_respiratory_tract_infection_{likelihood}_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_has_side_effect_disorder_of_respiratory_system_{likelihood}_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_has_side_effect_infectious_disease_{likelihood}_inthefuture": {
+        "conceptId": "40733004",
+        "preferred_term": "Infectious disease",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease"
+      },
+      "trial_has_side_effect_disorder_of_lung_{likelihood}_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_has_side_effect_disorder_of_cellular_component_of_blood_{likelihood}_inthefuture": {
+        "conceptId": "414022008",
+        "preferred_term": "Disorder of cellular component of blood",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_anemia_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cellular_component_of_blood"
+      },
+      "trial_has_side_effect_finding_related_to_pain_control_behavior_{likelihood}_inthefuture": {
+        "conceptId": "408949005",
+        "preferred_term": "Finding related to pain control behavior",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pain_control_behavior"
+      },
+      "trial_has_side_effect_pain_sensation_finding_{likelihood}_inthefuture": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_has_side_effect_sensory_nervous_system_finding_{likelihood}_inthefuture": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_has_side_effect_neurological_finding_{likelihood}_inthefuture": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neurological_finding"
+      },
+      "trial_has_side_effect_pain_{likelihood}_inthefuture": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_acupuncture": {
+        "conceptId": "44868003",
+        "preferred_term": "Acupuncture",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "acupuncture"
+      },
+      "trial_uses_insertion_procedure": {
+        "conceptId": "782901001",
+        "preferred_term": "Insertion procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_acupuncture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_procedure"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_acupuncture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_acupuncture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 31,
+      "original_variables": 3,
+      "entailed_variables": 28
+    },
+    "endpoint": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    },
+    "adverse_effect": {
+      "total_variables": 30,
+      "original_variables": 4,
+      "entailed_variables": 26
+    },
+    "active_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

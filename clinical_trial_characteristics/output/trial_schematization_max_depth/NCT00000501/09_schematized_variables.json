@@ -1,0 +1,280 @@
+{
+  "trial_id": "NCT00000501",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_prevent_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_prevent_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_prevent_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_prevent_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_prevent_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_prevent_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_prevent_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_low_sodium_diet": {
+        "conceptId": "386619000",
+        "preferred_term": "Low sodium diet",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "low_sodium_diet"
+      },
+      "trial_uses_potassium": {
+        "conceptId": "88480006",
+        "preferred_term": "Potassium",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "potassium"
+      },
+      "trial_uses_low_mineral_diet": {
+        "conceptId": "226163001",
+        "preferred_term": "Low mineral diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_sodium_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "low_mineral_diet"
+      },
+      "trial_uses_sodium_potassium_and_or_calcium_diet": {
+        "conceptId": "105955002",
+        "preferred_term": "Sodium, potassium AND/OR calcium diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_sodium_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sodium_potassium_and_or_calcium_diet"
+      },
+      "trial_uses_dietary_finding": {
+        "conceptId": "41829006",
+        "preferred_term": "Dietary finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_sodium_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "dietary_finding"
+      },
+      "trial_uses_modified_mineral_diet": {
+        "conceptId": "226155002",
+        "preferred_term": "Modified mineral diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_sodium_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "modified_mineral_diet"
+      },
+      "trial_uses_nutritional_finding": {
+        "conceptId": "300893006",
+        "preferred_term": "Nutritional finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_sodium_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nutritional_finding"
+      },
+      "trial_uses_therapeutic_diet": {
+        "conceptId": "226077000",
+        "preferred_term": "Therapeutic diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_sodium_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "therapeutic_diet"
+      },
+      "trial_uses_potassium_and_or_potassium_compound": {
+        "conceptId": "767364003",
+        "preferred_term": "Potassium and/or potassium compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "potassium_and_or_potassium_compound"
+      },
+      "trial_uses_mineral": {
+        "conceptId": "87918000",
+        "preferred_term": "Mineral",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "mineral"
+      },
+      "trial_uses_chemical_element": {
+        "conceptId": "57795002",
+        "preferred_term": "Chemical element",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chemical_element"
+      },
+      "trial_uses_metal_and_or_metal_compound": {
+        "conceptId": "767098004",
+        "preferred_term": "Metal and/or metal compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "metal_and_or_metal_compound"
+      },
+      "trial_uses_chemical_categorized_by_structure": {
+        "conceptId": "312415009",
+        "preferred_term": "Chemical categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chemical_categorized_by_structure"
+      },
+      "trial_uses_chemical": {
+        "conceptId": "441900009",
+        "preferred_term": "Chemical",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chemical"
+      },
+      "trial_uses_minerals_and_ores": {
+        "conceptId": "289915005",
+        "preferred_term": "Minerals and ores",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "minerals_and_ores"
+      },
+      "trial_uses_substance_categorized_by_structure": {
+        "conceptId": "312413002",
+        "preferred_term": "Substance categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_structure"
+      },
+      "trial_uses_solid_substance": {
+        "conceptId": "78910004",
+        "preferred_term": "Solid substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_potassium",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "solid_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 3,
+      "entailed_variables": 5
+    },
+    "active_intervention": {
+      "total_variables": 17,
+      "original_variables": 2,
+      "entailed_variables": 15
+    }
+  }
+}

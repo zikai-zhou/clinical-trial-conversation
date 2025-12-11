@@ -1,0 +1,386 @@
+{
+  "original_text": "{\"id\": \"NCT00878475\", \"title\": \"Dyspnea and Biomarkers in a Prehospital Setting\", \"summary\": \"In patients presenting with acute dyspnea in a pre-hospital setting, the early and correct diagnosis may present a significant clinical challenge. Physical examination, chest radiography, electrocardiography, and standard biological tests often fail to accurately differentiate heart failure (HF) from pulmonary causes of dyspnea. Timely differentiation of HF from other causes of dyspnea may permit the early institution of appropriate medical therapy. Brain natriuretic peptide (BNP) and amino-terminal pro-brain natriuretic peptide (NT-proBNP) have been proposed as early markers of HF and demonstrated to be useful for diagnosing and excluding HF in the emergency department. A combination of BNP or NT-proBNP testing and standard clinical assessment has been suggested to be superior to either tool used in isolation. Some previous studies have also suggested that quantitative capnometry (QC) may be useful in differentiating between cardiac and obstructive causes of respiratory distress. Therefore, the investigators hypothesized that a new combination of NT-proBNP testing, standard clinical assessment, and partial pressure of end-tidal CO2 (PetCO2) would optimize evaluation and differentiation of acute dyspnea in a pre-hospital setting.\\n\\nThe aim of this study was to determine the accuracy of combination of QC, NT-proBNP, and clinical assessment in differentiating acute HF from obstructive pulmonary disease (COPD/asthma) as a cause of acute dyspnea in pre-hospital emergency setting.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* patient had to present with shortness of breath as the primary complaint (defined as either the sudden onset of dyspnea without history of chronic dyspnea or an increase in the severity of chronic dyspnea)\\n\\nExclusion Criteria:\\n\\n* age \\\\<18 years\\n* history of renal insufficiency, trauma, severe coronary ischemia (unless patient's predominant presentation was dyspnea), and other causes of dyspnea:\\n\\n  * pneumonia\\n  * pulmonary embolism\\n  * carcinoma\\n  * pneumothorax\\n  * pleural effusion\\n  * intoxications (drugs)\\n  * anaphylactic reactions\\n  * upper airway obstruction\\n  * bronchial stenosis\\n  * gastroesophageal reflux disorder\\n* according to the history, clinical status, and additional laboratory tests available in pre-hospital setting (D-dimer, troponin, C-reactive protein)\", \"conditions\": [\"Dyspnea\", \"Heart Failure\", \"Asthma\", \"COPD\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"Community Healthcare Center dr. Adolf Drolc Maribor (HCM)\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Health Center Maribor, Center for Emergency Medicine\", \"city\": \"Maribor\", \"zip\": \"2000\", \"country\": \"Slovenia\", \"geoPoint\": {\"lat\": 46.55583, \"lon\": 15.64593}}], \"phases\": [], \"enrollment\": 546, \"endpoints\": {}, \"intervention_types\": [], \"risk\": null, \"interventions\": []}",
+  "coded_variables": {
+    "trial_helps_diagnose_physical_examination_inthefuture": {
+      "conceptId": "5880005",
+      "preferred_term": "Physical examination",
+      "fully_specified_name": "Physical examination procedure (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Physical examination",
+      "entity_name": "Physical examination",
+      "type": "Procedure",
+      "offset": [
+        241,
+        261
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "physical_examination"
+      },
+      "entity_canonical_form": "physical_examination",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_chronic_dyspnea_inthefuture": {
+      "conceptId": "870535009",
+      "preferred_term": "Chronic dyspnea",
+      "fully_specified_name": "Chronic dyspnea (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "chronic dyspnea",
+      "entity_name": "chronic dyspnea",
+      "type": "Clinical finding",
+      "offset": [
+        1787,
+        1802
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_dyspnea"
+      },
+      "entity_canonical_form": "chronic_dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_renal_insufficiency_inthefuture": {
+      "conceptId": "723188008",
+      "preferred_term": "Renal insufficiency",
+      "fully_specified_name": "Renal insufficiency (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "renal insufficiency",
+      "entity_name": "renal insufficiency",
+      "type": "Clinical finding",
+      "offset": [
+        1912,
+        1931
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_insufficiency"
+      },
+      "entity_canonical_form": "renal_insufficiency",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_pneumonia_inthefuture": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "pneumonia",
+      "entity_name": "pneumonia",
+      "type": "Clinical finding",
+      "offset": [
+        2059,
+        2068
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "entity_canonical_form": "pneumonia",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_pulmonary_embolism_inthefuture": {
+      "conceptId": "59282003",
+      "preferred_term": "Pulmonary embolism",
+      "fully_specified_name": "Pulmonary embolism (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "pulmonary embolism",
+      "entity_name": "pulmonary embolism",
+      "type": "Clinical finding",
+      "offset": [
+        2074,
+        2092
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_embolism"
+      },
+      "entity_canonical_form": "pulmonary_embolism",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_pneumothorax_inthefuture": {
+      "conceptId": "36118008",
+      "preferred_term": "Pneumothorax",
+      "fully_specified_name": "Pneumothorax (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "pneumothorax",
+      "entity_name": "pneumothorax",
+      "type": "Clinical finding",
+      "offset": [
+        2113,
+        2125
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumothorax"
+      },
+      "entity_canonical_form": "pneumothorax",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_pleural_effusion_inthefuture": {
+      "conceptId": "60046008",
+      "preferred_term": "Pleural effusion",
+      "fully_specified_name": "Pleural effusion (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "pleural effusion",
+      "entity_name": "pleural effusion",
+      "type": "Clinical finding",
+      "offset": [
+        2131,
+        2147
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pleural_effusion"
+      },
+      "entity_canonical_form": "pleural_effusion",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_d_dimer_inthefuture": {
+      "conceptId": "25607008",
+      "preferred_term": "D-dimer",
+      "fully_specified_name": "D-dimer (substance)",
+      "context_role": "endpoint",
+      "extracted_span": "D-dimer",
+      "entity_name": "D-dimer",
+      "type": "Substance",
+      "offset": [
+        2408,
+        2415
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "d_dimer"
+      },
+      "entity_canonical_form": "d_dimer",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_troponin_inthefuture": {
+      "conceptId": "102680009",
+      "preferred_term": "Troponin",
+      "fully_specified_name": "Troponin (substance)",
+      "context_role": "endpoint",
+      "extracted_span": "troponin",
+      "entity_name": "troponin",
+      "type": "Substance",
+      "offset": [
+        2417,
+        2425
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "troponin"
+      },
+      "entity_canonical_form": "troponin",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_c_reactive_protein_inthefuture": {
+      "conceptId": "61425002",
+      "preferred_term": "C reactive protein",
+      "fully_specified_name": "C reactive protein (substance)",
+      "context_role": "endpoint",
+      "extracted_span": "C-reactive protein",
+      "entity_name": "C-reactive protein",
+      "type": "Substance",
+      "offset": [
+        2427,
+        2445
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "c_reactive_protein"
+      },
+      "entity_canonical_form": "c_reactive_protein",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_dyspnea_inthefuture": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "Dyspnea",
+      "entity_name": "Dyspnea",
+      "type": "Clinical finding",
+      "offset": [
+        32,
+        39
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "entity_canonical_form": "dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_dyspnea_inthefuture": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "Dyspnea",
+      "entity_name": "Dyspnea",
+      "type": "Clinical finding",
+      "offset": [
+        2013,
+        2020
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "entity_canonical_form": "dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_heart_failure_inthefuture": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Heart Failure",
+      "entity_name": "Heart Failure",
+      "type": "Clinical finding",
+      "offset": [
+        372,
+        385
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "entity_canonical_form": "heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_heart_failure_inthefuture": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "Heart Failure",
+      "entity_name": "Heart Failure",
+      "type": "Clinical finding",
+      "offset": [
+        2476,
+        2489
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "entity_canonical_form": "heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_asthma_inthefuture": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Asthma",
+      "entity_name": "Asthma",
+      "type": "Clinical finding",
+      "offset": [
+        1525,
+        1531
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "entity_canonical_form": "asthma",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_asthma_inthefuture": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "Asthma",
+      "entity_name": "Asthma",
+      "type": "Clinical finding",
+      "offset": [
+        2493,
+        2499
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "entity_canonical_form": "asthma",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "COPD",
+      "entity_name": "COPD",
+      "type": "Clinical finding",
+      "offset": [
+        1520,
+        1524
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_obstructive_pulmonary_disease"
+      },
+      "entity_canonical_form": "chronic_obstructive_pulmonary_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_chronic_obstructive_pulmonary_disease_inthefuture": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "COPD",
+      "entity_name": "COPD",
+      "type": "Clinical finding",
+      "offset": [
+        2503,
+        2507
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_obstructive_pulmonary_disease"
+      },
+      "entity_canonical_form": "chronic_obstructive_pulmonary_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 18
+  }
+}

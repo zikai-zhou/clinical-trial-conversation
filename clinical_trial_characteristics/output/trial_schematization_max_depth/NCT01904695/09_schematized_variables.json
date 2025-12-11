@@ -1,0 +1,877 @@
+{
+  "trial_id": "NCT01904695",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_essential_hypertension_inthefuture": {
+        "conceptId": "59621000",
+        "preferred_term": "Essential hypertension",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "essential_hypertension"
+      },
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_kidney_disease_inthefuture": {
+        "conceptId": "90708001",
+        "preferred_term": "Kidney disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "kidney_disease"
+      },
+      "trial_helps_treat_pheochromocytoma_inthefuture": {
+        "conceptId": "302835009",
+        "preferred_term": "Pheochromocytoma",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pheochromocytoma"
+      },
+      "trial_helps_treat_pregnancy_inthefuture": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_helps_treat_breastfeeding_mother_inthefuture": {
+        "conceptId": "413712001",
+        "preferred_term": "Breastfeeding (mother)",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breastfeeding_mother"
+      },
+      "trial_helps_treat_trying_to_conceive_inthefuture": {
+        "conceptId": "169449001",
+        "preferred_term": "Trying to conceive",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "trying_to_conceive"
+      },
+      "trial_helps_treat_cerebrovascular_accident_inthefuture": {
+        "conceptId": "230690007",
+        "preferred_term": "Cerebrovascular accident",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "trial_helps_treat_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_treat_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_helps_treat_disorder_of_retroperitoneum_inthefuture": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_kidney_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_helps_treat_disorder_of_kidney_and_or_ureter_inthefuture": {
+        "conceptId": "443820000",
+        "preferred_term": "Disorder of kidney and/or ureter",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_kidney_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_kidney_and_or_ureter"
+      },
+      "trial_helps_treat_disorder_of_urinary_system_inthefuture": {
+        "conceptId": "128606002",
+        "preferred_term": "Disorder of urinary system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_kidney_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_urinary_system"
+      },
+      "trial_helps_treat_disorder_of_abdomen_inthefuture": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_kidney_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_helps_treat_disorder_of_abdominopelvic_segment_of_trunk_inthefuture": {
+        "conceptId": "822988000",
+        "preferred_term": "Disorder of abdominopelvic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_kidney_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdominopelvic_segment_of_trunk"
+      },
+      "trial_helps_treat_disorder_of_the_genitourinary_system_inthefuture": {
+        "conceptId": "42030000",
+        "preferred_term": "Disorder of the genitourinary system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_kidney_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_genitourinary_system"
+      },
+      "trial_helps_treat_neuroendocrine_neoplasm_inthefuture": {
+        "conceptId": "1290052006",
+        "preferred_term": "Neuroendocrine neoplasm",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pheochromocytoma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neuroendocrine_neoplasm"
+      },
+      "trial_helps_treat_neoplastic_disease_inthefuture": {
+        "conceptId": "55342001",
+        "preferred_term": "Neoplastic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pheochromocytoma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplastic_disease"
+      },
+      "trial_helps_treat_neoplasm_and_or_hamartoma_inthefuture": {
+        "conceptId": "399981008",
+        "preferred_term": "Neoplasm and/or hamartoma",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pheochromocytoma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_and_or_hamartoma"
+      },
+      "trial_helps_treat_finding_related_to_pregnancy_inthefuture": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_helps_treat_pregnancy_childbirth_and_puerperium_finding_inthefuture": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      },
+      "trial_helps_treat_physiological_action_inthefuture": {
+        "conceptId": "272513004",
+        "preferred_term": "Physiological action",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_breastfeeding_mother_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "physiological_action"
+      },
+      "trial_helps_treat_breast_function_inthefuture": {
+        "conceptId": "33769005",
+        "preferred_term": "Breast function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_breastfeeding_mother_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breast_function"
+      },
+      "trial_helps_treat_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_breastfeeding_mother_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_treat_process_inthefuture": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_breastfeeding_mother_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "process"
+      },
+      "trial_helps_treat_finding_of_fertility_inthefuture": {
+        "conceptId": "118183008",
+        "preferred_term": "Finding of fertility",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_trying_to_conceive_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_fertility"
+      },
+      "trial_helps_treat_urogenital_finding_inthefuture": {
+        "conceptId": "118238000",
+        "preferred_term": "Urogenital finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_trying_to_conceive_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "urogenital_finding"
+      },
+      "trial_helps_treat_reproductive_finding_inthefuture": {
+        "conceptId": "118232004",
+        "preferred_term": "Reproductive finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_trying_to_conceive_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "reproductive_finding"
+      },
+      "trial_helps_treat_finding_of_abdominopelvic_segment_of_trunk_inthefuture": {
+        "conceptId": "822987005",
+        "preferred_term": "Finding of abdominopelvic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_trying_to_conceive_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_abdominopelvic_segment_of_trunk"
+      },
+      "trial_helps_treat_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_trying_to_conceive_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_helps_treat_lesion_of_brain_inthefuture": {
+        "conceptId": "301766008",
+        "preferred_term": "Lesion of brain",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_brain"
+      },
+      "trial_helps_treat_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_treat_traumatic_or_nontraumatic_brain_injury_inthefuture": {
+        "conceptId": "127294003",
+        "preferred_term": "Traumatic or nontraumatic brain injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_nontraumatic_brain_injury"
+      },
+      "trial_helps_treat_cerebrovascular_disease_inthefuture": {
+        "conceptId": "62914000",
+        "preferred_term": "Cerebrovascular disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "trial_helps_treat_injury_of_central_nervous_system_inthefuture": {
+        "conceptId": "128126004",
+        "preferred_term": "Injury of central nervous system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_central_nervous_system"
+      },
+      "trial_helps_treat_intracranial_injury_inthefuture": {
+        "conceptId": "127296001",
+        "preferred_term": "Intracranial injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intracranial_injury"
+      },
+      "trial_helps_treat_disorder_of_brain_inthefuture": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_disorder_of_head_inthefuture": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_helps_treat_disorder_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_helps_treat_injury_of_nervous_system_inthefuture": {
+        "conceptId": "128239009",
+        "preferred_term": "Injury of nervous system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_nervous_system"
+      },
+      "trial_helps_treat_injury_of_head_inthefuture": {
+        "conceptId": "82271004",
+        "preferred_term": "Injury of head",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_head"
+      },
+      "trial_helps_treat_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_treat_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_systolic_blood_pressure_foradurationof8weeks": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_measures_change_in_diastolic_blood_pressure_foradurationof8weeks": {
+        "conceptId": "271650006",
+        "preferred_term": "Diastolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "diastolic_blood_pressure"
+      },
+      "trial_measures_incidence_of_adverse_incident_resulting_in_death_foradurationof24weeks": {
+        "conceptId": "405535005",
+        "preferred_term": "Adverse incident resulting in death",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "adverse_incident_resulting_in_death"
+      },
+      "trial_measures_incidence_of_medication_side_effects_present_foradurationof24weeks": {
+        "conceptId": "401207004",
+        "preferred_term": "Medication side effects present",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "medication_side_effects_present"
+      },
+      "trial_measures_incidence_of_adverse_reaction_foradurationof24weeks": {
+        "conceptId": "281647001",
+        "preferred_term": "Adverse reaction",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "adverse_reaction"
+      },
+      "trial_measures_incidence_of_diarrhea_foradurationof24weeks": {
+        "conceptId": "62315008",
+        "preferred_term": "Diarrhea",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "diarrhea"
+      },
+      "trial_measures_change_in_vascular_measure_foradurationof8weeks": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_foradurationof8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_pressure_foradurationof8weeks": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_foradurationof8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_foradurationof8weeks": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_foradurationof8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_foradurationof8weeks": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_foradurationof8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_foradurationof8weeks": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_foradurationof8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof8weeks",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_incidence_of_adverse_incident_outcome_foradurationof24weeks": {
+        "conceptId": "405533003",
+        "preferred_term": "Adverse incident outcome",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_adverse_incident_resulting_in_death_foradurationof24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "adverse_incident_outcome"
+      },
+      "trial_measures_incidence_of_drug_therapy_finding_foradurationof24weeks": {
+        "conceptId": "309298003",
+        "preferred_term": "Drug therapy finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_medication_side_effects_present_foradurationof24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "drug_therapy_finding"
+      },
+      "trial_measures_incidence_of_digestive_system_finding_foradurationof24weeks": {
+        "conceptId": "386617003",
+        "preferred_term": "Digestive system finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diarrhea_foradurationof24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof24weeks",
+        "entity_canonical_form": "digestive_system_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_herbal_medicine": {
+        "conceptId": "349365008",
+        "preferred_term": "Herbal medicine",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "herbal_medicine"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_thiazide_diuretic": {
+        "conceptId": "372747003",
+        "preferred_term": "Thiazide diuretic",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "thiazide_diuretic"
+      },
+      "trial_uses_angiotensin_converting_enzyme_inhibitor": {
+        "conceptId": "372733002",
+        "preferred_term": "Angiotensin-converting enzyme inhibitor",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor"
+      },
+      "trial_uses_antihypertensive_therapy": {
+        "conceptId": "308116003",
+        "preferred_term": "Antihypertensive therapy",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "antihypertensive_therapy"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypotensive_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypotensive_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_diuretic": {
+        "conceptId": "372695000",
+        "preferred_term": "Diuretic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_thiazide_diuretic",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "diuretic"
+      },
+      "trial_uses_renin_angiotensin_system_inhibitor": {
+        "conceptId": "866173006",
+        "preferred_term": "Renin-angiotensin system inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "renin_angiotensin_system_inhibitor"
+      },
+      "trial_uses_peptide_hydrolase_inhibitor": {
+        "conceptId": "412127001",
+        "preferred_term": "Peptide hydrolase inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_hydrolase_inhibitor"
+      },
+      "trial_uses_enzyme_inhibitor": {
+        "conceptId": "407312007",
+        "preferred_term": "Enzyme inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor"
+      },
+      "trial_uses_hydrolase_inhibitor": {
+        "conceptId": "427117001",
+        "preferred_term": "Hydrolase inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrolase_inhibitor"
+      },
+      "trial_uses_effector": {
+        "conceptId": "771387000",
+        "preferred_term": "Effector",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "effector"
+      },
+      "trial_uses_drug_therapy": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_uses_cardiovascular_therapy": {
+        "conceptId": "309513005",
+        "preferred_term": "Cardiovascular therapy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_therapy"
+      },
+      "trial_uses_medical_therapy": {
+        "conceptId": "243121000",
+        "preferred_term": "Medical therapy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medical_therapy"
+      },
+      "trial_uses_therapeutic_procedure": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_uses_administration_of_medication": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_uses_procedure_by_intent": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antihypertensive_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_intent"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "secondary_goal": {
+      "total_variables": 44,
+      "original_variables": 8,
+      "entailed_variables": 36
+    },
+    "endpoint": {
+      "total_variables": 14,
+      "original_variables": 6,
+      "entailed_variables": 8
+    },
+    "active_intervention": {
+      "total_variables": 20,
+      "original_variables": 4,
+      "entailed_variables": 16
+    }
+  }
+}

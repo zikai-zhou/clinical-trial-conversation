@@ -1,0 +1,629 @@
+{
+  "trial_id": "NCT02162524",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_brain_activity_inthefuture": {
+        "conceptId": "263689005",
+        "preferred_term": "Brain activity",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "brain_activity"
+      },
+      "trial_helps_understand_food_appetite_inthefuture": {
+        "conceptId": "33911006",
+        "preferred_term": "Food appetite",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "food_appetite"
+      },
+      "trial_helps_treat_overweight_inthefuture": {
+        "conceptId": "238131007",
+        "preferred_term": "Overweight",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "overweight"
+      },
+      "trial_helps_treat_obese_inthefuture": {
+        "conceptId": "414915002",
+        "preferred_term": "Obese",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obese"
+      },
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_understand_nervous_system_function_inthefuture": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_brain_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_helps_understand_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_brain_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_understand_eating_drinking_and_or_feeding_function_inthefuture": {
+        "conceptId": "288844004",
+        "preferred_term": "Eating, drinking and/or feeding function",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_function"
+      },
+      "trial_helps_understand_digestive_system_function_inthefuture": {
+        "conceptId": "106079008",
+        "preferred_term": "Digestive system function",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digestive_system_function"
+      },
+      "trial_helps_treat_high_body_weight_inthefuture": {
+        "conceptId": "840358001",
+        "preferred_term": "High body weight",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "high_body_weight"
+      },
+      "trial_helps_treat_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      },
+      "trial_helps_treat_body_measurement_finding_inthefuture": {
+        "conceptId": "365605003",
+        "preferred_term": "Body measurement finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measurement_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_body_mass_index_inthefuture": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_measures_incidence_of_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_measures_incidence_of_disorder_of_nervous_system_inthefuture": {
+        "conceptId": "118940003",
+        "preferred_term": "Disorder of nervous system",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_nervous_system"
+      },
+      "trial_measures_incidence_of_tobacco_smoking_behavior_finding_inthefuture": {
+        "conceptId": "365981007",
+        "preferred_term": "Tobacco smoking behavior - finding",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tobacco_smoking_behavior_finding"
+      },
+      "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture": {
+        "conceptId": "284569002",
+        "preferred_term": "Metal foreign body in eye region",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metal_foreign_body_in_eye_region"
+      },
+      "trial_measures_incidence_of_claustrophobia_inthefuture": {
+        "conceptId": "19887002",
+        "preferred_term": "Claustrophobia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "claustrophobia"
+      },
+      "trial_measures_magnetic_resonance_imaging_inthefuture": {
+        "conceptId": "113091000",
+        "preferred_term": "Magnetic resonance imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "magnetic_resonance_imaging"
+      },
+      "trial_measures_mri_of_brain_with_functional_imaging_inthefuture": {
+        "conceptId": "241603006",
+        "preferred_term": "MRI of brain with functional imaging",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mri_of_brain_with_functional_imaging"
+      },
+      "trial_measures_research_data_collection_inthefuture": {
+        "conceptId": "386409003",
+        "preferred_term": "Research data collection",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "research_data_collection"
+      },
+      "trial_measures_change_in_maximum_oxygen_uptake_inthefuture": {
+        "conceptId": "251898000",
+        "preferred_term": "Maximum oxygen uptake",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "maximum_oxygen_uptake"
+      },
+      "trial_measures_change_in_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_nutritional_status_inthefuture": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_measures_change_in_nutritional_observable_inthefuture": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_measures_incidence_of_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_measures_incidence_of_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_measures_incidence_of_finding_of_tobacco_use_and_exposure_inthefuture": {
+        "conceptId": "365980008",
+        "preferred_term": "Finding of tobacco use and exposure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_tobacco_smoking_behavior_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_tobacco_use_and_exposure"
+      },
+      "trial_measures_incidence_of_health_related_behavior_finding_inthefuture": {
+        "conceptId": "365949003",
+        "preferred_term": "Health-related behavior finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_tobacco_smoking_behavior_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "health_related_behavior_finding"
+      },
+      "trial_measures_incidence_of_behavior_finding_inthefuture": {
+        "conceptId": "844005",
+        "preferred_term": "Behavior finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_tobacco_smoking_behavior_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavior_finding"
+      },
+      "trial_measures_incidence_of_foreign_body_of_eye_region_inthefuture": {
+        "conceptId": "787018009",
+        "preferred_term": "Foreign body of eye region",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "foreign_body_of_eye_region"
+      },
+      "trial_measures_incidence_of_metal_foreign_body_in_head_inthefuture": {
+        "conceptId": "283141006",
+        "preferred_term": "Metal foreign body in head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metal_foreign_body_in_head"
+      },
+      "trial_measures_incidence_of_metal_foreign_body_in_head_and_or_neck_inthefuture": {
+        "conceptId": "1287049004",
+        "preferred_term": "Metal foreign body in head and/or neck",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metal_foreign_body_in_head_and_or_neck"
+      },
+      "trial_measures_incidence_of_foreign_body_in_head_inthefuture": {
+        "conceptId": "386082004",
+        "preferred_term": "Foreign body in head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "foreign_body_in_head"
+      },
+      "trial_measures_incidence_of_disorder_of_eye_region_inthefuture": {
+        "conceptId": "371409005",
+        "preferred_term": "Disorder of eye region",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_eye_region"
+      },
+      "trial_measures_incidence_of_foreign_body_inthefuture": {
+        "conceptId": "125670008",
+        "preferred_term": "Foreign body",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "foreign_body"
+      },
+      "trial_measures_incidence_of_disorder_of_head_inthefuture": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_measures_incidence_of_visual_system_disorder_inthefuture": {
+        "conceptId": "128127008",
+        "preferred_term": "Visual system disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metal_foreign_body_in_eye_region_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "visual_system_disorder"
+      },
+      "trial_measures_incidence_of_simple_phobia_inthefuture": {
+        "conceptId": "54587008",
+        "preferred_term": "Simple phobia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_claustrophobia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "simple_phobia"
+      },
+      "trial_measures_incidence_of_phobic_disorder_inthefuture": {
+        "conceptId": "386810004",
+        "preferred_term": "Phobic disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_claustrophobia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phobic_disorder"
+      },
+      "trial_measures_incidence_of_anxiety_disorder_inthefuture": {
+        "conceptId": "197480006",
+        "preferred_term": "Anxiety disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_claustrophobia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anxiety_disorder"
+      },
+      "trial_measures_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_magnetic_resonance_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_measures_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_magnetic_resonance_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_magnetic_resonance_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_mri_of_brain_inthefuture": {
+        "conceptId": "816077007",
+        "preferred_term": "MRI of brain",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mri_of_brain"
+      },
+      "trial_measures_imaging_of_brain_inthefuture": {
+        "conceptId": "441986001",
+        "preferred_term": "Imaging of brain",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_brain"
+      },
+      "trial_measures_mri_of_head_inthefuture": {
+        "conceptId": "241601008",
+        "preferred_term": "MRI of head",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mri_of_head"
+      },
+      "trial_measures_imaging_of_central_nervous_system_inthefuture": {
+        "conceptId": "720364002",
+        "preferred_term": "Imaging of central nervous system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_central_nervous_system"
+      },
+      "trial_measures_imaging_of_head_inthefuture": {
+        "conceptId": "441875004",
+        "preferred_term": "Imaging of head",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_head"
+      },
+      "trial_measures_procedure_on_brain_inthefuture": {
+        "conceptId": "118885003",
+        "preferred_term": "Procedure on brain",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_brain_with_functional_imaging_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_brain"
+      },
+      "trial_measures_research_administrative_procedure_inthefuture": {
+        "conceptId": "308364004",
+        "preferred_term": "Research administrative procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_research_data_collection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "research_administrative_procedure"
+      },
+      "trial_measures_administrative_procedure_inthefuture": {
+        "conceptId": "14734007",
+        "preferred_term": "Administrative procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_research_data_collection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administrative_procedure"
+      },
+      "trial_measures_change_in_oxygen_uptake_inthefuture": {
+        "conceptId": "251832002",
+        "preferred_term": "Oxygen uptake",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_maximum_oxygen_uptake_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "oxygen_uptake"
+      },
+      "trial_measures_change_in_metabolic_observable_inthefuture": {
+        "conceptId": "364392006",
+        "preferred_term": "Metabolic observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_maximum_oxygen_uptake_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_observable"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 12,
+      "original_variables": 5,
+      "entailed_variables": 7
+    },
+    "endpoint": {
+      "total_variables": 47,
+      "original_variables": 9,
+      "entailed_variables": 38
+    }
+  }
+}

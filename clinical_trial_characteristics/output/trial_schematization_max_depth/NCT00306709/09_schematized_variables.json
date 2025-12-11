@@ -1,0 +1,93 @@
+{
+  "trial_id": "NCT00306709",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_body_mass_index_inthefuture": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_measures_change_in_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_nutritional_status_inthefuture": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_measures_change_in_nutritional_observable_inthefuture": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 1,
+      "original_variables": 1,
+      "entailed_variables": 0
+    },
+    "endpoint": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

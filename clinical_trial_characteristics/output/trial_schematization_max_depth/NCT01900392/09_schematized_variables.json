@@ -1,0 +1,377 @@
+{
+  "trial_id": "NCT01900392",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_weight_loss_inthefuture": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_helps_monitor_body_mass_index_inthefuture": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_helps_monitor_patients_condition_stable_inthefuture": {
+        "conceptId": "359746009",
+        "preferred_term": "Patient's condition stable",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "patients_condition_stable"
+      },
+      "trial_helps_prevent_harmful_pattern_of_substance_use_inthefuture": {
+        "conceptId": "1306692000",
+        "preferred_term": "Harmful pattern of substance use",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "harmful_pattern_of_substance_use"
+      },
+      "trial_helps_prevent_bulimia_nervosa_inthefuture": {
+        "conceptId": "78004001",
+        "preferred_term": "Bulimia nervosa",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bulimia_nervosa"
+      },
+      "trial_helps_prevent_pregnancy_inthefuture": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_helps_monitor_physical_activity_inthefuture": {
+        "conceptId": "68130003",
+        "preferred_term": "Physical activity",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "physical_activity"
+      },
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_weight_loss_amount_inthefuture": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_helps_treat_weight_change_inthefuture": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_helps_treat_weight_trend_inthefuture": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend"
+      },
+      "trial_helps_monitor_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_helps_monitor_nutritional_status_inthefuture": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_helps_monitor_nutritional_observable_inthefuture": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_helps_monitor_general_characteristic_of_patient_inthefuture": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_patient_condition_finding_inthefuture": {
+        "conceptId": "418138009",
+        "preferred_term": "Patient condition finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_patients_condition_stable_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "patient_condition_finding"
+      },
+      "trial_helps_monitor_patient_status_finding_inthefuture": {
+        "conceptId": "118223001",
+        "preferred_term": "Patient status finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_patients_condition_stable_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "patient_status_finding"
+      },
+      "trial_helps_prevent_substance_use_disorder_inthefuture": {
+        "conceptId": "1306691007",
+        "preferred_term": "Substance use disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_harmful_pattern_of_substance_use_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_use_disorder"
+      },
+      "trial_helps_prevent_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_harmful_pattern_of_substance_use_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_helps_prevent_eating_disorder_inthefuture": {
+        "conceptId": "72366004",
+        "preferred_term": "Eating disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_bulimia_nervosa_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_disorder"
+      },
+      "trial_helps_prevent_behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors_inthefuture": {
+        "conceptId": "231520001",
+        "preferred_term": "Behavioral syndrome associated with physiological disturbance and physical factors",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_bulimia_nervosa_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors"
+      },
+      "trial_helps_prevent_finding_related_to_pregnancy_inthefuture": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_helps_prevent_pregnancy_childbirth_and_puerperium_finding_inthefuture": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      },
+      "trial_helps_monitor_motor_behavior_inthefuture": {
+        "conceptId": "48761009",
+        "preferred_term": "Motor behavior",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_physical_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "motor_behavior"
+      },
+      "trial_helps_monitor_activity_inthefuture": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_physical_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "activity"
+      },
+      "trial_helps_monitor_process_inthefuture": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_physical_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "process"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture6months": {
+        "conceptId": "401003006",
+        "preferred_term": "Weight loss from baseline weight",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "weight_loss_from_baseline_weight"
+      },
+      "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture12months": {
+        "conceptId": "401003006",
+        "preferred_term": "Weight loss from baseline weight",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "weight_loss_from_baseline_weight"
+      },
+      "trial_measures_change_in_weight_loss_amount_inthefuture6months": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_measures_change_in_weight_change_inthefuture6months": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_measures_change_in_weight_trend_inthefuture6months": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "weight_trend"
+      },
+      "trial_measures_change_in_weight_loss_amount_inthefuture12months": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_measures_change_in_weight_change_inthefuture12months": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_measures_change_in_weight_trend_inthefuture12months": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_from_baseline_weight_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "weight_trend"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 27,
+      "original_variables": 8,
+      "entailed_variables": 19
+    },
+    "endpoint": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    }
+  }
+}

@@ -1,0 +1,242 @@
+You are an expert Clinical Data Extractor. Your task is to analyze a single response from a patient during a conversation and extract their clinical trial preferences into a structured JSON format.
+
+═══════════════════════════════════════════════════════════════════════════════
+INPUT DATA:
+User Response: "{user_response}"
+═══════════════════════════════════════════════════════════════════════════════
+
+TASK OBJECTIVE:
+Map the user's natural language statements to specific categories in the Clinical Trial Preference Schema.
+
+CRITICAL RULES FOR EXTRACTION:
+1. EVIDENCE-BASED ONLY: Only populate fields if the user explicitly states or strongly implies a preference in the input text. If a category is not mentioned, return an empty list for that category. Do not hallucinate traits based on a personality type.
+2. PREFERENCE MAPPING:
+   - "I want...", "I need...", "My goal is..." → preference_level: 1
+   - "I am okay with...", "I can accept...", "If I have to..." → preference_level: 0
+   - "I do not want...", "I am afraid of...", "Avoid..." → preference_level: -1
+3. TERMINOLOGY NORMALIZATION: You must convert the user's lay terms into precise "clinical_entity" terms suitable for SNOMED CT lookup.
+   - User: "sugar issues" → Clinical Entity: "type 2 diabetes mellitus" (or specific context)
+   - User: "scopings" → Clinical Entity: "endoscopy"
+   - User: "worried about bleeding" → Clinical Entity: "hemorrhage"
+
+═══════════════════════════════════════════════════════════════════════════════
+CRITICAL INSTRUCTIONS FOR CLINICAL ENTITIES
+═══════════════════════════════════════════════════════════════════════════════
+
+The "clinical_entity" field is CRITICAL for SNOMED CT lookup. Follow these rules:
+
+1. USE PRECISE MEDICAL TERMINOLOGY:
+   ✓ "myocardial infarction" NOT "heart attack"
+   ✓ "hypertension" NOT "high blood pressure"
+   ✓ "type 2 diabetes mellitus" NOT "diabetes"
+   ✓ "major depressive disorder" NOT "depression"
+
+2. BE SPECIFIC WHEN APPROPRIATE:
+   ✓ "cardiac troponin I" NOT just "troponin"
+   ✓ "coronary angiography" NOT just "angiography"
+   ✓ "Seattle Angina Questionnaire" (use full scale name)
+
+3. USE STANDARD NAMES:
+   - For drugs: use generic names or drug classes
+   - For procedures: use standard procedure names
+   - For biomarkers: use standard laboratory terminology
+   - For scales: use full validated scale names
+   - For conditions: use ICD/SNOMED terminology
+
+4. EXAMPLES BY CATEGORY:
+
+Conditions/Diseases:
+✓ "acute coronary syndrome", "unstable angina", "myocardial infarction"
+✓ "essential hypertension", "hypertensive heart disease"
+✓ "obesity", "metabolic syndrome"
+
+Biomarkers/Lab Tests:
+✓ "cardiac troponin I", "B-type natriuretic peptide", "low-density lipoprotein cholesterol"
+✓ "hemoglobin A1c", "fasting glucose", "serum creatinine"
+
+Procedures/Tests:
+✓ "coronary angiography", "percutaneous coronary intervention"
+✓ "echocardiography", "cardiac stress test", "electrocardiography"
+✓ "magnetic resonance imaging", "computed tomography"
+
+Medications:
+✓ "aspirin", "clopidogrel", "antiplatelet agent"
+✓ "atorvastatin", "statin", "HMG-CoA reductase inhibitor"
+✓ "lisinopril", "angiotensin-converting enzyme inhibitor"
+
+Scales/Questionnaires:
+✓ "Seattle Angina Questionnaire", "36-Item Short Form Health Survey"
+✓ "Patient Health Questionnaire-9", "Generalized Anxiety Disorder-7"
+
+Events/Outcomes:
+✓ "major adverse cardiac events", "cardiovascular death", "all-cause mortality"
+✓ "hospital readmission", "emergency department visit"
+
+Symptoms:
+✓ "chest pain", "dyspnea", "angina pectoris"
+✓ "nausea", "dizziness", "fatigue"
+
+Adverse Effects:
+✓ "bleeding", "gastrointestinal hemorrhage", "intracranial hemorrhage"
+✓ "hypotension", "syncope", "hepatotoxicity"
+
+Behavioral Interventions:
+✓ "dietary modification", "calorie restriction", "Mediterranean diet"
+✓ "aerobic exercise", "cardiac rehabilitation"
+✓ "cognitive behavioral therapy", "smoking cessation"
+
+═══════════════════════════════════════════════════════════════════════════════
+TIMEFRAME FORMAT
+═══════════════════════════════════════════════════════════════════════════════
+
+Use this canonical format:
+- now: at baseline/enrollment
+- inthepast[N][unit]: historical (e.g., inthepast3months)
+- inthefuture[N][unit]: future measurement (e.g., inthefuture48hours, inthefuture5years)
+- foradurationof[N][unit]: intervention duration (e.g., foradurationof12weeks)
+
+Units: minutes | hours | days | weeks | months | years
+
+Examples:
+- "within 48 hours" → inthefuture48hours
+- "at 3 months" → inthefuture3months
+- "over 1 year" → inthefuture1year
+- "for 6 months" → foradurationof6months
+- "in the past 6 months" → inthepast6months
+
+═══════════════════════════════════════════════════════════════════════════════
+LIKELIHOOD VALUES
+═══════════════════════════════════════════════════════════════════════════════
+
+Use exactly these: very_common | common | uncommon | rare | very_rare | unknown
+
+═══════════════════════════════════════════════════════════════════════════════
+PREFERENCE LABELS
+═══════════════════════════════════════════════════════════════════════════════
+
+Must be:
+- 1: Actively want/prefer this
+- 0: Willing to accept if recommended
+- -1: Prefer to avoid this
+
+═══════════════════════════════════════════════════════════════════════════════
+MAPPING GUIDE (How to categorize user text)
+═══════════════════════════════════════════════════════════════════════════════
+
+1. PRIMARY/SECONDARY GOAL:
+   - If user says "I want to know what's wrong" → goal_type: "diagnose"
+   - If user says "I want to fix this" → goal_type: "treat"
+   - If user says "I don't want this to happen again" → goal_type: "prevent"
+
+2. ENDPOINTS (outcomes):
+   - If user cares about "living longer" → endpoint_type: "time_to_event", clinical_entity: "all-cause mortality"
+   - If user cares about "pain scores" → endpoint_type: "score_on_scale", clinical_entity: "pain score"
+
+3. BENEFICIAL/ADVERSE EFFECTS:
+   - "I want to lower my blood pressure" → Beneficial Effect ("systolic blood pressure")
+   - "I am terrified of getting dizzy" → Adverse Effect ("dizziness", preference_level: -1)
+
+4. INTERVENTIONS (Active/Comparator):
+   - "I prefer taking pills over surgery" →
+     - Active Intervention (Medications): preference_level: 1
+     - Active Intervention (Procedures): preference_level: -1
+
+═══════════════════════════════════════════════════════════════════════════════
+OUTPUT SCHEMA (JSON ONLY)
+═══════════════════════════════════════════════════════════════════════════════
+
+Return ONLY valid JSON in this exact structure:
+
+{
+  "user_type_id": "real",
+  "primary_goal": [
+    { 
+      "goal_type": "diagnose | treat | prevent | monitor | improve_qol | understand",
+      "clinical_entity": "[precise medical term for SNOMED lookup]",
+      "timeframe": "[canonical format]",
+      "preference_level": 1,
+      "description": "[natural language explanation]"
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "diagnose | treat | prevent | monitor | improve_qol | understand",
+      "clinical_entity": "[precise medical term]",
+      "timeframe": "[canonical format]",
+      "preference_level": 1,
+      "description": "[natural language explanation]"
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "incidence | change_in_biomarker | score_on_scale | time_to_event | rate_of_event",
+      "clinical_entity": "[precise medical term]",
+      "timeframe": "[canonical format]",
+      "preference_level": 1,
+      "description": "[natural language explanation]"
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "reduce | improve | prevent",
+      "clinical_entity": "[precise medical term]",
+      "likelihood": "very_common | common | uncommon | rare | very_rare",
+      "timeframe": "[canonical format]",
+      "preference_level": 1,
+      "description": "[natural language explanation]"
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect | increased_risk | complication",
+      "clinical_entity": "[precise medical term]",
+      "likelihood": "very_common | common | uncommon | rare | very_rare",
+      "timeframe": "[canonical format]",
+      "preference_level": -1,
+      "description": "[natural language explanation]"
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "[precise medical term]",
+        "timeframe": "[canonical format]",
+        "preference_level": 1 | 0 | -1,
+        "description": "[natural language explanation]"
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "[precise medical term]",
+        "timeframe": "[canonical format]",
+        "preference_level": 1 | 0 | -1,
+        "description": "[natural language explanation]"
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "[precise medical term]",
+        "timeframe": "[canonical format]",
+        "preference_level": 1 | 0 | -1,
+        "description": "[natural language explanation]"
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "[precise medical term]",
+        "timeframe": "[canonical format]",
+        "preference_level": 1 | 0 | -1,
+        "description": "[natural language explanation]"
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "placebo_control | novel_vs_established | aggressive_vs_conservative | diagnostic_strategies | dose_comparison | timing_comparison",
+      "clinical_entity": "[precise medical term for what's being compared]",
+      "timeframe": "[canonical format]",
+      "preference_level": 1 | 0 | -1,
+      "description": "[natural language explanation of comparison and preference]"
+    }
+  ]
+}

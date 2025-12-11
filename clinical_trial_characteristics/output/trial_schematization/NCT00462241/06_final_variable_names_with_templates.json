@@ -1,0 +1,92 @@
+{
+  "original_text": "{\"id\": \"NCT00462241\", \"title\": \"Treatment Study Comparing Manual Treatment or Advice in Acute, Musculoskeletal Chest Pain\", \"summary\": \"Acute chest pain is a common cause of hospital admission. Active approaches are directed towards diagnosis and treatment of potentially life threatening conditions, especially acute coronary syndrome and coronary artery disease. However, a considerable number of patients may have chest pain caused by biomechanical dysfunction of muscles and joints of the chest wall or the cervical and thoracic spine (20%). The diagnostic approaches and treatment options for this group of patients are scarce and there is a lack of formal clinical studies and validated outcome measures addressing the effect of manual treatment approaches.\\n\\nObjective: This single blind randomized clinical trial investigates whether chiropractic treatment can reduce pain and improve function in a population of patients with acute, musculoskeletal chest pain when compared to advice directed towards promoting self-management.\\n\\nMethods: Among patients admitted to a chest pain clinic in a university hospital under suspicion of acute coronary syndrome, 120 patients with an episode of acute chest pain of musculoskeletal origin are included in the study. All patients have completed the chest pain clinic diagnostic procedures, and acute coronary syndrome and other obvious reasons for chest pain have been excluded. After completion of the study evaluation program, the patients are randomized into one of two groups: A) advice promoting self-management and individual instructions focusing on posture and muscle stretch; B) a course of chiropractic therapy of up to ten treatment sessions focusing on high velocity, low amplitude manipulation of the cervical and thoracic spine together with a choice of mobilisation and soft tissue techniques. In order to establish suitable outcome measures, two pilot studies were conducted. Outcome measures are pain, function, overall health, and patient-rated treatment effect measured at 4, 12, and 52 weeks following treatment.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\nTo be included in the project the participant must\\n\\n* Have chest pain as their primary complaint.\\n* Have an acute episode of pain of less than 7 days duration before admission.\\n* Consent to the standardized evaluation program at the chest pain clinic.\\n* Have pain the in the thorax and/or neck.\\n* Be able to read and understand Danish. Be between 18 and 75 year of age.\\n* Be a resident of the Funen County.\\n\\nPatients will not be included if any of the following conditions are present\\n\\n* ACS.\\n* Have had Percutaneous Coronary Intervention (PCI) or Coronary Artery By-pass Grafting (CABG).\\n* Have a condition that is likely to results in the episode of chest pain. The condition must be verified clinically during admission (i.e. pulmonary embolism, pneumonia, dissection of the aorta, \\u2026).\\n* Inflammatory joint disease.\\n* Insulin dependent diabetes.\\n* Fibromyalgia.\\n* Malignant disease.\\n* Apoplexy, dementia, or unable to cooperate.\\n* Major osseous anomaly.\\n* Osteoporosis.\\n* Pregnancy.\\n* Does not want to participate.\\n* Other - the reason for non-inclusion will be registered.\\n\\nExclusion Criteria:\\n\\nParticipants will be excluded following baseline evaluation if any of the following conditions are present\\n\\n* Pain not related to the joints and muscles of the neck and/or thorax (CTA negative, see below).\\n* New incidence of any of the above mentioned conditions/pathologies.\", \"conditions\": [\"Musculoskeletal Chest Pain\", \"Non-cardiac Chest Pain\", \"Undiagnosed Chest Pain\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"TREATMENT\", \"status\": \"COMPLETED\", \"sponsor_name\": \"Clinical Locomotion Science\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Dept. of Cardiology and Dept. of Nuclear Medicine, Odense University Hospital\", \"city\": \"Odense\", \"zip\": \"DK-5000\", \"country\": \"Denmark\", \"geoPoint\": {\"lat\": 55.39594, \"lon\": 10.38831}}], \"phases\": [\"NA\"], \"enrollment\": 115, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Worst chest pain during the last week.\", \"timeFrame\": \"7 days\"}, {\"measure\": \"Patient-rated outcomes regarding improvement in chest pain.\", \"timeFrame\": \"4 weeks\"}], \"secondaryOutcomes\": [{\"measure\": \"Pain assessment\", \"timeFrame\": \"7 days\"}, {\"measure\": \"Patient-specific disability (Patient Specific Functional Scale)\", \"timeFrame\": \"4 weeks\"}, {\"measure\": \"SF-36\", \"timeFrame\": \"4 weeks\"}, {\"measure\": \"Global assessment(Improvement in chest pain and general health is rated by the participants using a 7-point scale)\", \"timeFrame\": \"4 weeks\"}, {\"measure\": \"Direct health care cost, direct non-health care costs and indirect costs are used in as the economic indicator of cost-effectiveness.\", \"timeFrame\": \"12 weeks\"}, {\"measure\": \"EQ-5D (modified version)\", \"timeFrame\": \"4 weeks\"}, {\"measure\": \"Non-prescription medication use, visits to non-study health care providers, and time off work.\", \"timeFrame\": \"12 weeks\"}, {\"measure\": \"Adverse events (Information about adverse events and side effects will be collected by the treating chiropractor after each treatment session.)\", \"timeFrame\": \"4 weeks\"}]}, \"intervention_types\": [\"OTHER\", \"PROCEDURE\"], \"risk\": \"HIGH\", \"interventions\": [{\"type\": \"PROCEDURE\", \"name\": \"chiropractic treatment\", \"description\": \"Participants in the therapy group undergo a physical examination by an experienced, primary sector chiropractor, lasting up to one hour. The chiropractors choose an individual treatment strategy based on a combination of their findings, the patient history, and a standardized protocol reflecting routine practice. The standardized treatment protocol includes high velocity, low amplitude manipulation directed towards the thoracic and/or cervical spine in combination with any of the following: Joint mobilisation, soft tissue techniques, stretching, stabilising or strengthening exercises, heat or cold treatment, and advice. The protocol specifies up to ten treatment sessions of approximately 20 minutes, 1-3 times per week, or treatment until the patient is pain free. The chiropractors record the types of treatment rendered at sessions.\", \"armGroupLabels\": [\"chiropractic treatment\"]}, {\"type\": \"OTHER\", \"name\": \"Self-management\", \"description\": \"Advice group: Advice is directed towards promoting self-management. The participants are told that their chest pain generally has a benign, self limiting course. The participants receive individual instructions regarding posture and two or three exercises aiming to increase spinal or muscle stretch based on clinical evaluation. They are advised to seek medical attention for re-evaluation (general physician, chest pain clinic or emergency department) in case of severe or unfamiliar chest pain. The session lasts on average 15 minutes. Further, the advice group is also asked not to seek any manual treatment for the next four weeks.\", \"armGroupLabels\": [\"self-management\"]}]}",
+  "coded_variables": {
+    "trial_helps_treat_acute_chest_pain_inthefuture": {
+      "conceptId": "102587001",
+      "preferred_term": "Acute chest pain",
+      "fully_specified_name": "Acute chest pain (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "Acute chest pain",
+      "entity_name": "Acute chest pain",
+      "type": "Clinical finding",
+      "offset": [
+        136,
+        152
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_chest_pain"
+      },
+      "entity_canonical_form": "acute_chest_pain",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_acute_chest_pain_inthefuture": {
+      "conceptId": "102587001",
+      "preferred_term": "Acute chest pain",
+      "fully_specified_name": "Acute chest pain (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "Acute chest pain",
+      "entity_name": "Acute chest pain",
+      "type": "Clinical finding",
+      "offset": [
+        1198,
+        1214
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_chest_pain"
+      },
+      "entity_canonical_form": "acute_chest_pain",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_hospital_admission_inthefuture": {
+      "conceptId": "32485007",
+      "preferred_term": "Hospital admission",
+      "fully_specified_name": "Hospital admission (procedure)",
+      "context_role": "primary_goal",
+      "extracted_span": "hospital admission",
+      "entity_name": "hospital admission",
+      "type": "Procedure",
+      "offset": [
+        174,
+        192
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hospital_admission"
+      },
+      "entity_canonical_form": "hospital_admission",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_diagnosis_inthefuture": {
+      "conceptId": "439401001",
+      "preferred_term": "Diagnosis",
+      "fully_specified_name": "Diagnosis (observable entity)",
+      "context_role": "primary_goal",
+      "extracted_span": "diagnosis",
+      "entity_name": "diagnosis",
+      "type": "Observable entity",
+      "offset": [
+        233,
+        242
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diagnosis"
+      },
+      "entity_canonical_form": "diagnosis",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 4
+  }
+}

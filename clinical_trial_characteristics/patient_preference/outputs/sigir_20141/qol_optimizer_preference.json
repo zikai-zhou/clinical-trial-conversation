@@ -1,0 +1,197 @@
+{
+  "user_type_id": "qol_optimizer",
+  "primary_goal": [
+    {
+      "goal_type": "improve_qol",
+      "clinical_entity": "health-related quality of life",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "My top priority is to feel better day-to-day and maintain my independence. I want a trial to focus on improving my overall quality of life, including relief from symptoms and the ability to function normally, rather than just treating the disease in isolation."
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "treat",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "While improving my quality of life is most important, I also want my current acute coronary syndrome to be effectively treated so that my symptoms are relieved and my risk of serious events is reduced. This is secondary because treatment should support my daily functioning."
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "score_on_scale",
+      "clinical_entity": "Seattle Angina Questionnaire",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "I want the trial to measure my angina-related quality of life and functional status, as this directly reflects how my symptoms affect my daily activities and independence."
+    },
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "cardiac troponin I",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Tracking changes in cardiac troponin I helps ensure that my heart is not being damaged, which is important for both immediate safety and long-term function."
+    },
+    {
+      "endpoint_type": "incidence",
+      "clinical_entity": "major adverse cardiac events",
+      "timeframe": "inthefuture6months",
+      "preference_level": 1,
+      "description": "I want to know if the intervention reduces the risk of serious events like heart attack, heart failure, or death, as these would greatly impact my quality of life."
+    },
+    {
+      "endpoint_type": "score_on_scale",
+      "clinical_entity": "36-Item Short Form Health Survey",
+      "timeframe": "inthefuture6months",
+      "preference_level": 1,
+      "description": "Measuring overall health-related quality of life is important to me, as it captures broader aspects of my well-being beyond just cardiac symptoms."
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "reduce",
+      "clinical_entity": "chest pain",
+      "likelihood": "very_common",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Rapid and reliable reduction in chest pain is essential for my comfort and ability to function, so I want this benefit to be very common."
+    },
+    {
+      "effect_type": "improve",
+      "clinical_entity": "exercise tolerance",
+      "likelihood": "common",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Improved ability to be active and independent is a key outcome for me, as it directly affects my day-to-day life."
+    },
+    {
+      "effect_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "likelihood": "common",
+      "timeframe": "inthefuture6months",
+      "preference_level": 1,
+      "description": "Preventing a heart attack is important because it would severely impact my health and quality of life, so I want this benefit to be common."
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "fatigue",
+      "likelihood": "common",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Fatigue would interfere with my ability to function and enjoy daily life, so I am very concerned about this if it is a common side effect."
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "nausea",
+      "likelihood": "common",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Nausea can make daily activities unpleasant and reduce my quality of life, so I want to avoid interventions with this common side effect."
+    },
+    {
+      "effect_type": "complication",
+      "clinical_entity": "bleeding",
+      "likelihood": "uncommon",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Even if bleeding is uncommon, it can be serious and disruptive, so I am concerned about this risk, especially if it could affect my independence."
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "troponin measurement",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I actively want troponin measurement because it is minimally invasive and provides crucial information about heart injury, helping guide treatment without burdening me."
+      },
+      {
+        "clinical_entity": "electrocardiography",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I prefer EKGs because they are quick, non-invasive, and help monitor for dangerous heart changes that could affect my well-being."
+      },
+      {
+        "clinical_entity": "echocardiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 0,
+        "description": "I am willing to accept an echocardiogram if recommended, as it provides useful information about heart function, but I prefer to avoid more invasive or uncomfortable tests."
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "aspirin",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively want aspirin because it is effective, generally well-tolerated, and helps prevent serious events with minimal impact on my daily life."
+      },
+      {
+        "clinical_entity": "nitroglycerin",
+        "timeframe": "as_needed",
+        "preference_level": 1,
+        "description": "I prefer nitroglycerin for rapid relief of chest pain, as it directly improves my comfort and ability to function."
+      },
+      {
+        "clinical_entity": "beta-adrenergic blocking agent",
+        "timeframe": "foradurationof6months",
+        "preference_level": 0,
+        "description": "I am willing to take a beta-blocker if needed for symptom control or risk reduction, but I am cautious about possible side effects like fatigue."
+      },
+      {
+        "clinical_entity": "statin",
+        "timeframe": "foradurationof6months",
+        "preference_level": 0,
+        "description": "I am willing to take a statin if recommended for prevention, but I am concerned about side effects that could affect my quality of life."
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "percutaneous coronary intervention",
+        "timeframe": "as_needed",
+        "preference_level": 0,
+        "description": "I am willing to accept PCI if it is clearly needed to relieve symptoms or prevent serious events, but I prefer to avoid invasive procedures unless absolutely necessary."
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "dietary modification",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively want dietary modification that is practical and supports my health, as it can improve my quality of life without adding treatment burden."
+      },
+      {
+        "clinical_entity": "aerobic exercise",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I prefer aerobic exercise programs that are tailored to my abilities, as they help maintain my independence and functional status."
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "novel_vs_established",
+      "clinical_entity": "novel antiplatelet agent",
+      "timeframe": "foradurationof6months",
+      "preference_level": 0,
+      "description": "I am willing to consider a comparison between a novel antiplatelet agent and standard therapy if the new option promises better symptom relief or fewer side effects, but I am cautious about unknown risks."
+    },
+    {
+      "comparison_type": "aggressive_vs_conservative",
+      "clinical_entity": "early invasive strategy",
+      "timeframe": "foradurationof6months",
+      "preference_level": 0,
+      "description": "I am willing to see a comparison between early invasive and conservative management, but I prefer less invasive approaches unless aggressive treatment clearly improves quality of life."
+    },
+    {
+      "comparison_type": "diagnostic_strategies",
+      "clinical_entity": "echocardiography",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "I am interested in comparing different diagnostic strategies, such as echocardiography versus other methods, to find the least burdensome and most informative approach for guiding my care."
+    }
+  ],
+  "patient_id": "sigir_20141"
+}

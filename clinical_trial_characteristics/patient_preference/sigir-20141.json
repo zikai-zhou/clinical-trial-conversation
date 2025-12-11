@@ -1,0 +1,116 @@
+{
+    "patient_id": "sigir-20141",
+    "patient_description": "A 58-year-old African-American woman presents to the ER with episodic pressing/burning anterior chest pain that began two days earlier for the first time in her life. The pain started while she was walking, radiates to the back, and is accompanied by nausea, diaphoresis and mild dyspnea, but is not increased on inspiration. The latest episode of pain ended half an hour prior to her arrival. She is known to have hypertension and obesity. She denies smoking, diabetes, hypercholesterolemia, or a family history of heart disease. She currently takes no medications. Physical examination is normal. The EKG shows nonspecific changes.",
+    
+    "primary_goal": [
+      {
+        "template": "trial_helps_diagnose_{target_entity}_{timeframe}",
+        "instantiation": "trial_helps_diagnose_acute_coronary_syndrome_inthefuture30days",
+        "rationale": "Primary concern is determining if chest pain is cardiac in origin",
+        "conceptID": "394659003",
+        "preference_label": 1
+      },
+      {
+        "template": "trial_helps_prevent_{target_entity}_{timeframe}",
+        "instantiation": "trial_helps_prevent_myocardial_infarction_inthefuture5years",
+        "rationale": "Given risk factors, prevention is important once diagnosis is clear",
+        "conceptID": "22298006",
+        "preference_label": 1
+      }
+    ],
+    
+    "secondary_goal": [
+      {
+        "template": "trial_helps_treat_{target_entity}_{timeframe}",
+        "instantiation": "trial_helps_treat_essential_hypertension_inthefuture1year",
+        "rationale": "Known hypertension, currently untreated, relevant to overall cardiovascular risk",
+        "conceptID": "59621000",
+        "preference_label": 1
+      },
+      {
+        "template": "trial_helps_improve_quality_of_life_in_{target_entity}_{timeframe}",
+        "instantiation": "trial_helps_improve_quality_of_life_in_chest_pain_inthefuture6months",
+        "rationale": "Wants to return to normal activities without fear of pain recurring",
+        "conceptID": "29857009",
+        "preference_label": 1
+      }
+    ],
+    
+    "endpoint": [
+      {
+        "template": "trial_measures_change_in_{biomarker_entity}_{timeframe}",
+        "instantiation": "trial_measures_change_in_cardiac_troponin_I_inthefuture48hours",
+        "rationale": "Biomarker changes would help clarify diagnosis",
+        "conceptID": "116886006",
+        "preference_label": 1
+      },
+      {
+        "template": "trial_measures_score_on_{scale_entity}_{timeframe}",
+        "instantiation": "trial_measures_score_on_angina_inthefuture3months",
+        "rationale": "Cares about symptom relief and functional status",
+        "conceptID": "194828000",
+        "preference_label": 1
+      },
+      {
+        "template": "trial_measures_time_to_{event_entity}_{timeframe}",
+        "instantiation": "trial_measures_time_to_neoplasm_of_cardiovascular system_inthefuture5years",
+        "rationale": "Long-term survival concern given risk factors",
+        "conceptID": "721573003",
+        "preference_label": 1
+      }
+    ],
+    
+    "beneficial_effect": [
+      {
+        "template": "trial_can_prevent_{entity}_{likelihood}_{timeframe}",
+        "instantiation": "trial_can_prevent_chest_pain_common_inthefuture6months",
+        "rationale": "Wants to avoid experiencing this frightening symptom again",
+        "conceptID": "29857009",
+        "preference_label": 1
+      },
+      {
+        "template": "trial_can_reduce_{entity}_{likelihood}_{timeframe}",
+        "instantiation": "trial_can_reduce_cardiovascular_event_risk_common_inthefuture5years",
+        "rationale": "Aware of hypertension and obesity, wants to address overall risk",
+        "conceptID": "395112001",
+        "preference_label": 1
+      }
+    ],
+    
+    "adverse_effect": [
+      {
+        "template": "trial_has_side_effect_{entity}_{likelihood}_{timeframe}",
+        "instantiation": "trial_has_side_effect_blood_coagulation_disorder_uncommon_inthefuture1year",
+        "rationale": "If cardiac, might need anticoagulation - reasonable concern",
+        "conceptID": "64779008",
+        "preference_label": -1
+      },
+      {
+        "template": "trial_may_increase_risk_of_{entity}_{likelihood}_{timeframe}",
+        "instantiation": "trial_may_increase_risk_of_low_blood_pressure_uncommon_inthefuture3months",
+        "rationale": "Has hypertension; concerned about overtreatment making her dizzy/weak",
+        "conceptID": "45007003",
+        "preference_label": -1
+      }
+    ],
+    
+    "active_intervention": [
+      {
+        "template": "trial_includes_procedure_{procedure_entity}_{timeframe}",
+        "instantiation": "trial_includes_procedure_angiography_of_coronary_artery_inthefuture30days",
+        "rationale": "Willing to undergo diagnostic procedure if needed for clarity",
+        "conceptID": "33367005",
+        "preference_label": 1
+      }
+    ],
+    
+    "comparator_intervention": [
+      {
+        "template": "trial_uses_control_{control_type_entity}_{timeframe}",
+        "instantiation": "trial_uses_control_administration_of_placebo_inthefuture1year",
+        "rationale": "Willing to participate in placebo-controlled trials to advance knowledge",
+        "conceptID": "1373516005",
+        "preference_label": -1
+      }
+    ]
+  }

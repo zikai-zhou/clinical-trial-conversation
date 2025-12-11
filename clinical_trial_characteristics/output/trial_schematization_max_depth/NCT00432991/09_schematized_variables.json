@@ -1,0 +1,264 @@
+{
+  "trial_id": "NCT00432991",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_patient_reported_nausea_now": {
+        "conceptId": "422587007",
+        "preferred_term": "Nausea",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "nausea"
+      },
+      "trial_measures_patient_reported_gastrointestinal_tract_finding_now": {
+        "conceptId": "386618008",
+        "preferred_term": "Gastrointestinal tract finding",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_nausea_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gastrointestinal_tract_finding"
+      },
+      "trial_measures_patient_reported_digestive_system_finding_now": {
+        "conceptId": "386617003",
+        "preferred_term": "Digestive system finding",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_nausea_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "digestive_system_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_ephedrine_only_product_in_parenteral_dose_form": {
+        "conceptId": "779129006",
+        "preferred_term": "Ephedrine only product in parenteral dose form",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "ephedrine_only_product_in_parenteral_dose_form"
+      },
+      "trial_uses_ephedrine": {
+        "conceptId": "387358007",
+        "preferred_term": "Ephedrine",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "ephedrine"
+      },
+      "trial_uses_ephedrine_only_product": {
+        "conceptId": "775778004",
+        "preferred_term": "Ephedrine only product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "ephedrine_only_product"
+      },
+      "trial_uses_ephedrine_containing_product_in_parenteral_dose_form": {
+        "conceptId": "388096004",
+        "preferred_term": "Ephedrine-containing product in parenteral dose form",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "ephedrine_containing_product_in_parenteral_dose_form"
+      },
+      "trial_uses_product_manufactured_as_parenteral_dose_form": {
+        "conceptId": "440132002",
+        "preferred_term": "Product manufactured as parenteral dose form",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "product_manufactured_as_parenteral_dose_form"
+      },
+      "trial_uses_ephedrine_containing_product": {
+        "conceptId": "65026000",
+        "preferred_term": "Ephedrine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "ephedrine_containing_product"
+      },
+      "trial_uses_alpha_adrenergic_and_beta_adrenergic_agonist_containing_product": {
+        "conceptId": "897720002",
+        "preferred_term": "Alpha-adrenergic and beta-adrenergic agonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "alpha_adrenergic_and_beta_adrenergic_agonist_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_alcohol_containing_product": {
+        "conceptId": "333164008",
+        "preferred_term": "Alcohol-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "alcohol_containing_product"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine_only_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      },
+      "trial_uses_alpha_adrenergic_and_beta_adrenergic_agonist": {
+        "conceptId": "897717005",
+        "preferred_term": "Alpha-adrenergic and beta-adrenergic agonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "alpha_adrenergic_and_beta_adrenergic_agonist"
+      },
+      "trial_uses_vasopressor": {
+        "conceptId": "870406003",
+        "preferred_term": "Vasopressor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "vasopressor"
+      },
+      "trial_uses_propanolamine": {
+        "conceptId": "441338003",
+        "preferred_term": "Propanolamine",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "propanolamine"
+      },
+      "trial_uses_alkanolamine": {
+        "conceptId": "438394008",
+        "preferred_term": "Alkanolamine",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "alkanolamine"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_beta_adrenergic_receptor_agonist": {
+        "conceptId": "373227004",
+        "preferred_term": "Beta adrenergic receptor agonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "beta_adrenergic_receptor_agonist"
+      },
+      "trial_uses_alpha_adrenergic_receptor_agonist": {
+        "conceptId": "372622007",
+        "preferred_term": "Alpha adrenergic receptor agonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "alpha_adrenergic_receptor_agonist"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_adrenergic_receptor_agonist": {
+        "conceptId": "712886002",
+        "preferred_term": "Adrenergic receptor agonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "adrenergic_receptor_agonist"
+      },
+      "trial_uses_amino_alcohol": {
+        "conceptId": "55816008",
+        "preferred_term": "Amino alcohol",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ephedrine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "amino_alcohol"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "active_intervention": {
+      "total_variables": 20,
+      "original_variables": 2,
+      "entailed_variables": 18
+    }
+  }
+}

@@ -1,0 +1,668 @@
+{
+  "trial_id": "NCT00513500",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_pneumonia_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_helps_treat_malaria_inthefuture": {
+        "conceptId": "61462000",
+        "preferred_term": "Malaria",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malaria"
+      },
+      "trial_helps_treat_pneumonitis_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_helps_treat_infectious_disease_of_lung_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_helps_treat_respiratory_tract_infection_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_helps_treat_disease_caused_by_plasmodiidae_inthefuture": {
+        "conceptId": "105649009",
+        "preferred_term": "Disease caused by Plasmodiidae",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malaria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_caused_by_plasmodiidae"
+      },
+      "trial_helps_treat_protozoan_infection_inthefuture": {
+        "conceptId": "95896000",
+        "preferred_term": "Protozoan infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malaria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protozoan_infection"
+      },
+      "trial_helps_treat_parasitic_disease_inthefuture": {
+        "conceptId": "17322007",
+        "preferred_term": "Parasitic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_malaria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "parasitic_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_pneumonia_inthefuture1year": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_measures_incidence_of_malaria_inthefuture1year": {
+        "conceptId": "61462000",
+        "preferred_term": "Malaria",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "malaria"
+      },
+      "trial_measures_incidence_of_fever_inthefuture1year": {
+        "conceptId": "386661006",
+        "preferred_term": "Fever",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "fever"
+      },
+      "trial_measures_incidence_of_cough_inthefuture1year": {
+        "conceptId": "49727002",
+        "preferred_term": "Cough",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "cough"
+      },
+      "trial_measures_incidence_of_difficulty_breathing_inthefuture1year": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_measures_incidence_of_tachypnea_inthefuture1year": {
+        "conceptId": "271823003",
+        "preferred_term": "Tachypnea",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "tachypnea"
+      },
+      "trial_measures_incidence_of_pneumonitis_inthefuture1year": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_measures_incidence_of_infectious_disease_of_lung_inthefuture1year": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_measures_incidence_of_inflammation_of_specific_body_organs_inthefuture1year": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_measures_incidence_of_inflammatory_disorder_of_lower_respiratory_tract_inthefuture1year": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_measures_incidence_of_disorder_of_lung_inthefuture1year": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_measures_incidence_of_lower_respiratory_tract_infection_inthefuture1year": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture1year": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture1year": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_inflammation_of_specific_body_structures_or_tissue_inthefuture1year": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_measures_incidence_of_respiratory_tract_infection_inthefuture1year": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_tract_inthefuture1year": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_measures_incidence_of_disease_caused_by_plasmodiidae_inthefuture1year": {
+        "conceptId": "105649009",
+        "preferred_term": "Disease caused by Plasmodiidae",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_malaria_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disease_caused_by_plasmodiidae"
+      },
+      "trial_measures_incidence_of_protozoan_infection_inthefuture1year": {
+        "conceptId": "95896000",
+        "preferred_term": "Protozoan infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_malaria_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "protozoan_infection"
+      },
+      "trial_measures_incidence_of_parasitic_disease_inthefuture1year": {
+        "conceptId": "17322007",
+        "preferred_term": "Parasitic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_malaria_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "parasitic_disease"
+      },
+      "trial_measures_incidence_of_body_temperature_above_reference_range_inthefuture1year": {
+        "conceptId": "50177009",
+        "preferred_term": "Body temperature above reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_fever_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "body_temperature_above_reference_range"
+      },
+      "trial_measures_incidence_of_abnormal_body_temperature_inthefuture1year": {
+        "conceptId": "123979008",
+        "preferred_term": "Abnormal body temperature",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_fever_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "abnormal_body_temperature"
+      },
+      "trial_measures_incidence_of_body_temperature_finding_inthefuture1year": {
+        "conceptId": "105723007",
+        "preferred_term": "Body temperature finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_fever_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "body_temperature_finding"
+      },
+      "trial_measures_incidence_of_finding_of_respiratory_function_inthefuture1year": {
+        "conceptId": "365852007",
+        "preferred_term": "Finding of respiratory function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "finding_of_respiratory_function"
+      },
+      "trial_measures_incidence_of_finding_of_respiration_inthefuture1year": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_incidence_of_functional_finding_inthefuture1year": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_measures_incidence_of_respiratory_finding_inthefuture1year": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_measures_incidence_of_ease_of_respiration_finding_inthefuture1year": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_difficulty_breathing_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_measures_incidence_of_finding_of_respiratory_rate_inthefuture1year": {
+        "conceptId": "301283003",
+        "preferred_term": "Finding of respiratory rate",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_tachypnea_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "finding_of_respiratory_rate"
+      },
+      "trial_measures_incidence_of_respiratory_measurements_finding_inthefuture1year": {
+        "conceptId": "366147009",
+        "preferred_term": "Respiratory measurements - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_tachypnea_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "respiratory_measurements_finding"
+      },
+      "trial_measures_incidence_of_vital_signs_finding_inthefuture1year": {
+        "conceptId": "118227000",
+        "preferred_term": "Vital signs finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_tachypnea_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "vital_signs_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_amoxicillin_containing_product": {
+        "conceptId": "27658006",
+        "preferred_term": "Amoxicillin-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "amoxicillin_containing_product"
+      },
+      "trial_uses_artemether_and_lumefantrine_containing_product": {
+        "conceptId": "395268004",
+        "preferred_term": "Artemether- and lumefantrine-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "artemether_and_lumefantrine_containing_product"
+      },
+      "trial_uses_penicillin_containing_product": {
+        "conceptId": "890458001",
+        "preferred_term": "Penicillin-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amoxicillin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "penicillin_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amoxicillin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_beta_lactam_containing_product": {
+        "conceptId": "765422000",
+        "preferred_term": "Beta-lactam-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amoxicillin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "beta_lactam_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amoxicillin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amoxicillin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      },
+      "trial_uses_lumefantrine_containing_product": {
+        "conceptId": "421180001",
+        "preferred_term": "Lumefantrine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "lumefantrine_containing_product"
+      },
+      "trial_uses_artemether_containing_product": {
+        "conceptId": "420661005",
+        "preferred_term": "Artemether-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "artemether_containing_product"
+      },
+      "trial_uses_plant_agent_product": {
+        "conceptId": "766897003",
+        "preferred_term": "Plant agent product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "plant_agent_product"
+      },
+      "trial_uses_plant_extract_containing_product": {
+        "conceptId": "766896007",
+        "preferred_term": "Plant extract-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "plant_extract_containing_product"
+      },
+      "trial_uses_terpene_containing_product": {
+        "conceptId": "77549006",
+        "preferred_term": "Terpene-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "terpene_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_plant_material_containing_product": {
+        "conceptId": "1157193008",
+        "preferred_term": "Plant material-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_artemether_and_lumefantrine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "plant_material_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 16,
+      "original_variables": 2,
+      "entailed_variables": 14
+    },
+    "endpoint": {
+      "total_variables": 31,
+      "original_variables": 6,
+      "entailed_variables": 25
+    },
+    "active_intervention": {
+      "total_variables": 14,
+      "original_variables": 2,
+      "entailed_variables": 12
+    }
+  }
+}

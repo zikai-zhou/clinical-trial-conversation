@@ -1,0 +1,1104 @@
+{
+  "trial_id": "NCT02585076",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_understand_atrial_fibrillation_inthefuture": {
+        "conceptId": "49436004",
+        "preferred_term": "Atrial fibrillation",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "trial_helps_understand_cardiac_arrhythmia_inthefuture": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_helps_understand_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_understand_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_understand_disease_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_helps_understand_fibrillation_inthefuture": {
+        "conceptId": "40593004",
+        "preferred_term": "Fibrillation",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fibrillation"
+      },
+      "trial_helps_understand_atrial_arrhythmia_inthefuture": {
+        "conceptId": "17366009",
+        "preferred_term": "Atrial arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_arrhythmia"
+      },
+      "trial_helps_understand_supraventricular_tachycardia_inthefuture": {
+        "conceptId": "6456007",
+        "preferred_term": "Supraventricular tachycardia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "supraventricular_tachycardia"
+      },
+      "trial_helps_understand_atrial_cardiopathy_inthefuture": {
+        "conceptId": "870575001",
+        "preferred_term": "Atrial cardiopathy",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_cardiopathy"
+      },
+      "trial_helps_understand_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_helps_understand_disorder_of_trunk_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_helps_understand_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_understand_supraventricular_arrhythmia_inthefuture": {
+        "conceptId": "72654001",
+        "preferred_term": "Supraventricular arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "supraventricular_arrhythmia"
+      },
+      "trial_helps_understand_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_understand_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_understand_tachyarrhythmia_inthefuture": {
+        "conceptId": "6285003",
+        "preferred_term": "Tachyarrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tachyarrhythmia"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_prevent_cerebrovascular_accident_inthefuture": {
+        "conceptId": "230690007",
+        "preferred_term": "Cerebrovascular accident",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "trial_helps_prevent_thromboembolic_disorder_inthefuture": {
+        "conceptId": "371039008",
+        "preferred_term": "Thromboembolic disorder",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thromboembolic_disorder"
+      },
+      "trial_helps_monitor_electrocardiographic_procedure_inthefuture": {
+        "conceptId": "29303009",
+        "preferred_term": "Electrocardiographic procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_12_lead_ecg_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrocardiographic_procedure"
+      },
+      "trial_helps_monitor_12_lead_ecg_inthefuture": {
+        "conceptId": "268400002",
+        "preferred_term": "12 lead ECG",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "12_lead_ecg"
+      },
+      "trial_helps_monitor_ambulatory_ecg_inthefuture": {
+        "conceptId": "164850009",
+        "preferred_term": "Ambulatory ECG",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ambulatory_ecg"
+      },
+      "trial_helps_prevent_dementia_inthefuture": {
+        "conceptId": "52448006",
+        "preferred_term": "Dementia",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dementia"
+      },
+      "trial_helps_prevent_substance_use_disorder_inthefuture": {
+        "conceptId": "1306691007",
+        "preferred_term": "Substance use disorder",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_use_disorder"
+      },
+      "trial_helps_prevent_lesion_of_brain_inthefuture": {
+        "conceptId": "301766008",
+        "preferred_term": "Lesion of brain",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_brain"
+      },
+      "trial_helps_prevent_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_prevent_traumatic_or_nontraumatic_brain_injury_inthefuture": {
+        "conceptId": "127294003",
+        "preferred_term": "Traumatic or nontraumatic brain injury",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_nontraumatic_brain_injury"
+      },
+      "trial_helps_prevent_cerebrovascular_disease_inthefuture": {
+        "conceptId": "62914000",
+        "preferred_term": "Cerebrovascular disease",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "trial_helps_prevent_injury_of_head_and_or_neck_inthefuture": {
+        "conceptId": "897601009",
+        "preferred_term": "Injury of head and/or neck",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_head_and_or_neck"
+      },
+      "trial_helps_prevent_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_prevent_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_prevent_injury_of_nervous_system_inthefuture": {
+        "conceptId": "128239009",
+        "preferred_term": "Injury of nervous system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_nervous_system"
+      },
+      "trial_helps_prevent_injury_of_central_nervous_system_inthefuture": {
+        "conceptId": "128126004",
+        "preferred_term": "Injury of central nervous system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_central_nervous_system"
+      },
+      "trial_helps_prevent_intracranial_injury_inthefuture": {
+        "conceptId": "127296001",
+        "preferred_term": "Intracranial injury",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intracranial_injury"
+      },
+      "trial_helps_prevent_disorder_of_nervous_system_inthefuture": {
+        "conceptId": "118940003",
+        "preferred_term": "Disorder of nervous system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_nervous_system"
+      },
+      "trial_helps_prevent_disorder_of_head_inthefuture": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_helps_prevent_injury_of_head_inthefuture": {
+        "conceptId": "82271004",
+        "preferred_term": "Injury of head",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_head"
+      },
+      "trial_helps_prevent_disorder_of_brain_inthefuture": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_helps_prevent_disease_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_helps_prevent_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_prevent_disorder_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_helps_prevent_thrombosis_of_blood_vessel_inthefuture": {
+        "conceptId": "439129009",
+        "preferred_term": "Thrombosis of blood vessel",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolic_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thrombosis_of_blood_vessel"
+      },
+      "trial_helps_prevent_embolism_inthefuture": {
+        "conceptId": "414086009",
+        "preferred_term": "Embolism",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolic_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "embolism"
+      },
+      "trial_helps_prevent_thrombosis_inthefuture": {
+        "conceptId": "439127006",
+        "preferred_term": "Thrombosis",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolic_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thrombosis"
+      },
+      "trial_helps_prevent_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolic_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_helps_prevent_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolic_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_prevent_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolic_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      },
+      "trial_helps_monitor_cardiovascular_investigation_inthefuture": {
+        "conceptId": "276341003",
+        "preferred_term": "Cardiovascular investigation",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_investigation"
+      },
+      "trial_helps_monitor_procedure_on_heart_inthefuture": {
+        "conceptId": "118797008",
+        "preferred_term": "Procedure on heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_heart"
+      },
+      "trial_helps_monitor_procedure_on_body_region_inthefuture": {
+        "conceptId": "771329004",
+        "preferred_term": "Procedure on body region",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_region"
+      },
+      "trial_helps_monitor_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_helps_monitor_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_monitor_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_monitor_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_helps_monitor_procedure_on_mediastinum_inthefuture": {
+        "conceptId": "118696008",
+        "preferred_term": "Procedure on mediastinum",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_mediastinum"
+      },
+      "trial_helps_monitor_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_monitor_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_helps_monitor_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_helps_monitor_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_electrocardiographic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_monitor_electrocardiographic_monitoring_inthefuture": {
+        "conceptId": "46825001",
+        "preferred_term": "Electrocardiographic monitoring",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ambulatory_ecg_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrocardiographic_monitoring"
+      },
+      "trial_helps_prevent_organic_mental_disorder_inthefuture": {
+        "conceptId": "111479008",
+        "preferred_term": "Organic mental disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_mental_disorder"
+      },
+      "trial_helps_prevent_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_cerebrovascular_accident_now": {
+        "conceptId": "230690007",
+        "preferred_term": "Cerebrovascular accident",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now": {
+        "conceptId": "233911009",
+        "preferred_term": "Non-rheumatic atrial fibrillation",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "non_rheumatic_atrial_fibrillation"
+      },
+      "trial_measures_incidence_of_good_hypertension_control_now": {
+        "conceptId": "170577003",
+        "preferred_term": "Good hypertension control",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "good_hypertension_control"
+      },
+      "trial_measures_incidence_of_poor_hypertension_control_now": {
+        "conceptId": "170578008",
+        "preferred_term": "Poor hypertension control",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "poor_hypertension_control"
+      },
+      "trial_measures_incidence_of_lesion_of_brain_now": {
+        "conceptId": "301766008",
+        "preferred_term": "Lesion of brain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "lesion_of_brain"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_now": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_incidence_of_traumatic_or_nontraumatic_brain_injury_now": {
+        "conceptId": "127294003",
+        "preferred_term": "Traumatic or nontraumatic brain injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "traumatic_or_nontraumatic_brain_injury"
+      },
+      "trial_measures_incidence_of_cerebrovascular_disease_now": {
+        "conceptId": "62914000",
+        "preferred_term": "Cerebrovascular disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "trial_measures_incidence_of_injury_of_head_and_or_neck_now": {
+        "conceptId": "897601009",
+        "preferred_term": "Injury of head and/or neck",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "injury_of_head_and_or_neck"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_now": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_now": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_injury_of_nervous_system_now": {
+        "conceptId": "128239009",
+        "preferred_term": "Injury of nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "injury_of_nervous_system"
+      },
+      "trial_measures_incidence_of_injury_of_central_nervous_system_now": {
+        "conceptId": "128126004",
+        "preferred_term": "Injury of central nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "injury_of_central_nervous_system"
+      },
+      "trial_measures_incidence_of_intracranial_injury_now": {
+        "conceptId": "127296001",
+        "preferred_term": "Intracranial injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "intracranial_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_nervous_system_now": {
+        "conceptId": "118940003",
+        "preferred_term": "Disorder of nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_nervous_system"
+      },
+      "trial_measures_incidence_of_disorder_of_head_now": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_measures_incidence_of_injury_of_head_now": {
+        "conceptId": "82271004",
+        "preferred_term": "Injury of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "injury_of_head"
+      },
+      "trial_measures_incidence_of_disorder_of_brain_now": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_measures_incidence_of_disease_now": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_now": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_the_central_nervous_system_now": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_measures_incidence_of_atrial_fibrillation_now": {
+        "conceptId": "49436004",
+        "preferred_term": "Atrial fibrillation",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "trial_measures_incidence_of_atrial_cardiopathy_now": {
+        "conceptId": "870575001",
+        "preferred_term": "Atrial cardiopathy",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "atrial_cardiopathy"
+      },
+      "trial_measures_incidence_of_cardiac_arrhythmia_now": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_now": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_trunk_now": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_now": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_supraventricular_arrhythmia_now": {
+        "conceptId": "72654001",
+        "preferred_term": "Supraventricular arrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "supraventricular_arrhythmia"
+      },
+      "trial_measures_incidence_of_heart_disease_now": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_now": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_incidence_of_fibrillation_now": {
+        "conceptId": "40593004",
+        "preferred_term": "Fibrillation",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "fibrillation"
+      },
+      "trial_measures_incidence_of_atrial_arrhythmia_now": {
+        "conceptId": "17366009",
+        "preferred_term": "Atrial arrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "atrial_arrhythmia"
+      },
+      "trial_measures_incidence_of_supraventricular_tachycardia_now": {
+        "conceptId": "6456007",
+        "preferred_term": "Supraventricular tachycardia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "supraventricular_tachycardia"
+      },
+      "trial_measures_incidence_of_tachyarrhythmia_now": {
+        "conceptId": "6285003",
+        "preferred_term": "Tachyarrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "tachyarrhythmia"
+      },
+      "trial_measures_incidence_of_cardiac_disease_monitoring_status_now": {
+        "conceptId": "243852002",
+        "preferred_term": "Cardiac disease monitoring status",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_good_hypertension_control_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiac_disease_monitoring_status"
+      },
+      "trial_measures_incidence_of_monitoring_status_now": {
+        "conceptId": "308537004",
+        "preferred_term": "Monitoring status",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_good_hypertension_control_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "monitoring_status"
+      },
+      "trial_measures_incidence_of_administrative_statuses_now": {
+        "conceptId": "307824009",
+        "preferred_term": "Administrative statuses",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_good_hypertension_control_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administrative_statuses"
+      },
+      "trial_measures_incidence_of_chronic_disease_monitoring_status_now": {
+        "conceptId": "243851009",
+        "preferred_term": "Chronic disease monitoring status",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_good_hypertension_control_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chronic_disease_monitoring_status"
+      },
+      "trial_measures_incidence_of_prevention_status_now": {
+        "conceptId": "243815002",
+        "preferred_term": "Prevention status",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_good_hypertension_control_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "prevention_status"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 17,
+      "original_variables": 2,
+      "entailed_variables": 15
+    },
+    "secondary_goal": {
+      "total_variables": 45,
+      "original_variables": 6,
+      "entailed_variables": 39
+    },
+    "endpoint": {
+      "total_variables": 39,
+      "original_variables": 4,
+      "entailed_variables": 35
+    }
+  }
+}

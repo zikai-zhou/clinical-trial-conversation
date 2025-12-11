@@ -1,0 +1,702 @@
+{
+  "trial_id": "NCT01566929",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_weight_reduction_regimen_inthefuture": {
+        "conceptId": "388976009",
+        "preferred_term": "Weight reduction regimen",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_reduction_regimen"
+      },
+      "trial_helps_treat_weight_management_program_inthefuture": {
+        "conceptId": "718361005",
+        "preferred_term": "Weight management program",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_reduction_regimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_management_program"
+      },
+      "trial_helps_treat_management_procedure_inthefuture": {
+        "conceptId": "119270007",
+        "preferred_term": "Management procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_reduction_regimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "management_procedure"
+      },
+      "trial_helps_treat_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_reduction_regimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_treat_care_regime_inthefuture": {
+        "conceptId": "225365006",
+        "preferred_term": "Care regime",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_reduction_regimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_regime"
+      },
+      "trial_helps_treat_regimes_and_therapies_inthefuture": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_reduction_regimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "regimes_and_therapies"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_body_mass_index_inthefuture": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_helps_monitor_insulin_inthefuture": {
+        "conceptId": "67866001",
+        "preferred_term": "Insulin",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "insulin"
+      },
+      "trial_helps_monitor_binge_eating_disorder_inthefuture": {
+        "conceptId": "439960005",
+        "preferred_term": "Binge eating disorder",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "binge_eating_disorder"
+      },
+      "trial_helps_monitor_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_monitor_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_helps_monitor_nutritional_status_inthefuture": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_helps_monitor_nutritional_observable_inthefuture": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_helps_monitor_general_characteristic_of_patient_inthefuture": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_pancreatic_hormone_inthefuture": {
+        "conceptId": "39933002",
+        "preferred_term": "Pancreatic hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pancreatic_hormone"
+      },
+      "trial_helps_monitor_polypeptide_hormone_inthefuture": {
+        "conceptId": "37276002",
+        "preferred_term": "Polypeptide hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "polypeptide_hormone"
+      },
+      "trial_helps_monitor_substituted_amide_inthefuture": {
+        "conceptId": "415664003",
+        "preferred_term": "Substituted amide",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substituted_amide"
+      },
+      "trial_helps_monitor_hormone_inthefuture": {
+        "conceptId": "87568004",
+        "preferred_term": "Hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hormone"
+      },
+      "trial_helps_monitor_polypeptide_inthefuture": {
+        "conceptId": "70354003",
+        "preferred_term": "Polypeptide",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "polypeptide"
+      },
+      "trial_helps_monitor_amide_and_or_amide_derivative_inthefuture": {
+        "conceptId": "299987008",
+        "preferred_term": "Amide and/or amide derivative",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "amide_and_or_amide_derivative"
+      },
+      "trial_helps_monitor_biological_substance_inthefuture": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_helps_monitor_molecular_messenger_inthefuture": {
+        "conceptId": "771388005",
+        "preferred_term": "Molecular messenger",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "molecular_messenger"
+      },
+      "trial_helps_monitor_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_helps_monitor_eating_disorder_inthefuture": {
+        "conceptId": "72366004",
+        "preferred_term": "Eating disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_binge_eating_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_disorder"
+      },
+      "trial_helps_monitor_behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors_inthefuture": {
+        "conceptId": "231520001",
+        "preferred_term": "Behavioral syndrome associated with physiological disturbance and physical factors",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_binge_eating_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors"
+      },
+      "trial_helps_monitor_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_binge_eating_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_livebirth_inthefuture16months": {
+        "conceptId": "281050002",
+        "preferred_term": "Livebirth",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture16months",
+        "entity_canonical_form": "livebirth"
+      },
+      "trial_measures_rate_of_finding_of_birth_outcome_inthefuture16months": {
+        "conceptId": "302080006",
+        "preferred_term": "Finding of birth outcome",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_livebirth_inthefuture16months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture16months",
+        "entity_canonical_form": "finding_of_birth_outcome"
+      },
+      "trial_measures_change_in_dietary_intake_inthefuture16weeks": {
+        "conceptId": "364395008",
+        "preferred_term": "Dietary intake",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture16weeks",
+        "entity_canonical_form": "dietary_intake"
+      },
+      "trial_measures_patient_reported_finding_of_eating_pattern_inthefuture": {
+        "conceptId": "289136006",
+        "preferred_term": "Finding of eating pattern",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_eating_pattern"
+      },
+      "trial_measures_change_in_spermatozoa_count_inthefuture": {
+        "conceptId": "302792004",
+        "preferred_term": "Spermatozoa count",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "spermatozoa_count"
+      },
+      "trial_measures_change_in_spermatozoa_motility_inthefuture": {
+        "conceptId": "167807007",
+        "preferred_term": "Spermatozoa motility",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "spermatozoa_motility"
+      },
+      "trial_measures_rate_of_birth_inthefuture16months": {
+        "conceptId": "3950001",
+        "preferred_term": "Birth",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_livebirth_inthefuture16months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture16months",
+        "entity_canonical_form": "birth"
+      },
+      "trial_measures_rate_of_delivery_finding_inthefuture16months": {
+        "conceptId": "118215003",
+        "preferred_term": "Delivery finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_livebirth_inthefuture16months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture16months",
+        "entity_canonical_form": "delivery_finding"
+      },
+      "trial_measures_rate_of_pregnancy_childbirth_and_puerperium_finding_inthefuture16months": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_finding_of_birth_outcome_inthefuture16months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture16months",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      },
+      "trial_measures_change_in_nutritional_observable_inthefuture16weeks": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_dietary_intake_inthefuture16weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture16weeks",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture16weeks": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_dietary_intake_inthefuture16weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture16weeks",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_patient_reported_eating_finding_inthefuture": {
+        "conceptId": "225525008",
+        "preferred_term": "Eating finding",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_finding_of_eating_pattern_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_finding"
+      },
+      "trial_measures_patient_reported_eating_feeding_drinking_finding_inthefuture": {
+        "conceptId": "116336009",
+        "preferred_term": "Eating / feeding / drinking finding",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_finding_of_eating_pattern_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_feeding_drinking_finding"
+      },
+      "trial_measures_change_in_spermatozoa_measurement_inthefuture": {
+        "conceptId": "252047007",
+        "preferred_term": "Spermatozoa measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_count_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "spermatozoa_measurement"
+      },
+      "trial_measures_change_in_semen_analysis_count_only_inthefuture": {
+        "conceptId": "89857002",
+        "preferred_term": "Semen analysis, count only",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_count_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "semen_analysis_count_only"
+      },
+      "trial_measures_change_in_semen_analysis_inthefuture": {
+        "conceptId": "11900001",
+        "preferred_term": "Semen analysis",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_count_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "semen_analysis"
+      },
+      "trial_measures_change_in_examination_of_spermatozoa_inthefuture": {
+        "conceptId": "252928006",
+        "preferred_term": "Examination of spermatozoa",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_count_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_of_spermatozoa"
+      },
+      "trial_measures_change_in_body_fluid_analysis_inthefuture": {
+        "conceptId": "127801007",
+        "preferred_term": "Body fluid analysis",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_count_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_fluid_analysis"
+      },
+      "trial_measures_change_in_motility_inthefuture": {
+        "conceptId": "398598008",
+        "preferred_term": "Motility",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "motility"
+      },
+      "trial_measures_change_in_feature_of_spermatozoa_inthefuture": {
+        "conceptId": "364686006",
+        "preferred_term": "Feature of spermatozoa",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_spermatozoa"
+      },
+      "trial_measures_change_in_male_reproductive_function_inthefuture": {
+        "conceptId": "61923000",
+        "preferred_term": "Male reproductive function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "male_reproductive_function"
+      },
+      "trial_measures_change_in_semen_observable_inthefuture": {
+        "conceptId": "364685005",
+        "preferred_term": "Semen observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "semen_observable"
+      },
+      "trial_measures_change_in_feature_of_entity_inthefuture": {
+        "conceptId": "414237002",
+        "preferred_term": "Feature of entity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_entity"
+      },
+      "trial_measures_change_in_reproductive_function_inthefuture": {
+        "conceptId": "118255001",
+        "preferred_term": "Reproductive function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "reproductive_function"
+      },
+      "trial_measures_change_in_body_product_observable_inthefuture": {
+        "conceptId": "364684009",
+        "preferred_term": "Body product observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_product_observable"
+      },
+      "trial_measures_change_in_body_fluid_property_inthefuture": {
+        "conceptId": "106090003",
+        "preferred_term": "Body fluid property",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_fluid_property"
+      },
+      "trial_measures_change_in_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_spermatozoa_motility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_in_vitro_fertilization": {
+        "conceptId": "52637005",
+        "preferred_term": "In vitro fertilization",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_in_vitro_fertilization_with_intracytoplasmic_spermatozoa_injection",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "in_vitro_fertilization"
+      },
+      "trial_uses_in_vitro_fertilization_with_intracytoplasmic_spermatozoa_injection": {
+        "conceptId": "425901007",
+        "preferred_term": "In vitro fertilization with intracytoplasmic spermatozoa injection",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "in_vitro_fertilization_with_intracytoplasmic_spermatozoa_injection"
+      },
+      "trial_uses_calorie_restricted_diet": {
+        "conceptId": "77806000",
+        "preferred_term": "Calorie restricted diet",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "calorie_restricted_diet"
+      },
+      "trial_uses_assisted_fertilization": {
+        "conceptId": "63487001",
+        "preferred_term": "Assisted fertilization",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_in_vitro_fertilization",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "assisted_fertilization"
+      },
+      "trial_uses_procedure_related_to_reproduction": {
+        "conceptId": "773261007",
+        "preferred_term": "Procedure related to reproduction",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_in_vitro_fertilization",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_related_to_reproduction"
+      },
+      "trial_uses_modified_energy_diet": {
+        "conceptId": "226078005",
+        "preferred_term": "Modified energy diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calorie_restricted_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "modified_energy_diet"
+      },
+      "trial_uses_calorie_diet": {
+        "conceptId": "76426001",
+        "preferred_term": "Calorie diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calorie_restricted_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calorie_diet"
+      },
+      "trial_uses_dietary_finding": {
+        "conceptId": "41829006",
+        "preferred_term": "Dietary finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calorie_restricted_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "dietary_finding"
+      },
+      "trial_uses_therapeutic_diet": {
+        "conceptId": "226077000",
+        "preferred_term": "Therapeutic diet",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calorie_restricted_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "therapeutic_diet"
+      },
+      "trial_uses_nutritional_finding": {
+        "conceptId": "300893006",
+        "preferred_term": "Nutritional finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calorie_restricted_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nutritional_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    },
+    "secondary_goal": {
+      "total_variables": 21,
+      "original_variables": 4,
+      "entailed_variables": 17
+    },
+    "endpoint": {
+      "total_variables": 27,
+      "original_variables": 5,
+      "entailed_variables": 22
+    },
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 2,
+      "entailed_variables": 8
+    }
+  }
+}

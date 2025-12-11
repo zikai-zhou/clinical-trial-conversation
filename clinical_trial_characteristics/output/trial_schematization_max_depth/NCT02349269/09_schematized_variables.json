@@ -1,0 +1,965 @@
+{
+  "trial_id": "NCT02349269",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_cardiovascular_morbidity_inthefuture": {
+        "conceptId": "397893009",
+        "preferred_term": "Cardiovascular morbidity",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_morbidity"
+      },
+      "trial_helps_monitor_atrial_fibrillation_inthefuture": {
+        "conceptId": "49436004",
+        "preferred_term": "Atrial fibrillation",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "trial_helps_monitor_disorder_following_clinical_procedure_inthefuture": {
+        "conceptId": "312087002",
+        "preferred_term": "Disorder following clinical procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiovascular_morbidity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_following_clinical_procedure"
+      },
+      "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiovascular_morbidity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_monitor_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiovascular_morbidity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_monitor_fibrillation_inthefuture": {
+        "conceptId": "40593004",
+        "preferred_term": "Fibrillation",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fibrillation"
+      },
+      "trial_helps_monitor_atrial_arrhythmia_inthefuture": {
+        "conceptId": "17366009",
+        "preferred_term": "Atrial arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_arrhythmia"
+      },
+      "trial_helps_monitor_supraventricular_tachycardia_inthefuture": {
+        "conceptId": "6456007",
+        "preferred_term": "Supraventricular tachycardia",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "supraventricular_tachycardia"
+      },
+      "trial_helps_monitor_supraventricular_arrhythmia_inthefuture": {
+        "conceptId": "72654001",
+        "preferred_term": "Supraventricular arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "supraventricular_arrhythmia"
+      },
+      "trial_helps_monitor_tachyarrhythmia_inthefuture": {
+        "conceptId": "6285003",
+        "preferred_term": "Tachyarrhythmia",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tachyarrhythmia"
+      },
+      "trial_helps_monitor_atrial_cardiopathy_inthefuture": {
+        "conceptId": "870575001",
+        "preferred_term": "Atrial cardiopathy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_cardiopathy"
+      },
+      "trial_helps_monitor_cardiac_arrhythmia_inthefuture": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_helps_monitor_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_operation_on_heart_inthefuture": {
+        "conceptId": "64915003",
+        "preferred_term": "Operation on heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_heart"
+      },
+      "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture": {
+        "conceptId": "232717009",
+        "preferred_term": "Coronary artery bypass graft",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "coronary_artery_bypass_graft"
+      },
+      "trial_helps_monitor_replacement_of_aortic_valve_inthefuture": {
+        "conceptId": "26212005",
+        "preferred_term": "Replacement of aortic valve",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "replacement_of_aortic_valve"
+      },
+      "trial_helps_monitor_operation_on_mediastinum_inthefuture": {
+        "conceptId": "386765006",
+        "preferred_term": "Operation on mediastinum",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_mediastinum"
+      },
+      "trial_helps_monitor_procedure_on_heart_inthefuture": {
+        "conceptId": "118797008",
+        "preferred_term": "Procedure on heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_heart"
+      },
+      "trial_helps_monitor_cardiovascular_surgical_procedure_inthefuture": {
+        "conceptId": "112802009",
+        "preferred_term": "Cardiovascular surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_surgical_procedure"
+      },
+      "trial_helps_monitor_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_helps_monitor_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_monitor_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_helps_monitor_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_helps_monitor_procedure_on_mediastinum_inthefuture": {
+        "conceptId": "118696008",
+        "preferred_term": "Procedure on mediastinum",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_mediastinum"
+      },
+      "trial_helps_monitor_surgical_procedure_on_thorax_inthefuture": {
+        "conceptId": "385487005",
+        "preferred_term": "Surgical procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure_on_thorax"
+      },
+      "trial_helps_monitor_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_monitor_operation_on_trunk_inthefuture": {
+        "conceptId": "74943008",
+        "preferred_term": "Operation on trunk",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_trunk"
+      },
+      "trial_helps_monitor_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_monitor_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_operation_on_heart_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_monitor_repair_of_coronary_artery_inthefuture": {
+        "conceptId": "713689002",
+        "preferred_term": "Repair of coronary artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "repair_of_coronary_artery"
+      },
+      "trial_helps_monitor_arterial_bypass_graft_inthefuture": {
+        "conceptId": "116360008",
+        "preferred_term": "Arterial bypass graft",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "arterial_bypass_graft"
+      },
+      "trial_helps_monitor_thoracic_artery_repair_inthefuture": {
+        "conceptId": "119809001",
+        "preferred_term": "Thoracic artery repair",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thoracic_artery_repair"
+      },
+      "trial_helps_monitor_operative_procedure_on_coronary_artery_inthefuture": {
+        "conceptId": "31413008",
+        "preferred_term": "Operative procedure on coronary artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operative_procedure_on_coronary_artery"
+      },
+      "trial_helps_monitor_repair_of_heart_inthefuture": {
+        "conceptId": "22953008",
+        "preferred_term": "Repair of heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "repair_of_heart"
+      },
+      "trial_helps_monitor_arterial_anastomosis_inthefuture": {
+        "conceptId": "123679006",
+        "preferred_term": "Arterial anastomosis",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "arterial_anastomosis"
+      },
+      "trial_helps_monitor_creation_of_vascular_bypass_inthefuture": {
+        "conceptId": "23075000",
+        "preferred_term": "Creation of vascular bypass",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "creation_of_vascular_bypass"
+      },
+      "trial_helps_monitor_anastomosis_of_blood_vessel_inthefuture": {
+        "conceptId": "413528009",
+        "preferred_term": "Anastomosis of blood vessel",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anastomosis_of_blood_vessel"
+      },
+      "trial_helps_monitor_repair_of_artery_inthefuture": {
+        "conceptId": "392242000",
+        "preferred_term": "Repair of artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "repair_of_artery"
+      },
+      "trial_helps_monitor_thorax_repair_inthefuture": {
+        "conceptId": "120155006",
+        "preferred_term": "Thorax repair",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thorax_repair"
+      },
+      "trial_helps_monitor_procedure_on_artery_of_thorax_inthefuture": {
+        "conceptId": "118810001",
+        "preferred_term": "Procedure on artery of thorax",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_artery_of_thorax"
+      },
+      "trial_helps_monitor_repair_of_artery_of_thorax_and_abdomen_inthefuture": {
+        "conceptId": "37884009",
+        "preferred_term": "Repair of artery of thorax and abdomen",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "repair_of_artery_of_thorax_and_abdomen"
+      },
+      "trial_helps_monitor_bypass_graft_inthefuture": {
+        "conceptId": "48537004",
+        "preferred_term": "Bypass graft",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bypass_graft"
+      },
+      "trial_helps_monitor_procedure_on_coronary_arteries_inthefuture": {
+        "conceptId": "118806004",
+        "preferred_term": "Procedure on coronary arteries",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_coronary_arteries"
+      },
+      "trial_helps_monitor_operative_procedure_on_the_arteries_of_the_thorax_and_abdomen_inthefuture": {
+        "conceptId": "38629001",
+        "preferred_term": "Operative procedure on the arteries of the thorax and abdomen",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operative_procedure_on_the_arteries_of_the_thorax_and_abdomen"
+      },
+      "trial_helps_monitor_mediastinum_repair_inthefuture": {
+        "conceptId": "120166004",
+        "preferred_term": "Mediastinum repair",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mediastinum_repair"
+      },
+      "trial_helps_monitor_cardiovascular_system_repair_inthefuture": {
+        "conceptId": "119761008",
+        "preferred_term": "Cardiovascular system repair",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_coronary_artery_bypass_graft_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_system_repair"
+      },
+      "trial_helps_monitor_heart_valve_replacement_inthefuture": {
+        "conceptId": "34068001",
+        "preferred_term": "Heart valve replacement",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_valve_replacement"
+      },
+      "trial_helps_monitor_surgical_procedure_on_soft_tissue_inthefuture": {
+        "conceptId": "373351007",
+        "preferred_term": "Surgical procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure_on_soft_tissue"
+      },
+      "trial_helps_monitor_surgical_removal_inthefuture": {
+        "conceptId": "128303001",
+        "preferred_term": "Surgical removal",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_removal"
+      },
+      "trial_helps_monitor_implantation_of_heart_valve_inthefuture": {
+        "conceptId": "112815000",
+        "preferred_term": "Implantation of heart valve",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "implantation_of_heart_valve"
+      },
+      "trial_helps_monitor_procedure_on_soft_tissue_inthefuture": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_helps_monitor_removal_inthefuture": {
+        "conceptId": "118292001",
+        "preferred_term": "Removal",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "removal"
+      },
+      "trial_helps_monitor_implantation_to_cardiovascular_system_inthefuture": {
+        "conceptId": "118955007",
+        "preferred_term": "Implantation to cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "implantation_to_cardiovascular_system"
+      },
+      "trial_helps_monitor_operation_on_heart_valve_inthefuture": {
+        "conceptId": "73544002",
+        "preferred_term": "Operation on heart valve",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_replacement_of_aortic_valve_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_heart_valve"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months": {
+        "conceptId": "49436004",
+        "preferred_term": "Atrial fibrillation",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "trial_measures_incidence_of_myocardial_infarction_inthefuture105months": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months": {
+        "conceptId": "230690007",
+        "preferred_term": "Cerebrovascular accident",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "trial_measures_incidence_of_fibrillation_inthefuture105months": {
+        "conceptId": "40593004",
+        "preferred_term": "Fibrillation",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "fibrillation"
+      },
+      "trial_measures_incidence_of_atrial_arrhythmia_inthefuture105months": {
+        "conceptId": "17366009",
+        "preferred_term": "Atrial arrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "atrial_arrhythmia"
+      },
+      "trial_measures_incidence_of_supraventricular_tachycardia_inthefuture105months": {
+        "conceptId": "6456007",
+        "preferred_term": "Supraventricular tachycardia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "supraventricular_tachycardia"
+      },
+      "trial_measures_incidence_of_supraventricular_arrhythmia_inthefuture105months": {
+        "conceptId": "72654001",
+        "preferred_term": "Supraventricular arrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "supraventricular_arrhythmia"
+      },
+      "trial_measures_incidence_of_tachyarrhythmia_inthefuture105months": {
+        "conceptId": "6285003",
+        "preferred_term": "Tachyarrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "tachyarrhythmia"
+      },
+      "trial_measures_incidence_of_atrial_cardiopathy_inthefuture105months": {
+        "conceptId": "870575001",
+        "preferred_term": "Atrial cardiopathy",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "atrial_cardiopathy"
+      },
+      "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture105months": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture105months": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrial_fibrillation_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture105months": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_myocardial_necrosis_inthefuture105months": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture105months": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture105months": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_necrosis_of_anatomical_site_inthefuture105months": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_measures_incidence_of_myocardial_lesion_inthefuture105months": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_measures_incidence_of_myocardial_disease_inthefuture105months": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture105months": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture105months": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture105months": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_incidence_of_lesion_of_brain_inthefuture105months": {
+        "conceptId": "301766008",
+        "preferred_term": "Lesion of brain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "lesion_of_brain"
+      },
+      "trial_measures_incidence_of_traumatic_or_nontraumatic_brain_injury_inthefuture105months": {
+        "conceptId": "127294003",
+        "preferred_term": "Traumatic or nontraumatic brain injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "traumatic_or_nontraumatic_brain_injury"
+      },
+      "trial_measures_incidence_of_cerebrovascular_disease_inthefuture105months": {
+        "conceptId": "62914000",
+        "preferred_term": "Cerebrovascular disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture105months": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_injury_of_central_nervous_system_inthefuture105months": {
+        "conceptId": "128126004",
+        "preferred_term": "Injury of central nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "injury_of_central_nervous_system"
+      },
+      "trial_measures_incidence_of_intracranial_injury_inthefuture105months": {
+        "conceptId": "127296001",
+        "preferred_term": "Intracranial injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "intracranial_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_brain_inthefuture105months": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_measures_incidence_of_disorder_of_head_inthefuture105months": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_measures_incidence_of_disorder_of_the_central_nervous_system_inthefuture105months": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_measures_incidence_of_injury_of_nervous_system_inthefuture105months": {
+        "conceptId": "128239009",
+        "preferred_term": "Injury of nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "injury_of_nervous_system"
+      },
+      "trial_measures_incidence_of_injury_of_head_inthefuture105months": {
+        "conceptId": "82271004",
+        "preferred_term": "Injury of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "injury_of_head"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture105months": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture105months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture105months",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 13,
+      "original_variables": 2,
+      "entailed_variables": 11
+    },
+    "secondary_goal": {
+      "total_variables": 41,
+      "original_variables": 2,
+      "entailed_variables": 39
+    },
+    "endpoint": {
+      "total_variables": 33,
+      "original_variables": 3,
+      "entailed_variables": 30
+    }
+  }
+}

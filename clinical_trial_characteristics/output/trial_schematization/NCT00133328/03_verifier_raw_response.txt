@@ -1,0 +1,751 @@
+[
+  {
+    "extracted_span": "valsartan",
+    "entity_name": "valsartan",
+    "offset": [80, 89],
+    "decision": "KEEP",
+    "preferred_term": "Valsartan-containing product",
+    "synonyms": [
+      "Product containing valsartan",
+      "Product containing valsartan (medicinal product)",
+      "Valsartan",
+      "Valsartan (product)",
+      "Valsartan (substance)",
+      "Valsartan product",
+      "Valsartan-containing product"
+    ],
+    "definition": "A tetrazole derivative and ANGIOTENSIN II TYPE 1 RECEPTOR BLOCKER that is used to treat HYPERTENSION.",
+    "why": "The extracted span 'valsartan' refers to the drug being studied, and the SNOMED concept represents products containing valsartan, which is appropriate for this context."
+  },
+  {
+    "extracted_span": "valsartan",
+    "entity_name": "valsartan",
+    "offset": [194, 203],
+    "decision": "KEEP",
+    "preferred_term": "Valsartan-containing product",
+    "synonyms": [
+      "Product containing valsartan",
+      "Product containing valsartan (medicinal product)",
+      "Valsartan",
+      "Valsartan (product)",
+      "Valsartan (substance)",
+      "Valsartan product",
+      "Valsartan-containing product"
+    ],
+    "definition": "A tetrazole derivative and ANGIOTENSIN II TYPE 1 RECEPTOR BLOCKER that is used to treat HYPERTENSION.",
+    "why": "The span 'valsartan' at this offset refers to the drug intervention, and the SNOMED concept matches this meaning."
+  },
+  {
+    "extracted_span": "valsartan",
+    "entity_name": "valsartan",
+    "offset": [2097, 2106],
+    "decision": "KEEP",
+    "preferred_term": "Valsartan-containing product",
+    "synonyms": [
+      "Product containing valsartan",
+      "Product containing valsartan (medicinal product)",
+      "Valsartan",
+      "Valsartan (product)",
+      "Valsartan (substance)",
+      "Valsartan product",
+      "Valsartan-containing product"
+    ],
+    "definition": "A tetrazole derivative and ANGIOTENSIN II TYPE 1 RECEPTOR BLOCKER that is used to treat HYPERTENSION.",
+    "why": "The extracted span 'valsartan' refers to the drug, and the SNOMED concept is appropriate for this context."
+  },
+  {
+    "extracted_span": "angiotensin II receptor blocker (ARB)",
+    "entity_name": "Angiotensin II receptor blocker",
+    "offset": [208, 245],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin II receptor antagonist-containing product",
+    "synonyms": [
+      "Angiotensin II receptor antagonist",
+      "Angiotensin II receptor antagonist (product)",
+      "Angiotensin II receptor antagonist (substance)",
+      "Angiotensin II receptor antagonist product",
+      "Angiotensin II receptor antagonist-containing product",
+      "Product containing angiotensin II receptor antagonist",
+      "Product containing angiotensin II receptor antagonist (product)"
+    ],
+    "definition": "A class of agents that act by selectively inhibiting angiotensin II receptor activation in the renin-angiotensin-aldosterone system. Angiotensin II receptor antagonists bind to and block the activation of angiotensin II type 1 (AT1) receptors, thereby reducing production and secretion of aldosterone, amongst other actions. The combined effects result in reduction of blood pressure. Although this class of agents is also used in diabetic nephropathy (kidney damage due to diabetes) and congestive heart failure, it is primarily used for the treatment of hypertension in cases where the patient is intolerant of ACE inhibitor therapy.",
+    "why": "The extracted span refers to the drug class (angiotensin II receptor blockers), and the SNOMED concept matches this class of products."
+  },
+  {
+    "extracted_span": "concomitant treatment",
+    "entity_name": "concomitant treatment",
+    "offset": [167, 188],
+    "decision": "REJECT",
+    "preferred_term": "Combined therapy",
+    "synonyms": [
+      "Combined therapy",
+      "Combined therapy (procedure)",
+      "Combined therapy (regime/therapy)",
+      "Cooperative therapy",
+      "Dual leadership therapy",
+      "Group co-therapy",
+      "Multiple therapy",
+      "Three cornered therapy"
+    ],
+    "definition": "The use of more than one therapist at one time in individual or group psychotherapy.",
+    "why": "The SNOMED concept refers specifically to psychotherapy involving multiple therapists, which does not match the context of 'concomitant treatment' (meaning use of multiple drugs) in this clinical trial."
+  },
+  {
+    "extracted_span": "conventional treatment",
+    "entity_name": "conventional treatment",
+    "offset": [262, 284],
+    "decision": "KEEP",
+    "preferred_term": "Medical therapy",
+    "synonyms": [
+      "Medical therapies",
+      "Medical therapies (procedure)",
+      "Medical therapy",
+      "Medical therapy (procedure)"
+    ],
+    "definition": null,
+    "why": "'Conventional treatment' in this context refers to standard medical therapy, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "cardiovascular diseases",
+    "entity_name": "cardiovascular diseases",
+    "offset": [344, 367],
+    "decision": "KEEP",
+    "preferred_term": "Disorder of cardiovascular system",
+    "synonyms": [
+      "CVD",
+      "CVD - cardiovascular disease",
+      "CVS disease",
+      "CVS disease - cardiovascular system disease",
+      "Cardiovascular disease",
+      "Cardiovascular disorder",
+      "Cardiovascular system disease",
+      "Disease of cardiovascular system",
+      "Disease of cardiovascular system (disorder)",
+      "Disorder of cardiovascular system",
+      "Disorder of cardiovascular system (disorder)",
+      "Disorder of circulatory system",
+      "Disorder of the circulatory system"
+    ],
+    "definition": "Pathological conditions involving the CARDIOVASCULAR SYSTEM including the HEART; the BLOOD VESSELS; or the PERICARDIUM.",
+    "why": "The extracted span refers to diseases of the cardiovascular system, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "hypertension",
+    "entity_name": "hypertension",
+    "offset": [443, 455],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The extracted span 'hypertension' refers to the clinical condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "hypertension",
+    "entity_name": "hypertension",
+    "offset": [642, 654],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The span 'hypertension' refers to the clinical diagnosis, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ischemic heart disease",
+    "entity_name": "ischemic heart disease",
+    "offset": [457, 479],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The extracted span refers to ischemic heart disease, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ischemic heart disease",
+    "entity_name": "ischemic heart disease",
+    "offset": [658, 680],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The span 'ischemic heart disease' refers to the clinical condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "congestive heart failure",
+    "entity_name": "congestive heart failure",
+    "offset": [484, 508],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The extracted span refers to congestive heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "congestive heart failure",
+    "entity_name": "congestive heart failure",
+    "offset": [684, 708],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The span 'congestive heart failure' refers to the clinical diagnosis, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Pregnancy",
+    "entity_name": "Pregnancy",
+    "offset": [537, 546],
+    "decision": "KEEP",
+    "preferred_term": "Pregnancy",
+    "synonyms": [
+      "Gestation",
+      "Patient currently pregnant",
+      "Patient currently pregnant (finding)",
+      "Pregnancy",
+      "Pregnancy (finding)",
+      "Pregnancy confirmed",
+      "Pregnancy not delivered",
+      "Pregnant",
+      "Pregnant (finding)"
+    ],
+    "definition": "The status during which female mammals carry their developing young (EMBRYOS or FETUSES) in utero before birth, beginning from FERTILIZATION to BIRTH.",
+    "why": "The extracted span 'Pregnancy' refers to the state of being pregnant, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Severe renal damage",
+    "entity_name": "renal damage",
+    "offset": [550, 569],
+    "decision": "REJECT",
+    "preferred_term": "Renal impairment",
+    "synonyms": [],
+    "definition": "",
+    "why": "'Severe renal damage' refers to significant injury or damage to the kidneys, while 'renal impairment' refers to reduced kidney function. The SNOMED concept does not specifically capture the severity or the aspect of damage, so the match is not exact."
+  },
+  {
+    "extracted_span": "Severe liver damage",
+    "entity_name": "liver damage",
+    "offset": [573, 592],
+    "decision": "KEEP",
+    "preferred_term": "Liver damage",
+    "synonyms": [
+      "Liver damage",
+      "Liver damage (disorder)"
+    ],
+    "definition": "Disruption of hepatocyte function due to liver injury.",
+    "why": "The extracted span 'Severe liver damage' refers to liver damage, which matches the SNOMED concept for 'liver damage'."
+  },
+  {
+    "extracted_span": "Acute myocardial infarction",
+    "entity_name": "myocardial infarction",
+    "offset": [596, 623],
+    "decision": "KEEP",
+    "preferred_term": "Myocardial infarction",
+    "synonyms": [
+      "Cardiac infarction",
+      "Heart attack",
+      "Infarction of heart",
+      "MI - Myocardial infarction",
+      "MI - myocardial infarction",
+      "Myocardial infarct",
+      "Myocardial infarction",
+      "Myocardial infarction (disorder)"
+    ],
+    "definition": "NECROSIS of the MYOCARDIUM caused by an obstruction of the blood supply to the heart (CORONARY CIRCULATION).",
+    "why": "The extracted span 'Acute myocardial infarction' refers to a heart attack, which is covered by the SNOMED concept 'Myocardial infarction'."
+  },
+  {
+    "extracted_span": "Acute myocardial infarction",
+    "entity_name": "myocardial infarction",
+    "offset": [1281, 1308],
+    "decision": "KEEP",
+    "preferred_term": "Myocardial infarction",
+    "synonyms": [
+      "Cardiac infarction",
+      "Heart attack",
+      "Infarction of heart",
+      "MI - Myocardial infarction",
+      "MI - myocardial infarction",
+      "Myocardial infarct",
+      "Myocardial infarction",
+      "Myocardial infarction (disorder)"
+    ],
+    "definition": "NECROSIS of the MYOCARDIUM caused by an obstruction of the blood supply to the heart (CORONARY CIRCULATION).",
+    "why": "The span 'Acute myocardial infarction' refers to a heart attack, which is covered by the SNOMED concept 'Myocardial infarction'."
+  },
+  {
+    "extracted_span": "Hypertension",
+    "entity_name": "Hypertension",
+    "offset": [443, 455],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The extracted span 'Hypertension' refers to the clinical condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Hypertension",
+    "entity_name": "Hypertension",
+    "offset": [642, 654],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The span 'Hypertension' refers to the clinical diagnosis, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Ischemic Heart Disease",
+    "entity_name": "Ischemic Heart Disease",
+    "offset": [457, 479],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The extracted span refers to ischemic heart disease, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Ischemic Heart Disease",
+    "entity_name": "Ischemic Heart Disease",
+    "offset": [658, 680],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The span 'Ischemic Heart Disease' refers to the clinical condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Congestive Heart Failure",
+    "entity_name": "Congestive Heart Failure",
+    "offset": [484, 508],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The extracted span refers to congestive heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Congestive Heart Failure",
+    "entity_name": "Congestive Heart Failure",
+    "offset": [684, 708],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The span 'Congestive Heart Failure' refers to the clinical diagnosis, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "stroke",
+    "entity_name": "stroke",
+    "offset": [1182, 1188],
+    "decision": "KEEP",
+    "preferred_term": "Cerebrovascular accident",
+    "synonyms": [
+      "CVA - Cerebrovascular accident",
+      "Cerebrovascular accident",
+      "Cerebrovascular accident (disorder)",
+      "Stroke"
+    ],
+    "definition": "A group of pathological conditions characterized by sudden, non-convulsive loss of neurological function due to BRAIN ISCHEMIA or INTRACRANIAL HEMORRHAGES. Stroke is classified by the type of tissue NECROSIS, such as the anatomic location, vasculature involved, etiology, age of the affected individual, and hemorrhagic vs. non-hemorrhagic nature. (From Adams et al., Principles of Neurology, 6th ed, pp777-810)",
+    "why": "The extracted span 'stroke' refers to cerebrovascular accident, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "new or recurrent transient ischemic attack",
+    "entity_name": "transient ischemic attack",
+    "offset": [1205, 1247],
+    "decision": "KEEP",
+    "preferred_term": "Transient cerebral ischemia",
+    "synonyms": [
+      "Intermittent cerebral ischaemia",
+      "Intermittent cerebral ischemia",
+      "TIA",
+      "TIA - Transient ischaemic attack",
+      "TIA - transient ischaemic attack",
+      "TIA - transient ischemic attack",
+      "Temporary cerebral vascular dysfunction",
+      "Transient cerebral ischaemia",
+      "Transient cerebral ischemia",
+      "Transient ischaemic attack",
+      "Transient ischemic attack",
+      "Transient ischemic attack (disorder)"
+    ],
+    "definition": "Brief reversible episodes of focal, nonconvulsive ischemic dysfunction of the brain having a duration of less than 24 hours, and usually less than one hour, caused by transient thrombotic or embolic blood vessel occlusion or stenosis. Events may be classified by arterial distribution, temporal pattern, or etiology (e.g., embolic vs. thrombotic). (From Adams et al., Principles of Neurology, 6th ed, pp814-6)",
+    "why": "The extracted span refers to transient ischemic attack, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "new or recurrent acute myocardial infarction",
+    "entity_name": "acute myocardial infarction",
+    "offset": [1264, 1308],
+    "decision": "KEEP",
+    "preferred_term": "Acute myocardial infarction",
+    "synonyms": [
+      "AMI - Acute myocardial infarction",
+      "Acute myocardial infarction",
+      "Acute myocardial infarction (disorder)"
+    ],
+    "definition": "Necrosis of the myocardium, as a result of interruption of the blood supply to the area. It is characterized by a severe and rapid onset of symptoms that may include chest pain, often radiating to the left arm and left side of the neck, dyspnea, sweating, and palpitations.",
+    "why": "The extracted span refers to acute myocardial infarction, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "new occurrence or exacerbation of heart failure",
+    "entity_name": "heart failure",
+    "offset": [1325, 1372],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "new occurrence or exacerbation angina pectoris",
+    "entity_name": "angina pectoris",
+    "offset": [1389, 1435],
+    "decision": "KEEP",
+    "preferred_term": "Angina pectoris",
+    "synonyms": [
+      "AP - Angina pectoris",
+      "Angina",
+      "Angina (disorder)",
+      "Angina pectoris",
+      "Anginal syndrome",
+      "Cardiac angina",
+      "Ischaemic heart disease - angina",
+      "Ischemic heart disease - angina",
+      "Stenocardia"
+    ],
+    "definition": "The symptom of paroxysmal pain consequent to MYOCARDIAL ISCHEMIA usually of distinctive character, location and radiation. It is thought to be provoked by a transient stressful situation during which the oxygen requirements of the MYOCARDIUM exceed that supplied by the CORONARY CIRCULATION.",
+    "why": "The extracted span refers to angina pectoris, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "dissecting aneurysm of the aorta",
+    "entity_name": "aneurysm of the aorta",
+    "offset": [1452, 1484],
+    "decision": "REJECT",
+    "preferred_term": "Aortic aneurysm",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span specifies 'dissecting' aneurysm, which is a specific type of aortic aneurysm. The SNOMED concept is for general aortic aneurysm and does not specify dissection, so the match is not exact."
+  },
+  {
+    "extracted_span": "lower limb arterial obstruction",
+    "entity_name": "lower limb arterial obstruction",
+    "offset": [1501, 1532],
+    "decision": "KEEP",
+    "preferred_term": "Occlusion of lower limb artery",
+    "synonyms": [
+      "Occlusion of lower limb artery",
+      "Occlusion of lower limb artery (disorder)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to obstruction (occlusion) of lower limb arteries, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "transition to dialysis",
+    "entity_name": "transition to dialysis",
+    "offset": [1549, 1571],
+    "decision": "REJECT",
+    "preferred_term": "Renal dialysis",
+    "synonyms": [
+      "Artificial kidney dialysis",
+      "Kidney dialysis",
+      "Renal dialysis",
+      "Renal dialysis (procedure)"
+    ],
+    "definition": "Therapy for the insufficient cleansing of the BLOOD by the kidneys based on dialysis and including hemodialysis, PERITONEAL DIALYSIS, and HEMODIAFILTRATION.",
+    "why": "'Transition to dialysis' refers to the event of starting dialysis, not the procedure itself. The SNOMED concept refers to the procedure, so the match is not exact."
+  },
+  {
+    "extracted_span": "doubling of plasma creatinine (Cr) levels",
+    "entity_name": "creatinine",
+    "offset": [1588, 1629],
+    "decision": "REJECT",
+    "preferred_term": "Creatinine",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to a change in creatinine levels (doubling), not just the substance creatinine. The SNOMED concept is for the substance only, so the match is not exact."
+  },
+  {
+    "extracted_span": "death from any cause",
+    "entity_name": "death from any cause",
+    "offset": [1669, 1689],
+    "decision": "KEEP",
+    "preferred_term": "Dead",
+    "synonyms": [
+      "Dead",
+      "Dead (finding)",
+      "Died",
+      "Has died"
+    ],
+    "definition": "Based on an ECOG score of 5",
+    "why": "The extracted span refers to death, which matches the SNOMED concept 'Dead'."
+  },
+  {
+    "extracted_span": "left ventricular hypertrophy",
+    "entity_name": "left ventricular hypertrophy",
+    "offset": [1706, 1734],
+    "decision": "KEEP",
+    "preferred_term": "Left ventricular hypertrophy",
+    "synonyms": [
+      "LV hypertrophy",
+      "LV+ - Left ventricular hypertrophy",
+      "LVH - Left ventricular hypertrophy",
+      "Left ventricular hypertrophy",
+      "Left ventricular hypertrophy (disorder)"
+    ],
+    "definition": "Enlargement of the LEFT VENTRICLE of the heart. This increase in ventricular mass is attributed to sustained abnormal pressure or volume loads and is a contributor to cardiovascular morbidity and mortality.",
+    "why": "The extracted span refers to left ventricular hypertrophy, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "changes in ECG",
+    "entity_name": "ECG",
+    "offset": [1751, 1765],
+    "decision": "KEEP",
+    "preferred_term": "Electrocardiogram finding",
+    "synonyms": [
+      "ECG observations",
+      "ECG: presence findings",
+      "ECG: presence findings (finding)",
+      "EKG finding",
+      "Electrocardiogram finding",
+      "Finding present on electrocardiogram",
+      "Finding present on electrocardiogram (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to findings or changes on ECG, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "proteinuria",
+    "entity_name": "proteinuria",
+    "offset": [1782, 1793],
+    "decision": "KEEP",
+    "preferred_term": "Proteinuria",
+    "synonyms": [
+      "Abnormal presence of protein in urine",
+      "Albuminuria",
+      "Proteinuria",
+      "Proteinuria (finding)"
+    ],
+    "definition": "The presence of proteins in the urine, an indicator of KIDNEY DISEASES.",
+    "why": "The extracted span refers to proteinuria, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "B-type natriuretic peptide (BNP)",
+    "entity_name": "BNP",
+    "offset": [1810, 1842],
+    "decision": "KEEP",
+    "preferred_term": "B-type natriuretic peptide",
+    "synonyms": [
+      "B-type natriuretic peptide",
+      "Brain natriuretic peptide",
+      "Brain natriuretic peptide (substance)",
+      "Natriuretic Peptide B Type",
+      "Natriuretic peptide B Type"
+    ],
+    "definition": "A PEPTIDE that is secreted by the BRAIN and the HEART ATRIA, stored mainly in cardiac ventricular MYOCARDIUM. It can cause NATRIURESIS; DIURESIS; VASODILATION; and inhibits secretion of RENIN and ALDOSTERONE. It improves heart function. It contains 32 AMINO ACIDS.",
+    "why": "The extracted span refers to B-type natriuretic peptide (BNP), which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "heart failure symptoms",
+    "entity_name": "heart failure symptoms",
+    "offset": [1859, 1881],
+    "decision": "REJECT",
+    "preferred_term": "Symptomatic congestive heart failure",
+    "synonyms": [
+      "Symptomatic congestive heart failure",
+      "Symptomatic congestive heart failure (disorder)"
+    ],
+    "definition": null,
+    "why": "'Heart failure symptoms' refers to symptoms of heart failure, not the diagnosis of symptomatic heart failure. The SNOMED concept refers to the diagnosis, so the match is not exact."
+  },
+  {
+    "extracted_span": "heart failure syndrome (edema, rales on auscultation)",
+    "entity_name": "heart failure syndrome",
+    "offset": [1898, 1951],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span refers to heart failure syndrome, which matches the SNOMED concept for heart failure."
+  },
+  {
+    "extracted_span": "edema",
+    "entity_name": "edema",
+    "offset": [1922, 1927],
+    "decision": "KEEP",
+    "preferred_term": "Edema",
+    "synonyms": [
+      "Edema",
+      "Edema (finding)",
+      "Interstitial edema",
+      "Interstitial oedema",
+      "Oedema"
+    ],
+    "definition": "Abnormal fluid accumulation in TISSUES or body cavities. Most cases of edema are present under the SKIN in SUBCUTANEOUS TISSUE.",
+    "why": "The extracted span refers to edema, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "rales on auscultation",
+    "entity_name": "rales on auscultation",
+    "offset": [1929, 1950],
+    "decision": "KEEP",
+    "preferred_term": "Respiratory crackles",
+    "synonyms": [
+      "Rales",
+      "Respiratory crackles",
+      "Respiratory crackles (finding)",
+      "Respiratory crepitations"
+    ],
+    "definition": "Abnormal breath sounds (crackles) heard on auscultation, indicating inflammation, fluid, or infection of the lung.",
+    "why": "The extracted span refers to rales (crackles) on auscultation, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "blood pressure and heart rate",
+    "entity_name": "heart rate",
+    "offset": [1968, 1997],
+    "decision": "REJECT",
+    "preferred_term": "Heart rate",
+    "synonyms": [
+      "Cardiac rate",
+      "Heart rate",
+      "Heart rate (observable entity)"
+    ],
+    "definition": "The number of times the HEART VENTRICLES contract per unit of time, usually per minute.",
+    "why": "The extracted span includes both blood pressure and heart rate, but the SNOMED concept is only for heart rate. The match is not exact."
+  }
+]

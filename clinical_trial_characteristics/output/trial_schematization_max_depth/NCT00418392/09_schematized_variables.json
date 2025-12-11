@@ -1,0 +1,216 @@
+{
+  "trial_id": "NCT00418392",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_spontaneous_pneumothorax_inthefuture": {
+        "conceptId": "80423007",
+        "preferred_term": "Spontaneous pneumothorax",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "spontaneous_pneumothorax"
+      },
+      "trial_helps_prevent_pneumothorax_inthefuture": {
+        "conceptId": "36118008",
+        "preferred_term": "Pneumothorax",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_spontaneous_pneumothorax_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumothorax"
+      },
+      "trial_helps_prevent_disorder_of_pleura_and_pleural_cavity_inthefuture": {
+        "conceptId": "233635001",
+        "preferred_term": "Disorder of pleura and pleural cavity",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_spontaneous_pneumothorax_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_pleura_and_pleural_cavity"
+      },
+      "trial_helps_prevent_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_spontaneous_pneumothorax_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_prevent_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_spontaneous_pneumothorax_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_minocycline_containing_product_in_parenteral_dose_form": {
+        "conceptId": "425427001",
+        "preferred_term": "Minocycline-containing product in parenteral dose form",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "minocycline_containing_product_in_parenteral_dose_form"
+      },
+      "trial_uses_product_manufactured_as_parenteral_dose_form": {
+        "conceptId": "440132002",
+        "preferred_term": "Product manufactured as parenteral dose form",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_minocycline_containing_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "product_manufactured_as_parenteral_dose_form"
+      },
+      "trial_uses_minocycline_containing_product": {
+        "conceptId": "13512003",
+        "preferred_term": "Minocycline-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_minocycline_containing_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "minocycline_containing_product"
+      },
+      "trial_uses_tetracycline_structure_containing_product": {
+        "conceptId": "771259006",
+        "preferred_term": "Tetracycline structure-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_minocycline_containing_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "tetracycline_structure_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_minocycline_containing_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_minocycline_containing_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_minocycline_containing_product_in_parenteral_dose_form",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_therapeutic_aspiration_procedure": {
+        "conceptId": "182527001",
+        "preferred_term": "Therapeutic aspiration procedure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "therapeutic_aspiration_procedure"
+      },
+      "trial_uses_therapeutic_procedure": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_therapeutic_aspiration_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_uses_aspiration": {
+        "conceptId": "14766002",
+        "preferred_term": "Aspiration",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_therapeutic_aspiration_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "aspiration"
+      },
+      "trial_uses_procedure_by_intent": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_therapeutic_aspiration_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_uses_extraction": {
+        "conceptId": "62972009",
+        "preferred_term": "Extraction",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_therapeutic_aspiration_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "extraction"
+      },
+      "trial_uses_removal": {
+        "conceptId": "118292001",
+        "preferred_term": "Removal",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_therapeutic_aspiration_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "removal"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    },
+    "active_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    },
+    "comparator_intervention": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

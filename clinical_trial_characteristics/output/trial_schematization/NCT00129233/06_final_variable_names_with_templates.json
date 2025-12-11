@@ -1,0 +1,385 @@
+{
+  "original_text": "{\"id\": \"NCT00129233\", \"title\": \"Comparison of Valsartan With Amlodipine in Hypertensive Patients With Glucose Intolerance\", \"summary\": \"Various guidelines recommended angiotensin converting enzyme (ACE) inhibitors or angiotensin \\u2161 receptor-1 blockers (ARBs) for hypertensive patients with diabetes on the basis of the cardiac- and reno-protective effects of these drugs. However, these recommendations could not be extrapolated to Japanese patients, because Japan has been known as a country with a low incidence of coronary artery disease and a high incidence of cerebrovascular disease. Furthermore, calcium channel blockers (CCBs) also were protective against renal function as well as ACE inhibitors in Japanese diabetic hypertensive patients. This study will test whether ARBs or CCBs are superior in treating Japanese diabetic hypertensive patients.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Clinical diagnosis of hypertension\\n* Clinical diagnosis of type 2 diabetes or impaired glucose tolerance\\n\\nExclusion Criteria:\\n\\n* History of congestive heart failure, myocardial infarction, or coronary revascularization in the recent 6 months.\\n* Taking calcium channel blocker for the purpose of angina pectoris\\n* Reduced ejection fraction (\\\\< 40%)\\n* Second- or third-degree of atrioventricular block\\n* Severe hypertension (\\\\> 200/110 mmHg) or secondary hypertension\\n* History of stroke in the recent 6 months\\n* Serum creatinine \\\\> 2.5 mg/dl\\n* Estimated survival duration less than 3 years due to other conditions\\n* Pregnant woman or possibly pregnant woman\", \"conditions\": [\"Hypertension\", \"Type 2 Diabetes Mellitus\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"PREVENTION\", \"status\": \"COMPLETED\", \"sponsor_name\": \"Nagoya University\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Department of Cardiology, Nagoya University Graduate School of Medicine\", \"city\": \"Nagoya\", \"state\": \"Aichi-ken\", \"zip\": \"466-8550\", \"country\": \"Japan\", \"geoPoint\": {\"lat\": 35.18147, \"lon\": 136.90641}}], \"phases\": [\"PHASE4\"], \"enrollment\": 1150, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Composite cardiovascular events including fatal or non-fatal myocardial infarction, fatal or non-fatal stroke, admission due to heart failure, coronary intervention and sudden cardiac death\", \"timeFrame\": \"At least 3 years of mean follow up period\"}], \"secondaryOutcomes\": [{\"measure\": \"total death\", \"timeFrame\": \"At least 3 years of mean follow up period\"}, {\"measure\": \"cardiac function evaluated by ultrasonography\", \"timeFrame\": \"At least 3 years of mean follow up period\"}, {\"measure\": \"incidence of atrial fibrillation/flutter\", \"timeFrame\": \"At least 3 years of mean follow up period\"}, {\"measure\": \"control of blood glucose\", \"timeFrame\": \"At least 3 years of mean follow up period\"}, {\"measure\": \"renal function\", \"timeFrame\": \"At least 3 years of mean follow up period\"}]}, \"intervention_types\": [\"DRUG\"], \"risk\": \"MEDIUM\", \"interventions\": [{\"type\": \"DRUG\", \"name\": \"Valsartan\", \"description\": \"valsartan 80 to 160 mg daily\", \"armGroupLabels\": [\"Valsartan\"]}, {\"type\": \"DRUG\", \"name\": \"Amlodipine\", \"description\": \"Amlodipine 5 to 10 mg daily.\", \"armGroupLabels\": [\"Amlodipine\"]}]}",
+  "coded_variables": {
+    "trial_uses_valsartan_containing_product": {
+      "conceptId": "108581009",
+      "preferred_term": "Valsartan-containing product",
+      "fully_specified_name": "Product containing valsartan (medicinal product)",
+      "context_role": "active_intervention",
+      "extracted_span": "Valsartan",
+      "entity_name": "Valsartan",
+      "type": "Medicinal Product",
+      "offset": [
+        46,
+        55
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "valsartan_containing_product"
+      },
+      "entity_canonical_form": "valsartan_containing_product",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_uses_control_amlodipine_containing_product_inthefuture": {
+      "conceptId": "108537001",
+      "preferred_term": "Amlodipine-containing product",
+      "fully_specified_name": "Product containing amlodipine (medicinal product)",
+      "context_role": "comparator_intervention",
+      "extracted_span": "Amlodipine",
+      "entity_name": "Amlodipine",
+      "type": "Medicinal Product",
+      "offset": [
+        61,
+        71
+      ],
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "amlodipine_containing_product"
+      },
+      "entity_canonical_form": "amlodipine_containing_product",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_hypertensive_disorder_inthefuture": {
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Hypertension",
+      "entity_name": "Hypertension",
+      "type": "Clinical finding",
+      "offset": [
+        935,
+        947
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "entity_canonical_form": "hypertensive_disorder",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_type_2_diabetes_mellitus_inthefuture": {
+      "conceptId": "44054006",
+      "preferred_term": "Type 2 diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus type 2 (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Type 2 Diabetes Mellitus",
+      "entity_name": "Type 2 Diabetes Mellitus",
+      "type": "Clinical finding",
+      "offset": [
+        1620,
+        1644
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "entity_canonical_form": "type_2_diabetes_mellitus",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_angiotensin_converting_enzyme_inhibitor_inthefuture": {
+      "conceptId": "372733002",
+      "preferred_term": "Angiotensin-converting enzyme inhibitor",
+      "fully_specified_name": "Substance with angiotensin-converting enzyme inhibitor mechanism of action (substance)",
+      "context_role": "secondary_goal",
+      "extracted_span": "angiotensin converting enzyme (ACE) inhibitors",
+      "entity_name": "ACE inhibitors",
+      "type": "Substance",
+      "offset": [
+        167,
+        213
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor"
+      },
+      "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_calcium_channel_blocker_inthefuture": {
+      "conceptId": "373304005",
+      "preferred_term": "Calcium channel blocker",
+      "fully_specified_name": "Substance with calcium channel blocker mechanism of action (substance)",
+      "context_role": "secondary_goal",
+      "extracted_span": "calcium channel blockers (CCBs)",
+      "entity_name": "calcium channel blockers (CCBs)",
+      "type": "Substance",
+      "offset": [
+        607,
+        638
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "calcium_channel_blocker"
+      },
+      "entity_canonical_form": "calcium_channel_blocker",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_diabetes_mellitus_inthefuture": {
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "diabetes",
+      "entity_name": "diabetes",
+      "type": "Clinical finding",
+      "offset": [
+        294,
+        302
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "entity_canonical_form": "diabetes_mellitus",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_disorder_of_coronary_artery_inthefuture": {
+      "conceptId": "414024009",
+      "preferred_term": "Disorder of coronary artery",
+      "fully_specified_name": "Disorder of coronary artery (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "coronary artery disease",
+      "entity_name": "coronary artery disease",
+      "type": "Clinical finding",
+      "offset": [
+        521,
+        544
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_coronary_artery"
+      },
+      "entity_canonical_form": "disorder_of_coronary_artery",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_cerebrovascular_disease_inthefuture": {
+      "conceptId": "62914000",
+      "preferred_term": "Cerebrovascular disease",
+      "fully_specified_name": "Cerebrovascular disease (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "cerebrovascular disease",
+      "entity_name": "cerebrovascular disease",
+      "type": "Clinical finding",
+      "offset": [
+        569,
+        592
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "entity_canonical_form": "cerebrovascular_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_monitor_renal_function_inthefuture": {
+      "conceptId": "11953005",
+      "preferred_term": "Renal function",
+      "fully_specified_name": "Renal function (observable entity)",
+      "context_role": "secondary_goal",
+      "extracted_span": "renal function",
+      "entity_name": "renal function",
+      "type": "Observable entity",
+      "offset": [
+        668,
+        682
+      ],
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_function"
+      },
+      "entity_canonical_form": "renal_function",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_renal_function_inthefuture3years": {
+      "conceptId": "11953005",
+      "preferred_term": "Renal function",
+      "fully_specified_name": "Renal function (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "renal function",
+      "entity_name": "renal function",
+      "type": "Observable entity",
+      "offset": [
+        2866,
+        2880
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3years",
+        "entity_canonical_form": "renal_function"
+      },
+      "entity_canonical_form": "renal_function",
+      "timeframe": "inthefuture3years",
+      "likelihood": ""
+    },
+    "trial_helps_treat_impaired_glucose_tolerance_inthefuture": {
+      "conceptId": "9414007",
+      "preferred_term": "Impaired glucose tolerance",
+      "fully_specified_name": "Impaired glucose tolerance (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "impaired glucose tolerance",
+      "entity_name": "impaired glucose tolerance",
+      "type": "Clinical finding",
+      "offset": [
+        992,
+        1018
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "impaired_glucose_tolerance"
+      },
+      "entity_canonical_form": "impaired_glucose_tolerance",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_congestive_heart_failure_inthefuture": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "congestive heart failure",
+      "entity_name": "congestive heart failure",
+      "type": "Clinical finding",
+      "offset": [
+        1058,
+        1082
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congestive_heart_failure"
+      },
+      "entity_canonical_form": "congestive_heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_myocardial_infarction_inthefuture": {
+      "conceptId": "22298006",
+      "preferred_term": "Myocardial infarction",
+      "fully_specified_name": "Myocardial infarction (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "myocardial infarction",
+      "entity_name": "myocardial infarction",
+      "type": "Clinical finding",
+      "offset": [
+        1084,
+        1105
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "entity_canonical_form": "myocardial_infarction",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_myocardial_revascularization_inthefuture": {
+      "conceptId": "275227003",
+      "preferred_term": "Myocardial revascularization",
+      "fully_specified_name": "Myocardial revascularization (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "coronary revascularization",
+      "entity_name": "coronary revascularization",
+      "type": "Procedure",
+      "offset": [
+        1110,
+        1136
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_revascularization"
+      },
+      "entity_canonical_form": "myocardial_revascularization",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_angina_pectoris_inthefuture": {
+      "conceptId": "194828000",
+      "preferred_term": "Angina pectoris",
+      "fully_specified_name": "Angina (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "angina pectoris",
+      "entity_name": "angina pectoris",
+      "type": "Clinical finding",
+      "offset": [
+        1214,
+        1229
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angina_pectoris"
+      },
+      "entity_canonical_form": "angina_pectoris",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_secondary_hypertension_inthefuture": {
+      "conceptId": "31992008",
+      "preferred_term": "Secondary hypertension",
+      "fully_specified_name": "Secondary hypertension (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "secondary hypertension",
+      "entity_name": "secondary hypertension",
+      "type": "Clinical finding",
+      "offset": [
+        1367,
+        1389
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "secondary_hypertension"
+      },
+      "entity_canonical_form": "secondary_hypertension",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_sudden_cardiac_death_inthefuture3years": {
+      "conceptId": "95281009",
+      "preferred_term": "Sudden cardiac death",
+      "fully_specified_name": "Sudden cardiac death (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "sudden cardiac death",
+      "entity_name": "sudden cardiac death",
+      "type": "Clinical finding",
+      "offset": [
+        2328,
+        2348
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3years",
+        "entity_canonical_form": "sudden_cardiac_death"
+      },
+      "entity_canonical_form": "sudden_cardiac_death",
+      "timeframe": "inthefuture3years",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 18
+  }
+}

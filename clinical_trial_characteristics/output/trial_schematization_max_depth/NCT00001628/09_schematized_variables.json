@@ -1,0 +1,1070 @@
+{
+  "trial_id": "NCT00001628",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_blood_pressure_inthefuture": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_helps_monitor_blood_plasma_volume_inthefuture": {
+        "conceptId": "47678007",
+        "preferred_term": "Blood plasma volume",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_plasma_volume"
+      },
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_heart_failure_inthefuture": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_helps_treat_myocardial_infarction_inthefuture": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_helps_monitor_angiotensin_ii_inthefuture": {
+        "conceptId": "85267009",
+        "preferred_term": "Angiotensin II",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiotensin_ii"
+      },
+      "trial_helps_monitor_vasomotor_function_inthefuture": {
+        "conceptId": "3962002",
+        "preferred_term": "Vasomotor function",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vasomotor_function"
+      },
+      "trial_helps_treat_atherosclerosis_of_artery_inthefuture": {
+        "conceptId": "441574008",
+        "preferred_term": "Atherosclerosis of artery",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atherosclerosis_of_artery"
+      },
+      "trial_helps_treat_congestive_heart_failure_inthefuture": {
+        "conceptId": "42343007",
+        "preferred_term": "Congestive heart failure",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congestive_heart_failure"
+      },
+      "trial_helps_monitor_cardiovascular_measure_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_helps_monitor_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_extracellular_fluid_volume_inthefuture": {
+        "conceptId": "816083005",
+        "preferred_term": "Extracellular fluid volume",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_plasma_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "extracellular_fluid_volume"
+      },
+      "trial_helps_monitor_feature_of_circulating_blood_inthefuture": {
+        "conceptId": "416251000",
+        "preferred_term": "Feature of circulating blood",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_plasma_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_circulating_blood"
+      },
+      "trial_helps_monitor_fluid_observable_inthefuture": {
+        "conceptId": "396277003",
+        "preferred_term": "Fluid observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_plasma_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fluid_observable"
+      },
+      "trial_helps_monitor_feature_of_entity_inthefuture": {
+        "conceptId": "414237002",
+        "preferred_term": "Feature of entity",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_plasma_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_entity"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_cardiac_function_inthefuture": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_treat_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_treat_myocardial_necrosis_inthefuture": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_helps_treat_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_treat_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_treat_necrosis_of_anatomical_site_inthefuture": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_helps_treat_myocardial_lesion_inthefuture": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_helps_treat_myocardial_disease_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_treat_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_monitor_protein_inthefuture": {
+        "conceptId": "88878007",
+        "preferred_term": "Protein",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protein"
+      },
+      "trial_helps_monitor_polypeptide_hormone_inthefuture": {
+        "conceptId": "37276002",
+        "preferred_term": "Polypeptide hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "polypeptide_hormone"
+      },
+      "trial_helps_monitor_angiotensin_inthefuture": {
+        "conceptId": "9974009",
+        "preferred_term": "Angiotensin",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiotensin"
+      },
+      "trial_helps_monitor_peptide_hormone_inthefuture": {
+        "conceptId": "768009002",
+        "preferred_term": "Peptide hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peptide_hormone"
+      },
+      "trial_helps_monitor_protein_and_or_protein_derivative_inthefuture": {
+        "conceptId": "735252001",
+        "preferred_term": "Protein and/or protein derivative",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protein_and_or_protein_derivative"
+      },
+      "trial_helps_monitor_polypeptide_inthefuture": {
+        "conceptId": "70354003",
+        "preferred_term": "Polypeptide",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "polypeptide"
+      },
+      "trial_helps_monitor_hormone_inthefuture": {
+        "conceptId": "87568004",
+        "preferred_term": "Hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hormone"
+      },
+      "trial_helps_monitor_biological_substance_inthefuture": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_helps_monitor_peptide_inthefuture": {
+        "conceptId": "52642002",
+        "preferred_term": "Peptide",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peptide"
+      },
+      "trial_helps_monitor_molecular_messenger_inthefuture": {
+        "conceptId": "771388005",
+        "preferred_term": "Molecular messenger",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "molecular_messenger"
+      },
+      "trial_helps_monitor_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_helps_monitor_substituted_amide_inthefuture": {
+        "conceptId": "415664003",
+        "preferred_term": "Substituted amide",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_ii_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substituted_amide"
+      },
+      "trial_helps_monitor_vascular_function_inthefuture": {
+        "conceptId": "106075002",
+        "preferred_term": "Vascular function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_vasomotor_function_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_function"
+      },
+      "trial_helps_monitor_cardiovascular_function_inthefuture": {
+        "conceptId": "70337006",
+        "preferred_term": "Cardiovascular function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_vasomotor_function_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_function"
+      },
+      "trial_helps_monitor_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_vasomotor_function_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_treat_arteriosclerotic_vascular_disease_inthefuture": {
+        "conceptId": "72092001",
+        "preferred_term": "Arteriosclerotic vascular disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "arteriosclerotic_vascular_disease"
+      },
+      "trial_helps_treat_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_treat_vascular_degeneration_inthefuture": {
+        "conceptId": "280871000",
+        "preferred_term": "Vascular degeneration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_degeneration"
+      },
+      "trial_helps_treat_degenerative_disorder_inthefuture": {
+        "conceptId": "362975008",
+        "preferred_term": "Degenerative disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "degenerative_disorder"
+      },
+      "trial_helps_treat_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_treat_disorder_of_cardiac_ventricle_inthefuture": {
+        "conceptId": "415991003",
+        "preferred_term": "Disorder of cardiac ventricle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiac_ventricle"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_cardiac_catheterization_inthefuture": {
+        "conceptId": "41976001",
+        "preferred_term": "Cardiac catheterization",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_catheterization"
+      },
+      "trial_helps_monitor_catheterization_inthefuture": {
+        "conceptId": "45211000",
+        "preferred_term": "Catheterization",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "catheterization"
+      },
+      "trial_helps_monitor_pregnancy_inthefuture": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_helps_monitor_lactation_inthefuture": {
+        "conceptId": "63158009",
+        "preferred_term": "Lactation",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lactation"
+      },
+      "trial_helps_monitor_biomedical_equipment_procedure_inthefuture": {
+        "conceptId": "710955000",
+        "preferred_term": "Biomedical equipment procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "biomedical_equipment_procedure"
+      },
+      "trial_helps_monitor_procedure_on_heart_inthefuture": {
+        "conceptId": "118797008",
+        "preferred_term": "Procedure on heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_heart"
+      },
+      "trial_helps_monitor_cannula_or_catheter_procedure_inthefuture": {
+        "conceptId": "1344997009",
+        "preferred_term": "Cannula or catheter procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cannula_or_catheter_procedure"
+      },
+      "trial_helps_monitor_cannulation_or_catheterization_inthefuture": {
+        "conceptId": "1344996000",
+        "preferred_term": "Cannulation or catheterization",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cannulation_or_catheterization"
+      },
+      "trial_helps_monitor_insertion_procedure_inthefuture": {
+        "conceptId": "782901001",
+        "preferred_term": "Insertion procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "insertion_procedure"
+      },
+      "trial_helps_monitor_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_helps_monitor_procedure_on_mediastinum_inthefuture": {
+        "conceptId": "118696008",
+        "preferred_term": "Procedure on mediastinum",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_mediastinum"
+      },
+      "trial_helps_monitor_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_helps_monitor_introduction_procedure_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_helps_monitor_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_monitor_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_monitor_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_monitor_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_catheterization_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_monitor_finding_related_to_pregnancy_inthefuture": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_helps_monitor_pregnancy_childbirth_and_puerperium_finding_inthefuture": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      },
+      "trial_helps_monitor_breast_function_inthefuture": {
+        "conceptId": "33769005",
+        "preferred_term": "Breast function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_lactation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breast_function"
+      }
+    },
+    "beneficial_effect": {
+      "trial_can_reduce_myocardial_infarction_unknown_inthefuture": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_can_reduce_ischemic_heart_disease_{likelihood}_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_can_reduce_myocardial_necrosis_{likelihood}_inthefuture": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_can_reduce_structural_disorder_of_heart_{likelihood}_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_can_reduce_injury_of_heart_{likelihood}_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_can_reduce_necrosis_of_anatomical_site_{likelihood}_inthefuture": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_can_reduce_myocardial_lesion_{likelihood}_inthefuture": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_can_reduce_myocardial_disease_{likelihood}_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_can_reduce_heart_disease_{likelihood}_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_can_reduce_traumatic_or_non_traumatic_injury_{likelihood}_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_can_reduce_injury_of_intrathoracic_organ_{likelihood}_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_can_reduce_cardiovascular_injury_{likelihood}_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_myocardial_infarction_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product": {
+        "conceptId": "41549009",
+        "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist": {
+        "conceptId": "372913009",
+        "preferred_term": "Angiotensin II receptor antagonist",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist"
+      },
+      "trial_uses_peptide_hydrolase_inhibitor_containing_product": {
+        "conceptId": "422745008",
+        "preferred_term": "Peptide hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_hydrolase_inhibitor_containing_product": {
+        "conceptId": "427395002",
+        "preferred_term": "Hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_enzyme_inhibitor_containing_product": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_renin_angiotensin_system_inhibitor": {
+        "conceptId": "866173006",
+        "preferred_term": "Renin-angiotensin system inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "renin_angiotensin_system_inhibitor"
+      },
+      "trial_uses_antihormone": {
+        "conceptId": "103022008",
+        "preferred_term": "Antihormone",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "antihormone"
+      },
+      "trial_uses_enzyme_inhibitor": {
+        "conceptId": "407312007",
+        "preferred_term": "Enzyme inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_receptor_antagonist": {
+        "conceptId": "771382006",
+        "preferred_term": "Receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "receptor_antagonist"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_uses_effector": {
+        "conceptId": "771387000",
+        "preferred_term": "Effector",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "effector"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 52,
+      "original_variables": 8,
+      "entailed_variables": 44
+    },
+    "secondary_goal": {
+      "total_variables": 20,
+      "original_variables": 3,
+      "entailed_variables": 17
+    },
+    "beneficial_effect": {
+      "total_variables": 12,
+      "original_variables": 1,
+      "entailed_variables": 11
+    },
+    "active_intervention": {
+      "total_variables": 14,
+      "original_variables": 2,
+      "entailed_variables": 12
+    }
+  }
+}

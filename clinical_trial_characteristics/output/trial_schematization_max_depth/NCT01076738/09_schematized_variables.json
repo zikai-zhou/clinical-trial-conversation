@@ -1,0 +1,776 @@
+{
+  "trial_id": "NCT01076738",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_acute_coronary_syndrome_inthefuture": {
+        "conceptId": "394659003",
+        "preferred_term": "Acute coronary syndrome",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "trial_helps_monitor_peripheral_arterial_disease_inthefuture": {
+        "conceptId": "840580004",
+        "preferred_term": "Peripheral arterial disease",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_disease"
+      },
+      "trial_helps_monitor_peripheral_vascular_disease_inthefuture": {
+        "conceptId": "400047006",
+        "preferred_term": "Peripheral vascular disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_vascular_disease"
+      },
+      "trial_helps_monitor_ischemic_stroke_inthefuture": {
+        "conceptId": "422504002",
+        "preferred_term": "Ischemic stroke",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_stroke"
+      },
+      "trial_helps_monitor_acute_ischemic_heart_disease_inthefuture": {
+        "conceptId": "413439005",
+        "preferred_term": "Acute ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_ischemic_heart_disease"
+      },
+      "trial_helps_monitor_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_monitor_acute_heart_disease_inthefuture": {
+        "conceptId": "127337006",
+        "preferred_term": "Acute heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_heart_disease"
+      },
+      "trial_helps_monitor_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_monitor_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_monitor_acute_disease_of_cardiovascular_system_inthefuture": {
+        "conceptId": "128487001",
+        "preferred_term": "Acute disease of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease_of_cardiovascular_system"
+      },
+      "trial_helps_monitor_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_monitor_disease_of_non_coronary_systemic_artery_inthefuture": {
+        "conceptId": "473449006",
+        "preferred_term": "Disease of non-coronary systemic artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_non_coronary_systemic_artery"
+      },
+      "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_monitor_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_monitor_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_monitor_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_monitor_necrosis_of_anatomical_site_inthefuture": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_helps_monitor_ischemic_encephalopathy_inthefuture": {
+        "conceptId": "389100007",
+        "preferred_term": "Ischemic encephalopathy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_encephalopathy"
+      },
+      "trial_helps_monitor_cerebrovascular_accident_inthefuture": {
+        "conceptId": "230690007",
+        "preferred_term": "Cerebrovascular accident",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "trial_helps_monitor_central_nervous_system_complication_inthefuture": {
+        "conceptId": "87536007",
+        "preferred_term": "Central nervous system complication",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "central_nervous_system_complication"
+      },
+      "trial_helps_monitor_disorder_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_helps_monitor_lesion_of_brain_inthefuture": {
+        "conceptId": "301766008",
+        "preferred_term": "Lesion of brain",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_brain"
+      },
+      "trial_helps_monitor_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_monitor_traumatic_or_nontraumatic_brain_injury_inthefuture": {
+        "conceptId": "127294003",
+        "preferred_term": "Traumatic or nontraumatic brain injury",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_nontraumatic_brain_injury"
+      },
+      "trial_helps_monitor_cerebrovascular_disease_inthefuture": {
+        "conceptId": "62914000",
+        "preferred_term": "Cerebrovascular disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "trial_helps_monitor_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_monitor_disorder_of_brain_inthefuture": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_helps_monitor_disorder_of_nervous_system_inthefuture": {
+        "conceptId": "118940003",
+        "preferred_term": "Disorder of nervous system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_nervous_system"
+      },
+      "trial_helps_monitor_injury_of_central_nervous_system_inthefuture": {
+        "conceptId": "128126004",
+        "preferred_term": "Injury of central nervous system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_central_nervous_system"
+      },
+      "trial_helps_monitor_intracranial_injury_inthefuture": {
+        "conceptId": "127296001",
+        "preferred_term": "Intracranial injury",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_ischemic_stroke_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intracranial_injury"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_ankle_brachial_pressure_index_inthefuture12weeks": {
+        "conceptId": "446841001",
+        "preferred_term": "Ankle brachial pressure index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "ankle_brachial_pressure_index"
+      },
+      "trial_measures_change_in_toe_brachial_pressure_index_inthefuture": {
+        "conceptId": "707205007",
+        "preferred_term": "Toe brachial pressure index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "toe_brachial_pressure_index"
+      },
+      "trial_measures_duplex_ultrasonography_inthefuture": {
+        "conceptId": "1177191006",
+        "preferred_term": "Duplex ultrasonography",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "duplex_ultrasonography"
+      },
+      "trial_measures_angiography_using_contrast_inthefuture": {
+        "conceptId": "446030004",
+        "preferred_term": "Angiography using contrast",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography_using_contrast"
+      },
+      "trial_measures_atherectomy_inthefuture": {
+        "conceptId": "6832004",
+        "preferred_term": "Atherectomy",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atherectomy"
+      },
+      "trial_measures_amputation_inthefuture": {
+        "conceptId": "81723002",
+        "preferred_term": "Amputation",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "amputation"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture12weeks": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_ankle_brachial_pressure_index_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture12weeks": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_ankle_brachial_pressure_index_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture12weeks": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_ankle_brachial_pressure_index_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture12weeks": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_ankle_brachial_pressure_index_inthefuture12weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12weeks",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_toe_brachial_pressure_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_toe_brachial_pressure_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_toe_brachial_pressure_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_toe_brachial_pressure_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_doppler_ultrasonography_inthefuture": {
+        "conceptId": "1187106001",
+        "preferred_term": "Doppler ultrasonography",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "doppler_ultrasonography"
+      },
+      "trial_measures_ultrasound_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "108283006",
+        "preferred_term": "Ultrasound procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ultrasound_procedure_on_cardiovascular_system"
+      },
+      "trial_measures_echography_b_scan_inthefuture": {
+        "conceptId": "78013004",
+        "preferred_term": "Echography, B-scan",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "echography_b_scan"
+      },
+      "trial_measures_imaging_of_cardiovascular_system_inthefuture": {
+        "conceptId": "1337998006",
+        "preferred_term": "Imaging of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_cardiovascular_system"
+      },
+      "trial_measures_ultrasound_studies_of_systems_inthefuture": {
+        "conceptId": "303911009",
+        "preferred_term": "Ultrasound studies of systems",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ultrasound_studies_of_systems"
+      },
+      "trial_measures_ultrasonography_inthefuture": {
+        "conceptId": "16310003",
+        "preferred_term": "Ultrasonography",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ultrasonography"
+      },
+      "trial_measures_doppler_ultrasound_inthefuture": {
+        "conceptId": "765172009",
+        "preferred_term": "Doppler ultrasound",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "doppler_ultrasound"
+      },
+      "trial_measures_ultrasound_studies_by_site_inthefuture": {
+        "conceptId": "363335003",
+        "preferred_term": "Ultrasound studies by site",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ultrasound_studies_by_site"
+      },
+      "trial_measures_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_measures_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_measures_cardiovascular_investigation_inthefuture": {
+        "conceptId": "276341003",
+        "preferred_term": "Cardiovascular investigation",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_duplex_ultrasonography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_investigation"
+      },
+      "trial_measures_angiography_of_artery_inthefuture": {
+        "conceptId": "129118002",
+        "preferred_term": "Angiography of artery",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_angiography_using_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography_of_artery"
+      },
+      "trial_measures_procedure_on_artery_inthefuture": {
+        "conceptId": "118805000",
+        "preferred_term": "Procedure on artery",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_angiography_using_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_artery"
+      },
+      "trial_measures_angiography_inthefuture": {
+        "conceptId": "77343006",
+        "preferred_term": "Angiography",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_angiography_using_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography"
+      },
+      "trial_measures_procedure_on_blood_vessel_inthefuture": {
+        "conceptId": "118804001",
+        "preferred_term": "Procedure on blood vessel",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_angiography_using_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_blood_vessel"
+      },
+      "trial_measures_imaging_of_soft_tissue_inthefuture": {
+        "conceptId": "414457001",
+        "preferred_term": "Imaging of soft tissue",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_angiography_using_contrast_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_soft_tissue"
+      },
+      "trial_measures_excision_inthefuture": {
+        "conceptId": "65801008",
+        "preferred_term": "Excision",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "excision"
+      },
+      "trial_measures_vascular_surgery_procedure_inthefuture": {
+        "conceptId": "30904006",
+        "preferred_term": "Vascular surgery procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_surgery_procedure"
+      },
+      "trial_measures_surgical_removal_inthefuture": {
+        "conceptId": "128303001",
+        "preferred_term": "Surgical removal",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_removal"
+      },
+      "trial_measures_surgical_procedure_on_soft_tissue_inthefuture": {
+        "conceptId": "373351007",
+        "preferred_term": "Surgical procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure_on_soft_tissue"
+      },
+      "trial_measures_cardiovascular_surgical_procedure_inthefuture": {
+        "conceptId": "112802009",
+        "preferred_term": "Cardiovascular surgical procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_surgical_procedure"
+      },
+      "trial_measures_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_measures_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_measures_removal_inthefuture": {
+        "conceptId": "118292001",
+        "preferred_term": "Removal",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "removal"
+      },
+      "trial_measures_procedure_on_soft_tissue_inthefuture": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_measures_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_atherectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 30,
+      "original_variables": 3,
+      "entailed_variables": 27
+    },
+    "endpoint": {
+      "total_variables": 41,
+      "original_variables": 6,
+      "entailed_variables": 35
+    }
+  }
+}

@@ -1,0 +1,906 @@
+{
+  "original_text": "{\"id\": \"NCT00878475\", \"title\": \"Dyspnea and Biomarkers in a Prehospital Setting\", \"summary\": \"In patients presenting with acute dyspnea in a pre-hospital setting, the early and correct diagnosis may present a significant clinical challenge. Physical examination, chest radiography, electrocardiography, and standard biological tests often fail to accurately differentiate heart failure (HF) from pulmonary causes of dyspnea. Timely differentiation of HF from other causes of dyspnea may permit the early institution of appropriate medical therapy. Brain natriuretic peptide (BNP) and amino-terminal pro-brain natriuretic peptide (NT-proBNP) have been proposed as early markers of HF and demonstrated to be useful for diagnosing and excluding HF in the emergency department. A combination of BNP or NT-proBNP testing and standard clinical assessment has been suggested to be superior to either tool used in isolation. Some previous studies have also suggested that quantitative capnometry (QC) may be useful in differentiating between cardiac and obstructive causes of respiratory distress. Therefore, the investigators hypothesized that a new combination of NT-proBNP testing, standard clinical assessment, and partial pressure of end-tidal CO2 (PetCO2) would optimize evaluation and differentiation of acute dyspnea in a pre-hospital setting.\\n\\nThe aim of this study was to determine the accuracy of combination of QC, NT-proBNP, and clinical assessment in differentiating acute HF from obstructive pulmonary disease (COPD/asthma) as a cause of acute dyspnea in pre-hospital emergency setting.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* patient had to present with shortness of breath as the primary complaint (defined as either the sudden onset of dyspnea without history of chronic dyspnea or an increase in the severity of chronic dyspnea)\\n\\nExclusion Criteria:\\n\\n* age \\\\<18 years\\n* history of renal insufficiency, trauma, severe coronary ischemia (unless patient's predominant presentation was dyspnea), and other causes of dyspnea:\\n\\n  * pneumonia\\n  * pulmonary embolism\\n  * carcinoma\\n  * pneumothorax\\n  * pleural effusion\\n  * intoxications (drugs)\\n  * anaphylactic reactions\\n  * upper airway obstruction\\n  * bronchial stenosis\\n  * gastroesophageal reflux disorder\\n* according to the history, clinical status, and additional laboratory tests available in pre-hospital setting (D-dimer, troponin, C-reactive protein)\", \"conditions\": [\"Dyspnea\", \"Heart Failure\", \"Asthma\", \"COPD\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"Community Healthcare Center dr. Adolf Drolc Maribor (HCM)\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Health Center Maribor, Center for Emergency Medicine\", \"city\": \"Maribor\", \"zip\": \"2000\", \"country\": \"Slovenia\", \"geoPoint\": {\"lat\": 46.55583, \"lon\": 15.64593}}], \"phases\": [], \"enrollment\": 546, \"endpoints\": {}, \"intervention_types\": [], \"risk\": null, \"interventions\": []}",
+  "classified_map": {
+    "acute dyspnea|122|135": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "acute dyspnea|1303|1316": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "acute dyspnea|1547|1560": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Physical examination|241|261": {
+      "conceptId": "5880005",
+      "preferred_term": "Physical examination",
+      "fully_specified_name": "Physical examination procedure (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "Physical examination",
+      "synonyms": [
+        "Clinical examination",
+        "Examination of patient",
+        "PE - Physical examination",
+        "Physical examination",
+        "Physical examination procedure",
+        "Physical examination procedure (procedure)"
+      ],
+      "definition": "Systematic and thorough inspection of the patient for physical signs of disease or abnormality.",
+      "context_role": "secondary_goal"
+    },
+    "chest radiography|263|280": {
+      "conceptId": "399208008",
+      "preferred_term": "Plain X-ray of chest",
+      "fully_specified_name": "Plain X-ray of chest (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "chest radiography",
+      "synonyms": [
+        "CXR - Chest X-ray",
+        "Chest X-ray",
+        "Chest exclusion X-ray",
+        "Chest x-ray",
+        "Plain CXR (chest X-ray)",
+        "Plain X-ray of chest",
+        "Plain X-ray of chest (procedure)",
+        "Plain X-ray of thorax",
+        "Plain chest X-ray",
+        "Plain chest X-ray (procedure)",
+        "Radiography of chest",
+        "Radiologic examination of chest"
+      ],
+      "definition": "An x-ray examination of the chest.",
+      "context_role": "secondary_goal"
+    },
+    "electrocardiography|282|301": {
+      "conceptId": "29303009",
+      "preferred_term": "Electrocardiographic procedure",
+      "fully_specified_name": "Electrocardiographic procedure (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "electrocardiography",
+      "synonyms": [
+        "ECG (electrocardiography) procedure",
+        "EKG",
+        "Electrocardiogram",
+        "Electrocardiographic procedure",
+        "Electrocardiographic procedure (procedure)",
+        "Electrocardiography procedure"
+      ],
+      "definition": "Recording of the moment-to-moment electromotive forces of the HEART as projected onto various sites on the body's surface, delineated as a scalar function of time. The recording is monitored by a tracing on slow moving chart paper or by observing it on a cardioscope, which is a CATHODE RAY TUBE DISPLAY.",
+      "context_role": "secondary_goal"
+    },
+    "standard biological tests|307|332": {
+      "conceptId": "15220000",
+      "preferred_term": "Laboratory test",
+      "fully_specified_name": "Laboratory test (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "standard biological tests",
+      "synonyms": [
+        "Laboratory test",
+        "Laboratory test (procedure)",
+        "Laboratory test panel"
+      ],
+      "definition": "Any procedure that involves testing or manipulating a sample of blood, urine, or other body substance in a laboratory setting.",
+      "context_role": "secondary_goal"
+    },
+    "heart failure (HF)|372|390": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "heart failure",
+      "synonyms": [
+        "Cardiac failure",
+        "Cardiac insufficiency",
+        "HF - Heart failure",
+        "Heart failure",
+        "Heart failure (disorder)",
+        "Myocardial failure",
+        "Weak heart"
+      ],
+      "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+      "context_role": "primary_goal"
+    },
+    "Brain natriuretic peptide (BNP)|548|579": {
+      "conceptId": "407059007",
+      "preferred_term": "B-type natriuretic peptide",
+      "fully_specified_name": "Brain natriuretic peptide (substance)",
+      "top_type": "Substance",
+      "entity_name": "BNP",
+      "synonyms": [
+        "B-type natriuretic peptide",
+        "Brain natriuretic peptide",
+        "Brain natriuretic peptide (substance)",
+        "Natriuretic Peptide B Type",
+        "Natriuretic peptide B Type"
+      ],
+      "definition": "A PEPTIDE that is secreted by the BRAIN and the HEART ATRIA, stored mainly in cardiac ventricular MYOCARDIUM. It can cause NATRIURESIS; DIURESIS; VASODILATION; and inhibits secretion of RENIN and ALDOSTERONE. It improves heart function. It contains 32 AMINO ACIDS.",
+      "context_role": "secondary_goal"
+    },
+    "amino-terminal pro-brain natriuretic peptide (NT-proBNP)|584|640": {
+      "conceptId": "414798009",
+      "preferred_term": "N-terminal pro-B-type natriuretic peptide",
+      "fully_specified_name": "N-terminal pro-B-type natriuretic peptide (substance)",
+      "top_type": "Substance",
+      "entity_name": "NT-proBNP",
+      "synonyms": [
+        "N-BNP - N-terminal pro brain natriuretic peptide",
+        "N-terminal pro-B-type natriuretic peptide",
+        "N-terminal pro-B-type natriuretic peptide (substance)",
+        "NT-proBNP - N-terminal pro-B-type natriuretic peptide"
+      ],
+      "definition": null,
+      "context_role": "secondary_goal"
+    },
+    "standard clinical assessment|820|848": {
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "fully_specified_name": "Evaluation procedure (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "clinical assessment",
+      "synonyms": [
+        "Assessment",
+        "Clinical evaluatiion",
+        "Clinical evaluation",
+        "Clinical investigation",
+        "Evaluation procedure",
+        "Evaluation procedure (procedure)",
+        "Investigations",
+        "Patient evaluation procedure",
+        "Patient evaluation procedure (procedure)"
+      ],
+      "definition": "The act or process of a systematic and thorough examination; research, study; the process of inquiring into or following up, intended to develop facts.",
+      "context_role": "secondary_goal"
+    },
+    "standard clinical assessment|1177|1205": {
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "fully_specified_name": "Evaluation procedure (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "clinical assessment",
+      "synonyms": [
+        "Assessment",
+        "Clinical evaluatiion",
+        "Clinical evaluation",
+        "Clinical investigation",
+        "Evaluation procedure",
+        "Evaluation procedure (procedure)",
+        "Investigations",
+        "Patient evaluation procedure",
+        "Patient evaluation procedure (procedure)"
+      ],
+      "definition": "The act or process of a systematic and thorough examination; research, study; the process of inquiring into or following up, intended to develop facts.",
+      "context_role": "secondary_goal"
+    },
+    "quantitative capnometry (QC)|964|992": {
+      "conceptId": "284029005",
+      "preferred_term": "Respired carbon dioxide monitoring",
+      "fully_specified_name": "Respired carbon dioxide monitoring (regime/therapy)",
+      "top_type": "Regime / therapy",
+      "entity_name": "quantitative capnometry (QC)",
+      "synonyms": [
+        "Capnography monitoring",
+        "Carbon dioxide monitoring",
+        "Respired carbon dioxide monitoring",
+        "Respired carbon dioxide monitoring (procedure)",
+        "Respired carbon dioxide monitoring (regime/therapy)"
+      ],
+      "definition": null,
+      "context_role": "secondary_goal"
+    },
+    "partial pressure of end-tidal CO2 (PetCO2)|1211|1253": {
+      "conceptId": "250790007",
+      "preferred_term": "End tidal carbon dioxide partial pressure",
+      "fully_specified_name": "End tidal carbon dioxide tension (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "PetCO2",
+      "synonyms": [
+        "ETCO2 - End tidal carbon dioxide",
+        "ETCO2 - end tidal carbon dioxide",
+        "End tidal carbon dioxide partial pressure",
+        "End tidal carbon dioxide tension",
+        "End tidal carbon dioxide tension (observable entity)"
+      ],
+      "definition": null,
+      "context_role": "secondary_goal"
+    },
+    "shortness of breath|1676|1695": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "shortness of breath",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "primary complaint|1703|1720": {
+      "conceptId": "1269489004",
+      "preferred_term": "Chief complaint",
+      "fully_specified_name": "Chief complaint (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "primary complaint",
+      "synonyms": [
+        "Chief complaint",
+        "Chief complaint (observable entity)",
+        "Presenting complaint"
+      ],
+      "definition": "The primary reason for a patient visit.",
+      "context_role": "endpoint"
+    },
+    "chronic dyspnea|1787|1802": {
+      "conceptId": "870535009",
+      "preferred_term": "Chronic dyspnea",
+      "fully_specified_name": "Chronic dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "chronic dyspnea",
+      "synonyms": [
+        "Chronic dyspnea",
+        "Chronic dyspnea (finding)",
+        "Chronic dyspnoea"
+      ],
+      "definition": null,
+      "context_role": "endpoint"
+    },
+    "chronic dyspnea|1837|1852": {
+      "conceptId": "870535009",
+      "preferred_term": "Chronic dyspnea",
+      "fully_specified_name": "Chronic dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "chronic dyspnea",
+      "synonyms": [
+        "Chronic dyspnea",
+        "Chronic dyspnea (finding)",
+        "Chronic dyspnoea"
+      ],
+      "definition": null,
+      "context_role": "endpoint"
+    },
+    "increase in the severity of chronic dyspnea|1809|1852": {
+      "conceptId": "297216006",
+      "preferred_term": "Increasing breathlessness",
+      "fully_specified_name": "Increasing breathlessness (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "increase in the severity of chronic dyspnea",
+      "synonyms": [
+        "Increasing breathlessness",
+        "Increasing breathlessness (finding)"
+      ],
+      "definition": null,
+      "context_role": "endpoint"
+    },
+    "renal insufficiency|1912|1931": {
+      "conceptId": "723188008",
+      "preferred_term": "Renal insufficiency",
+      "fully_specified_name": "Renal insufficiency (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "renal insufficiency",
+      "synonyms": [
+        "Renal insufficiency",
+        "Renal insufficiency (disorder)",
+        "Renal insufficiency syndrome"
+      ],
+      "definition": "Conditions in which the KIDNEYS perform below the normal level in the ability to remove wastes, concentrate URINE, and maintain ELECTROLYTE BALANCE; BLOOD PRESSURE; and CALCIUM metabolism. Renal insufficiency can be classified by the degree of kidney damage (as measured by the level of PROTEINURIA) and reduction in GLOMERULAR FILTRATION RATE.",
+      "context_role": "endpoint"
+    },
+    "trauma|1933|1939": {
+      "conceptId": "417746004",
+      "preferred_term": "Traumatic injury",
+      "fully_specified_name": "Traumatic injury (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "trauma",
+      "synonyms": [
+        "Injury",
+        "Injury - disorder",
+        "Trauma",
+        "Traumatic injury",
+        "Traumatic injury (disorder)"
+      ],
+      "definition": "Damage inflicted on the body as the direct or indirect result of an external force, with or without disruption of structural continuity.",
+      "context_role": "endpoint"
+    },
+    "severe coronary ischemia|1941|1965": {
+      "conceptId": "414795007",
+      "preferred_term": "Myocardial ischemia",
+      "fully_specified_name": "Myocardial ischemia (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "coronary ischemia",
+      "synonyms": [
+        "Cardiac ischemia",
+        "Myocardial ischaemia",
+        "Myocardial ischemia",
+        "Myocardial ischemia (disorder)"
+      ],
+      "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+      "context_role": "endpoint"
+    },
+    "pneumonia|2059|2068": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pneumonia",
+      "synonyms": [
+        "Pneumonia",
+        "Pneumonia (disorder)"
+      ],
+      "definition": "Infection of the lung often accompanied by inflammation.",
+      "context_role": "endpoint"
+    },
+    "pulmonary embolism|2074|2092": {
+      "conceptId": "59282003",
+      "preferred_term": "Pulmonary embolism",
+      "fully_specified_name": "Pulmonary embolism (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pulmonary embolism",
+      "synonyms": [
+        "PE - Pulmonary embolism",
+        "Pulmonary embolism",
+        "Pulmonary embolism (disorder)"
+      ],
+      "definition": "Blocking of the PULMONARY ARTERY or one of its branches by an EMBOLUS.",
+      "context_role": "endpoint"
+    },
+    "carcinoma|2098|2107": {
+      "conceptId": "722688002",
+      "preferred_term": "Malignant epithelial neoplasm",
+      "fully_specified_name": "Malignant epithelial neoplasm (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "carcinoma",
+      "synonyms": [
+        "Carcinoma",
+        "Carcinoma (disorder)",
+        "Malignant epithelial neoplasm",
+        "Malignant epithelial neoplasm (disorder)"
+      ],
+      "definition": "A malignant neoplasm made up of epithelial cells tending to infiltrate the surrounding tissues and give rise to metastases. It is a histological type of neoplasm and not a synonym for cancer.",
+      "context_role": "endpoint"
+    },
+    "pneumothorax|2113|2125": {
+      "conceptId": "36118008",
+      "preferred_term": "Pneumothorax",
+      "fully_specified_name": "Pneumothorax (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pneumothorax",
+      "synonyms": [
+        "Pneumothorax",
+        "Pneumothorax (disorder)"
+      ],
+      "definition": "An accumulation of air or gas in the PLEURAL CAVITY, which may occur spontaneously or as a result of trauma or a pathological process. The gas may also be introduced deliberately during PNEUMOTHORAX, ARTIFICIAL.",
+      "context_role": "endpoint"
+    },
+    "pleural effusion|2131|2147": {
+      "conceptId": "60046008",
+      "preferred_term": "Pleural effusion",
+      "fully_specified_name": "Pleural effusion (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pleural effusion",
+      "synonyms": [
+        "Pleural effusion",
+        "Pleural effusion (disorder)"
+      ],
+      "definition": "Presence of fluid in the pleural cavity resulting from excessive transudation or exudation from the pleural surfaces. It is a sign of disease and not a diagnosis in itself.",
+      "context_role": "endpoint"
+    },
+    "anaphylactic reactions|2180|2202": {
+      "conceptId": "39579001",
+      "preferred_term": "Anaphylaxis",
+      "fully_specified_name": "Anaphylaxis (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "anaphylactic reactions",
+      "synonyms": [
+        "Allergic shock",
+        "Anaphylactic reaction",
+        "Anaphylactic shock",
+        "Anaphylaxis",
+        "Anaphylaxis (disorder)",
+        "Generalised anaphylaxis",
+        "Generalized anaphylaxis",
+        "Systemic anaphylaxis"
+      ],
+      "definition": "An acute hypersensitivity reaction due to exposure to a previously encountered ANTIGEN. The reaction may include rapidly progressing URTICARIA, respiratory distress, vascular collapse, systemic SHOCK, and death.",
+      "context_role": "endpoint"
+    },
+    "upper airway obstruction|2208|2232": {
+      "conceptId": "68372009",
+      "preferred_term": "Upper respiratory tract obstruction",
+      "fully_specified_name": "Upper respiratory tract obstruction (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "upper airway obstruction",
+      "synonyms": [
+        "Upper respiratory tract obstruction",
+        "Upper respiratory tract obstruction (disorder)"
+      ],
+      "definition": null,
+      "context_role": "endpoint"
+    },
+    "bronchial stenosis|2238|2256": {
+      "conceptId": "79877004",
+      "preferred_term": "Stenosis of bronchus",
+      "fully_specified_name": "Stenosis of bronchus (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "bronchial stenosis",
+      "synonyms": [
+        "Bronchial stenosis",
+        "Bronchostenosis",
+        "Stenosis of bronchus",
+        "Stenosis of bronchus (disorder)"
+      ],
+      "definition": null,
+      "context_role": "endpoint"
+    },
+    "gastroesophageal reflux disorder|2262|2294": {
+      "conceptId": "235595009",
+      "preferred_term": "Gastroesophageal reflux disease",
+      "fully_specified_name": "Gastroesophageal reflux disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "gastroesophageal reflux disorder",
+      "synonyms": [
+        "Acid reflux",
+        "Esophageal reflux",
+        "GERD - Gastro-esophageal reflux disease",
+        "GOR - Gastro-esophageal reflux",
+        "GOR - Gastro-oesophageal reflux",
+        "GORD - Gastro-esophageal reflux disease",
+        "GORD - Gastro-oesophageal reflux disease",
+        "Gastresophageal reflux disease",
+        "Gastro-esophageal reflux",
+        "Gastro-esophageal reflux disease",
+        "Gastro-oesophageal reflux",
+        "Gastro-oesophageal reflux disease",
+        "Gastroesophageal reflux disease",
+        "Gastroesophageal reflux disease (disorder)",
+        "Gastrooesophageal reflux disease",
+        "Oesophageal reflux"
+      ],
+      "definition": "Retrograde flow of gastric juice (GASTRIC ACID) and/or duodenal contents (BILE ACIDS; PANCREATIC JUICE) into the distal ESOPHAGUS, commonly due to incompetence of the LOWER ESOPHAGEAL SPHINCTER.",
+      "context_role": "endpoint"
+    },
+    "D-dimer|2408|2415": {
+      "conceptId": "25607008",
+      "preferred_term": "D-dimer",
+      "fully_specified_name": "D-dimer (substance)",
+      "top_type": "Substance",
+      "entity_name": "D-dimer",
+      "synonyms": [
+        "D-dimer",
+        "D-dimer (substance)",
+        "DDimer"
+      ],
+      "definition": null,
+      "context_role": "endpoint"
+    },
+    "troponin|2417|2425": {
+      "conceptId": "102680009",
+      "preferred_term": "Troponin",
+      "fully_specified_name": "Troponin (substance)",
+      "top_type": "Substance",
+      "entity_name": "troponin",
+      "synonyms": [
+        "Troponin",
+        "Troponin (substance)"
+      ],
+      "definition": "One of the minor protein components of skeletal and cardiac muscles. It functions as the calcium-binding component in a complex with BETA-TROPOMYOSIN; ACTIN; and MYOSIN and confers calcium sensitivity to the cross-linked actin and myosin filaments. Troponin itself is a complex of three regulatory proteins (TROPONIN C; TROPONIN I; and TROPONIN T).",
+      "context_role": "endpoint"
+    },
+    "C-reactive protein|2427|2445": {
+      "conceptId": "61425002",
+      "preferred_term": "C reactive protein",
+      "fully_specified_name": "C reactive protein (substance)",
+      "top_type": "Substance",
+      "entity_name": "C-reactive protein",
+      "synonyms": [
+        "C reactive protein",
+        "C reactive protein (substance)",
+        "C-reactive protein",
+        "CRP",
+        "CRP - C-reactive protein"
+      ],
+      "definition": "A plasma protein that circulates in increased amounts during inflammation and after tissue damage. C-Reactive Protein measured by more sensitive methods often for coronary heart disease risk assessment is referred to as High Sensitivity C-Reactive Protein (hs-CRP).",
+      "context_role": "endpoint"
+    },
+    "Dyspnea|32|39": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Dyspnea|128|135": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Dyspnea|416|423": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Dyspnea|475|482": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Dyspnea|1309|1316": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Dyspnea|1553|1560": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "primary_goal"
+    },
+    "Dyspnea|1760|1767": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "Dyspnea|1795|1802": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "Dyspnea|1845|1852": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "Dyspnea|2013|2020": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "Dyspnea|2043|2050": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "Dyspnea|2465|2472": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing.",
+      "context_role": "endpoint"
+    },
+    "Heart Failure|372|385": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "Heart Failure",
+      "synonyms": [
+        "Cardiac failure",
+        "Cardiac insufficiency",
+        "HF - Heart failure",
+        "Heart failure",
+        "Heart failure (disorder)",
+        "Myocardial failure",
+        "Weak heart"
+      ],
+      "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+      "context_role": "primary_goal"
+    },
+    "Heart Failure|2476|2489": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "Heart Failure",
+      "synonyms": [
+        "Cardiac failure",
+        "Cardiac insufficiency",
+        "HF - Heart failure",
+        "Heart failure",
+        "Heart failure (disorder)",
+        "Myocardial failure",
+        "Weak heart"
+      ],
+      "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+      "context_role": "endpoint"
+    },
+    "Asthma|1525|1531": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "Asthma",
+      "synonyms": [
+        "Airway hyperreactivity",
+        "Asthma",
+        "Asthma (disorder)",
+        "Asthmatic",
+        "BHR - Bronchial hyperreactivity",
+        "Bronchial asthma",
+        "Bronchial hyperreactivity",
+        "Bronchial hyperresponsiveness",
+        "Bronchial hypersensitivity",
+        "Hyperreactive airway disease"
+      ],
+      "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory.",
+      "context_role": "primary_goal"
+    },
+    "Asthma|2493|2499": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "Asthma",
+      "synonyms": [
+        "Airway hyperreactivity",
+        "Asthma",
+        "Asthma (disorder)",
+        "Asthmatic",
+        "BHR - Bronchial hyperreactivity",
+        "Bronchial asthma",
+        "Bronchial hyperreactivity",
+        "Bronchial hyperresponsiveness",
+        "Bronchial hypersensitivity",
+        "Hyperreactive airway disease"
+      ],
+      "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory.",
+      "context_role": "endpoint"
+    },
+    "COPD|1520|1524": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "COPD",
+      "synonyms": [
+        "CAFL - Chronic airflow limitation",
+        "CAL - Chronic airflow limitation",
+        "CAO - Chronic airflow obstruction",
+        "COAD - Chronic obstructive airways disease",
+        "COLD",
+        "COLD - Chronic obstructive lung disease",
+        "COPD",
+        "COPD - Chronic obstructive pulmonary disease",
+        "Chronic airflow limitation",
+        "Chronic airflow obstruction",
+        "Chronic airway disease",
+        "Chronic airway obstruction",
+        "Chronic irreversible airway obstruction",
+        "Chronic obstructive airway disease",
+        "Chronic obstructive lung disease",
+        "Chronic obstructive lung disease (disorder)",
+        "Chronic obstructive pulmonary disease",
+        "Chronic obstructive pulmonary disease (disorder)"
+      ],
+      "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA.",
+      "context_role": "primary_goal"
+    },
+    "COPD|2503|2507": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "COPD",
+      "synonyms": [
+        "CAFL - Chronic airflow limitation",
+        "CAL - Chronic airflow limitation",
+        "CAO - Chronic airflow obstruction",
+        "COAD - Chronic obstructive airways disease",
+        "COLD",
+        "COLD - Chronic obstructive lung disease",
+        "COPD",
+        "COPD - Chronic obstructive pulmonary disease",
+        "Chronic airflow limitation",
+        "Chronic airflow obstruction",
+        "Chronic airway disease",
+        "Chronic airway obstruction",
+        "Chronic irreversible airway obstruction",
+        "Chronic obstructive airway disease",
+        "Chronic obstructive lung disease",
+        "Chronic obstructive lung disease (disorder)",
+        "Chronic obstructive pulmonary disease",
+        "Chronic obstructive pulmonary disease (disorder)"
+      ],
+      "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA.",
+      "context_role": "endpoint"
+    }
+  }
+}

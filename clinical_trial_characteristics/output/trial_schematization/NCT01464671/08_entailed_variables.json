@@ -1,0 +1,124 @@
+{
+  "trial_id": "NCT01464671",
+  "original_variables": [
+    "trial_uses_bivalirudin_containing_product",
+    "trial_uses_control_heparin_containing_product"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_uses_direct_thrombin_inhibitor_containing_product",
+      "base_name": "trial_uses_direct_thrombin_inhibitor_containing_product",
+      "conceptId": "764885002",
+      "preferred_term": "Direct thrombin inhibitor-containing product",
+      "source_variable": "trial_uses_bivalirudin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_uses_bivalirudin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product",
+      "base_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_bivalirudin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_hydrolase_inhibitor_containing_product",
+      "base_name": "trial_uses_hydrolase_inhibitor_containing_product",
+      "conceptId": "427395002",
+      "preferred_term": "Hydrolase inhibitor-containing product",
+      "source_variable": "trial_uses_bivalirudin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "base_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "source_variable": "trial_uses_bivalirudin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_protein_containing_product_now",
+      "base_name": "trial_uses_control_protein_containing_product",
+      "conceptId": "768465000",
+      "preferred_term": "Protein-containing product",
+      "source_variable": "trial_uses_control_heparin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_protein_and_or_protein_derivative_containing_product_now",
+      "base_name": "trial_uses_control_protein_and_or_protein_derivative_containing_product",
+      "conceptId": "1157189002",
+      "preferred_term": "Protein and/or protein derivative-containing product",
+      "source_variable": "trial_uses_control_heparin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_nitrogen_and_or_nitrogen_compound_containing_product_now",
+      "base_name": "trial_uses_control_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "source_variable": "trial_uses_control_heparin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_polypeptide_containing_product_now",
+      "base_name": "trial_uses_control_polypeptide_containing_product",
+      "conceptId": "768466004",
+      "preferred_term": "Polypeptide-containing product",
+      "source_variable": "trial_uses_control_heparin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_medicinal_product_categorized_by_structure_now",
+      "base_name": "trial_uses_control_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "source_variable": "trial_uses_control_heparin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_medicinal_product_now",
+      "base_name": "trial_uses_control_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_control_heparin_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    }
+  ],
+  "stats": {
+    "original_count": 2,
+    "entailed_count": 11,
+    "total_count": 13
+  }
+}

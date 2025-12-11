@@ -1,0 +1,489 @@
+{
+  "trial_id": "NCT00534846",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_premenstrual_breast_tenderness_inthefuture": {
+        "conceptId": "302003005",
+        "preferred_term": "Premenstrual breast tenderness",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "premenstrual_breast_tenderness"
+      },
+      "trial_helps_treat_tenderness_of_breast_inthefuture": {
+        "conceptId": "55222007",
+        "preferred_term": "Tenderness of breast",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_premenstrual_breast_tenderness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_breast"
+      },
+      "trial_helps_treat_tenderness_of_truncal_structure_inthefuture": {
+        "conceptId": "301402008",
+        "preferred_term": "Tenderness of truncal structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_premenstrual_breast_tenderness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_truncal_structure"
+      },
+      "trial_helps_treat_breast_finding_inthefuture": {
+        "conceptId": "116339002",
+        "preferred_term": "Breast finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_premenstrual_breast_tenderness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breast_finding"
+      },
+      "trial_helps_treat_finding_of_region_of_thorax_inthefuture": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_premenstrual_breast_tenderness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_helps_treat_finding_of_trunk_structure_inthefuture": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_premenstrual_breast_tenderness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_helps_treat_tenderness_of_body_region_inthefuture": {
+        "conceptId": "301400000",
+        "preferred_term": "Tenderness of body region",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_premenstrual_breast_tenderness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_body_region"
+      }
+    },
+    "endpoint": {
+      "trial_measures_magnetic_resonance_imaging_inthefuture7months": {
+        "conceptId": "113091000",
+        "preferred_term": "Magnetic resonance imaging",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "magnetic_resonance_imaging"
+      },
+      "trial_measures_incidence_of_pain_of_breast_inthefuture7months": {
+        "conceptId": "53430007",
+        "preferred_term": "Pain of breast",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cyclical_mastalgia_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "pain_of_breast"
+      },
+      "trial_measures_incidence_of_cyclical_mastalgia_inthefuture7months": {
+        "conceptId": "237453001",
+        "preferred_term": "Cyclical mastalgia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "cyclical_mastalgia"
+      },
+      "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months": {
+        "conceptId": "405152002",
+        "preferred_term": "Quality of life satisfaction",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "quality_of_life_satisfaction"
+      },
+      "trial_measures_imaging_inthefuture7months": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_magnetic_resonance_imaging_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_measures_evaluation_procedure_inthefuture7months": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_magnetic_resonance_imaging_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_procedure_by_method_inthefuture7months": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_magnetic_resonance_imaging_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_of_breast_inthefuture7months": {
+        "conceptId": "290078008",
+        "preferred_term": "Finding of sensation of breast",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "finding_of_sensation_of_breast"
+      },
+      "trial_measures_incidence_of_chest_pain_inthefuture7months": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_by_site_inthefuture7months": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_incidence_of_breast_finding_inthefuture7months": {
+        "conceptId": "116339002",
+        "preferred_term": "Breast finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "breast_finding"
+      },
+      "trial_measures_incidence_of_pain_of_truncal_structure_inthefuture7months": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_measures_incidence_of_finding_of_region_of_thorax_inthefuture7months": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_incidence_of_finding_of_upper_trunk_inthefuture7months": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_incidence_of_finding_of_trunk_structure_inthefuture7months": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_incidence_of_pain_finding_at_anatomical_site_inthefuture7months": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_measures_incidence_of_sensory_nervous_system_finding_inthefuture7months": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_of_breast_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_measures_patient_reported_general_wellbeing_inthefuture7months": {
+        "conceptId": "363800008",
+        "preferred_term": "General wellbeing",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "general_wellbeing"
+      },
+      "trial_measures_patient_reported_health_status_inthefuture7months": {
+        "conceptId": "406221003",
+        "preferred_term": "Health status",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "health_status"
+      },
+      "trial_measures_patient_reported_characteristic_of_psychosocial_functioning_inthefuture7months": {
+        "conceptId": "363910003",
+        "preferred_term": "Characteristic of psychosocial functioning",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "characteristic_of_psychosocial_functioning"
+      },
+      "trial_measures_patient_reported_mental_state_behavior_psychosocial_function_observable_inthefuture7months": {
+        "conceptId": "363870007",
+        "preferred_term": "Mental state, behavior / psychosocial function observable",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable"
+      },
+      "trial_measures_patient_reported_psychological_function_inthefuture7months": {
+        "conceptId": "3850002",
+        "preferred_term": "Psychological function",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "psychological_function"
+      },
+      "trial_measures_patient_reported_general_clinical_state_inthefuture7months": {
+        "conceptId": "278844005",
+        "preferred_term": "General clinical state",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture7months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7months",
+        "entity_canonical_form": "general_clinical_state"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_toremifene_containing_product": {
+        "conceptId": "96378009",
+        "preferred_term": "Toremifene-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_only_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "toremifene_containing_product"
+      },
+      "trial_uses_toremifene_only_product": {
+        "conceptId": "777811009",
+        "preferred_term": "Toremifene only product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "toremifene_only_product"
+      },
+      "trial_uses_ether_structure_containing_product": {
+        "conceptId": "1149498006",
+        "preferred_term": "Ether structure-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "ether_structure_containing_product"
+      },
+      "trial_uses_chlorine_and_or_chlorine_compound_containing_product": {
+        "conceptId": "768765001",
+        "preferred_term": "Chlorine and/or chlorine compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chlorine_and_or_chlorine_compound_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_estrogen_receptor_antagonist_containing_product": {
+        "conceptId": "349849001",
+        "preferred_term": "Estrogen receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "estrogen_receptor_antagonist_containing_product"
+      },
+      "trial_uses_selective_estrogen_receptor_modulator_containing_product": {
+        "conceptId": "109030001",
+        "preferred_term": "Selective estrogen receptor modulator-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "selective_estrogen_receptor_modulator_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_hormone_receptor_antagonist_containing_product": {
+        "conceptId": "327298003",
+        "preferred_term": "Hormone receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone_receptor_antagonist_containing_product"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_toremifene_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_test_control": {
+        "conceptId": "386095009",
+        "preferred_term": "Test control",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}",
+        "entity_canonical_form": "test_control"
+      },
+      "trial_uses_control_diagnostic_substance": {
+        "conceptId": "373782009",
+        "preferred_term": "Diagnostic substance",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}",
+        "source_variable": "trial_uses_control_test_control",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "diagnostic_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    },
+    "endpoint": {
+      "total_variables": 23,
+      "original_variables": 3,
+      "entailed_variables": 20
+    },
+    "active_intervention": {
+      "total_variables": 11,
+      "original_variables": 1,
+      "entailed_variables": 10
+    },
+    "comparator_intervention": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    }
+  }
+}

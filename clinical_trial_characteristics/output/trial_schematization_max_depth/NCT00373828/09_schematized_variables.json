@@ -1,0 +1,402 @@
+{
+  "trial_id": "NCT00373828",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture": {
+        "conceptId": "274668005",
+        "preferred_term": "Non-cardiac chest pain",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "non_cardiac_chest_pain"
+      },
+      "trial_helps_diagnose_chest_pain_inthefuture": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_helps_diagnose_acute_chest_pain_inthefuture": {
+        "conceptId": "102587001",
+        "preferred_term": "Acute chest pain",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_chest_pain"
+      },
+      "trial_helps_diagnose_pain_of_truncal_structure_inthefuture": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_helps_diagnose_finding_of_region_of_thorax_inthefuture": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_helps_diagnose_finding_of_upper_trunk_inthefuture": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_helps_diagnose_finding_of_trunk_structure_inthefuture": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_helps_diagnose_pain_finding_at_anatomical_site_inthefuture": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_non_cardiac_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_helps_diagnose_finding_of_sensation_by_site_inthefuture": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_helps_diagnose_pain_inthefuture": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain"
+      },
+      "trial_helps_diagnose_acute_pain_inthefuture": {
+        "conceptId": "274663001",
+        "preferred_term": "Acute pain",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_acute_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_pain"
+      },
+      "trial_helps_diagnose_pain_sensation_finding_inthefuture": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_acute_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_sensation_finding"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_diagnose_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_diagnose_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_diagnose_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_diagnose_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_diagnose_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_diagnose_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_diagnose_chest_injury_inthefuture": {
+        "conceptId": "262525000",
+        "preferred_term": "Chest injury",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_injury"
+      },
+      "trial_helps_diagnose_injury_of_internal_organ_inthefuture": {
+        "conceptId": "105612003",
+        "preferred_term": "Injury of internal organ",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_internal_organ"
+      },
+      "trial_helps_diagnose_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_diagnose_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_diagnose_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_musculoskeletal_chest_pain_now": {
+        "conceptId": "281245003",
+        "preferred_term": "Musculoskeletal chest pain",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "musculoskeletal_chest_pain"
+      },
+      "trial_measures_incidence_of_chest_pain_now": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_measures_incidence_of_musculoskeletal_pain_now": {
+        "conceptId": "279069000",
+        "preferred_term": "Musculoskeletal pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "musculoskeletal_pain"
+      },
+      "trial_measures_incidence_of_musculoskeletal_finding_related_to_thorax_now": {
+        "conceptId": "116276002",
+        "preferred_term": "Musculoskeletal finding related to thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "musculoskeletal_finding_related_to_thorax"
+      },
+      "trial_measures_incidence_of_pain_of_truncal_structure_now": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_measures_incidence_of_finding_of_region_of_thorax_now": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_incidence_of_musculoskeletal_finding_now": {
+        "conceptId": "106028002",
+        "preferred_term": "Musculoskeletal finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "musculoskeletal_finding"
+      },
+      "trial_measures_incidence_of_pain_finding_at_anatomical_site_now": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_measures_incidence_of_finding_of_upper_trunk_now": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_incidence_of_finding_of_trunk_structure_now": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_by_site_now": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_incidence_of_pain_now": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_musculoskeletal_chest_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pain"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 12,
+      "original_variables": 2,
+      "entailed_variables": 10
+    },
+    "secondary_goal": {
+      "total_variables": 11,
+      "original_variables": 1,
+      "entailed_variables": 10
+    },
+    "endpoint": {
+      "total_variables": 12,
+      "original_variables": 1,
+      "entailed_variables": 11
+    }
+  }
+}

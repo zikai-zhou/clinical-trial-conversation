@@ -1,0 +1,391 @@
+{
+  "trial_id": "NCT00932867",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_change_in_systolic_blood_pressure_inthefuture1year": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_measures_change_in_diastolic_blood_pressure_inthefuture1year": {
+        "conceptId": "271650006",
+        "preferred_term": "Diastolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "diastolic_blood_pressure"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture1year": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_pressure_inthefuture1year": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture1year": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture1year": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture1year": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "cardiovascular_observable"
+      }
+    },
+    "adverse_effect": {
+      "trial_has_side_effect_cholestasis_unknown_inthefuture": {
+        "conceptId": "33688009",
+        "preferred_term": "Cholestasis",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cholestasis"
+      },
+      "trial_has_side_effect_lactation_unknown_inthefuture": {
+        "conceptId": "63158009",
+        "preferred_term": "Lactation",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lactation"
+      },
+      "trial_has_side_effect_liver_finding_{likelihood}_inthefuture": {
+        "conceptId": "249565005",
+        "preferred_term": "Liver finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_cholestasis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "liver_finding"
+      },
+      "trial_has_side_effect_digestive_system_finding_{likelihood}_inthefuture": {
+        "conceptId": "386617003",
+        "preferred_term": "Digestive system finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_cholestasis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digestive_system_finding"
+      },
+      "trial_has_side_effect_abdominal_organ_finding_{likelihood}_inthefuture": {
+        "conceptId": "249561001",
+        "preferred_term": "Abdominal organ finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_cholestasis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abdominal_organ_finding"
+      },
+      "trial_has_side_effect_finding_of_abdomen_{likelihood}_inthefuture": {
+        "conceptId": "609624008",
+        "preferred_term": "Finding of abdomen",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_cholestasis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_abdomen"
+      },
+      "trial_has_side_effect_viscus_structure_finding_{likelihood}_inthefuture": {
+        "conceptId": "406123005",
+        "preferred_term": "Viscus structure finding",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_cholestasis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "viscus_structure_finding"
+      },
+      "trial_has_side_effect_breast_function_{likelihood}_inthefuture": {
+        "conceptId": "33769005",
+        "preferred_term": "Breast function",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_lactation_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breast_function"
+      },
+      "trial_has_side_effect_function_{likelihood}_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_lactation_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_telmisartan": {
+        "conceptId": "387069000",
+        "preferred_term": "Telmisartan",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "telmisartan"
+      },
+      "trial_uses_benzimidazole": {
+        "conceptId": "420898009",
+        "preferred_term": "Benzimidazole",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzimidazole"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist": {
+        "conceptId": "372913009",
+        "preferred_term": "Angiotensin II receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist"
+      },
+      "trial_uses_diphenyl": {
+        "conceptId": "34053002",
+        "preferred_term": "Diphenyl",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "diphenyl"
+      },
+      "trial_uses_renin_angiotensin_system_inhibitor": {
+        "conceptId": "866173006",
+        "preferred_term": "Renin-angiotensin system inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "renin_angiotensin_system_inhibitor"
+      },
+      "trial_uses_antihormone": {
+        "conceptId": "103022008",
+        "preferred_term": "Antihormone",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "antihormone"
+      },
+      "trial_uses_heterocyclic_compound": {
+        "conceptId": "116280007",
+        "preferred_term": "Heterocyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "heterocyclic_compound"
+      },
+      "trial_uses_aromatic_hydrocarbon": {
+        "conceptId": "34862004",
+        "preferred_term": "Aromatic hydrocarbon",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "aromatic_hydrocarbon"
+      },
+      "trial_uses_enzyme_inhibitor": {
+        "conceptId": "407312007",
+        "preferred_term": "Enzyme inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_hydrocarbon": {
+        "conceptId": "80382003",
+        "preferred_term": "Hydrocarbon",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrocarbon"
+      },
+      "trial_uses_receptor_antagonist": {
+        "conceptId": "771382006",
+        "preferred_term": "Receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "receptor_antagonist"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_organic_cyclic_compound": {
+        "conceptId": "767844004",
+        "preferred_term": "Organic cyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "organic_cyclic_compound"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture": {
+        "conceptId": "41549009",
+        "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_control_peptide_hydrolase_inhibitor_containing_product_inthefuture": {
+        "conceptId": "422745008",
+        "preferred_term": "Peptide hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peptide_hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_control_hydrolase_inhibitor_containing_product_inthefuture": {
+        "conceptId": "427395002",
+        "preferred_term": "Hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_control_enzyme_inhibitor_containing_product_inthefuture": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "adverse_effect": {
+      "total_variables": 9,
+      "original_variables": 2,
+      "entailed_variables": 7
+    },
+    "active_intervention": {
+      "total_variables": 14,
+      "original_variables": 1,
+      "entailed_variables": 13
+    },
+    "comparator_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

@@ -1,0 +1,803 @@
+{
+  "trial_id": "NCT00992966",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_diagnose_examination_of_respiratory_system_inthefuture": {
+        "conceptId": "268925001",
+        "preferred_term": "Examination of respiratory system",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_of_respiratory_system"
+      },
+      "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture": {
+        "conceptId": "399208008",
+        "preferred_term": "Plain X-ray of chest",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray_of_chest"
+      },
+      "trial_helps_diagnose_examination_of_body_system_inthefuture": {
+        "conceptId": "284366008",
+        "preferred_term": "Examination of body system",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_examination_of_respiratory_system_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_of_body_system"
+      },
+      "trial_helps_diagnose_procedure_on_respiratory_system_inthefuture": {
+        "conceptId": "118669005",
+        "preferred_term": "Procedure on respiratory system",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_examination_of_respiratory_system_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_respiratory_system"
+      },
+      "trial_helps_diagnose_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_examination_of_respiratory_system_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_diagnose_physical_examination_inthefuture": {
+        "conceptId": "5880005",
+        "preferred_term": "Physical examination",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_examination_of_respiratory_system_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "physical_examination"
+      },
+      "trial_helps_diagnose_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_examination_of_respiratory_system_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_diagnose_examination_by_method_inthefuture": {
+        "conceptId": "315306007",
+        "preferred_term": "Examination by method",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_examination_of_respiratory_system_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_by_method"
+      },
+      "trial_helps_diagnose_chest_imaging_inthefuture": {
+        "conceptId": "413815006",
+        "preferred_term": "Chest imaging",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_imaging"
+      },
+      "trial_helps_diagnose_plain_x_ray_inthefuture": {
+        "conceptId": "168537006",
+        "preferred_term": "Plain X-ray",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray"
+      },
+      "trial_helps_diagnose_radiographic_imaging_procedure_inthefuture": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_helps_diagnose_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_helps_diagnose_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_diagnose_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_helps_diagnose_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_cough_inthefuture": {
+        "conceptId": "49727002",
+        "preferred_term": "Cough",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cough"
+      },
+      "trial_measures_incidence_of_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_measures_incidence_of_fever_inthefuture": {
+        "conceptId": "386661006",
+        "preferred_term": "Fever",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fever"
+      },
+      "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture": {
+        "conceptId": "399208008",
+        "preferred_term": "Plain X-ray of chest",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray_of_chest"
+      },
+      "trial_measures_incidence_of_skin_condition_inthefuture": {
+        "conceptId": "422000003",
+        "preferred_term": "Skin condition",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "skin_condition"
+      },
+      "trial_measures_incidence_of_deformity_of_chest_wall_inthefuture": {
+        "conceptId": "448488004",
+        "preferred_term": "Deformity of chest wall",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "deformity_of_chest_wall"
+      },
+      "trial_measures_incidence_of_compression_fracture_inthefuture": {
+        "conceptId": "443395009",
+        "preferred_term": "Compression fracture",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "compression_fracture"
+      },
+      "trial_measures_rate_of_operation_on_lung_inthefuture": {
+        "conceptId": "387714009",
+        "preferred_term": "Operation on lung",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_lung"
+      },
+      "trial_measures_incidence_of_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_measures_incidence_of_pneumonia_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_measures_incidence_of_finding_of_respiratory_function_inthefuture": {
+        "conceptId": "365852007",
+        "preferred_term": "Finding of respiratory function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiratory_function"
+      },
+      "trial_measures_incidence_of_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_incidence_of_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_measures_incidence_of_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_measures_incidence_of_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_measures_incidence_of_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_measures_incidence_of_body_temperature_above_reference_range_inthefuture": {
+        "conceptId": "50177009",
+        "preferred_term": "Body temperature above reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_fever_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_temperature_above_reference_range"
+      },
+      "trial_measures_incidence_of_abnormal_body_temperature_inthefuture": {
+        "conceptId": "123979008",
+        "preferred_term": "Abnormal body temperature",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_fever_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abnormal_body_temperature"
+      },
+      "trial_measures_incidence_of_body_temperature_finding_inthefuture": {
+        "conceptId": "105723007",
+        "preferred_term": "Body temperature finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_fever_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_temperature_finding"
+      },
+      "trial_measures_rate_of_chest_imaging_inthefuture": {
+        "conceptId": "413815006",
+        "preferred_term": "Chest imaging",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_imaging"
+      },
+      "trial_measures_rate_of_plain_x_ray_inthefuture": {
+        "conceptId": "168537006",
+        "preferred_term": "Plain X-ray",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray"
+      },
+      "trial_measures_rate_of_radiographic_imaging_procedure_inthefuture": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_measures_rate_of_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_measures_rate_of_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_measures_rate_of_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_measures_rate_of_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_incidence_of_skin_observable_inthefuture": {
+        "conceptId": "364528001",
+        "preferred_term": "Skin observable",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_skin_condition_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "skin_observable"
+      },
+      "trial_measures_incidence_of_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_skin_condition_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_incidence_of_deformity_of_thoracic_structure_inthefuture": {
+        "conceptId": "448186009",
+        "preferred_term": "Deformity of thoracic structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_deformity_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "deformity_of_thoracic_structure"
+      },
+      "trial_measures_incidence_of_disorder_of_body_wall_inthefuture": {
+        "conceptId": "399986003",
+        "preferred_term": "Disorder of body wall",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_deformity_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_wall"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_deformity_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_deformity_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_measures_incidence_of_fracture_of_bone_inthefuture": {
+        "conceptId": "125605004",
+        "preferred_term": "Fracture of bone",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_compression_fracture_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fracture_of_bone"
+      },
+      "trial_measures_incidence_of_bone_injury_inthefuture": {
+        "conceptId": "284003005",
+        "preferred_term": "Bone injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_compression_fracture_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bone_injury"
+      },
+      "trial_measures_incidence_of_injury_of_musculoskeletal_system_inthefuture": {
+        "conceptId": "105606008",
+        "preferred_term": "Injury of musculoskeletal system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_compression_fracture_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_musculoskeletal_system"
+      },
+      "trial_measures_incidence_of_disorder_of_bone_inthefuture": {
+        "conceptId": "76069003",
+        "preferred_term": "Disorder of bone",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_compression_fracture_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_bone"
+      },
+      "trial_measures_rate_of_surgical_procedure_on_thorax_inthefuture": {
+        "conceptId": "385487005",
+        "preferred_term": "Surgical procedure on thorax",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure_on_thorax"
+      },
+      "trial_measures_rate_of_procedure_on_lung_inthefuture": {
+        "conceptId": "118794001",
+        "preferred_term": "Procedure on lung",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_lung"
+      },
+      "trial_measures_rate_of_operation_on_lower_respiratory_tract_inthefuture": {
+        "conceptId": "22123002",
+        "preferred_term": "Operation on lower respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_lower_respiratory_tract"
+      },
+      "trial_measures_rate_of_operation_on_respiratory_tract_inthefuture": {
+        "conceptId": "387661001",
+        "preferred_term": "Operation on respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_respiratory_tract"
+      },
+      "trial_measures_rate_of_procedure_on_lower_respiratory_tract_inthefuture": {
+        "conceptId": "118671005",
+        "preferred_term": "Procedure on lower respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_lower_respiratory_tract"
+      },
+      "trial_measures_rate_of_operation_on_trunk_inthefuture": {
+        "conceptId": "74943008",
+        "preferred_term": "Operation on trunk",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_trunk"
+      },
+      "trial_measures_rate_of_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_measures_rate_of_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_measures_rate_of_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_rate_of_respiratory_tract_procedure_inthefuture": {
+        "conceptId": "387662008",
+        "preferred_term": "Respiratory tract procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_procedure"
+      },
+      "trial_measures_rate_of_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_operation_on_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_trunk_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_pneumonitis_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_measures_incidence_of_infectious_disease_of_lung_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_measures_incidence_of_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_measures_incidence_of_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_measures_incidence_of_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_measures_incidence_of_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_measures_incidence_of_respiratory_tract_infection_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 15,
+      "original_variables": 2,
+      "entailed_variables": 13
+    },
+    "endpoint": {
+      "total_variables": 59,
+      "original_variables": 9,
+      "entailed_variables": 50
+    }
+  }
+}

@@ -1,0 +1,1355 @@
+{
+  "trial_id": "NCT00126516",
+  "original_variables": [
+    "trial_compares_angiotensin_ii_receptor_antagonist_containing_product_to_angiotensin_converting_enzyme_inhibitor_containing_product",
+    "trial_helps_monitor_atrial_fibrillation_inthefuture",
+    "trial_helps_monitor_cerebral_infarction_inthefuture",
+    "trial_helps_monitor_cerebrovascular_disease_inthefuture",
+    "trial_helps_monitor_chronic_renal_failure_inthefuture",
+    "trial_helps_monitor_diastolic_blood_pressure_inthefuture",
+    "trial_helps_monitor_disorder_of_brain_inthefuture",
+    "trial_helps_monitor_hyperkalemia_inthefuture",
+    "trial_helps_monitor_magnetic_resonance_imaging_inthefuture",
+    "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+    "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+    "trial_helps_prevent_impaired_cognition_inthefuture",
+    "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+    "trial_helps_prevent_white_matter_disease_inthefuture",
+    "trial_helps_treat_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture",
+    "trial_helps_treat_angiotensin_ii_receptor_antagonist_containing_product_inthefuture",
+    "trial_helps_treat_essential_hypertension_inthefuture",
+    "trial_helps_treat_hypotensive_agent_inthefuture",
+    "trial_measures_change_in_magnetic_resonance_imaging_inthefuture2years",
+    "trial_measures_incidence_of_cerebrovascular_accident_inthefuture2years",
+    "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+    "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+    "trial_uses_angiotensin_ii_receptor_antagonist_containing_product"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_treat_enzyme_inhibitor_containing_product_inthefuture",
+      "base_name": "trial_helps_treat_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "source_variable": "trial_helps_treat_angiotensin_ii_receptor_antagonist_containing_product_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_hormone_receptor_antagonist_containing_product_inthefuture",
+      "base_name": "trial_helps_treat_hormone_receptor_antagonist_containing_product",
+      "conceptId": "327298003",
+      "preferred_term": "Hormone receptor antagonist-containing product",
+      "source_variable": "trial_helps_treat_angiotensin_ii_receptor_antagonist_containing_product_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_medicinal_product_categorized_by_disposition_inthefuture",
+      "base_name": "trial_helps_treat_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_helps_treat_angiotensin_ii_receptor_antagonist_containing_product_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_medicinal_product_inthefuture",
+      "base_name": "trial_helps_treat_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_helps_treat_angiotensin_ii_receptor_antagonist_containing_product_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_peptide_hydrolase_inhibitor_containing_product_inthefuture",
+      "base_name": "trial_helps_treat_peptide_hydrolase_inhibitor_containing_product",
+      "conceptId": "422745008",
+      "preferred_term": "Peptide hydrolase inhibitor-containing product",
+      "source_variable": "trial_helps_treat_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_hydrolase_inhibitor_containing_product_inthefuture",
+      "base_name": "trial_helps_treat_hydrolase_inhibitor_containing_product",
+      "conceptId": "427395002",
+      "preferred_term": "Hydrolase inhibitor-containing product",
+      "source_variable": "trial_helps_treat_angiotensin_converting_enzyme_inhibitor_containing_product_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_cerebral_infarction_inthefuture",
+      "base_name": "trial_helps_prevent_cerebral_infarction",
+      "conceptId": "432504007",
+      "preferred_term": "Cerebral infarction",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_head_and_or_neck_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_head_and_or_neck",
+      "conceptId": "897601009",
+      "preferred_term": "Injury of head and/or neck",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_necrosis_of_anatomical_site_inthefuture",
+      "base_name": "trial_helps_prevent_necrosis_of_anatomical_site",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_prevent_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_ischemic_encephalopathy_inthefuture",
+      "base_name": "trial_helps_prevent_ischemic_encephalopathy",
+      "conceptId": "389100007",
+      "preferred_term": "Ischemic encephalopathy",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_lesion_of_brain_inthefuture",
+      "base_name": "trial_helps_prevent_lesion_of_brain",
+      "conceptId": "301766008",
+      "preferred_term": "Lesion of brain",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_nervous_system_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_nervous_system",
+      "conceptId": "128239009",
+      "preferred_term": "Injury of nervous system",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_central_nervous_system",
+      "conceptId": "128126004",
+      "preferred_term": "Injury of central nervous system",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_intracranial_injury_inthefuture",
+      "base_name": "trial_helps_prevent_intracranial_injury",
+      "conceptId": "127296001",
+      "preferred_term": "Intracranial injury",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_traumatic_or_nontraumatic_brain_injury_inthefuture",
+      "base_name": "trial_helps_prevent_traumatic_or_nontraumatic_brain_injury",
+      "conceptId": "127294003",
+      "preferred_term": "Traumatic or nontraumatic brain injury",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_nervous_system_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_nervous_system",
+      "conceptId": "118940003",
+      "preferred_term": "Disorder of nervous system",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_head_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_head",
+      "conceptId": "118934005",
+      "preferred_term": "Disorder of head",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_injury_of_head_inthefuture",
+      "base_name": "trial_helps_prevent_injury_of_head",
+      "conceptId": "82271004",
+      "preferred_term": "Injury of head",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_brain_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_brain",
+      "conceptId": "81308009",
+      "preferred_term": "Disorder of brain",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disease_inthefuture",
+      "base_name": "trial_helps_prevent_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_the_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_the_central_nervous_system",
+      "conceptId": "23853001",
+      "preferred_term": "Disorder of the central nervous system",
+      "source_variable": "trial_helps_prevent_silent_cerebral_infarct_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_cerebral_infarction_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_cerebral_infarction_2years",
+      "conceptId": "432504007",
+      "preferred_term": "Cerebral infarction",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_head_and_or_neck_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_injury_of_head_and_or_neck_2years",
+      "conceptId": "897601009",
+      "preferred_term": "Injury of head and/or neck",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_necrosis_of_anatomical_site_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_necrosis_of_anatomical_site_2years",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_2years",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_ischemic_encephalopathy_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_ischemic_encephalopathy_2years",
+      "conceptId": "389100007",
+      "preferred_term": "Ischemic encephalopathy",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disorder_of_body_system_2years",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_lesion_of_brain_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_lesion_of_brain_2years",
+      "conceptId": "301766008",
+      "preferred_term": "Lesion of brain",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_nervous_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_injury_of_nervous_system_2years",
+      "conceptId": "128239009",
+      "preferred_term": "Injury of nervous system",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_central_nervous_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_injury_of_central_nervous_system_2years",
+      "conceptId": "128126004",
+      "preferred_term": "Injury of central nervous system",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_intracranial_injury_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_intracranial_injury_2years",
+      "conceptId": "127296001",
+      "preferred_term": "Intracranial injury",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_traumatic_or_nontraumatic_brain_injury_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_traumatic_or_nontraumatic_brain_injury_2years",
+      "conceptId": "127294003",
+      "preferred_term": "Traumatic or nontraumatic brain injury",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_nervous_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disorder_of_nervous_system_2years",
+      "conceptId": "118940003",
+      "preferred_term": "Disorder of nervous system",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_head_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disorder_of_head_2years",
+      "conceptId": "118934005",
+      "preferred_term": "Disorder of head",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_injury_of_head_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_injury_of_head_2years",
+      "conceptId": "82271004",
+      "preferred_term": "Injury of head",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_brain_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disorder_of_brain_2years",
+      "conceptId": "81308009",
+      "preferred_term": "Disorder of brain",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disease_2years",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_the_central_nervous_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disorder_of_the_central_nervous_system_2years",
+      "conceptId": "23853001",
+      "preferred_term": "Disorder of the central nervous system",
+      "source_variable": "trial_measures_incidence_of_silent_cerebral_infarct_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_cognitive_function_finding_inthefuture",
+      "base_name": "trial_helps_prevent_cognitive_function_finding",
+      "conceptId": "373930000",
+      "preferred_term": "Cognitive function finding",
+      "source_variable": "trial_helps_prevent_impaired_cognition_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_functional_finding_inthefuture",
+      "base_name": "trial_helps_prevent_functional_finding",
+      "conceptId": "118228005",
+      "preferred_term": "Functional finding",
+      "source_variable": "trial_helps_prevent_impaired_cognition_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "base_name": "trial_helps_treat_hypertensive_disorder",
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_vascular_measure_inthefuture",
+      "base_name": "trial_helps_monitor_vascular_measure",
+      "conceptId": "252059006",
+      "preferred_term": "Vascular measure",
+      "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_blood_pressure_inthefuture",
+      "base_name": "trial_helps_monitor_blood_pressure",
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_blood_vessel_feature_inthefuture",
+      "base_name": "trial_helps_monitor_blood_vessel_feature",
+      "conceptId": "364087003",
+      "preferred_term": "Blood vessel feature",
+      "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiovascular_observable_inthefuture",
+      "base_name": "trial_helps_monitor_cardiovascular_observable",
+      "conceptId": "364066008",
+      "preferred_term": "Cardiovascular observable",
+      "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_clinical_history_examination_observable_inthefuture",
+      "base_name": "trial_helps_monitor_clinical_history_examination_observable",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiovascular_measure_inthefuture",
+      "base_name": "trial_helps_monitor_cardiovascular_measure",
+      "conceptId": "310611001",
+      "preferred_term": "Cardiovascular measure",
+      "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_agent_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_agent",
+      "conceptId": "373247007",
+      "preferred_term": "Cardiovascular agent",
+      "source_variable": "trial_helps_treat_hypotensive_agent_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_drug_or_medicament_inthefuture",
+      "base_name": "trial_helps_treat_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "source_variable": "trial_helps_treat_hypotensive_agent_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_prevent_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_cerebrovascular_disease_inthefuture",
+      "base_name": "trial_helps_prevent_cerebrovascular_disease",
+      "conceptId": "62914000",
+      "preferred_term": "Cerebrovascular disease",
+      "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_prevent_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_prevent_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_cardiovascular_injury_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_cardiovascular_injury_2years",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_cerebrovascular_disease_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_cerebrovascular_disease_2years",
+      "conceptId": "62914000",
+      "preferred_term": "Cerebrovascular disease",
+      "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_2years",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_cerebral_degeneration_inthefuture",
+      "base_name": "trial_helps_prevent_cerebral_degeneration",
+      "conceptId": "418143002",
+      "preferred_term": "Cerebral degeneration",
+      "source_variable": "trial_helps_prevent_white_matter_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_leukoencephalopathy_inthefuture",
+      "base_name": "trial_helps_prevent_leukoencephalopathy",
+      "conceptId": "22811006",
+      "preferred_term": "Leukoencephalopathy",
+      "source_variable": "trial_helps_prevent_white_matter_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_demyelinating_disease_of_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_prevent_demyelinating_disease_of_central_nervous_system",
+      "conceptId": "6118003",
+      "preferred_term": "Demyelinating disease of central nervous system",
+      "source_variable": "trial_helps_prevent_white_matter_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_degenerative_disorder_inthefuture",
+      "base_name": "trial_helps_prevent_degenerative_disorder",
+      "conceptId": "362975008",
+      "preferred_term": "Degenerative disorder",
+      "source_variable": "trial_helps_prevent_white_matter_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_degenerative_disease_of_the_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_prevent_degenerative_disease_of_the_central_nervous_system",
+      "conceptId": "80690008",
+      "preferred_term": "Degenerative disease of the central nervous system",
+      "source_variable": "trial_helps_prevent_white_matter_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_prevent_degenerative_brain_disorder_inthefuture",
+      "base_name": "trial_helps_prevent_degenerative_brain_disorder",
+      "conceptId": "52522001",
+      "preferred_term": "Degenerative brain disorder",
+      "source_variable": "trial_helps_prevent_white_matter_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_cerebral_degeneration_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_cerebral_degeneration_2years",
+      "conceptId": "418143002",
+      "preferred_term": "Cerebral degeneration",
+      "source_variable": "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_leukoencephalopathy_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_leukoencephalopathy_2years",
+      "conceptId": "22811006",
+      "preferred_term": "Leukoencephalopathy",
+      "source_variable": "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_demyelinating_disease_of_central_nervous_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_demyelinating_disease_of_central_nervous_system_2years",
+      "conceptId": "6118003",
+      "preferred_term": "Demyelinating disease of central nervous system",
+      "source_variable": "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_degenerative_disorder_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_degenerative_disorder_2years",
+      "conceptId": "362975008",
+      "preferred_term": "Degenerative disorder",
+      "source_variable": "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_degenerative_disease_of_the_central_nervous_system_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_degenerative_disease_of_the_central_nervous_system_2years",
+      "conceptId": "80690008",
+      "preferred_term": "Degenerative disease of the central nervous system",
+      "source_variable": "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_degenerative_brain_disorder_inthefuture2years",
+      "base_name": "trial_measures_incidence_of_degenerative_brain_disorder_2years",
+      "conceptId": "52522001",
+      "preferred_term": "Degenerative brain disorder",
+      "source_variable": "trial_measures_incidence_of_white_matter_disease_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_imaging_inthefuture",
+      "base_name": "trial_helps_monitor_imaging",
+      "conceptId": "363679005",
+      "preferred_term": "Imaging",
+      "source_variable": "trial_helps_monitor_magnetic_resonance_imaging_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_evaluation_procedure_inthefuture",
+      "base_name": "trial_helps_monitor_evaluation_procedure",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "source_variable": "trial_helps_monitor_magnetic_resonance_imaging_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_procedure_by_method_inthefuture",
+      "base_name": "trial_helps_monitor_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_helps_monitor_magnetic_resonance_imaging_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_imaging_inthefuture2years",
+      "base_name": "trial_measures_change_in_imaging_2years",
+      "conceptId": "363679005",
+      "preferred_term": "Imaging",
+      "source_variable": "trial_measures_change_in_magnetic_resonance_imaging_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_evaluation_procedure_inthefuture2years",
+      "base_name": "trial_measures_change_in_evaluation_procedure_2years",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "source_variable": "trial_measures_change_in_magnetic_resonance_imaging_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_procedure_by_method_inthefuture2years",
+      "base_name": "trial_measures_change_in_procedure_by_method_2years",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_measures_change_in_magnetic_resonance_imaging_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_fibrillation_inthefuture",
+      "base_name": "trial_helps_monitor_fibrillation",
+      "conceptId": "40593004",
+      "preferred_term": "Fibrillation",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_atrial_arrhythmia_inthefuture",
+      "base_name": "trial_helps_monitor_atrial_arrhythmia",
+      "conceptId": "17366009",
+      "preferred_term": "Atrial arrhythmia",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_supraventricular_tachycardia_inthefuture",
+      "base_name": "trial_helps_monitor_supraventricular_tachycardia",
+      "conceptId": "6456007",
+      "preferred_term": "Supraventricular tachycardia",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_atrial_cardiopathy_inthefuture",
+      "base_name": "trial_helps_monitor_atrial_cardiopathy",
+      "conceptId": "870575001",
+      "preferred_term": "Atrial cardiopathy",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiac_arrhythmia_inthefuture",
+      "base_name": "trial_helps_monitor_cardiac_arrhythmia",
+      "conceptId": "698247007",
+      "preferred_term": "Cardiac arrhythmia",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_supraventricular_arrhythmia_inthefuture",
+      "base_name": "trial_helps_monitor_supraventricular_arrhythmia",
+      "conceptId": "72654001",
+      "preferred_term": "Supraventricular arrhythmia",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disease_inthefuture",
+      "base_name": "trial_helps_monitor_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_heart_disease_inthefuture",
+      "base_name": "trial_helps_monitor_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_tachyarrhythmia_inthefuture",
+      "base_name": "trial_helps_monitor_tachyarrhythmia",
+      "conceptId": "6285003",
+      "preferred_term": "Tachyarrhythmia",
+      "source_variable": "trial_helps_monitor_atrial_fibrillation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_head_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_head",
+      "conceptId": "118934005",
+      "preferred_term": "Disorder of head",
+      "source_variable": "trial_helps_monitor_disorder_of_brain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_the_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_the_central_nervous_system",
+      "conceptId": "23853001",
+      "preferred_term": "Disorder of the central nervous system",
+      "source_variable": "trial_helps_monitor_disorder_of_brain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_nervous_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_nervous_system",
+      "conceptId": "118940003",
+      "preferred_term": "Disorder of nervous system",
+      "source_variable": "trial_helps_monitor_disorder_of_brain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_kidney_disease_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_kidney_disease",
+      "conceptId": "709044004",
+      "preferred_term": "Chronic kidney disease",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_renal_failure_syndrome_inthefuture",
+      "base_name": "trial_helps_monitor_renal_failure_syndrome",
+      "conceptId": "42399005",
+      "preferred_term": "Renal failure syndrome",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_abdominopelvic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_abdominopelvic_segment_of_trunk",
+      "conceptId": "822988000",
+      "preferred_term": "Disorder of abdominopelvic segment of trunk",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_retroperitoneum_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_retroperitoneum",
+      "conceptId": "734045002",
+      "preferred_term": "Disorder of retroperitoneum",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_kidney_and_or_ureter_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_kidney_and_or_ureter",
+      "conceptId": "443820000",
+      "preferred_term": "Disorder of kidney and/or ureter",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_renal_impairment_inthefuture",
+      "base_name": "trial_helps_monitor_renal_impairment",
+      "conceptId": "236423003",
+      "preferred_term": "Renal impairment",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_urinary_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_urinary_system",
+      "conceptId": "128606002",
+      "preferred_term": "Disorder of urinary system",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_disease_of_genitourinary_system_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_disease_of_genitourinary_system",
+      "conceptId": "128290005",
+      "preferred_term": "Chronic disease of genitourinary system",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_abdomen_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_abdomen",
+      "conceptId": "118948005",
+      "preferred_term": "Disorder of abdomen",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_kidney_disease_inthefuture",
+      "base_name": "trial_helps_monitor_kidney_disease",
+      "conceptId": "90708001",
+      "preferred_term": "Kidney disease",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_the_genitourinary_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_the_genitourinary_system",
+      "conceptId": "42030000",
+      "preferred_term": "Disorder of the genitourinary system",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_disease_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_disease",
+      "conceptId": "27624003",
+      "preferred_term": "Chronic disease",
+      "source_variable": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_potassium_disorder_inthefuture",
+      "base_name": "trial_helps_monitor_potassium_disorder",
+      "conceptId": "24529006",
+      "preferred_term": "Potassium disorder",
+      "source_variable": "trial_helps_monitor_hyperkalemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_electrolytes_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_electrolytes",
+      "conceptId": "237840007",
+      "preferred_term": "Disorder of electrolytes",
+      "source_variable": "trial_helps_monitor_hyperkalemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_fluid_and_or_electrolyte_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_fluid_and_or_electrolyte",
+      "conceptId": "76314005",
+      "preferred_term": "Disorder of fluid AND/OR electrolyte",
+      "source_variable": "trial_helps_monitor_hyperkalemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_metabolic_disease_inthefuture",
+      "base_name": "trial_helps_monitor_metabolic_disease",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "source_variable": "trial_helps_monitor_hyperkalemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_necrosis_of_anatomical_site_inthefuture",
+      "base_name": "trial_helps_monitor_necrosis_of_anatomical_site",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_ischemic_encephalopathy_inthefuture",
+      "base_name": "trial_helps_monitor_ischemic_encephalopathy",
+      "conceptId": "389100007",
+      "preferred_term": "Ischemic encephalopathy",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_head_and_or_neck_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_head_and_or_neck",
+      "conceptId": "897601009",
+      "preferred_term": "Injury of head and/or neck",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_monitor_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_lesion_of_brain_inthefuture",
+      "base_name": "trial_helps_monitor_lesion_of_brain",
+      "conceptId": "301766008",
+      "preferred_term": "Lesion of brain",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_nervous_system_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_nervous_system",
+      "conceptId": "128239009",
+      "preferred_term": "Injury of nervous system",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_central_nervous_system",
+      "conceptId": "128126004",
+      "preferred_term": "Injury of central nervous system",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_intracranial_injury_inthefuture",
+      "base_name": "trial_helps_monitor_intracranial_injury",
+      "conceptId": "127296001",
+      "preferred_term": "Intracranial injury",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_traumatic_or_nontraumatic_brain_injury_inthefuture",
+      "base_name": "trial_helps_monitor_traumatic_or_nontraumatic_brain_injury",
+      "conceptId": "127294003",
+      "preferred_term": "Traumatic or nontraumatic brain injury",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_head_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_head",
+      "conceptId": "82271004",
+      "preferred_term": "Injury of head",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_brain_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_brain",
+      "conceptId": "81308009",
+      "preferred_term": "Disorder of brain",
+      "source_variable": "trial_helps_monitor_cerebral_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "base_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_hormone_receptor_antagonist_containing_product",
+      "base_name": "trial_uses_hormone_receptor_antagonist_containing_product",
+      "conceptId": "327298003",
+      "preferred_term": "Hormone receptor antagonist-containing product",
+      "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product",
+      "base_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_peptide_hydrolase_inhibitor_containing_product",
+      "base_name": "trial_compares_peptide_hydrolase_inhibitor_containing_product",
+      "conceptId": "422745008",
+      "preferred_term": "Peptide hydrolase inhibitor-containing product",
+      "source_variable": "trial_compares_angiotensin_ii_receptor_antagonist_containing_product_to_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_compares_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_compares_angiotensin_ii_receptor_antagonist_containing_product_to_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_medicinal_product",
+      "base_name": "trial_compares_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_compares_angiotensin_ii_receptor_antagonist_containing_product_to_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_hydrolase_inhibitor_containing_product",
+      "base_name": "trial_compares_hydrolase_inhibitor_containing_product",
+      "conceptId": "427395002",
+      "preferred_term": "Hydrolase inhibitor-containing product",
+      "source_variable": "trial_compares_angiotensin_ii_receptor_antagonist_containing_product_to_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_enzyme_inhibitor_containing_product",
+      "base_name": "trial_compares_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "source_variable": "trial_compares_angiotensin_ii_receptor_antagonist_containing_product_to_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    }
+  ],
+  "stats": {
+    "original_count": 23,
+    "entailed_count": 132,
+    "total_count": 155
+  }
+}

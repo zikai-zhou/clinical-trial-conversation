@@ -1,0 +1,311 @@
+{
+  "trial_id": "NCT01692574",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_depressive_disorder_inthefuture20weeks": {
+        "conceptId": "35489007",
+        "preferred_term": "Depressive disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "depressive_disorder"
+      },
+      "trial_helps_treat_obesity_inthefuture20weeks": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_mood_disorder_inthefuture20weeks": {
+        "conceptId": "46206005",
+        "preferred_term": "Mood disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_depressive_disorder_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "mood_disorder"
+      },
+      "trial_helps_treat_mental_disorder_inthefuture20weeks": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_depressive_disorder_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "mental_disorder"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_body_weight_inthefuture20weeks": {
+        "conceptId": "27113001",
+        "preferred_term": "Body weight",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "body_weight"
+      },
+      "trial_measures_change_in_mood_inthefuture20weeks": {
+        "conceptId": "1155968006",
+        "preferred_term": "Mood",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "mood"
+      },
+      "trial_measures_change_in_risk_of_cardiovascular_disease_inthefuture20weeks": {
+        "conceptId": "827181004",
+        "preferred_term": "Risk of cardiovascular disease",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "risk_of_cardiovascular_disease"
+      },
+      "trial_measures_change_in_weight_loss_inthefuture20weeks": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_measures_change_in_body_weight_characteristic_inthefuture20weeks": {
+        "conceptId": "363804004",
+        "preferred_term": "Body weight characteristic",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "body_weight_characteristic"
+      },
+      "trial_measures_change_in_body_measure_inthefuture20weeks": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture20weeks": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_emotion_inthefuture20weeks": {
+        "conceptId": "285854004",
+        "preferred_term": "Emotion",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_mood_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "emotion"
+      },
+      "trial_measures_change_in_mental_state_inthefuture20weeks": {
+        "conceptId": "363871006",
+        "preferred_term": "Mental state",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_mood_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "mental_state"
+      },
+      "trial_measures_change_in_mental_state_behavior_psychosocial_function_observable_inthefuture20weeks": {
+        "conceptId": "363870007",
+        "preferred_term": "Mental state, behavior / psychosocial function observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_mood_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable"
+      },
+      "trial_measures_change_in_risk_level_inthefuture20weeks": {
+        "conceptId": "1255619009",
+        "preferred_term": "Risk level",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_risk_of_cardiovascular_disease_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "risk_level"
+      },
+      "trial_measures_change_in_weight_loss_amount_inthefuture20weeks": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_measures_change_in_weight_change_inthefuture20weeks": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_measures_change_in_weight_trend_inthefuture20weeks": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "weight_trend"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_weight_reduction_regimen": {
+        "conceptId": "388976009",
+        "preferred_term": "Weight reduction regimen",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "weight_reduction_regimen"
+      },
+      "trial_uses_emotional_and_psychosocial_support_and_education": {
+        "conceptId": "395094003",
+        "preferred_term": "Emotional and psychosocial support and education",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "emotional_and_psychosocial_support_and_education"
+      },
+      "trial_uses_weight_management_program": {
+        "conceptId": "718361005",
+        "preferred_term": "Weight management program",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_reduction_regimen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "weight_management_program"
+      },
+      "trial_uses_management_procedure": {
+        "conceptId": "119270007",
+        "preferred_term": "Management procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_reduction_regimen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "management_procedure"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_reduction_regimen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_care_regime": {
+        "conceptId": "225365006",
+        "preferred_term": "Care regime",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_reduction_regimen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "care_regime"
+      },
+      "trial_uses_regimes_and_therapies": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_reduction_regimen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "regimes_and_therapies"
+      },
+      "trial_uses_education": {
+        "conceptId": "409073007",
+        "preferred_term": "Education",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_emotional_and_psychosocial_support_and_education",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "education"
+      },
+      "trial_uses_emotional_support": {
+        "conceptId": "133921002",
+        "preferred_term": "Emotional support",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_emotional_and_psychosocial_support_and_education",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "emotional_support"
+      },
+      "trial_uses_support": {
+        "conceptId": "243114000",
+        "preferred_term": "Support",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_emotional_and_psychosocial_support_and_education",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "support"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 2,
+      "entailed_variables": 2
+    },
+    "endpoint": {
+      "total_variables": 14,
+      "original_variables": 4,
+      "entailed_variables": 10
+    },
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 2,
+      "entailed_variables": 8
+    }
+  }
+}

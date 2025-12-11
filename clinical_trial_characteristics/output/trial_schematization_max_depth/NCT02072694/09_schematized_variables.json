@@ -1,0 +1,120 @@
+{
+  "trial_id": "NCT02072694",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_cerebral_blood_flow_inthefuture": {
+        "conceptId": "250847003",
+        "preferred_term": "Cerebral blood flow",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebral_blood_flow"
+      },
+      "trial_helps_understand_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_understand_intracerebral_vascular_observable_inthefuture": {
+        "conceptId": "364679003",
+        "preferred_term": "Intracerebral vascular observable",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_cerebral_blood_flow_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intracerebral_vascular_observable"
+      },
+      "trial_helps_understand_blood_vessel_feature_inthefuture": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_cerebral_blood_flow_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_helps_understand_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_cerebral_blood_flow_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_cerebral_blood_flow_inthefuture30minutes": {
+        "conceptId": "250847003",
+        "preferred_term": "Cerebral blood flow",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30minutes",
+        "entity_canonical_form": "cerebral_blood_flow"
+      },
+      "trial_measures_incidence_of_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_measures_change_in_intracerebral_vascular_observable_inthefuture30minutes": {
+        "conceptId": "364679003",
+        "preferred_term": "Intracerebral vascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_blood_flow_inthefuture30minutes",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30minutes",
+        "entity_canonical_form": "intracerebral_vascular_observable"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture30minutes": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_blood_flow_inthefuture30minutes",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30minutes",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture30minutes": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_blood_flow_inthefuture30minutes",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30minutes",
+        "entity_canonical_form": "cardiovascular_observable"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 5,
+      "original_variables": 2,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 5,
+      "original_variables": 2,
+      "entailed_variables": 3
+    }
+  }
+}

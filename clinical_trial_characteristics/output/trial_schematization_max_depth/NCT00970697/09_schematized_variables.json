@@ -1,0 +1,88 @@
+{
+  "trial_id": "NCT00970697",
+  "schematization_version": "1.1",
+  "families": {
+    "active_intervention": {
+      "trial_uses_becaplermin_containing_product": {
+        "conceptId": "108936003",
+        "preferred_term": "Becaplermin-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "becaplermin_containing_product"
+      },
+      "trial_uses_cytokine_containing_product": {
+        "conceptId": "108803003",
+        "preferred_term": "Cytokine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_becaplermin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cytokine_containing_product"
+      },
+      "trial_uses_protein_containing_product": {
+        "conceptId": "768465000",
+        "preferred_term": "Protein-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_becaplermin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "protein_containing_product"
+      },
+      "trial_uses_immunomodulator_containing_product": {
+        "conceptId": "108940007",
+        "preferred_term": "Immunomodulator-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_becaplermin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "immunomodulator_containing_product"
+      },
+      "trial_uses_protein_and_or_protein_derivative_containing_product": {
+        "conceptId": "1157189002",
+        "preferred_term": "Protein and/or protein derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_becaplermin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "protein_and_or_protein_derivative_containing_product"
+      },
+      "trial_uses_polypeptide_containing_product": {
+        "conceptId": "768466004",
+        "preferred_term": "Polypeptide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_becaplermin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "polypeptide_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_becaplermin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      }
+    }
+  },
+  "stats": {
+    "active_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    }
+  }
+}

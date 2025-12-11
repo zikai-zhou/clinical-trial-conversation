@@ -1,0 +1,103 @@
+[
+  {
+    "variable_name": "trial_uses_isosorbide_dinitrate_containing_product_in_parenteral_dose_form",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "isosorbide_dinitrate_containing_product_in_parenteral_dose_form"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Isosorbide dinitrate-containing product in parenteral dose form",
+    "conceptId": "1208358003",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_uses_isosorbide_dinitrate_containing_product_in_oromucosal_dose_form",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "isosorbide_dinitrate_containing_product_in_oromucosal_dose_form"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Isosorbide dinitrate-containing product in oromucosal dose form",
+    "conceptId": "1208360001",
+    "context_role": "comparator_intervention"
+  },
+  {
+    "variable_name": "trial_uses_isosorbide_dinitrate_containing_product",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "isosorbide_dinitrate_containing_product"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Isosorbide dinitrate-containing product",
+    "conceptId": "5924003",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "acute_coronary_syndrome",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Acute coronary syndrome",
+    "conceptId": "394659003",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_measures_score_on_visual_analog_scale_score_now",
+    "template": "trial_measures_score_on_{scale_entity}_{timeframe}",
+    "slot_values": {
+      "scale_entity": "visual_analog_scale_score",
+      "timeframe": "now"
+    },
+    "timeframe": "now",
+    "likelihood": "",
+    "preferred_term": "Visual analog scale score",
+    "conceptId": "446661009",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_measures_incidence_of_sepsis_inthefuture",
+    "template": "trial_measures_incidence_of_{condition_entity}_{timeframe}",
+    "slot_values": {
+      "condition_entity": "sepsis",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Sepsis",
+    "conceptId": "91302008",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+    "template": "trial_measures_incidence_of_{condition_entity}_{timeframe}",
+    "slot_values": {
+      "condition_entity": "cardiogenic_shock",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Cardiogenic shock",
+    "conceptId": "89138009",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_helps_treat_myocardial_infarction_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "myocardial_infarction",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Myocardial infarction",
+    "conceptId": "22298006",
+    "context_role": "primary_goal"
+  }
+]

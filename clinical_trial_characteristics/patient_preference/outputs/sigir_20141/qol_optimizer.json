@@ -1,0 +1,226 @@
+{
+  "primary_goal": [
+    {
+      "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_improve_quality_of_life_in_quality_of_life_satisfaction_inthefuture3months",
+      "entity_canonical_form": "quality_of_life_satisfaction",
+      "rationale": "My top priority is to feel better day-to-day and maintain my independence. I want a trial to focus on improving my overall quality of life, including relief from symptoms and the ability to function normally, rather than just treating the disease in isolation.",
+      "conceptID": "405152002",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "unknown"
+    }
+  ],
+  "secondary_goal": [
+    {
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_treat_acute_coronary_syndrome_now",
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "rationale": "While improving my quality of life is most important, I also want my current acute coronary syndrome to be effectively treated so that my symptoms are relieved and my risk of serious events is reduced. This is secondary because treatment should support my daily functioning.",
+      "conceptID": "394659003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ],
+  "endpoint": [
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_cardiac_troponin_i_inthefuture48hours",
+      "entity_canonical_form": "cardiac_troponin_i",
+      "rationale": "Tracking changes in cardiac troponin I helps ensure that my heart is not being damaged, which is important for both immediate safety and long-term function.",
+      "conceptID": "116886006",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_score_on_assessment_using_mos_sf_36_medical_outcomes_study_36_item_short_form_health_survey_inthefuture6months",
+      "entity_canonical_form": "assessment_using_mos_sf_36_medical_outcomes_study_36_item_short_form_health_survey",
+      "rationale": "Measuring overall health-related quality of life is important to me, as it captures broader aspects of my well-being beyond just cardiac symptoms.",
+      "conceptID": "770636004",
+      "preference_label": 1,
+      "timeframe": "inthefuture6months",
+      "likelihood": "unknown"
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_reduce_chest_pain_very_common_inthefuture48hours",
+      "entity_canonical_form": "chest_pain",
+      "rationale": "Rapid and reliable reduction in chest pain is essential for my comfort and ability to function, so I want this benefit to be very common.",
+      "conceptID": "29857009",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "very_common"
+    },
+    {
+      "template": "trial_can_improve_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_improve_exercise_tolerance_common_inthefuture3months",
+      "entity_canonical_form": "exercise_tolerance",
+      "rationale": "Improved ability to be active and independent is a key outcome for me, as it directly affects my day-to-day life.",
+      "conceptID": "248243004",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_prevent_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_prevent_myocardial_infarction_common_inthefuture6months",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Preventing a heart attack is important because it would severely impact my health and quality of life, so I want this benefit to be common.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture6months",
+      "likelihood": "common"
+    }
+  ],
+  "adverse_effect": [
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_level_of_fatigue_common_foradurationof6months",
+      "entity_canonical_form": "level_of_fatigue",
+      "rationale": "Fatigue would interfere with my ability to function and enjoy daily life, so I am very concerned about this if it is a common side effect.",
+      "conceptID": "440398005",
+      "preference_label": -1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_nausea_common_foradurationof6months",
+      "entity_canonical_form": "nausea",
+      "rationale": "Nausea can make daily activities unpleasant and reduce my quality of life, so I want to avoid interventions with this common side effect.",
+      "conceptID": "422587007",
+      "preference_label": -1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_may_result_in_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_may_result_in_bleeding_uncommon_foradurationof6months",
+      "entity_canonical_form": "bleeding",
+      "rationale": "Even if bleeding is uncommon, it can be serious and disruptive, so I am concerned about this risk, especially if it could affect my independence.",
+      "conceptID": "131148009",
+      "preference_label": -1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "uncommon"
+    }
+  ],
+  "active_intervention": [
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_troponin_measurement_now",
+      "entity_canonical_form": "troponin_measurement",
+      "rationale": "I actively want troponin measurement because it is minimally invasive and provides crucial information about heart injury, helping guide treatment without burdening me.",
+      "conceptID": "105000003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_electrocardiographic_procedure_now",
+      "entity_canonical_form": "electrocardiographic_procedure",
+      "rationale": "I prefer EKGs because they are quick, non-invasive, and help monitor for dangerous heart changes that could affect my well-being.",
+      "conceptID": "29303009",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_echocardiography_inthefuture48hours",
+      "entity_canonical_form": "echocardiography",
+      "rationale": "I am willing to accept an echocardiogram if recommended, as it provides useful information about heart function, but I prefer to avoid more invasive or uncomfortable tests.",
+      "conceptID": "40701008",
+      "preference_label": 0,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_aspirin_containing_product",
+      "entity_canonical_form": "aspirin_containing_product",
+      "rationale": "I actively want aspirin because it is effective, generally well-tolerated, and helps prevent serious events with minimal impact on my daily life.",
+      "conceptID": "7947003",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_nitroglycerin_containing_product",
+      "entity_canonical_form": "nitroglycerin_containing_product",
+      "rationale": "I prefer nitroglycerin for rapid relief of chest pain, as it directly improves my comfort and ability to function.",
+      "conceptID": "71759000",
+      "preference_label": 1,
+      "timeframe": "as_needed",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "entity_canonical_form": "beta_adrenergic_receptor_antagonist_containing_product",
+      "rationale": "I am willing to take a beta-blocker if needed for symptom control or risk reduction, but I am cautious about possible side effects like fatigue.",
+      "conceptID": "33252009",
+      "preference_label": 0,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_percutaneous_coronary_intervention_as_needed",
+      "entity_canonical_form": "percutaneous_coronary_intervention",
+      "rationale": "I am willing to accept PCI if it is clearly needed to relieve symptoms or prevent serious events, but I prefer to avoid invasive procedures unless absolutely necessary.",
+      "conceptID": "415070008",
+      "preference_label": 0,
+      "timeframe": "as_needed",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_modification_of_nutritional_regime_foradurationof6months",
+      "entity_canonical_form": "modification_of_nutritional_regime",
+      "rationale": "I actively want dietary modification that is practical and supports my health, as it can improve my quality of life without adding treatment burden.",
+      "conceptID": "445341000124100",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_aerobic_exercises_foradurationof6months",
+      "entity_canonical_form": "aerobic_exercises",
+      "rationale": "I prefer aerobic exercise programs that are tailored to my abilities, as they help maintain my independence and functional status.",
+      "conceptID": "229072005",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    }
+  ],
+  "comparator_intervention": [
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_platelet_aggregation_inhibitor_containing_product_foradurationof6months",
+      "entity_canonical_form": "platelet_aggregation_inhibitor_containing_product",
+      "rationale": "I am willing to consider a comparison between a novel antiplatelet agent and standard therapy if the new option promises better symptom relief or fewer side effects, but I am cautious about unknown risks.",
+      "conceptID": "773388004",
+      "preference_label": 0,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_echocardiography_now",
+      "entity_canonical_form": "echocardiography",
+      "rationale": "I am interested in comparing different diagnostic strategies, such as echocardiography versus other methods, to find the least burdensome and most informative approach for guiding my care.",
+      "conceptID": "40701008",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ]
+}

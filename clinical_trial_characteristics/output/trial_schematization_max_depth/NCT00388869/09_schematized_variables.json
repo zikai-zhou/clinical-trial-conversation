@@ -1,0 +1,295 @@
+{
+  "trial_id": "NCT00388869",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_vascular_calcification_inthefuture": {
+        "conceptId": "237897009",
+        "preferred_term": "Vascular calcification",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_calcification"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_vascular_degeneration_inthefuture": {
+        "conceptId": "280871000",
+        "preferred_term": "Vascular degeneration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vascular_calcification_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_degeneration"
+      },
+      "trial_helps_treat_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vascular_calcification_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_helps_treat_calcinosis_inthefuture": {
+        "conceptId": "6595006",
+        "preferred_term": "Calcinosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vascular_calcification_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "calcinosis"
+      },
+      "trial_helps_treat_degenerative_disorder_inthefuture": {
+        "conceptId": "362975008",
+        "preferred_term": "Degenerative disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vascular_calcification_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "degenerative_disorder"
+      },
+      "trial_helps_treat_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vascular_calcification_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_treat_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vascular_calcification_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_sequela_of_disorder_inthefuture": {
+        "conceptId": "302049001",
+        "preferred_term": "Sequela of disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sequela_of_disorder"
+      },
+      "trial_helps_treat_atherosclerosis_of_artery_inthefuture": {
+        "conceptId": "441574008",
+        "preferred_term": "Atherosclerosis of artery",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atherosclerosis_of_artery"
+      },
+      "trial_helps_treat_arteriosclerotic_vascular_disease_inthefuture": {
+        "conceptId": "72092001",
+        "preferred_term": "Arteriosclerotic vascular disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "arteriosclerotic_vascular_disease"
+      },
+      "trial_helps_treat_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_ct_of_abdomen": {
+        "conceptId": "169070004",
+        "preferred_term": "CT of abdomen",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "ct_of_abdomen"
+      },
+      "trial_uses_injection_of_radiocontrast_material": {
+        "conceptId": "265757007",
+        "preferred_term": "Injection of radiocontrast material",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "injection_of_radiocontrast_material"
+      },
+      "trial_uses_imaging_of_abdomen": {
+        "conceptId": "441987005",
+        "preferred_term": "Imaging of abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "imaging_of_abdomen"
+      },
+      "trial_uses_computed_tomography": {
+        "conceptId": "77477000",
+        "preferred_term": "Computed tomography",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "computed_tomography"
+      },
+      "trial_uses_radiographic_imaging_procedure": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_uses_imaging": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_uses_procedure_on_abdomen": {
+        "conceptId": "118698009",
+        "preferred_term": "Procedure on abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_abdomen"
+      },
+      "trial_uses_evaluation_procedure": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_uses_procedure_on_trunk": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ct_of_abdomen",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_uses_injection": {
+        "conceptId": "59108006",
+        "preferred_term": "Injection",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_injection_of_radiocontrast_material",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "injection"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_injection_of_radiocontrast_material",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_injection_of_radiocontrast_material",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 10,
+      "original_variables": 2,
+      "entailed_variables": 8
+    },
+    "secondary_goal": {
+      "total_variables": 4,
+      "original_variables": 2,
+      "entailed_variables": 2
+    },
+    "active_intervention": {
+      "total_variables": 12,
+      "original_variables": 2,
+      "entailed_variables": 10
+    }
+  }
+}

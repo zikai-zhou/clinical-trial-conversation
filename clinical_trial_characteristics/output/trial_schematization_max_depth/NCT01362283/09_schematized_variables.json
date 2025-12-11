@@ -1,0 +1,449 @@
+{
+  "trial_id": "NCT01362283",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_risk_of_cardiovascular_disease_inthefuture6years": {
+        "conceptId": "827181004",
+        "preferred_term": "Risk of cardiovascular disease",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "risk_of_cardiovascular_disease"
+      },
+      "trial_helps_understand_disorder_of_cardiovascular_system_inthefuture6years": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_understand_risk_level_inthefuture6years": {
+        "conceptId": "1255619009",
+        "preferred_term": "Risk level",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_risk_of_cardiovascular_disease_inthefuture6years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "risk_level"
+      },
+      "trial_helps_understand_disorder_of_body_system_inthefuture6years": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_disorder_of_cardiovascular_system_inthefuture6years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_understand_secondary_hypertension_inthefuture": {
+        "conceptId": "31992008",
+        "preferred_term": "Secondary hypertension",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "secondary_hypertension"
+      },
+      "trial_helps_understand_labile_hypertension_due_to_being_in_a_clinical_environment_inthefuture": {
+        "conceptId": "697930002",
+        "preferred_term": "Labile hypertension due to being in a clinical environment",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "labile_hypertension_due_to_being_in_a_clinical_environment"
+      },
+      "trial_helps_understand_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_secondary_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_understand_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_secondary_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_understand_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_secondary_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_understand_intermittent_hypertension_inthefuture": {
+        "conceptId": "697929007",
+        "preferred_term": "Intermittent hypertension",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_labile_hypertension_due_to_being_in_a_clinical_environment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intermittent_hypertension"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_risk_of_cardiovascular_disease_inthefuture6years": {
+        "conceptId": "827181004",
+        "preferred_term": "Risk of cardiovascular disease",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "risk_of_cardiovascular_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture6years": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_rate_of_risk_level_inthefuture6years": {
+        "conceptId": "1255619009",
+        "preferred_term": "Risk level",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_risk_of_cardiovascular_disease_inthefuture6years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "risk_level"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture6years": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture6years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_collection_of_blood_specimen_for_laboratory": {
+        "conceptId": "82078001",
+        "preferred_term": "Collection of blood specimen for laboratory",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "collection_of_blood_specimen_for_laboratory"
+      },
+      "trial_uses_hemoglobin_a1c_measurement": {
+        "conceptId": "43396009",
+        "preferred_term": "Hemoglobin A1c measurement",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "hemoglobin_a1c_measurement"
+      },
+      "trial_uses_cholesterol_measurement": {
+        "conceptId": "77068002",
+        "preferred_term": "Cholesterol measurement",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "cholesterol_measurement"
+      },
+      "trial_uses_blood_urea_nitrogen_measurement": {
+        "conceptId": "105011006",
+        "preferred_term": "Blood urea nitrogen measurement",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "blood_urea_nitrogen_measurement"
+      },
+      "trial_uses_creatinine_measurement": {
+        "conceptId": "70901006",
+        "preferred_term": "Creatinine measurement",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "creatinine_measurement"
+      },
+      "trial_uses_collection_of_fluid_specimen": {
+        "conceptId": "764928002",
+        "preferred_term": "Collection of fluid specimen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "collection_of_fluid_specimen"
+      },
+      "trial_uses_procedure_on_blood_vessel": {
+        "conceptId": "118804001",
+        "preferred_term": "Procedure on blood vessel",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_blood_vessel"
+      },
+      "trial_uses_procedure_on_soft_tissue": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_uses_procedure_on_organ": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_uses_procedure_on_cardiovascular_system": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_uses_specimen_collection": {
+        "conceptId": "17636008",
+        "preferred_term": "Specimen collection",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "specimen_collection"
+      },
+      "trial_uses_removal": {
+        "conceptId": "118292001",
+        "preferred_term": "Removal",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "removal"
+      },
+      "trial_uses_procedure_by_site": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_uses_hemoglobin_a_measurement": {
+        "conceptId": "313995005",
+        "preferred_term": "Hemoglobin A measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hemoglobin_a1c_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hemoglobin_a_measurement"
+      },
+      "trial_uses_protein_measurement": {
+        "conceptId": "74040009",
+        "preferred_term": "Protein measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hemoglobin_a1c_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "protein_measurement"
+      },
+      "trial_uses_measurement_of_substance": {
+        "conceptId": "430925007",
+        "preferred_term": "Measurement of substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hemoglobin_a1c_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "measurement_of_substance"
+      },
+      "trial_uses_hemoglobin_variant_test": {
+        "conceptId": "302763003",
+        "preferred_term": "Hemoglobin variant test",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hemoglobin_a1c_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hemoglobin_variant_test"
+      },
+      "trial_uses_measurement": {
+        "conceptId": "122869004",
+        "preferred_term": "Measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hemoglobin_a1c_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "measurement"
+      },
+      "trial_uses_hematology_test": {
+        "conceptId": "252275004",
+        "preferred_term": "Hematology test",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hemoglobin_a1c_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hematology_test"
+      },
+      "trial_uses_steroid_measurement": {
+        "conceptId": "121277008",
+        "preferred_term": "Steroid measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_cholesterol_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "steroid_measurement"
+      },
+      "trial_uses_lipids_measurement": {
+        "conceptId": "104780002",
+        "preferred_term": "Lipids measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_cholesterol_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "lipids_measurement"
+      },
+      "trial_uses_measurement_of_level_of_substance_in_blood": {
+        "conceptId": "785673007",
+        "preferred_term": "Measurement of level of substance in blood",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_blood_urea_nitrogen_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "measurement_of_level_of_substance_in_blood"
+      },
+      "trial_uses_urea_nitrogen_measurement": {
+        "conceptId": "24509005",
+        "preferred_term": "Urea nitrogen measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_blood_urea_nitrogen_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "urea_nitrogen_measurement"
+      },
+      "trial_uses_non_protein_nitrogen_measurement": {
+        "conceptId": "104833000",
+        "preferred_term": "Non-protein nitrogen measurement",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_blood_urea_nitrogen_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "non_protein_nitrogen_measurement"
+      },
+      "trial_uses_measurement_of_substance_in_specimen": {
+        "conceptId": "433441002",
+        "preferred_term": "Measurement of substance in specimen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_blood_urea_nitrogen_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "measurement_of_substance_in_specimen"
+      },
+      "trial_uses_evaluation_procedure": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_creatinine_measurement",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "evaluation_procedure"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 2,
+      "entailed_variables": 2
+    },
+    "secondary_goal": {
+      "total_variables": 6,
+      "original_variables": 2,
+      "entailed_variables": 4
+    },
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 2,
+      "entailed_variables": 2
+    },
+    "active_intervention": {
+      "total_variables": 27,
+      "original_variables": 5,
+      "entailed_variables": 22
+    }
+  }
+}

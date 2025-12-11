@@ -1,0 +1,236 @@
+{
+  "primary_goal": [
+    {
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_diagnose_acute_coronary_syndrome_now",
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "rationale": "My top priority is to establish whether my chest pain is due to acute coronary syndrome. I need diagnostic certainty to understand the root cause and make informed decisions about further treatment.",
+      "conceptID": "394659003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ],
+  "secondary_goal": [
+    {
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_prevent_myocardial_infarction_inthefuture3months",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Once the diagnosis is clear, my next priority is to prevent a myocardial infarction. Prevention is important, but only after I know exactly what I'm dealing with.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "unknown"
+    }
+  ],
+  "endpoint": [
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_cardiac_troponin_i_inthefuture48hours",
+      "entity_canonical_form": "cardiac_troponin_i",
+      "rationale": "Serial measurement of cardiac troponin I is essential to determine if there is myocardial injury, which is critical for diagnostic clarity in acute coronary syndrome.",
+      "conceptID": "116886006",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_electrocardiographic_procedure_inthefuture48hours",
+      "entity_canonical_form": "electrocardiographic_procedure",
+      "rationale": "Dynamic changes on electrocardiography help distinguish unstable angina from non-ST elevation myocardial infarction and clarify the diagnosis.",
+      "conceptID": "29303009",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "template": "trial_can_improve_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_improve_processing_accuracy_common_now",
+      "entity_canonical_form": "processing_accuracy",
+      "rationale": "Improved diagnostic accuracy is highly attractive because it directly addresses my need for clarity and understanding of my condition.",
+      "conceptID": "311545008",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_prevent_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_prevent_myocardial_infarction_common_inthefuture3months",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Preventing myocardial infarction is important to me once the diagnosis is established, as it reduces future risk and uncertainty.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_reduce_chest_pain_common_inthefuture48hours",
+      "entity_canonical_form": "chest_pain",
+      "rationale": "Reducing chest pain is a meaningful benefit, but only if the underlying cause is clearly identified and addressed.",
+      "conceptID": "29857009",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "common"
+    }
+  ],
+  "adverse_effect": [
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_bleeding_common_foradurationof3months",
+      "entity_canonical_form": "bleeding",
+      "rationale": "Bleeding is a common side effect of antiplatelet and anticoagulant therapy, and I am moderately concerned about it, especially if the diagnosis is not confirmed.",
+      "conceptID": "131148009",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_may_result_in_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_may_result_in_acute_kidney_injury_following_administration_of_contrast_media_uncommon_inthefuture48hours",
+      "entity_canonical_form": "acute_kidney_injury_following_administration_of_contrast_media",
+      "rationale": "I am concerned about contrast-induced nephropathy from diagnostic procedures like coronary angiography, even if the risk is uncommon, because I want to avoid unnecessary complications before diagnosis is clear.",
+      "conceptID": "1177174007",
+      "preference_label": -1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "uncommon"
+    },
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_hypotensive_episode_common_foradurationof48hours",
+      "entity_canonical_form": "hypotensive_episode",
+      "rationale": "Hypotension from medications or procedures is concerning to me, as it can complicate the acute diagnostic process and increase uncertainty.",
+      "conceptID": "67763001",
+      "preference_label": -1,
+      "timeframe": "foradurationof48hours",
+      "likelihood": "common"
+    }
+  ],
+  "active_intervention": [
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_troponin_i_measurement",
+      "entity_canonical_form": "troponin_i_measurement",
+      "rationale": "I actively want serial cardiac troponin I measurements to clarify whether there is myocardial injury and to support a definitive diagnosis.",
+      "conceptID": "121870001",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_electrocardiographic_procedure",
+      "entity_canonical_form": "electrocardiographic_procedure",
+      "rationale": "I strongly prefer repeat electrocardiography to detect dynamic changes and help distinguish between unstable angina and myocardial infarction.",
+      "conceptID": "29303009",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_echocardiography",
+      "entity_canonical_form": "echocardiography",
+      "rationale": "I want echocardiography to assess cardiac function and rule out other causes of chest pain, supporting diagnostic clarity.",
+      "conceptID": "40701008",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_plain_x_ray_of_chest",
+      "entity_canonical_form": "plain_x_ray_of_chest",
+      "rationale": "I prefer a chest X-ray to rule out alternative diagnoses such as aortic dissection or pulmonary embolism, ensuring a comprehensive diagnostic approach.",
+      "conceptID": "399208008",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_aspirin_containing_product",
+      "entity_canonical_form": "aspirin_containing_product",
+      "rationale": "I am willing to accept aspirin as antiplatelet therapy if recommended, but I prefer to confirm the diagnosis before starting long-term treatment.",
+      "conceptID": "7947003",
+      "preference_label": 0,
+      "timeframe": "foradurationof48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_nitroglycerin_containing_product",
+      "entity_canonical_form": "nitroglycerin_containing_product",
+      "rationale": "I am willing to use nitroglycerin for chest pain relief if not contraindicated, but only as a temporary measure until the diagnosis is clear.",
+      "conceptID": "71759000",
+      "preference_label": 0,
+      "timeframe": "foradurationof48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "entity_canonical_form": "beta_adrenergic_receptor_antagonist_containing_product",
+      "rationale": "I am willing to accept beta-blockers if recommended, but I want to understand the indication and mechanism before committing to ongoing therapy.",
+      "conceptID": "33252009",
+      "preference_label": 0,
+      "timeframe": "foradurationof48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_angiography_of_coronary_artery_inthefuture48hours",
+      "entity_canonical_form": "angiography_of_coronary_artery",
+      "rationale": "I actively want coronary angiography if noninvasive tests are inconclusive and the diagnosis remains uncertain, as it provides definitive anatomical information.",
+      "conceptID": "33367005",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_percutaneous_coronary_intervention_inthefuture48hours",
+      "entity_canonical_form": "percutaneous_coronary_intervention",
+      "rationale": "I am willing to accept percutaneous coronary intervention if the diagnosis of ACS is confirmed and there is a clear indication for urgent revascularization.",
+      "conceptID": "415070008",
+      "preference_label": 0,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_modification_of_nutritional_regime_foradurationof6months",
+      "entity_canonical_form": "modification_of_nutritional_regime",
+      "rationale": "I actively want dietary modification for long-term risk reduction, but only after the acute diagnosis is clarified and immediate risks are addressed.",
+      "conceptID": "445341000124100",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_cardiac_rehabilitation_foradurationof3months",
+      "entity_canonical_form": "cardiac_rehabilitation",
+      "rationale": "I prefer cardiac rehabilitation as a structured approach to recovery and prevention, once the diagnosis and acute management are complete.",
+      "conceptID": "313395003",
+      "preference_label": 1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    }
+  ],
+  "comparator_intervention": [
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_angiography_of_coronary_artery_foradurationof48hours",
+      "entity_canonical_form": "angiography_of_coronary_artery",
+      "rationale": "I am highly interested in trials comparing different diagnostic strategies, such as coronary angiography versus noninvasive imaging, to determine which provides the most accurate and timely diagnosis.",
+      "conceptID": "33367005",
+      "preference_label": 1,
+      "timeframe": "foradurationof48hours",
+      "likelihood": "unknown"
+    }
+  ]
+}

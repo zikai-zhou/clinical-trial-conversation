@@ -1,0 +1,838 @@
+{
+  "trial_id": "NCT01231165",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_treat_disorder_of_coronary_artery_inthefuture": {
+        "conceptId": "414024009",
+        "preferred_term": "Disorder of coronary artery",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_coronary_artery"
+      },
+      "trial_helps_understand_potassium_inthefuture": {
+        "conceptId": "88480006",
+        "preferred_term": "Potassium",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_electrolyte_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "potassium"
+      },
+      "trial_helps_understand_erythrocyte_component_of_blood_inthefuture": {
+        "conceptId": "418525009",
+        "preferred_term": "Erythrocyte component of blood",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "erythrocyte_component_of_blood"
+      },
+      "trial_helps_understand_oxygen_inthefuture": {
+        "conceptId": "24099007",
+        "preferred_term": "Oxygen",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "oxygen"
+      },
+      "trial_helps_understand_potassium_electrolyte_inthefuture": {
+        "conceptId": "304048005",
+        "preferred_term": "Potassium electrolyte",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "potassium_electrolyte"
+      },
+      "trial_helps_understand_blood_inthefuture": {
+        "conceptId": "87612001",
+        "preferred_term": "Blood",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood"
+      },
+      "trial_helps_treat_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_treat_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_treat_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_treat_chest_injury_inthefuture": {
+        "conceptId": "262525000",
+        "preferred_term": "Chest injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_injury"
+      },
+      "trial_helps_treat_injury_of_internal_organ_inthefuture": {
+        "conceptId": "105612003",
+        "preferred_term": "Injury of internal organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_internal_organ"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_treat_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_treat_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      },
+      "trial_helps_understand_potassium_and_or_potassium_compound_inthefuture": {
+        "conceptId": "767364003",
+        "preferred_term": "Potassium and/or potassium compound",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "potassium_and_or_potassium_compound"
+      },
+      "trial_helps_understand_mineral_inthefuture": {
+        "conceptId": "87918000",
+        "preferred_term": "Mineral",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mineral"
+      },
+      "trial_helps_understand_chemical_element_inthefuture": {
+        "conceptId": "57795002",
+        "preferred_term": "Chemical element",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chemical_element"
+      },
+      "trial_helps_understand_metal_and_or_metal_compound_inthefuture": {
+        "conceptId": "767098004",
+        "preferred_term": "Metal and/or metal compound",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metal_and_or_metal_compound"
+      },
+      "trial_helps_understand_chemical_categorized_by_structure_inthefuture": {
+        "conceptId": "312415009",
+        "preferred_term": "Chemical categorized by structure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chemical_categorized_by_structure"
+      },
+      "trial_helps_understand_chemical_inthefuture": {
+        "conceptId": "441900009",
+        "preferred_term": "Chemical",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chemical"
+      },
+      "trial_helps_understand_minerals_and_ores_inthefuture": {
+        "conceptId": "289915005",
+        "preferred_term": "Minerals and ores",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "minerals_and_ores"
+      },
+      "trial_helps_understand_substance_categorized_by_structure_inthefuture": {
+        "conceptId": "312413002",
+        "preferred_term": "Substance categorized by structure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_categorized_by_structure"
+      },
+      "trial_helps_understand_solid_substance_inthefuture": {
+        "conceptId": "78910004",
+        "preferred_term": "Solid substance",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "solid_substance"
+      },
+      "trial_helps_understand_cellular_component_of_blood_inthefuture": {
+        "conceptId": "419333002",
+        "preferred_term": "Cellular component of blood",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_erythrocyte_component_of_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cellular_component_of_blood"
+      },
+      "trial_helps_understand_blood_component_inthefuture": {
+        "conceptId": "261226001",
+        "preferred_term": "Blood component",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_erythrocyte_component_of_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_component"
+      },
+      "trial_helps_understand_blood_material_inthefuture": {
+        "conceptId": "256906008",
+        "preferred_term": "Blood material",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_erythrocyte_component_of_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_material"
+      },
+      "trial_helps_understand_blood_gas_inthefuture": {
+        "conceptId": "1230106003",
+        "preferred_term": "Blood gas",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_gas"
+      },
+      "trial_helps_understand_gaseous_substance_inthefuture": {
+        "conceptId": "74947009",
+        "preferred_term": "Gaseous substance",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "gaseous_substance"
+      },
+      "trial_helps_understand_biological_substance_inthefuture": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_helps_understand_substance_categorized_by_physical_state_inthefuture": {
+        "conceptId": "115669006",
+        "preferred_term": "Substance categorized by physical state",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_oxygen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_categorized_by_physical_state"
+      },
+      "trial_helps_understand_electrolyte_cation_inthefuture": {
+        "conceptId": "419968005",
+        "preferred_term": "Electrolyte cation",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_electrolyte_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrolyte_cation"
+      },
+      "trial_helps_understand_electrolyte_inthefuture": {
+        "conceptId": "86355000",
+        "preferred_term": "Electrolyte",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_potassium_electrolyte_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrolyte"
+      },
+      "trial_helps_understand_body_fluid_inthefuture": {
+        "conceptId": "32457005",
+        "preferred_term": "Body fluid",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_fluid"
+      },
+      "trial_helps_understand_body_material_inthefuture": {
+        "conceptId": "413674002",
+        "preferred_term": "Body material",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_material"
+      },
+      "trial_helps_understand_liquid_substance_inthefuture": {
+        "conceptId": "33463005",
+        "preferred_term": "Liquid substance",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "liquid_substance"
+      },
+      "trial_helps_understand_material_inthefuture": {
+        "conceptId": "260769002",
+        "preferred_term": "Material",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "material"
+      },
+      "trial_helps_understand_body_substance_inthefuture": {
+        "conceptId": "91720002",
+        "preferred_term": "Body substance",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_blood_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_substance"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_drug_therapy_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_helps_treat_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_drug_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_treat_administration_of_medication_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_drug_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_helps_treat_introduction_procedure_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_drug_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_helps_treat_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_drug_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_treat_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_drug_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_angina_pectoris_inthefuture6months": {
+        "conceptId": "194828000",
+        "preferred_term": "Angina pectoris",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "angina_pectoris"
+      },
+      "trial_measures_rate_of_ekg_myocardial_ischemia_inthefuture6months": {
+        "conceptId": "164861001",
+        "preferred_term": "EKG myocardial ischemia",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "ekg_myocardial_ischemia"
+      },
+      "trial_measures_incidence_of_myocardial_ischemia_inthefuture6months": {
+        "conceptId": "414795007",
+        "preferred_term": "Myocardial ischemia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "myocardial_ischemia"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture6months": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_angina_pectoris_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture6months": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_angina_pectoris_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture6months": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_angina_pectoris_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture6months": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_angina_pectoris_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture6months": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_angina_pectoris_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture6months": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_angina_pectoris_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_rate_of_electrocardiogram_abnormal_inthefuture6months": {
+        "conceptId": "102594003",
+        "preferred_term": "Electrocardiogram abnormal",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ekg_myocardial_ischemia_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "electrocardiogram_abnormal"
+      },
+      "trial_measures_rate_of_abnormal_finding_on_evaluation_procedure_inthefuture6months": {
+        "conceptId": "442618008",
+        "preferred_term": "Abnormal finding on evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ekg_myocardial_ischemia_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "abnormal_finding_on_evaluation_procedure"
+      },
+      "trial_measures_rate_of_electrocardiogram_finding_inthefuture6months": {
+        "conceptId": "301120008",
+        "preferred_term": "Electrocardiogram finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ekg_myocardial_ischemia_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "electrocardiogram_finding"
+      },
+      "trial_measures_rate_of_evaluation_finding_inthefuture6months": {
+        "conceptId": "441742003",
+        "preferred_term": "Evaluation finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_ekg_myocardial_ischemia_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "evaluation_finding"
+      },
+      "trial_measures_incidence_of_myocardial_lesion_inthefuture6months": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_ischemia_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_measures_incidence_of_myocardial_disease_inthefuture6months": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_ischemia_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "myocardial_disease"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_amiloride": {
+        "conceptId": "387503008",
+        "preferred_term": "Amiloride",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "amiloride"
+      },
+      "trial_uses_sodium_channel_blocker": {
+        "conceptId": "782436006",
+        "preferred_term": "Sodium channel blocker",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sodium_channel_blocker"
+      },
+      "trial_uses_pyrazine": {
+        "conceptId": "438459002",
+        "preferred_term": "Pyrazine",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pyrazine"
+      },
+      "trial_uses_potassium_sparing_diuretic": {
+        "conceptId": "372753003",
+        "preferred_term": "Potassium-sparing diuretic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "potassium_sparing_diuretic"
+      },
+      "trial_uses_heterocyclic_compound": {
+        "conceptId": "116280007",
+        "preferred_term": "Heterocyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "heterocyclic_compound"
+      },
+      "trial_uses_cellular_transport_inhibitor": {
+        "conceptId": "771357006",
+        "preferred_term": "Cellular transport inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cellular_transport_inhibitor"
+      },
+      "trial_uses_diuretic": {
+        "conceptId": "372695000",
+        "preferred_term": "Diuretic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "diuretic"
+      },
+      "trial_uses_organic_cyclic_compound": {
+        "conceptId": "767844004",
+        "preferred_term": "Organic cyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "organic_cyclic_compound"
+      },
+      "trial_uses_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amiloride",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 45,
+      "original_variables": 6,
+      "entailed_variables": 39
+    },
+    "secondary_goal": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    },
+    "endpoint": {
+      "total_variables": 15,
+      "original_variables": 3,
+      "entailed_variables": 12
+    },
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 1,
+      "entailed_variables": 9
+    }
+  }
+}

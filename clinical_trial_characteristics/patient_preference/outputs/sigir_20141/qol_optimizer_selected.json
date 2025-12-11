@@ -1,0 +1,2985 @@
+{
+  "user_type_id": "qol_optimizer",
+  "primary_goal": [
+    {
+      "goal_type": "improve_qol",
+      "clinical_entity": "health-related quality of life",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "My top priority is to feel better day-to-day and maintain my independence. I want a trial to focus on improving my overall quality of life, including relief from symptoms and the ability to function normally, rather than just treating the disease in isolation.",
+      "candidates": [
+        {
+          "conceptId": "405152002",
+          "preferred_term": "Quality of life satisfaction",
+          "fully_specified_name": "Quality of life satisfaction (observable entity)",
+          "type": "Observable entity",
+          "definition": "The subjective measurement of an individual's sense of well-being and ability to enjoy life. The concept holds varying meanings for different people and may evolve over time. For some individuals it implies autonomy, empowerment, capability, and choice; for others, security, social integration, or freedom from stress or illness.",
+          "best_match_term": "Quality of life",
+          "match_score": 0.9184506,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Quality of life",
+              "score": 0.918,
+              "source": "entity_name"
+            },
+            {
+              "term": "Quality of life satisfaction",
+              "score": 0.866,
+              "source": "entity_name"
+            },
+            {
+              "term": "Quality of life satisfaction (observable entity)",
+              "score": 0.86,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Quality of life",
+            "Quality of life satisfaction",
+            "Quality of life satisfaction (observable entity)"
+          ]
+        },
+        {
+          "conceptId": "709503007",
+          "preferred_term": "Assessment of quality of life",
+          "fully_specified_name": "Assessment of quality of life (procedure)",
+          "type": "Procedure",
+          "definition": "A determination of an individual's sense of well-being and ability to enjoy life.",
+          "best_match_term": "Assessment of quality of life",
+          "match_score": 0.8884275,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Assessment of quality of life",
+              "score": 0.888,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment of quality of life (procedure)",
+              "score": 0.881,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Assessment of quality of life",
+            "Assessment of quality of life (procedure)"
+          ]
+        },
+        {
+          "conceptId": "1156447008",
+          "preferred_term": "Good quality of life",
+          "fully_specified_name": "Good quality of life (finding)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Good quality of life",
+          "match_score": 0.85766727,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Good quality of life",
+              "score": 0.858,
+              "source": "entity_name"
+            },
+            {
+              "term": "Good quality of life (finding)",
+              "score": 0.851,
+              "source": "entity_name"
+            },
+            {
+              "term": "Quality of life good",
+              "score": 0.837,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Good quality of life",
+            "Good quality of life (finding)",
+            "Quality of life good"
+          ]
+        },
+        {
+          "conceptId": "870184008",
+          "preferred_term": "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire",
+          "fully_specified_name": "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire",
+          "match_score": 0.83520436,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire",
+              "score": 0.835,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire (procedure)",
+              "score": 0.827,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Assessment using GERD-HRQL (Gastroesophageal Reflux Disease-Health Related Quality of Life) questionnaire",
+            "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire",
+            "Assessment using Gastroesophageal Reflux Disease-Health Related Quality of Life questionnaire (procedure)"
+          ]
+        },
+        {
+          "conceptId": "844582002",
+          "preferred_term": "Impaired quality of life",
+          "fully_specified_name": "Impaired quality of life (finding)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Impaired quality of life",
+          "match_score": 0.8311939,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Impaired quality of life",
+              "score": 0.831,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Impaired quality of life",
+            "Impaired quality of life (finding)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "405152002",
+        "preferred_term": "Quality of life satisfaction",
+        "fully_specified_name": "Quality of life satisfaction (observable entity)",
+        "type": "Observable entity",
+        "definition": "The subjective measurement of an individual's sense of well-being and ability to enjoy life. The concept holds varying meanings for different people and may evolve over time. For some individuals it implies autonomy, empowerment, capability, and choice; for others, security, social integration, or freedom from stress or illness.",
+        "match_score": 0.9184506,
+        "selection_rationale": "Selected 'Quality of life satisfaction (observable entity)' because it semantically matches the patient's goal to improve overall quality of life, including well-being and functional independence. Although 'Clinical finding' is preferred for primary goals, in SNOMED CT, 'Quality of life satisfaction' as an observable entity best represents the patient's intent to improve their health-related quality of life, as opposed to a specific clinical finding or assessment procedure. The definition aligns with the patient's description."
+      }
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "treat",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "While improving my quality of life is most important, I also want my current acute coronary syndrome to be effectively treated so that my symptoms are relieved and my risk of serious events is reduced. This is secondary because treatment should support my daily functioning.",
+      "candidates": [
+        {
+          "conceptId": "394659003",
+          "preferred_term": "Acute coronary syndrome",
+          "fully_specified_name": "Acute coronary syndrome (disorder)",
+          "type": "Clinical finding",
+          "definition": "An episode of MYOCARDIAL ISCHEMIA that generally lasts longer than a transient anginal episode that ultimately may lead to MYOCARDIAL INFARCTION.",
+          "best_match_term": "ACS - Acute coronary syndrome",
+          "match_score": 0.990595,
+          "matched_alternative_synonyms": [
+            {
+              "term": "ACS - Acute coronary syndrome",
+              "score": 0.991,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "ACS - Acute coronary syndrome"
+          ]
+        },
+        {
+          "conceptId": "372146004",
+          "preferred_term": "Acute chest syndrome",
+          "fully_specified_name": "Acute chest syndrome (disorder)",
+          "type": "Clinical finding",
+          "definition": "Respiratory syndrome characterized by the appearance of a new pulmonary infiltrate on chest x-ray, accompanied by symptoms of fever, cough, chest pain, tachypnea, or DYSPNEA, often seen in patients with SICKLE CELL ANEMIA. Multiple factors (e.g., infection, and pulmonary FAT EMBOLISM) may contribute to the development of the syndrome.",
+          "best_match_term": "Acute chest syndrome (disorder)",
+          "match_score": 0.9171976,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Acute chest syndrome (disorder)",
+              "score": 0.917,
+              "source": "entity_name"
+            },
+            {
+              "term": "Acute chest syndrome",
+              "score": 0.915,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Acute chest syndrome",
+            "Acute chest syndrome (disorder)",
+            "Acute chest syndrome in sickle cell disease"
+          ]
+        },
+        {
+          "conceptId": "413439005",
+          "preferred_term": "Acute ischemic heart disease",
+          "fully_specified_name": "Acute ischemic heart disease (disorder)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Acute ischemic heart disease",
+          "match_score": 0.90446275,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Acute ischemic heart disease",
+              "score": 0.904,
+              "source": "entity_name"
+            },
+            {
+              "term": "Acute ischemic heart disease (disorder)",
+              "score": 0.901,
+              "source": "entity_name"
+            },
+            {
+              "term": "Acute ischaemic heart disease",
+              "score": 0.901,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Acute ischaemic heart disease",
+            "Acute ischemic heart disease",
+            "Acute ischemic heart disease (disorder)"
+          ]
+        },
+        {
+          "conceptId": "128487001",
+          "preferred_term": "Acute disease of cardiovascular system",
+          "fully_specified_name": "Acute disease of cardiovascular system (disorder)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Acute cardiovascular disease",
+          "match_score": 0.90137804,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Acute cardiovascular disease",
+              "score": 0.901,
+              "source": "entity_name"
+            },
+            {
+              "term": "Acute cardiovascular disorder",
+              "score": 0.89,
+              "source": "entity_name"
+            },
+            {
+              "term": "Acute disease of cardiovascular system",
+              "score": 0.866,
+              "source": "entity_name"
+            },
+            {
+              "term": "Acute disease of cardiovascular system (disorder)",
+              "score": 0.864,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Acute cardiovascular disease",
+            "Acute cardiovascular disorder",
+            "Acute disease of cardiovascular system",
+            "Acute disease of cardiovascular system (disorder)",
+            "Acute disorder of cardiovascular system"
+          ]
+        },
+        {
+          "conceptId": "194823009",
+          "preferred_term": "Acute coronary insufficiency",
+          "fully_specified_name": "Acute coronary insufficiency (disorder)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Acute coronary insufficiency (disorder)",
+          "match_score": 0.8931266,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Acute coronary insufficiency (disorder)",
+              "score": 0.893,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Acute coronary insufficiency (disorder)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "394659003",
+        "preferred_term": "Acute coronary syndrome",
+        "fully_specified_name": "Acute coronary syndrome (disorder)",
+        "type": "Clinical finding",
+        "definition": "An episode of MYOCARDIAL ISCHEMIA that generally lasts longer than a transient anginal episode that ultimately may lead to MYOCARDIAL INFARCTION.",
+        "match_score": 0.990595,
+        "selection_rationale": "Selected because it is semantically identical to the clinical entity 'acute coronary syndrome', has the highest match score, and is a 'Clinical finding' which is the preferred semantic tag for a treat goal in a secondary patient preference context. The concept is current-state and not historical, matching the patient's intent to treat their present condition."
+      }
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "cardiac troponin I",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Tracking changes in cardiac troponin I helps ensure that my heart is not being damaged, which is important for both immediate safety and long-term function.",
+      "candidates": [
+        {
+          "conceptId": "116886006",
+          "preferred_term": "Cardiac troponin I",
+          "fully_specified_name": "Cardiac troponin I (substance)",
+          "type": "Substance",
+          "definition": null,
+          "best_match_term": "Cardiac troponin I",
+          "match_score": 1.0,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Cardiac troponin I",
+              "score": 1.0,
+              "source": "entity_name"
+            },
+            {
+              "term": "Cardiac troponin I (substance)",
+              "score": 0.995,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Cardiac troponin I",
+            "Cardiac troponin I (substance)"
+          ]
+        },
+        {
+          "conceptId": "102683006",
+          "preferred_term": "Troponin I",
+          "fully_specified_name": "Troponin I (substance)",
+          "type": "Substance",
+          "definition": "A TROPONIN complex subunit that inhibits ACTOMYOSIN ATPASE activity thereby disrupting ACTIN and MYOSIN interaction. There are three troponin I subtypes: troponin I1, I2 and I3. Troponin I3 is cardiac-specific whereas troponin I1 and I2 are skeletal subtypes. Troponin I3 is a BIOMARKER for damaged or injured CARDIAC MYOCYTES and mutations in troponin I3 gene are associated with FAMILIAL HYPERTROPHIC CARDIOMYOPATHY.",
+          "best_match_term": "Troponin I",
+          "match_score": 0.9831761,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Troponin I",
+              "score": 0.983,
+              "source": "entity_name"
+            },
+            {
+              "term": "Troponin I (substance)",
+              "score": 0.979,
+              "source": "entity_name"
+            },
+            {
+              "term": "Inhibitory troponin subunit",
+              "score": 0.933,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Inhibitory troponin subunit",
+            "Troponin I",
+            "Troponin I (substance)"
+          ]
+        },
+        {
+          "conceptId": "121870001",
+          "preferred_term": "Troponin I measurement",
+          "fully_specified_name": "Troponin I measurement (procedure)",
+          "type": "Procedure",
+          "definition": "The determination of the amount of troponin I present in a blood sample.",
+          "best_match_term": "Troponin I measurement",
+          "match_score": 0.9765383,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Troponin I measurement",
+              "score": 0.977,
+              "source": "entity_name"
+            },
+            {
+              "term": "Troponin I measurement (procedure)",
+              "score": 0.97,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Troponin I measurement",
+            "Troponin I measurement (procedure)"
+          ]
+        },
+        {
+          "conceptId": "102684000",
+          "preferred_term": "Cardiac troponin T",
+          "fully_specified_name": "Cardiac troponin T (substance)",
+          "type": "Substance",
+          "definition": null,
+          "best_match_term": "Cardiac troponin T",
+          "match_score": 0.97566056,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Cardiac troponin T",
+              "score": 0.976,
+              "source": "entity_name"
+            },
+            {
+              "term": "Cardiac troponin T (substance)",
+              "score": 0.97,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Cardiac troponin T",
+            "Cardiac troponin T (substance)"
+          ]
+        },
+        {
+          "conceptId": "102682001",
+          "preferred_term": "Troponin T",
+          "fully_specified_name": "Troponin T (substance)",
+          "type": "Substance",
+          "definition": "A TROPONIN complex subunit that binds to TROPOMYOSIN. There are three troponin T subtypes: troponin T1, T2 and T3. Troponin T2 is cardiac-specific whereas troponin T2 and T3 are skeletal subtypes. Troponin T2 is a BIOMARKER for damaged or injured CARDIAC MYOCYTES and mutations in troponin T2 gene are associated with FAMILIAL HYPERTROPHIC CARDIOMYOPATHY.",
+          "best_match_term": "Troponin T",
+          "match_score": 0.9606853,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Troponin T",
+              "score": 0.961,
+              "source": "entity_name"
+            },
+            {
+              "term": "Troponin T (substance)",
+              "score": 0.957,
+              "source": "entity_name"
+            },
+            {
+              "term": "Tropomyosin-binding troponin subunit",
+              "score": 0.936,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Tropomyosin-binding troponin subunit",
+            "Troponin T",
+            "Troponin T (substance)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "116886006",
+        "preferred_term": "Cardiac troponin I",
+        "fully_specified_name": "Cardiac troponin I (substance)",
+        "type": "Substance",
+        "definition": null,
+        "match_score": 1.0,
+        "selection_rationale": "Although the ideal semantic tag for a biomarker endpoint is 'Observable entity', none of the candidates are of that type. 'Cardiac troponin I (substance)' is the most semantically accurate and specific to the biomarker being measured, and is commonly used in clinical trial endpoints for cardiac injury. It is preferable to the generic 'Troponin I' or the measurement procedure."
+      }
+    },
+    {
+      "endpoint_type": "score_on_scale",
+      "clinical_entity": "36-Item Short Form Health Survey",
+      "timeframe": "inthefuture6months",
+      "preference_level": 1,
+      "description": "Measuring overall health-related quality of life is important to me, as it captures broader aspects of my well-being beyond just cardiac symptoms.",
+      "candidates": [
+        {
+          "conceptId": "770636004",
+          "preferred_term": "Assessment using MOS SF-36 (Medical Outcomes Study 36-Item Short Form Health Survey)",
+          "fully_specified_name": "Assessment using Medical Outcomes Study 36-item Short Form Health Survey (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Assessment using Medical Outcomes Study 36-item Short Form Health Survey",
+          "match_score": 0.932055,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Assessment using Medical Outcomes Study 36-item Short Form Health Survey",
+              "score": 0.932,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment using Medical Outcomes Study 36-item Short Form Health Survey (procedure)",
+              "score": 0.923,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment using MOS SF-36 (Medical Outcomes Study 36-Item Short Form Health Survey)",
+              "score": 0.915,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Assessment using MOS SF-36 (Medical Outcomes Study 36-Item Short Form Health Survey)",
+            "Assessment using Medical Outcomes Study 36-item Short Form Health Survey",
+            "Assessment using Medical Outcomes Study 36-item Short Form Health Survey (procedure)"
+          ]
+        },
+        {
+          "conceptId": "781680002",
+          "preferred_term": "Assessment using Medical Outcomes Study 20-item Short Form Health Survey",
+          "fully_specified_name": "Assessment using Medical Outcomes Study 20-item Short Form Health Survey (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Assessment using Medical Outcomes Study 20-item Short Form Health Survey",
+          "match_score": 0.8276099,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Assessment using Medical Outcomes Study 20-item Short Form Health Survey",
+              "score": 0.828,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment using MOS SF-20 (Medical Outcomes Study 20-Item Short Form) Health Survey",
+              "score": 0.819,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment using Medical Outcomes Study 20-item Short Form Health Survey (procedure)",
+              "score": 0.815,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Assessment using MOS SF-20 (Medical Outcomes Study 20-Item Short Form) Health Survey",
+            "Assessment using Medical Outcomes Study 20-item Short Form Health Survey",
+            "Assessment using Medical Outcomes Study 20-item Short Form Health Survey (procedure)"
+          ]
+        },
+        {
+          "conceptId": "418601008",
+          "preferred_term": "Sulfur hexafluoride-containing product",
+          "fully_specified_name": "Product containing sulfur hexafluoride (medicinal product)",
+          "type": "Medicinal Product",
+          "definition": "Sulfur hexafluoride. An inert gas used mainly as a test gas in respiratory physiology. Other uses include its injection in vitreoretinal surgery to restore the vitreous chamber and as a tracer in monitoring the dispersion and deposition of air pollutants.",
+          "best_match_term": "Sulfur hexafluoride",
+          "match_score": 0.79592776,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Sulfur hexafluoride",
+              "score": 0.796,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Sulfur hexafluoride",
+            "Sulfur hexafluoride (product)",
+            "Sulphur hexafluoride"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "770636004",
+        "preferred_term": "Assessment using MOS SF-36 (Medical Outcomes Study 36-Item Short Form Health Survey)",
+        "fully_specified_name": "Assessment using Medical Outcomes Study 36-item Short Form Health Survey (procedure)",
+        "type": "Procedure",
+        "definition": null,
+        "match_score": 0.932055,
+        "selection_rationale": "This concept directly refers to the administration of the SF-36, which is the intended scale for measuring health-related quality of life in this context. While the ideal semantic tag would be 'Staging and scales', this is the closest available and is widely used in clinical trials to represent the use of the SF-36 instrument."
+      }
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "reduce",
+      "clinical_entity": "chest pain",
+      "likelihood": "very_common",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Rapid and reliable reduction in chest pain is essential for my comfort and ability to function, so I want this benefit to be very common.",
+      "candidates": [
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "type": "Clinical finding",
+          "definition": "Pressure, burning, or numbness in the chest.",
+          "best_match_term": "Chest pain",
+          "match_score": 1.0,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Chest pain",
+              "score": 1.0,
+              "source": "entity_name"
+            },
+            {
+              "term": "Chest pain (finding)",
+              "score": 0.994,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Chest pain",
+            "Chest pain (finding)"
+          ]
+        },
+        {
+          "conceptId": "281245003",
+          "preferred_term": "Musculoskeletal chest pain",
+          "fully_specified_name": "Musculoskeletal chest pain (finding)",
+          "type": "Clinical finding",
+          "definition": "Painful sensation in the chest wall region.",
+          "best_match_term": "Musculoskeletal chest pain",
+          "match_score": 0.95551693,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Musculoskeletal chest pain",
+              "score": 0.956,
+              "source": "entity_name"
+            },
+            {
+              "term": "Musculoskeletal chest pain (finding)",
+              "score": 0.951,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Musculoskeletal chest pain",
+            "Musculoskeletal chest pain (finding)"
+          ]
+        },
+        {
+          "conceptId": "102588006",
+          "preferred_term": "Chest wall pain",
+          "fully_specified_name": "Chest wall pain (finding)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Chest wall pain",
+          "match_score": 0.952337,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Chest wall pain",
+              "score": 0.952,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Chest wall pain"
+          ]
+        },
+        {
+          "conceptId": "279084009",
+          "preferred_term": "Chest discomfort",
+          "fully_specified_name": "Chest discomfort (finding)",
+          "type": "Clinical finding",
+          "definition": "An unpleasant sensation characterized by physical discomfort (such as pricking, throbbing, or aching) localized to the chest. []",
+          "best_match_term": "Chest discomfort",
+          "match_score": 0.9446305,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Chest discomfort",
+              "score": 0.945,
+              "source": "entity_name"
+            },
+            {
+              "term": "Chest discomfort (finding)",
+              "score": 0.937,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Chest discomfort",
+            "Chest discomfort (finding)"
+          ]
+        },
+        {
+          "conceptId": "3368006",
+          "preferred_term": "Dull chest pain",
+          "fully_specified_name": "Dull chest pain (finding)",
+          "type": "Clinical finding",
+          "definition": "The sensation of chest pain described as a mild or blunted discomfort.",
+          "best_match_term": "Dull chest pain",
+          "match_score": 0.94038606,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Dull chest pain",
+              "score": 0.94,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Dull chest pain"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "fully_specified_name": "Chest pain (finding)",
+        "type": "Clinical finding",
+        "definition": "Pressure, burning, or numbness in the chest.",
+        "match_score": 1.0,
+        "selection_rationale": "Selected 'Chest pain (finding)' because it is semantically identical to the entity, matches the 'beneficial_effect' category (reduce symptom), and is the standard clinical term for this symptom. Other candidates are either more specific (e.g., musculoskeletal) or less precise for the general intent."
+      }
+    },
+    {
+      "effect_type": "improve",
+      "clinical_entity": "exercise tolerance",
+      "likelihood": "common",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Improved ability to be active and independent is a key outcome for me, as it directly affects my day-to-day life.",
+      "candidates": [
+        {
+          "conceptId": "248243004",
+          "preferred_term": "Exercise tolerance",
+          "fully_specified_name": "Exercise tolerance (observable entity)",
+          "type": "Observable entity",
+          "definition": "The exercise capacity of an individual as measured by endurance (maximal exercise duration and/or maximal attained work load) during an EXERCISE TEST.",
+          "best_match_term": "Exercise tolerance (observable entity)",
+          "match_score": 0.9899745,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Exercise tolerance (observable entity)",
+              "score": 0.99,
+              "source": "entity_name"
+            },
+            {
+              "term": "ET - Exercise tolerance",
+              "score": 0.969,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "ET - Exercise tolerance",
+            "Exercise tolerance (observable entity)"
+          ]
+        },
+        {
+          "conceptId": "365386006",
+          "preferred_term": "Exercise tolerance finding",
+          "fully_specified_name": "Exercise tolerance finding (finding)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Exercise tolerance finding",
+          "match_score": 0.9804189,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Exercise tolerance finding",
+              "score": 0.98,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Exercise tolerance finding"
+          ]
+        },
+        {
+          "conceptId": "46136006",
+          "preferred_term": "Electrocardiogram with exercise test",
+          "fully_specified_name": "Electrocardiogram with exercise test (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Exercise tolerance test",
+          "match_score": 0.9488056,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Exercise tolerance test",
+              "score": 0.949,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Electrocardiogram with exercise test (regime/therapy)",
+            "Exercise ECG",
+            "Exercise stress ECG test",
+            "Exercise tolerance test"
+          ]
+        },
+        {
+          "conceptId": "165079009",
+          "preferred_term": "Exercise tolerance test",
+          "fully_specified_name": "Exercise tolerance test (procedure)",
+          "type": "Procedure",
+          "definition": "Controlled physical activity which is performed in order to allow assessment of physiological functions, particularly cardiovascular and pulmonary, but also aerobic capacity. Maximal (most intense) exercise is usually required but submaximal exercise is also used.",
+          "best_match_term": "Exercise tolerance test",
+          "match_score": 0.9488056,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Exercise tolerance test",
+              "score": 0.949,
+              "source": "entity_name"
+            },
+            {
+              "term": "Exercise test",
+              "score": 0.922,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Exercise test",
+            "Exercise tolerance test"
+          ]
+        },
+        {
+          "conceptId": "703941003",
+          "preferred_term": "Improved exercise tolerance",
+          "fully_specified_name": "Improved exercise tolerance (finding)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Improved exercise tolerance",
+          "match_score": 0.9195128,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Improved exercise tolerance",
+              "score": 0.92,
+              "source": "entity_name"
+            },
+            {
+              "term": "Improved exercise tolerance (finding)",
+              "score": 0.904,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Improved exercise tolerance",
+            "Improved exercise tolerance (finding)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "248243004",
+        "preferred_term": "Exercise tolerance",
+        "fully_specified_name": "Exercise tolerance (observable entity)",
+        "type": "Observable entity",
+        "definition": "The exercise capacity of an individual as measured by endurance (maximal exercise duration and/or maximal attained work load) during an EXERCISE TEST.",
+        "match_score": 0.9899745,
+        "selection_rationale": "Selected 'Exercise tolerance (observable entity)' because it directly represents the patient's ability to be active, aligns with the 'beneficial_effect' (improve) context, and is the most semantically precise and standard term for this outcome."
+      }
+    },
+    {
+      "effect_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "likelihood": "common",
+      "timeframe": "inthefuture6months",
+      "preference_level": 1,
+      "description": "Preventing a heart attack is important because it would severely impact my health and quality of life, so I want this benefit to be common.",
+      "candidates": [
+        {
+          "conceptId": "22298006",
+          "preferred_term": "Myocardial infarction",
+          "fully_specified_name": "Myocardial infarction (disorder)",
+          "type": "Clinical finding",
+          "definition": "NECROSIS of the MYOCARDIUM caused by an obstruction of the blood supply to the heart (CORONARY CIRCULATION).",
+          "best_match_term": "MI - Myocardial infarction",
+          "match_score": 0.9884161,
+          "matched_alternative_synonyms": [
+            {
+              "term": "MI - Myocardial infarction",
+              "score": 0.988,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "MI - Myocardial infarction"
+          ]
+        },
+        {
+          "conceptId": "57054005",
+          "preferred_term": "Acute myocardial infarction",
+          "fully_specified_name": "Acute myocardial infarction (disorder)",
+          "type": "Clinical finding",
+          "definition": "Necrosis of the myocardium, as a result of interruption of the blood supply to the area. It is characterized by a severe and rapid onset of symptoms that may include chest pain, often radiating to the left arm and left side of the neck, dyspnea, sweating, and palpitations.",
+          "best_match_term": "AMI - Acute myocardial infarction",
+          "match_score": 0.93098736,
+          "matched_alternative_synonyms": [
+            {
+              "term": "AMI - Acute myocardial infarction",
+              "score": 0.931,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "AMI - Acute myocardial infarction"
+          ]
+        },
+        {
+          "conceptId": "164865005",
+          "preferred_term": "EKG: myocardial infarction",
+          "fully_specified_name": "Electrocardiographic myocardial infarction (finding)",
+          "type": "Clinical finding",
+          "definition": "An electrocardiographic finding of pathologic Q waves, which is suggestive of myocardial infarction of one or more regions of the heart. No specification is provided for localization. (CDISC)",
+          "best_match_term": "ECG: myocardial infarction (finding)",
+          "match_score": 0.92616755,
+          "matched_alternative_synonyms": [
+            {
+              "term": "ECG: myocardial infarction (finding)",
+              "score": 0.926,
+              "source": "entity_name"
+            },
+            {
+              "term": "EKG: myocardial infarction",
+              "score": 0.926,
+              "source": "entity_name"
+            },
+            {
+              "term": "ECG: myocardial infarction",
+              "score": 0.92,
+              "source": "entity_name"
+            },
+            {
+              "term": "Electrocardiogram: myocardial infarction (finding)",
+              "score": 0.899,
+              "source": "entity_name"
+            },
+            {
+              "term": "Electrocardiogram: myocardial infarction",
+              "score": 0.893,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "ECG: myocardial infarction",
+            "ECG: myocardial infarction (finding)",
+            "EKG: myocardial infarction",
+            "Electrocardiogram finding of infarction",
+            "Electrocardiogram: myocardial infarction",
+            "Electrocardiogram: myocardial infarction (finding)"
+          ]
+        },
+        {
+          "conceptId": "726499301000119105",
+          "preferred_term": "Myocardial infarction due to atherothrombotic coronary artery disease",
+          "fully_specified_name": "Myocardial infarction due to atherothrombotic coronary artery disease (disorder)",
+          "type": "Clinical finding",
+          "definition": "Spontaneous myocardial infarction related to ischaemia due to a primary coronary event such as plaque erosion and/or rupture, fissuring, or dissection. (Universal definition of myocardial infarction, Kristian Thygesen, Joseph S. Alpert and Harvey D. White on behalf of the Joint ESC/ACCF/AHA/WHF Task Force for the Redefinition of Myocardial Infarction, Eur Heart J (2007) 28 (20): 2525-2538.)",
+          "best_match_term": "Type 1 myocardial infarction",
+          "match_score": 0.9060006,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Type 1 myocardial infarction",
+              "score": 0.906,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Myocardial infarction due to atherothrombotic coronary artery disease",
+            "Myocardial infarction due to atherothrombotic coronary artery disease (disorder)",
+            "Type 1 myocardial infarction"
+          ]
+        },
+        {
+          "conceptId": "394710008",
+          "preferred_term": "First myocardial infarction",
+          "fully_specified_name": "First myocardial infarction (disorder)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "First myocardial infarction",
+          "match_score": 0.8996775,
+          "matched_alternative_synonyms": [
+            {
+              "term": "First myocardial infarction",
+              "score": 0.9,
+              "source": "entity_name"
+            },
+            {
+              "term": "First myocardial infarction (disorder)",
+              "score": 0.894,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "First myocardial infarction",
+            "First myocardial infarction (disorder)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "fully_specified_name": "Myocardial infarction (disorder)",
+        "type": "Clinical finding",
+        "definition": "NECROSIS of the MYOCARDIUM caused by an obstruction of the blood supply to the heart (CORONARY CIRCULATION).",
+        "match_score": 0.9884161,
+        "selection_rationale": "Selected 'Myocardial infarction (disorder)' because it is the standard clinical term for heart attack, matches the prevention context in the 'beneficial_effect' category, and is the most general and appropriate level of granularity for this preference."
+      }
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "fatigue",
+      "likelihood": "common",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Fatigue would interfere with my ability to function and enjoy daily life, so I am very concerned about this if it is a common side effect.",
+      "candidates": [
+        {
+          "conceptId": "440398005",
+          "preferred_term": "Level of fatigue",
+          "fully_specified_name": "Level of fatigue (observable entity)",
+          "type": "Observable entity",
+          "definition": "Severity of observed or reported overwhelming feeling of tiredness, lack of energy, and exhaustion associated with impaired physical and cognitive functioning",
+          "best_match_term": "Level of fatigue",
+          "match_score": 0.95227325,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Level of fatigue",
+              "score": 0.952,
+              "source": "entity_name"
+            },
+            {
+              "term": "Level of fatigue (observable entity)",
+              "score": 0.949,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Level of fatigue",
+            "Level of fatigue (observable entity)"
+          ]
+        },
+        {
+          "conceptId": "80449002",
+          "preferred_term": "Muscle fatigue",
+          "fully_specified_name": "Muscle fatigue (finding)",
+          "type": "Clinical finding",
+          "definition": "A state arrived at through prolonged and strong contraction of a muscle. Studies in athletes during prolonged submaximal exercise have shown that muscle fatigue increases in almost direct proportion to the rate of muscle glycogen depletion. Muscle fatigue in short-term maximal exercise is associated with oxygen lack and an increased level of blood and muscle lactic acid, and an accompanying increase in hydrogen-ion concentration in the exercised muscle.",
+          "best_match_term": "Muscle fatigue (finding)",
+          "match_score": 0.9484054,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Muscle fatigue (finding)",
+              "score": 0.948,
+              "source": "entity_name"
+            },
+            {
+              "term": "Muscle fatigue",
+              "score": 0.941,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Muscle fatigue",
+            "Muscle fatigue (finding)"
+          ]
+        },
+        {
+          "conceptId": "1149160000",
+          "preferred_term": "Reduced level of fatigue",
+          "fully_specified_name": "Reduced level of fatigue (finding)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Reduced level of fatigue",
+          "match_score": 0.93135643,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Reduced level of fatigue",
+              "score": 0.931,
+              "source": "entity_name"
+            },
+            {
+              "term": "Reduced level of fatigue (finding)",
+              "score": 0.927,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Reduced level of fatigue",
+            "Reduced level of fatigue (finding)"
+          ]
+        },
+        {
+          "conceptId": "442099003",
+          "preferred_term": "Psychogenic fatigue",
+          "fully_specified_name": "Psychogenic fatigue (disorder)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Psychogenic fatigue (finding)",
+          "match_score": 0.92676604,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Psychogenic fatigue (finding)",
+              "score": 0.927,
+              "source": "entity_name"
+            },
+            {
+              "term": "Psychogenic fatigue",
+              "score": 0.92,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Psychogenic fatigue",
+            "Psychogenic fatigue (finding)"
+          ]
+        },
+        {
+          "conceptId": "22171002",
+          "preferred_term": "Neuromuscular fatigue",
+          "fully_specified_name": "Neuromuscular fatigue, function (observable entity)",
+          "type": "Observable entity",
+          "definition": null,
+          "best_match_term": "Neuromuscular fatigue (function)",
+          "match_score": 0.9260311,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Neuromuscular fatigue (function)",
+              "score": 0.926,
+              "source": "entity_name"
+            },
+            {
+              "term": "Neuromuscular fatigue, function",
+              "score": 0.922,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Neuromuscular fatigue (function)",
+            "Neuromuscular fatigue, function"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "440398005",
+        "preferred_term": "Level of fatigue",
+        "fully_specified_name": "Level of fatigue (observable entity)",
+        "type": "Observable entity",
+        "definition": "Severity of observed or reported overwhelming feeling of tiredness, lack of energy, and exhaustion associated with impaired physical and cognitive functioning",
+        "match_score": 0.95227325,
+        "selection_rationale": "Although 'fatigue' is a clinical finding, the best available candidate is 'Level of fatigue (observable entity)', which closely matches the patient's concern about the severity and impact of fatigue as a side effect. No generic 'Fatigue (finding)' is present among candidates, so this observable entity is the most semantically appropriate for the adverse effect context."
+      }
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "nausea",
+      "likelihood": "common",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Nausea can make daily activities unpleasant and reduce my quality of life, so I want to avoid interventions with this common side effect.",
+      "candidates": [
+        {
+          "conceptId": "422587007",
+          "preferred_term": "Nausea",
+          "fully_specified_name": "Nausea (finding)",
+          "type": "Clinical finding",
+          "definition": "An unpleasant sensation in the stomach usually accompanied by the urge to vomit. Common causes are early pregnancy, sea and motion sickness, emotional stress, intense pain, food poisoning, and various enteroviruses.",
+          "best_match_term": "Nausea",
+          "match_score": 1.0,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Nausea",
+              "score": 1.0,
+              "source": "entity_name"
+            },
+            {
+              "term": "Nauseated",
+              "score": 0.977,
+              "source": "entity_name"
+            },
+            {
+              "term": "Observation of nausea",
+              "score": 0.974,
+              "source": "entity_name"
+            },
+            {
+              "term": "Nauseous",
+              "score": 0.909,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Nausea",
+            "Nauseated",
+            "Nauseous",
+            "Observation of nausea"
+          ]
+        },
+        {
+          "conceptId": "700471003",
+          "preferred_term": "Level of nausea",
+          "fully_specified_name": "Level of nausea (observable entity)",
+          "type": "Observable entity",
+          "definition": null,
+          "best_match_term": "Nausea level",
+          "match_score": 0.9729574,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Nausea level",
+              "score": 0.973,
+              "source": "entity_name"
+            },
+            {
+              "term": "Level of nausea",
+              "score": 0.939,
+              "source": "entity_name"
+            },
+            {
+              "term": "Level of nausea (observable entity)",
+              "score": 0.937,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Level of nausea",
+            "Level of nausea (observable entity)",
+            "Nausea level"
+          ]
+        },
+        {
+          "conceptId": "762279002",
+          "preferred_term": "Functional nausea",
+          "fully_specified_name": "Functional nausea (disorder)",
+          "type": "Clinical finding",
+          "definition": null,
+          "best_match_term": "Functional nausea",
+          "match_score": 0.9365273,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Functional nausea",
+              "score": 0.937,
+              "source": "entity_name"
+            },
+            {
+              "term": "Functional nausea (disorder)",
+              "score": 0.936,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Functional nausea",
+            "Functional nausea (disorder)"
+          ]
+        },
+        {
+          "conceptId": "1217125005",
+          "preferred_term": "Assessment of nausea",
+          "fully_specified_name": "Assessment of nausea (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Assessment of nausea",
+          "match_score": 0.9198475,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Assessment of nausea",
+              "score": 0.92,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessment of nausea (procedure)",
+              "score": 0.916,
+              "source": "entity_name"
+            },
+            {
+              "term": "Assessing nausea",
+              "score": 0.912,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Assessing nausea",
+            "Assessment of nausea",
+            "Assessment of nausea (procedure)"
+          ]
+        },
+        {
+          "conceptId": "16932000",
+          "preferred_term": "Nausea and vomiting",
+          "fully_specified_name": "Nausea and vomiting (disorder)",
+          "type": "Clinical finding",
+          "definition": "Expelling the contents of the stomach and the sensations associated with it. They are symptoms of an underlying disease or condition and not a specific illness.",
+          "best_match_term": "Nausea and vomiting",
+          "match_score": 0.919532,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Nausea and vomiting",
+              "score": 0.92,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Nausea and vomiting"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "422587007",
+        "preferred_term": "Nausea",
+        "fully_specified_name": "Nausea (finding)",
+        "type": "Clinical finding",
+        "definition": "An unpleasant sensation in the stomach usually accompanied by the urge to vomit. Common causes are early pregnancy, sea and motion sickness, emotional stress, intense pain, food poisoning, and various enteroviruses.",
+        "match_score": 1.0,
+        "selection_rationale": "The concept 'Nausea (finding)' is semantically identical to the patient's concern about nausea as a side effect. It is a clinical finding, which is the preferred semantic tag for adverse effects, and has the highest match score."
+      }
+    },
+    {
+      "effect_type": "complication",
+      "clinical_entity": "bleeding",
+      "likelihood": "uncommon",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Even if bleeding is uncommon, it can be serious and disruptive, so I am concerned about this risk, especially if it could affect my independence.",
+      "candidates": [
+        {
+          "conceptId": "131148009",
+          "preferred_term": "Bleeding",
+          "fully_specified_name": "Bleeding (finding)",
+          "type": "Clinical finding",
+          "definition": "Bleeding or escape of blood from a vessel.",
+          "best_match_term": "Haemorrhage",
+          "match_score": 0.9600003,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Haemorrhage",
+              "score": 0.96,
+              "source": "entity_name"
+            },
+            {
+              "term": "Hemorrhage",
+              "score": 0.957,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Haemorrhage",
+            "Hemorrhage"
+          ]
+        },
+        {
+          "conceptId": "72406003",
+          "preferred_term": "Bleeding time",
+          "fully_specified_name": "Bleeding time (procedure)",
+          "type": "Procedure",
+          "definition": "Duration of blood flow after skin puncture. This test is used as a measure of capillary and platelet function.",
+          "best_match_term": "Bleeding time (procedure)",
+          "match_score": 0.9077363,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Bleeding time (procedure)",
+              "score": 0.908,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Bleeding time (procedure)"
+          ]
+        },
+        {
+          "conceptId": "248250000",
+          "preferred_term": "Tendency to bleed",
+          "fully_specified_name": "Tendency to bleed (observable entity)",
+          "type": "Observable entity",
+          "definition": "A coagulation disorder characterized by a tendency for excessive bleeding.",
+          "best_match_term": "Tendency to bleed (observable entity)",
+          "match_score": 0.90262115,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Tendency to bleed (observable entity)",
+              "score": 0.903,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Tendency to bleed (observable entity)"
+          ]
+        },
+        {
+          "conceptId": "74474003",
+          "preferred_term": "Gastrointestinal hemorrhage",
+          "fully_specified_name": "Gastrointestinal hemorrhage (disorder)",
+          "type": "Clinical finding",
+          "definition": "Bleeding in any segment of the GASTROINTESTINAL TRACT from ESOPHAGUS to RECTUM.",
+          "best_match_term": "GI bleeding",
+          "match_score": 0.8998565,
+          "matched_alternative_synonyms": [
+            {
+              "term": "GI bleeding",
+              "score": 0.9,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "GI - Gastrointestinal bleed",
+            "GI - Gastrointestinal haemorrhage",
+            "GI - Gastrointestinal hemorrhage",
+            "GI bleeding",
+            "GI haemorrhage",
+            "GI hemorrhage",
+            "GIH - Gastrointestinal haemorrhage",
+            "GIH - Gastrointestinal hemorrhage",
+            "GIT - Gastrointestinal tract haemorrhage",
+            "GIT - Gastrointestinal tract hemorrhage"
+          ]
+        },
+        {
+          "conceptId": "53029006",
+          "preferred_term": "Bleeding time, quantitative",
+          "fully_specified_name": "Bleeding time, quantitative (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Bleeding time, quantitative",
+          "match_score": 0.89842176,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Bleeding time, quantitative",
+              "score": 0.898,
+              "source": "entity_name"
+            },
+            {
+              "term": "Bleeding time, quantitative (procedure)",
+              "score": 0.896,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Bleeding time, quantitative",
+            "Bleeding time, quantitative (procedure)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "131148009",
+        "preferred_term": "Bleeding",
+        "fully_specified_name": "Bleeding (finding)",
+        "type": "Clinical finding",
+        "definition": "Bleeding or escape of blood from a vessel.",
+        "match_score": 0.9600003,
+        "selection_rationale": "The concept 'Bleeding (finding)' is semantically identical to the patient's concern about bleeding as a complication/adverse effect. It is a clinical finding, which is the preferred semantic tag for adverse effects, and has the highest match score."
+      }
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "troponin measurement",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I actively want troponin measurement because it is minimally invasive and provides crucial information about heart injury, helping guide treatment without burdening me.",
+        "candidates": [
+          {
+            "conceptId": "105000003",
+            "preferred_term": "Troponin measurement",
+            "fully_specified_name": "Troponin measurement (procedure)",
+            "type": "Procedure",
+            "definition": "The determination of the amount of total troponin present in a sample.",
+            "best_match_term": "Troponin measurement",
+            "match_score": 1.0,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Troponin measurement",
+                "score": 1.0,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Troponin measurement"
+            ]
+          },
+          {
+            "conceptId": "121870001",
+            "preferred_term": "Troponin I measurement",
+            "fully_specified_name": "Troponin I measurement (procedure)",
+            "type": "Procedure",
+            "definition": "The determination of the amount of troponin I present in a blood sample.",
+            "best_match_term": "Troponin I measurement",
+            "match_score": 0.972092,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Troponin I measurement",
+                "score": 0.972,
+                "source": "entity_name"
+              },
+              {
+                "term": "Troponin I measurement (procedure)",
+                "score": 0.971,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Troponin I measurement",
+              "Troponin I measurement (procedure)"
+            ]
+          },
+          {
+            "conceptId": "102680009",
+            "preferred_term": "Troponin",
+            "fully_specified_name": "Troponin (substance)",
+            "type": "Substance",
+            "definition": "One of the minor protein components of skeletal and cardiac muscles. It functions as the calcium-binding component in a complex with BETA-TROPOMYOSIN; ACTIN; and MYOSIN and confers calcium sensitivity to the cross-linked actin and myosin filaments. Troponin itself is a complex of three regulatory proteins (TROPONIN C; TROPONIN I; and TROPONIN T).",
+            "best_match_term": "Troponin",
+            "match_score": 0.97177565,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Troponin",
+                "score": 0.972,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Troponin"
+            ]
+          },
+          {
+            "conceptId": "121871002",
+            "preferred_term": "Troponin T measurement",
+            "fully_specified_name": "Troponin T measurement (procedure)",
+            "type": "Procedure",
+            "definition": "The determination of the amount of troponin T present in a blood sample.",
+            "best_match_term": "Troponin T measurement",
+            "match_score": 0.9657043,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Troponin T measurement",
+                "score": 0.966,
+                "source": "entity_name"
+              },
+              {
+                "term": "Troponin T measurement (procedure)",
+                "score": 0.964,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Troponin T measurement",
+              "Troponin T measurement (procedure)"
+            ]
+          },
+          {
+            "conceptId": "102682001",
+            "preferred_term": "Troponin T",
+            "fully_specified_name": "Troponin T (substance)",
+            "type": "Substance",
+            "definition": "A TROPONIN complex subunit that binds to TROPOMYOSIN. There are three troponin T subtypes: troponin T1, T2 and T3. Troponin T2 is cardiac-specific whereas troponin T2 and T3 are skeletal subtypes. Troponin T2 is a BIOMARKER for damaged or injured CARDIAC MYOCYTES and mutations in troponin T2 gene are associated with FAMILIAL HYPERTROPHIC CARDIOMYOPATHY.",
+            "best_match_term": "Troponin T",
+            "match_score": 0.95060736,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Troponin T",
+                "score": 0.951,
+                "source": "entity_name"
+              },
+              {
+                "term": "Troponin T (substance)",
+                "score": 0.945,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Tropomyosin-binding troponin subunit",
+              "Troponin T",
+              "Troponin T (substance)"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "105000003",
+          "preferred_term": "Troponin measurement",
+          "fully_specified_name": "Troponin measurement (procedure)",
+          "type": "Procedure",
+          "definition": "The determination of the amount of total troponin present in a sample.",
+          "match_score": 1.0,
+          "selection_rationale": "The entity refers to the procedure of measuring troponin, which matches the patient's preference for a minimally invasive diagnostic test. The concept is semantically identical, has the correct semantic tag ('Procedure') for an active intervention/diagnostic procedure, and has the highest match score."
+        }
+      },
+      {
+        "clinical_entity": "electrocardiography",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I prefer EKGs because they are quick, non-invasive, and help monitor for dangerous heart changes that could affect my well-being.",
+        "candidates": [
+          {
+            "conceptId": "46825001",
+            "preferred_term": "Electrocardiographic monitoring",
+            "fully_specified_name": "Electrocardiographic monitoring (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "ECG",
+            "match_score": 0.93398035,
+            "matched_alternative_synonyms": [
+              {
+                "term": "ECG",
+                "score": 0.934,
+                "source": "entity_name"
+              },
+              {
+                "term": "EKG",
+                "score": 0.933,
+                "source": "entity_name"
+              },
+              {
+                "term": "ECG monitoring",
+                "score": 0.923,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "ECG",
+              "ECG monitoring",
+              "EKG"
+            ]
+          },
+          {
+            "conceptId": "29303009",
+            "preferred_term": "Electrocardiographic procedure",
+            "fully_specified_name": "Electrocardiographic procedure (procedure)",
+            "type": "Procedure",
+            "definition": "Recording of the moment-to-moment electromotive forces of the HEART as projected onto various sites on the body's surface, delineated as a scalar function of time. The recording is monitored by a tracing on slow moving chart paper or by observing it on a cardioscope, which is a CATHODE RAY TUBE DISPLAY.",
+            "best_match_term": "EKG",
+            "match_score": 0.9327592,
+            "matched_alternative_synonyms": [
+              {
+                "term": "EKG",
+                "score": 0.933,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "EKG"
+            ]
+          },
+          {
+            "conceptId": "70878000",
+            "preferred_term": "Electrocardiogram, rhythm",
+            "fully_specified_name": "Electrocardiogram, rhythm (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Electrocardiogram, rhythm (regime/therapy)",
+            "match_score": 0.90346,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Electrocardiogram, rhythm (regime/therapy)",
+                "score": 0.903,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Electrocardiogram, rhythm (regime/therapy)"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "29303009",
+          "preferred_term": "Electrocardiographic procedure",
+          "fully_specified_name": "Electrocardiographic procedure (procedure)",
+          "type": "Procedure",
+          "definition": "Recording of the moment-to-moment electromotive forces of the HEART as projected onto various sites on the body's surface, delineated as a scalar function of time. The recording is monitored by a tracing on slow moving chart paper or by observing it on a cardioscope, which is a CATHODE RAY TUBE DISPLAY.",
+          "match_score": 0.9327592,
+          "selection_rationale": "The entity refers to the general procedure of performing an EKG/ECG, not specifically monitoring. 'Electrocardiographic procedure' is semantically identical, has the correct semantic tag ('Procedure') for a diagnostic intervention, and matches the patient's intent for a non-invasive test."
+        }
+      },
+      {
+        "clinical_entity": "echocardiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 0,
+        "description": "I am willing to accept an echocardiogram if recommended, as it provides useful information about heart function, but I prefer to avoid more invasive or uncomfortable tests.",
+        "candidates": [
+          {
+            "conceptId": "433232009",
+            "preferred_term": "Epicardial echocardiography",
+            "fully_specified_name": "Epicardial echocardiography (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Epicardial echocardiography",
+            "match_score": 0.919039,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Epicardial echocardiography",
+                "score": 0.919,
+                "source": "entity_name"
+              },
+              {
+                "term": "Epicardial echocardiography (procedure)",
+                "score": 0.919,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Epicardial echocardiography",
+              "Epicardial echocardiography (procedure)"
+            ]
+          },
+          {
+            "conceptId": "433236007",
+            "preferred_term": "Transthoracic echocardiography",
+            "fully_specified_name": "Transthoracic echocardiography (procedure)",
+            "type": "Procedure",
+            "definition": "A non-invasive cardiac ultrasound performed by placing the transducer on the chest.",
+            "best_match_term": "Transthoracic echocardiography",
+            "match_score": 0.9147239,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Transthoracic echocardiography",
+                "score": 0.915,
+                "source": "entity_name"
+              },
+              {
+                "term": "Transthoracic echocardiography (procedure)",
+                "score": 0.905,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Transthoracic echocardiography",
+              "Transthoracic echocardiography (procedure)"
+            ]
+          },
+          {
+            "conceptId": "433235006",
+            "preferred_term": "Fetal echocardiography",
+            "fully_specified_name": "Fetal echocardiography (procedure)",
+            "type": "Procedure",
+            "definition": "An antenatal ultrasonographic procedure used to evaluate the structure and function of the fetal heart.",
+            "best_match_term": "Foetal echocardiography",
+            "match_score": 0.9131214,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Foetal echocardiography",
+                "score": 0.913,
+                "source": "entity_name"
+              },
+              {
+                "term": "Fetal echocardiography",
+                "score": 0.896,
+                "source": "entity_name"
+              },
+              {
+                "term": "Fetal echocardiography (procedure)",
+                "score": 0.891,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Fetal echocardiography",
+              "Fetal echocardiography (procedure)",
+              "Foetal echocardiography"
+            ]
+          },
+          {
+            "conceptId": "1354543009",
+            "preferred_term": "Ventricular echocardiography",
+            "fully_specified_name": "Ventricular echocardiography (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Ventricular echocardiography",
+            "match_score": 0.9121846,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Ventricular echocardiography",
+                "score": 0.912,
+                "source": "entity_name"
+              },
+              {
+                "term": "Ventricular echocardiography (procedure)",
+                "score": 0.908,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Ultrasonography of cardiac ventricle",
+              "Ventricular echocardiography",
+              "Ventricular echocardiography (procedure)"
+            ]
+          },
+          {
+            "conceptId": "40701008",
+            "preferred_term": "Echocardiography",
+            "fully_specified_name": "Echocardiography (procedure)",
+            "type": "Procedure",
+            "definition": "Ultrasonic recording of the size, motion, and composition of the heart and surrounding tissues. The standard approach is transthoracic.",
+            "best_match_term": "Cardiac US scan",
+            "match_score": 0.91054094,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Cardiac US scan",
+                "score": 0.911,
+                "source": "entity_name"
+              },
+              {
+                "term": "US scan of heart",
+                "score": 0.907,
+                "source": "entity_name"
+              },
+              {
+                "term": "US heart scan",
+                "score": 0.902,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Cardiac US scan",
+              "US heart scan",
+              "US scan of heart"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "40701008",
+          "preferred_term": "Echocardiography",
+          "fully_specified_name": "Echocardiography (procedure)",
+          "type": "Procedure",
+          "definition": "Ultrasonic recording of the size, motion, and composition of the heart and surrounding tissues. The standard approach is transthoracic.",
+          "match_score": 0.91054094,
+          "selection_rationale": "The entity refers to echocardiography in general, not a specific subtype. 'Echocardiography (procedure)' is semantically identical, has the correct semantic tag ('Procedure') for a diagnostic intervention, and matches the patient's intent for a non-invasive heart function test."
+        }
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "aspirin",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively want aspirin because it is effective, generally well-tolerated, and helps prevent serious events with minimal impact on my daily life.",
+        "candidates": [
+          {
+            "conceptId": "7947003",
+            "preferred_term": "Aspirin-containing product",
+            "fully_specified_name": "Product containing aspirin (medicinal product)",
+            "type": "Medicinal Product",
+            "definition": "The prototypical analgesic used in the treatment of mild to moderate pain. It has anti-inflammatory and antipyretic properties and acts as an inhibitor of cyclooxygenase which results in the inhibition of the biosynthesis of prostaglandins. Aspirin also inhibits platelet aggregation and is used in the prevention of arterial and venous thrombosis. (From Martindale, The Extra Pharmacopoeia, 30th ed, p5)",
+            "best_match_term": "Aspirin (substance)",
+            "match_score": 0.9902277,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Aspirin (substance)",
+                "score": 0.99,
+                "source": "entity_name"
+              },
+              {
+                "term": "Aspirin (product)",
+                "score": 0.99,
+                "source": "entity_name"
+              },
+              {
+                "term": "Product containing aspirin",
+                "score": 0.988,
+                "source": "entity_name"
+              },
+              {
+                "term": "Product containing aspirin (medicinal product)",
+                "score": 0.979,
+                "source": "entity_name"
+              },
+              {
+                "term": "Acetylsalicylic acid",
+                "score": 0.91,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Acetylsalicylic acid",
+              "Aspirin (product)",
+              "Aspirin (substance)",
+              "Product containing aspirin",
+              "Product containing aspirin (medicinal product)"
+            ]
+          },
+          {
+            "conceptId": "387458008",
+            "preferred_term": "Aspirin",
+            "fully_specified_name": "Aspirin (substance)",
+            "type": "Substance",
+            "definition": "The prototypical analgesic used in the treatment of mild to moderate pain. It has anti-inflammatory and antipyretic properties and acts as an inhibitor of cyclooxygenase which results in the inhibition of the biosynthesis of prostaglandins. Aspirin also inhibits platelet aggregation and is used in the prevention of arterial and venous thrombosis. (From Martindale, The Extra Pharmacopoeia, 30th ed, p5)",
+            "best_match_term": "Aspirin - chemical",
+            "match_score": 0.9869406,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Aspirin - chemical",
+                "score": 0.987,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Aspirin - chemical"
+            ]
+          },
+          {
+            "conceptId": "36206007",
+            "preferred_term": "Salicylate measurement",
+            "fully_specified_name": "Salicylate measurement (procedure)",
+            "type": "Procedure",
+            "definition": "The determination of the amount of salicylates present in a sample.",
+            "best_match_term": "Aspirin measurement",
+            "match_score": 0.87869465,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Aspirin measurement",
+                "score": 0.879,
+                "source": "entity_name"
+              },
+              {
+                "term": "Acetylsalicylic acid measurement",
+                "score": 0.861,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Acetylsalicylic acid measurement",
+              "Aspirin measurement"
+            ]
+          },
+          {
+            "conceptId": "60526005",
+            "preferred_term": "Acetyl salicylate",
+            "fully_specified_name": "Acetyl salicylate (substance)",
+            "type": "Substance",
+            "definition": null,
+            "best_match_term": "Acetyl salicylate",
+            "match_score": 0.8692177,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Acetyl salicylate",
+                "score": 0.869,
+                "source": "entity_name"
+              },
+              {
+                "term": "Acetyl salicylate (substance)",
+                "score": 0.866,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Acetyl salicylate",
+              "Acetyl salicylate (substance)"
+            ]
+          },
+          {
+            "conceptId": "25796002",
+            "preferred_term": "Aluminum aspirin",
+            "fully_specified_name": "Aluminium aspirin (substance)",
+            "type": "Substance",
+            "definition": null,
+            "best_match_term": "Aluminum aspirin",
+            "match_score": 0.84062064,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Aluminum aspirin",
+                "score": 0.841,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Aluminum aspirin"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "7947003",
+          "preferred_term": "Aspirin-containing product",
+          "fully_specified_name": "Product containing aspirin (medicinal product)",
+          "type": "Medicinal Product",
+          "definition": "The prototypical analgesic used in the treatment of mild to moderate pain. It has anti-inflammatory and antipyretic properties and acts as an inhibitor of cyclooxygenase which results in the inhibition of the biosynthesis of prostaglandins. Aspirin also inhibits platelet aggregation and is used in the prevention of arterial and venous thrombosis. (From Martindale, The Extra Pharmacopoeia, 30th ed, p5)",
+          "match_score": 0.9902277,
+          "selection_rationale": "Selected 'Product containing aspirin (medicinal product)' because the patient preference is for active intervention with a medication, and the decision framework prioritizes 'Product' for medications in this context. This concept is semantically identical to the intent (receiving aspirin as a medication), has the highest match score, and is consistent with other medication selections."
+        }
+      },
+      {
+        "clinical_entity": "nitroglycerin",
+        "timeframe": "as_needed",
+        "preference_level": 1,
+        "description": "I prefer nitroglycerin for rapid relief of chest pain, as it directly improves my comfort and ability to function.",
+        "candidates": [
+          {
+            "conceptId": "71759000",
+            "preferred_term": "Nitroglycerin-containing product",
+            "fully_specified_name": "Product containing glyceryl trinitrate (medicinal product)",
+            "type": "Medicinal Product",
+            "definition": "A volatile vasodilator which relieves ANGINA PECTORIS by stimulating GUANYLATE CYCLASE and lowering cytosolic calcium. It is also sometimes used for TOCOLYSIS and explosives.",
+            "best_match_term": "Nitroglycerin (substance)",
+            "match_score": 0.9951772,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Nitroglycerin (substance)",
+                "score": 0.995,
+                "source": "entity_name"
+              },
+              {
+                "term": "Nitroglycerin (product)",
+                "score": 0.995,
+                "source": "entity_name"
+              },
+              {
+                "term": "Product containing nitroglycerin",
+                "score": 0.993,
+                "source": "entity_name"
+              },
+              {
+                "term": "GTN - Glyceryl trinitrate",
+                "score": 0.955,
+                "source": "entity_name"
+              },
+              {
+                "term": "Product containing glyceryl trinitrate (medicinal product)",
+                "score": 0.951,
+                "source": "entity_name"
+              },
+              {
+                "term": "Product containing glyceryl trinitrate",
+                "score": 0.951,
+                "source": "entity_name"
+              },
+              {
+                "term": "Nitroglycerol",
+                "score": 0.934,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "GTN - Glyceryl trinitrate",
+              "Nitroglycerin (product)",
+              "Nitroglycerin (substance)",
+              "Nitroglycerol",
+              "Product containing glyceryl trinitrate",
+              "Product containing glyceryl trinitrate (medicinal product)",
+              "Product containing nitroglycerin"
+            ]
+          },
+          {
+            "conceptId": "387404004",
+            "preferred_term": "Nitroglycerin",
+            "fully_specified_name": "Glyceryl trinitrate (substance)",
+            "type": "Substance",
+            "definition": "A volatile vasodilator which relieves ANGINA PECTORIS by stimulating GUANYLATE CYCLASE and lowering cytosolic calcium. It is also sometimes used for TOCOLYSIS and explosives.",
+            "best_match_term": "Nitroglycerin (substance)",
+            "match_score": 0.9951772,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Nitroglycerin (substance)",
+                "score": 0.995,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Nitroglycerin (substance)"
+            ]
+          },
+          {
+            "conceptId": "121404000",
+            "preferred_term": "Nitroglycerin measurement",
+            "fully_specified_name": "Nitroglycerin measurement (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Nitroglycerin measurement",
+            "match_score": 0.96416646,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Nitroglycerin measurement",
+                "score": 0.964,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Nitroglycerin measurement"
+            ]
+          },
+          {
+            "conceptId": "311755005",
+            "preferred_term": "Nitroglycol",
+            "fully_specified_name": "Nitroglycol (substance)",
+            "type": "Substance",
+            "definition": null,
+            "best_match_term": "Nitroglycol",
+            "match_score": 0.8764132,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Nitroglycol",
+                "score": 0.876,
+                "source": "entity_name"
+              },
+              {
+                "term": "Nitroglycol (substance)",
+                "score": 0.873,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Nitroglycol",
+              "Nitroglycol (substance)"
+            ]
+          },
+          {
+            "conceptId": "717280008",
+            "preferred_term": "Explosive nitroglycerin",
+            "fully_specified_name": "Explosive glyceryl trinitrate (substance)",
+            "type": "Substance",
+            "definition": null,
+            "best_match_term": "Explosive nitroglycerin",
+            "match_score": 0.8706404,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Explosive nitroglycerin",
+                "score": 0.871,
+                "source": "entity_name"
+              },
+              {
+                "term": "Explosive nitroglycerin (substance)",
+                "score": 0.854,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Explosive nitroglycerin",
+              "Explosive nitroglycerin (substance)"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "71759000",
+          "preferred_term": "Nitroglycerin-containing product",
+          "fully_specified_name": "Product containing glyceryl trinitrate (medicinal product)",
+          "type": "Medicinal Product",
+          "definition": "A volatile vasodilator which relieves ANGINA PECTORIS by stimulating GUANYLATE CYCLASE and lowering cytosolic calcium. It is also sometimes used for TOCOLYSIS and explosives.",
+          "match_score": 0.9951772,
+          "selection_rationale": "Selected 'Product containing glyceryl trinitrate (medicinal product)' because the patient preference is for nitroglycerin as a medication for symptom relief, and the decision framework prioritizes 'Product' for medications in active intervention context. This concept is semantically identical to the intent, has the highest match score, and is consistent with other medication selections."
+        }
+      },
+      {
+        "clinical_entity": "beta-adrenergic blocking agent",
+        "timeframe": "foradurationof6months",
+        "preference_level": 0,
+        "description": "I am willing to take a beta-blocker if needed for symptom control or risk reduction, but I am cautious about possible side effects like fatigue.",
+        "candidates": [
+          {
+            "conceptId": "33252009",
+            "preferred_term": "Beta adrenergic receptor antagonist-containing product",
+            "fully_specified_name": "Product containing beta adrenergic receptor antagonist (product)",
+            "type": "Product",
+            "definition": "Drugs that bind to but do not activate beta-adrenergic receptors thereby blocking the actions of beta-adrenergic agonists. Adrenergic beta-antagonists are used for treatment of hypertension, cardiac arrhythmias, angina pectoris, glaucoma, migraine headaches, and anxiety.",
+            "best_match_term": "Beta-adrenoceptor blocking drug",
+            "match_score": 0.98144364,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Beta-adrenoceptor blocking drug",
+                "score": 0.981,
+                "source": "entity_name"
+              },
+              {
+                "term": "Beta-blocker",
+                "score": 0.961,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Beta-adrenoceptor blocking drug",
+              "Beta-blocker"
+            ]
+          },
+          {
+            "conceptId": "373254001",
+            "preferred_term": "Beta adrenergic receptor antagonist",
+            "fully_specified_name": "Substance with beta adrenergic receptor antagonist mechanism of action (substance)",
+            "type": "Substance",
+            "definition": "Drugs that bind to but do not activate beta-adrenergic receptors thereby blocking the actions of beta-adrenergic agonists. Adrenergic beta-antagonists are used for treatment of hypertension, cardiac arrhythmias, angina pectoris, glaucoma, migraine headaches, and anxiety.",
+            "best_match_term": "beta-Blocking agent",
+            "match_score": 0.973868,
+            "matched_alternative_synonyms": [
+              {
+                "term": "beta-Blocking agent",
+                "score": 0.974,
+                "source": "entity_name"
+              },
+              {
+                "term": "beta-Blocking agent (substance)",
+                "score": 0.97,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "beta-Blocking agent",
+              "beta-Blocking agent (substance)"
+            ]
+          },
+          {
+            "conceptId": "439630003",
+            "preferred_term": "Beta adrenergic receptor blocking agent therapy",
+            "fully_specified_name": "Beta adrenergic receptor blocking agent therapy (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Beta adrenergic receptor blocking agent therapy",
+            "match_score": 0.95417404,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Beta adrenergic receptor blocking agent therapy",
+                "score": 0.954,
+                "source": "entity_name"
+              },
+              {
+                "term": "Beta adrenergic receptor blocking agent therapy (procedure)",
+                "score": 0.95,
+                "source": "entity_name"
+              },
+              {
+                "term": "Beta adrenoceptor blocking agent therapy",
+                "score": 0.948,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Beta adrenergic receptor blocking agent therapy",
+              "Beta adrenergic receptor blocking agent therapy (procedure)",
+              "Beta adrenoceptor blocking agent therapy"
+            ]
+          },
+          {
+            "conceptId": "241762008",
+            "preferred_term": "Poisoning by beta-adrenergic blocking drug",
+            "fully_specified_name": "Poisoning caused by beta-adrenergic blocking drug (disorder)",
+            "type": "Clinical finding",
+            "definition": null,
+            "best_match_term": "Poisoning by beta-adrenergic blocking drug (disorder)",
+            "match_score": 0.9247996,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Poisoning by beta-adrenergic blocking drug (disorder)",
+                "score": 0.925,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Poisoning by beta-adrenergic blocking drug (disorder)"
+            ]
+          },
+          {
+            "conceptId": "372661004",
+            "preferred_term": "Beta-1 adrenergic receptor antagonist",
+            "fully_specified_name": "Substance with beta-1 adrenergic receptor antagonist mechanism of action (substance)",
+            "type": "Substance",
+            "definition": "Drugs that bind to and block the activation of ADRENERGIC BETA-1 RECEPTORS.",
+            "best_match_term": "Beta 1 blocking agent",
+            "match_score": 0.92265785,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Beta 1 blocking agent",
+                "score": 0.923,
+                "source": "entity_name"
+              },
+              {
+                "term": "Beta 1 blocking agent (substance)",
+                "score": 0.919,
+                "source": "entity_name"
+              },
+              {
+                "term": "Substance with beta-1 adrenergic receptor antagonist mechanism of action",
+                "score": 0.917,
+                "source": "entity_name"
+              },
+              {
+                "term": "Substance with beta-1 adrenergic receptor antagonist mechanism of action (substance)",
+                "score": 0.915,
+                "source": "entity_name"
+              },
+              {
+                "term": "Beta-1 adrenergic receptor antagonist",
+                "score": 0.911,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Beta 1 blocking agent",
+              "Beta 1 blocking agent (substance)",
+              "Beta-1 adrenergic receptor antagonist",
+              "Substance with beta-1 adrenergic receptor antagonist mechanism of action",
+              "Substance with beta-1 adrenergic receptor antagonist mechanism of action (substance)"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "33252009",
+          "preferred_term": "Beta adrenergic receptor antagonist-containing product",
+          "fully_specified_name": "Product containing beta adrenergic receptor antagonist (product)",
+          "type": "Product",
+          "definition": "Drugs that bind to but do not activate beta-adrenergic receptors thereby blocking the actions of beta-adrenergic agonists. Adrenergic beta-antagonists are used for treatment of hypertension, cardiac arrhythmias, angina pectoris, glaucoma, migraine headaches, and anxiety.",
+          "match_score": 0.98144364,
+          "selection_rationale": "Selected 'Product containing beta adrenergic receptor antagonist (product)' because the entity refers to the drug class as a medication for active intervention, and the decision framework prioritizes 'Product' for medications. This concept is semantically identical to the intent (receiving a beta-blocker medication), has the highest match score, and is consistent with other medication selections."
+        }
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "percutaneous coronary intervention",
+        "timeframe": "as_needed",
+        "preference_level": 0,
+        "description": "I am willing to accept PCI if it is clearly needed to relieve symptoms or prevent serious events, but I prefer to avoid invasive procedures unless absolutely necessary.",
+        "candidates": [
+          {
+            "conceptId": "415070008",
+            "preferred_term": "Percutaneous coronary intervention",
+            "fully_specified_name": "Percutaneous transluminal coronary intervention using imaging guidance with contrast (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "PCI - Percutaneous coronary intervention",
+            "match_score": 0.9845258,
+            "matched_alternative_synonyms": [
+              {
+                "term": "PCI - Percutaneous coronary intervention",
+                "score": 0.985,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "PCI - Percutaneous coronary intervention"
+            ]
+          },
+          {
+            "conceptId": "868245005",
+            "preferred_term": "Percutaneous coronary intervention of left coronary artery",
+            "fully_specified_name": "Percutaneous coronary intervention of left coronary artery (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Percutaneous coronary intervention of left coronary artery (procedure)",
+            "match_score": 0.9254625,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Percutaneous coronary intervention of left coronary artery (procedure)",
+                "score": 0.925,
+                "source": "entity_name"
+              },
+              {
+                "term": "Percutaneous coronary intervention of left coronary artery",
+                "score": 0.918,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "PCI (percutaneous coronary intervention) of LCA (left coronary artery)",
+              "Percutaneous coronary intervention of left coronary artery",
+              "Percutaneous coronary intervention of left coronary artery (procedure)"
+            ]
+          },
+          {
+            "conceptId": "868248007",
+            "preferred_term": "Percutaneous coronary intervention of right coronary artery",
+            "fully_specified_name": "Percutaneous coronary intervention of right coronary artery (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Percutaneous coronary intervention of right coronary artery (procedure)",
+            "match_score": 0.9125754,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Percutaneous coronary intervention of right coronary artery (procedure)",
+                "score": 0.913,
+                "source": "entity_name"
+              },
+              {
+                "term": "Percutaneous coronary intervention of right coronary artery",
+                "score": 0.909,
+                "source": "entity_name"
+              },
+              {
+                "term": "PCI (percutaneous coronary intervention) of RCA (right coronary artery)",
+                "score": 0.871,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "PCI (percutaneous coronary intervention) of RCA (right coronary artery)",
+              "Percutaneous coronary intervention of right coronary artery",
+              "Percutaneous coronary intervention of right coronary artery (procedure)"
+            ]
+          },
+          {
+            "conceptId": "414089002",
+            "preferred_term": "Emergency percutaneous coronary intervention",
+            "fully_specified_name": "Emergency percutaneous coronary intervention (procedure)",
+            "type": "Procedure",
+            "definition": "A percutaneous coronary intervention (PCI) that is performed as soon as possible because of substantial concerns that ongoing ischemia or infarction could lead to death. \"As soon as possible\" refers to a case of sufficient acuity that a scheduled case would be cancelled to perform this procedure immediately in the next available room during business hours, or the on-call team would be activated if this were to occur during off-hours.",
+            "best_match_term": "Emergency percutaneous coronary intervention",
+            "match_score": 0.8893831,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Emergency percutaneous coronary intervention",
+                "score": 0.889,
+                "source": "entity_name"
+              },
+              {
+                "term": "Emergency percutaneous coronary intervention (procedure)",
+                "score": 0.888,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Emergency percutaneous coronary intervention",
+              "Emergency percutaneous coronary intervention (procedure)"
+            ]
+          },
+          {
+            "conceptId": "428388009",
+            "preferred_term": "Percutaneous transluminal insertion of peripherally inserted central catheter",
+            "fully_specified_name": "Percutaneous transluminal insertion of peripherally inserted central catheter (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Percutaneous transluminal insertion of peripherally inserted central catheter",
+            "match_score": 0.8692679,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Percutaneous transluminal insertion of peripherally inserted central catheter",
+                "score": 0.869,
+                "source": "entity_name"
+              },
+              {
+                "term": "Percutaneous transluminal insertion of peripherally inserted central catheter (procedure)",
+                "score": 0.863,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Percutaneous transluminal insertion of peripherally inserted central catheter",
+              "Percutaneous transluminal insertion of peripherally inserted central catheter (procedure)"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "415070008",
+          "preferred_term": "Percutaneous coronary intervention",
+          "fully_specified_name": "Percutaneous transluminal coronary intervention using imaging guidance with contrast (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "match_score": 0.9845258,
+          "selection_rationale": "Selected because the entity refers to PCI in general, not a specific artery or emergency context. The concept is semantically identical, has the correct semantic tag ('Procedure') for the 'active_intervention' category, and has the highest match score. Other candidates are too specific or unrelated."
+        }
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "dietary modification",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively want dietary modification that is practical and supports my health, as it can improve my quality of life without adding treatment burden.",
+        "candidates": [
+          {
+            "conceptId": "445341000124100",
+            "preferred_term": "Modification of nutritional regime",
+            "fully_specified_name": "Modification of nutritional regime (regime/therapy)",
+            "type": "Regime / therapy",
+            "definition": null,
+            "best_match_term": "Modification of nutritional regime",
+            "match_score": 0.92136925,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Modification of nutritional regime",
+                "score": 0.921,
+                "source": "entity_name"
+              },
+              {
+                "term": "Modification of nutritional regime (regime/therapy)",
+                "score": 0.909,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Modification of nutritional regime",
+              "Modification of nutritional regime (regime/therapy)"
+            ]
+          },
+          {
+            "conceptId": "435691000124100",
+            "preferred_term": "Diet modified for specific foods or ingredients",
+            "fully_specified_name": "Diet modified for specific foods or ingredients (regime/therapy)",
+            "type": "Regime / therapy",
+            "definition": "Food or ingredient specific diet modifications indicated for an individual based on assessed food and nutrient needs to optimize health.",
+            "best_match_term": "Diet modified for specific foods or ingredients",
+            "match_score": 0.9021359,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Diet modified for specific foods or ingredients",
+                "score": 0.902,
+                "source": "entity_name"
+              },
+              {
+                "term": "Diet modified for specific foods or ingredients (regime/therapy)",
+                "score": 0.901,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Diet modified for specific foods or ingredients",
+              "Diet modified for specific foods or ingredients (regime/therapy)",
+              "Food- or ingredient-specific diet modifications indicated for an individual based on assessed food and nutrient needs to optimize health. (Source: Academy of Nutrition and Dietetics Nutrition Informatics Committee 2013)"
+            ]
+          },
+          {
+            "conceptId": "410175003",
+            "preferred_term": "Dietary regime management",
+            "fully_specified_name": "Dietary regime management (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Dietary management treatment",
+            "match_score": 0.8998028,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Dietary management treatment",
+                "score": 0.9,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Dietary management treatment"
+            ]
+          },
+          {
+            "conceptId": "361232005",
+            "preferred_term": "Recommendation to change dietary intake",
+            "fully_specified_name": "Recommendation to change dietary intake (procedure)",
+            "type": "Procedure",
+            "definition": null,
+            "best_match_term": "Recommendation to change dietary intake",
+            "match_score": 0.89665186,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Recommendation to change dietary intake",
+                "score": 0.897,
+                "source": "entity_name"
+              },
+              {
+                "term": "Recommendation to change dietary intake (procedure)",
+                "score": 0.889,
+                "source": "entity_name"
+              },
+              {
+                "term": "Advice to change dietary intake (procedure)",
+                "score": 0.882,
+                "source": "entity_name"
+              },
+              {
+                "term": "Advice to change dietary intake (regime/therapy)",
+                "score": 0.876,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Advice to change dietary intake (procedure)",
+              "Advice to change dietary intake (regime/therapy)",
+              "Recommendation to change dietary intake",
+              "Recommendation to change dietary intake (procedure)"
+            ]
+          },
+          {
+            "conceptId": "182922004",
+            "preferred_term": "Dietary regime",
+            "fully_specified_name": "Dietary regime (regime/therapy)",
+            "type": "Regime / therapy",
+            "definition": null,
+            "best_match_term": "Dietary regime (procedure)",
+            "match_score": 0.89421654,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Dietary regime (procedure)",
+                "score": 0.894,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Dietary regime (procedure)"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "445341000124100",
+          "preferred_term": "Modification of nutritional regime",
+          "fully_specified_name": "Modification of nutritional regime (regime/therapy)",
+          "type": "Regime / therapy",
+          "definition": null,
+          "match_score": 0.92136925,
+          "selection_rationale": "This concept most accurately represents the patient's preference for an active, practical dietary modification as an intervention. It is semantically identical to 'dietary modification' in the context of a behavioral intervention for clinical trials. The semantic tag 'Regime / therapy' is appropriate for an active intervention of this type, and the match score is the highest among relevant candidates."
+        }
+      },
+      {
+        "clinical_entity": "aerobic exercise",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I prefer aerobic exercise programs that are tailored to my abilities, as they help maintain my independence and functional status.",
+        "candidates": [
+          {
+            "conceptId": "229072005",
+            "preferred_term": "Aerobic exercises",
+            "fully_specified_name": "Aerobic exercises (regime/therapy)",
+            "type": "Regime / therapy",
+            "definition": "Sustained exercise that places an increased oxygen demand on the cardiovascular system and promotes an increased efficiency of the body's use of oxygen.",
+            "best_match_term": "Aerobic exercises (procedure)",
+            "match_score": 0.9798577,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Aerobic exercises (procedure)",
+                "score": 0.98,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Aerobic exercises (procedure)"
+            ]
+          },
+          {
+            "conceptId": "183302000",
+            "preferred_term": "Active exercise",
+            "fully_specified_name": "Active exercise (regime/therapy)",
+            "type": "Regime / therapy",
+            "definition": null,
+            "best_match_term": "Active exercise (procedure)",
+            "match_score": 0.90413463,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Active exercise (procedure)",
+                "score": 0.904,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Active exercise (procedure)"
+            ]
+          },
+          {
+            "conceptId": "160637002",
+            "preferred_term": "Aerobic exercise once a week",
+            "fully_specified_name": "Aerobic exercise once a week (finding)",
+            "type": "Clinical finding",
+            "definition": null,
+            "best_match_term": "Aerobic exercise once a week (finding)",
+            "match_score": 0.90140027,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Aerobic exercise once a week (finding)",
+                "score": 0.901,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Aerobic exercise once a week (finding)"
+            ]
+          },
+          {
+            "conceptId": "1363597001",
+            "preferred_term": "Exercise training",
+            "fully_specified_name": "Pulmonary rehabilitation exercise training (regime/therapy)",
+            "type": "Regime / therapy",
+            "definition": null,
+            "best_match_term": "Exercise training",
+            "match_score": 0.89462256,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Exercise training",
+                "score": 0.895,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Exercise training",
+              "Pulmonary rehabilitation exercise training",
+              "Pulmonary rehabilitation exercise training (regime/therapy)"
+            ]
+          },
+          {
+            "conceptId": "86047003",
+            "preferred_term": "Active physical exercise",
+            "fully_specified_name": "Active physical exercise (observable entity)",
+            "type": "Observable entity",
+            "definition": null,
+            "best_match_term": "Active physical exercise (qualifier value)",
+            "match_score": 0.893444,
+            "matched_alternative_synonyms": [
+              {
+                "term": "Active physical exercise (qualifier value)",
+                "score": 0.893,
+                "source": "entity_name"
+              },
+              {
+                "term": "Engaged in active physical exercise",
+                "score": 0.892,
+                "source": "entity_name"
+              }
+            ],
+            "all_terms": [
+              "Active physical exercise (qualifier value)",
+              "Engaged in active physical exercise"
+            ]
+          }
+        ],
+        "concept": {
+          "conceptId": "229072005",
+          "preferred_term": "Aerobic exercises",
+          "fully_specified_name": "Aerobic exercises (regime/therapy)",
+          "type": "Regime / therapy",
+          "definition": "Sustained exercise that places an increased oxygen demand on the cardiovascular system and promotes an increased efficiency of the body's use of oxygen.",
+          "match_score": 0.9798577,
+          "selection_rationale": "This concept is semantically identical to 'aerobic exercise' as an active behavioral intervention. The semantic tag 'Regime / therapy' is appropriate for a clinical trial intervention, and the definition matches the intent of the patient preference. It also has the highest match score and is the standard term for this intervention."
+        }
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "novel_vs_established",
+      "clinical_entity": "novel antiplatelet agent",
+      "timeframe": "foradurationof6months",
+      "preference_level": 0,
+      "description": "I am willing to consider a comparison between a novel antiplatelet agent and standard therapy if the new option promises better symptom relief or fewer side effects, but I am cautious about unknown risks.",
+      "candidates": [
+        {
+          "conceptId": "773388004",
+          "preferred_term": "Platelet aggregation inhibitor-containing product",
+          "fully_specified_name": "Product containing platelet aggregation inhibitor (product)",
+          "type": "Product",
+          "definition": "Drugs or agents which antagonize or impair any mechanism leading to blood platelet aggregation, whether during the phases of activation and shape change or following the dense-granule release reaction and stimulation of the prostaglandin-thromboxane system.",
+          "best_match_term": "Platelet aggregation inhibitor-containing product",
+          "match_score": 0.85689616,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Platelet aggregation inhibitor-containing product",
+              "score": 0.857,
+              "source": "entity_name"
+            },
+            {
+              "term": "Product containing platelet aggregation inhibitor (product)",
+              "score": 0.85,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Platelet aggregation inhibitor-containing product",
+            "Product containing platelet aggregation inhibitor (product)"
+          ]
+        },
+        {
+          "conceptId": "771452004",
+          "preferred_term": "Platelet aggregation inhibitor",
+          "fully_specified_name": "Substance with platelet aggregation inhibitor mechanism of action (substance)",
+          "type": "Substance",
+          "definition": "Drugs or agents which antagonize or impair any mechanism leading to blood platelet aggregation, whether during the phases of activation and shape change or following the dense-granule release reaction and stimulation of the prostaglandin-thromboxane system.",
+          "best_match_term": "Platelet aggregation inhibitor",
+          "match_score": 0.8438264,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Platelet aggregation inhibitor",
+              "score": 0.844,
+              "source": "entity_name"
+            },
+            {
+              "term": "Substance with platelet aggregation inhibitor mechanism of action (substance)",
+              "score": 0.831,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Platelet aggregation inhibitor",
+            "Substance with platelet aggregation inhibitor mechanism of action (substance)"
+          ]
+        },
+        {
+          "conceptId": "840595002",
+          "preferred_term": "Platelet aggregation inhibitor therapy",
+          "fully_specified_name": "Platelet aggregation inhibitor therapy (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Platelet aggregation inhibitor therapy",
+          "match_score": 0.83870524,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Platelet aggregation inhibitor therapy",
+              "score": 0.839,
+              "source": "entity_name"
+            },
+            {
+              "term": "Platelet aggregation inhibitor therapy (procedure)",
+              "score": 0.822,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Platelet aggregation inhibitor therapy",
+            "Platelet aggregation inhibitor therapy (procedure)"
+          ]
+        },
+        {
+          "conceptId": "840590007",
+          "preferred_term": "Administration of prophylactic platelet aggregation inhibitor",
+          "fully_specified_name": "Administration of prophylactic platelet aggregation inhibitor (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Platelet aggregation inhibitor prophylaxis",
+          "match_score": 0.83368856,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Platelet aggregation inhibitor prophylaxis",
+              "score": 0.834,
+              "source": "entity_name"
+            },
+            {
+              "term": "Platelet aggregation inhibitor prophylaxis (procedure)",
+              "score": 0.81,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Administration of prophylactic platelet aggregation inhibitor",
+            "Administration of prophylactic platelet aggregation inhibitor (procedure)",
+            "Platelet aggregation inhibitor prophylaxis",
+            "Platelet aggregation inhibitor prophylaxis (procedure)"
+          ]
+        },
+        {
+          "conceptId": "413081008",
+          "preferred_term": "Administration of prophylactic clopidogrel",
+          "fully_specified_name": "Administration of prophylactic clopidogrel (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Clopidogrel prophylaxis",
+          "match_score": 0.8187425,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Clopidogrel prophylaxis",
+              "score": 0.819,
+              "source": "entity_name"
+            },
+            {
+              "term": "Clopidogrel prophylaxis (procedure)",
+              "score": 0.807,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Clopidogrel prophylaxis",
+            "Clopidogrel prophylaxis (procedure)"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "773388004",
+        "preferred_term": "Platelet aggregation inhibitor-containing product",
+        "fully_specified_name": "Product containing platelet aggregation inhibitor (product)",
+        "type": "Product",
+        "definition": "Drugs or agents which antagonize or impair any mechanism leading to blood platelet aggregation, whether during the phases of activation and shape change or following the dense-granule release reaction and stimulation of the prostaglandin-thromboxane system.",
+        "match_score": 0.85689616,
+        "selection_rationale": "The entity refers to a class of medications (antiplatelet agents) in the context of a comparator intervention. The 'Product' semantic tag is preferred for medications in this context, and this concept accurately represents the class of antiplatelet products, matching the intent of comparing a novel agent to standard therapy."
+      }
+    },
+    {
+      "comparison_type": "diagnostic_strategies",
+      "clinical_entity": "echocardiography",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "I am interested in comparing different diagnostic strategies, such as echocardiography versus other methods, to find the least burdensome and most informative approach for guiding my care.",
+      "candidates": [
+        {
+          "conceptId": "433232009",
+          "preferred_term": "Epicardial echocardiography",
+          "fully_specified_name": "Epicardial echocardiography (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Epicardial echocardiography",
+          "match_score": 0.919039,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Epicardial echocardiography",
+              "score": 0.919,
+              "source": "entity_name"
+            },
+            {
+              "term": "Epicardial echocardiography (procedure)",
+              "score": 0.919,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Epicardial echocardiography",
+            "Epicardial echocardiography (procedure)"
+          ]
+        },
+        {
+          "conceptId": "433236007",
+          "preferred_term": "Transthoracic echocardiography",
+          "fully_specified_name": "Transthoracic echocardiography (procedure)",
+          "type": "Procedure",
+          "definition": "A non-invasive cardiac ultrasound performed by placing the transducer on the chest.",
+          "best_match_term": "Transthoracic echocardiography",
+          "match_score": 0.9147239,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Transthoracic echocardiography",
+              "score": 0.915,
+              "source": "entity_name"
+            },
+            {
+              "term": "Transthoracic echocardiography (procedure)",
+              "score": 0.905,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Transthoracic echocardiography",
+            "Transthoracic echocardiography (procedure)"
+          ]
+        },
+        {
+          "conceptId": "433235006",
+          "preferred_term": "Fetal echocardiography",
+          "fully_specified_name": "Fetal echocardiography (procedure)",
+          "type": "Procedure",
+          "definition": "An antenatal ultrasonographic procedure used to evaluate the structure and function of the fetal heart.",
+          "best_match_term": "Foetal echocardiography",
+          "match_score": 0.9131214,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Foetal echocardiography",
+              "score": 0.913,
+              "source": "entity_name"
+            },
+            {
+              "term": "Fetal echocardiography",
+              "score": 0.896,
+              "source": "entity_name"
+            },
+            {
+              "term": "Fetal echocardiography (procedure)",
+              "score": 0.891,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Fetal echocardiography",
+            "Fetal echocardiography (procedure)",
+            "Foetal echocardiography"
+          ]
+        },
+        {
+          "conceptId": "1354543009",
+          "preferred_term": "Ventricular echocardiography",
+          "fully_specified_name": "Ventricular echocardiography (procedure)",
+          "type": "Procedure",
+          "definition": null,
+          "best_match_term": "Ventricular echocardiography",
+          "match_score": 0.9121846,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Ventricular echocardiography",
+              "score": 0.912,
+              "source": "entity_name"
+            },
+            {
+              "term": "Ventricular echocardiography (procedure)",
+              "score": 0.908,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Ultrasonography of cardiac ventricle",
+            "Ventricular echocardiography",
+            "Ventricular echocardiography (procedure)"
+          ]
+        },
+        {
+          "conceptId": "40701008",
+          "preferred_term": "Echocardiography",
+          "fully_specified_name": "Echocardiography (procedure)",
+          "type": "Procedure",
+          "definition": "Ultrasonic recording of the size, motion, and composition of the heart and surrounding tissues. The standard approach is transthoracic.",
+          "best_match_term": "Cardiac US scan",
+          "match_score": 0.91054094,
+          "matched_alternative_synonyms": [
+            {
+              "term": "Cardiac US scan",
+              "score": 0.911,
+              "source": "entity_name"
+            },
+            {
+              "term": "US scan of heart",
+              "score": 0.907,
+              "source": "entity_name"
+            },
+            {
+              "term": "US heart scan",
+              "score": 0.902,
+              "source": "entity_name"
+            }
+          ],
+          "all_terms": [
+            "Cardiac US scan",
+            "US heart scan",
+            "US scan of heart"
+          ]
+        }
+      ],
+      "concept": {
+        "conceptId": "40701008",
+        "preferred_term": "Echocardiography",
+        "fully_specified_name": "Echocardiography (procedure)",
+        "type": "Procedure",
+        "definition": "Ultrasonic recording of the size, motion, and composition of the heart and surrounding tissues. The standard approach is transthoracic.",
+        "match_score": 0.91054094,
+        "selection_rationale": "The entity refers to echocardiography in general as a diagnostic strategy. The 'Procedure' semantic tag is appropriate for comparator interventions involving diagnostic tests, and this concept covers all forms of echocardiography, matching the intent of comparing diagnostic modalities."
+      }
+    }
+  ]
+}

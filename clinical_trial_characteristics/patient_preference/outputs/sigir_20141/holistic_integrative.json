@@ -1,0 +1,256 @@
+{
+  "primary_goal": [
+    {
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_understand_acute_coronary_syndrome_now",
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "rationale": "As someone who values a whole-person approach, my top priority is to understand the underlying mechanisms and root causes of my acute coronary syndrome. I want to know not just what is happening, but why, so I can address contributing factors and make sustainable changes for my long-term health.",
+      "conceptID": "394659003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ],
+  "secondary_goal": [
+    {
+      "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_improve_quality_of_life_in_quality_of_life_satisfaction_inthefuture3months",
+      "entity_canonical_form": "quality_of_life_satisfaction",
+      "rationale": "While understanding my condition is most important, my next priority is to enhance my daily functioning and well-being. Improving my quality of life matters because I want to feel better and maintain independence, not just treat symptoms in the short term.",
+      "conceptID": "405152002",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "unknown"
+    }
+  ],
+  "endpoint": [
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_cardiac_troponin_i_inthefuture48hours",
+      "entity_canonical_form": "cardiac_troponin_i",
+      "rationale": "Measuring changes in cardiac troponin I helps clarify if there is ongoing myocardial injury, which is essential for understanding the severity and progression of my condition.",
+      "conceptID": "116886006",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_low_density_lipoprotein_cholesterol_measurement_inthefuture3months",
+      "entity_canonical_form": "low_density_lipoprotein_cholesterol_measurement",
+      "rationale": "Monitoring LDL cholesterol changes helps me understand how lifestyle and medical interventions are impacting my cardiovascular risk profile.",
+      "conceptID": "113079009",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "unknown"
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "template": "trial_can_improve_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_improve_quality_of_life_satisfaction_common_inthefuture3months",
+      "entity_canonical_form": "quality_of_life_satisfaction",
+      "rationale": "Improving my quality of life is a key motivator for participating in a trial, as I want to feel better and function well in my daily activities.",
+      "conceptID": "405152002",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_reduce_chest_pain_common_inthefuture48hours",
+      "entity_canonical_form": "chest_pain",
+      "rationale": "Reducing chest pain is important for my immediate comfort and peace of mind, but I also want to address the underlying causes.",
+      "conceptID": "29857009",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_prevent_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_prevent_myocardial_infarction_common_inthefuture1year",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Preventing a future myocardial infarction is essential for my long-term health and aligns with my focus on sustainable, preventive strategies.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture1year",
+      "likelihood": "common"
+    }
+  ],
+  "adverse_effect": [
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_bleeding_common_foradurationof3months",
+      "entity_canonical_form": "bleeding",
+      "rationale": "I am concerned about common side effects like bleeding, especially if they result from medications, as I prefer to minimize harm and avoid unnecessary interventions.",
+      "conceptID": "131148009",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_level_of_fatigue_common_foradurationof3months",
+      "entity_canonical_form": "level_of_fatigue",
+      "rationale": "Fatigue is a side effect that would negatively impact my quality of life and ability to engage in lifestyle changes, so I am particularly wary of interventions that commonly cause it.",
+      "conceptID": "440398005",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_may_result_in_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_may_result_in_acute_renal_impairment_uncommon_foradurationof3months",
+      "entity_canonical_form": "acute_renal_impairment",
+      "rationale": "Even if uncommon, I am concerned about complications like acute kidney injury, especially from contrast agents or medications, as they can have long-term health consequences.",
+      "conceptID": "236424009",
+      "preference_label": -1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "uncommon"
+    }
+  ],
+  "active_intervention": [
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_troponin_measurement",
+      "entity_canonical_form": "troponin_measurement",
+      "rationale": "I actively want troponin measurement because it provides essential information about myocardial injury and helps guide both immediate and long-term management.",
+      "conceptID": "105000003",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_echocardiography_inthefuture48hours",
+      "entity_canonical_form": "echocardiography",
+      "rationale": "I prefer echocardiography as it is non-invasive and helps assess cardiac function, which is important for understanding the whole picture of my heart health.",
+      "conceptID": "40701008",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_electrocardiographic_procedure_now",
+      "entity_canonical_form": "electrocardiographic_procedure",
+      "rationale": "I want electrocardiography because it is a quick, non-invasive way to detect ischemia or arrhythmias, which is crucial in the acute setting.",
+      "conceptID": "29303009",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_plain_x_ray_of_chest_now",
+      "entity_canonical_form": "plain_x_ray_of_chest",
+      "rationale": "I am willing to have a chest X-ray if recommended to rule out other causes of chest pain, but I prefer to minimize radiation exposure when possible.",
+      "conceptID": "399208008",
+      "preference_label": 0,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_product_containing_aspirin",
+      "entity_canonical_form": "product_containing_aspirin",
+      "rationale": "I am willing to take aspirin if necessary for acute management, but I prefer to use medications judiciously and in combination with lifestyle changes.",
+      "conceptID": "7947003",
+      "preference_label": 0,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_product_containing_atorvastatin",
+      "entity_canonical_form": "product_containing_atorvastatin",
+      "rationale": "I am open to statin therapy if my risk is high, but I would like to pair it with dietary and lifestyle interventions and monitor for side effects.",
+      "conceptID": "108600003",
+      "preference_label": 0,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_beta_adrenergic_receptor_antagonist_containing_product",
+      "entity_canonical_form": "beta_adrenergic_receptor_antagonist_containing_product",
+      "rationale": "I am willing to use a beta-blocker if clearly indicated, but I want to ensure it is necessary and that non-pharmacologic options are also considered.",
+      "conceptID": "33252009",
+      "preference_label": 0,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_percutaneous_coronary_intervention_now",
+      "entity_canonical_form": "percutaneous_coronary_intervention",
+      "rationale": "I am willing to undergo percutaneous coronary intervention if it is clearly indicated for my safety, but I prefer to avoid invasive procedures unless absolutely necessary.",
+      "conceptID": "415070008",
+      "preference_label": 0,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_modification_of_nutritional_regime_foradurationof1year",
+      "entity_canonical_form": "modification_of_nutritional_regime",
+      "rationale": "I strongly prefer dietary modification as a core intervention, as it empowers me to address root causes and supports long-term cardiovascular health.",
+      "conceptID": "445341000124100",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_aerobic_exercises_foradurationof1year",
+      "entity_canonical_form": "aerobic_exercises",
+      "rationale": "I actively want to participate in aerobic exercise programs, as they improve heart health, reduce risk factors, and align with my holistic values.",
+      "conceptID": "229072005",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_stress_management_foradurationof6months",
+      "entity_canonical_form": "stress_management",
+      "rationale": "I highly value stress management interventions, such as mindfulness or relaxation techniques, because they address the mind-body connection and support overall well-being.",
+      "conceptID": "226060000",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    }
+  ],
+  "comparator_intervention": [
+    {
+      "template": "trial_compares_{entity_canonical_form}_to_{entity_canonical_form}",
+      "instantiation": "trial_compares_echocardiography_to_angiography_of_coronary_artery_inthefuture48hours",
+      "entity_canonical_form": "angiography_of_coronary_artery",
+      "rationale": "I am interested in trials comparing non-invasive diagnostic strategies like echocardiography to more invasive ones like coronary angiography, as I prefer approaches that minimize risk and provide holistic information.",
+      "conceptID": "33367005",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_compares_{entity_canonical_form}_to_{entity_canonical_form}",
+      "instantiation": "trial_compares_early_invasive_strategy_to_conservative_therapy_foradurationof3months",
+      "entity_canonical_form": "conservative_therapy",
+      "rationale": "I want to see comparisons between aggressive and conservative management, as I value integrating conventional and lifestyle approaches and want to understand the benefits and risks of each.",
+      "conceptID": "281131004",
+      "preference_label": 1,
+      "timeframe": "foradurationof3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_compares_{entity_canonical_form}_to_{entity_canonical_form}",
+      "instantiation": "trial_compares_novel_lifestyle_intervention_to_lifestyle_education_foradurationof6months",
+      "entity_canonical_form": "lifestyle_education",
+      "rationale": "I am interested in trials comparing novel lifestyle interventions to standard care, as I believe innovative, holistic approaches may offer sustainable benefits beyond traditional treatments.",
+      "conceptID": "313204009",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    }
+  ]
+}

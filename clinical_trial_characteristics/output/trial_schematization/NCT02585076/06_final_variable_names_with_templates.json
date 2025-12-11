@@ -1,0 +1,302 @@
+{
+  "original_text": "{\"id\": \"NCT02585076\", \"title\": \"A Cross-sectional Study for the Determination of the Prevalence of Non-valvular Atrial Fibrillation Among Patients Diagnosed With Hypertension\", \"summary\": \"Arterial hypertension has been recognized as a major causal factor for atrial fibrillation (AF), the most common sustained cardiac arrhythmia. In light of its worldwide increasing prevalence and incidence and the accompanied increase in the risk of stroke, thromboembolic events and mortality, AF has emerged as a global healthcare problem.\\n\\nEarly diagnosis of AF, prior to the occurrence of complications is a recognized priority for the prevention of strokes. Once diagnosed, anticoagulant therapy is the cornerstone in the management of the risk of stroke in AF patients. The 2012 ESC Guidelines recommend the use of a risk factor-based approach to stroke risk stratification for AF patients.\\n\\nThis study aims towards gaining real-world data on the prevalence of non-valvular atrial fibrillation (NVAF) among hypertensives in Greece. The rate of ESC guideline-adherent antithrombotic therapy on the basis of stroke and bleeding risk assessments, and factors influencing treatment decision-making will be assessed as well in patients diagnosed with the arrhythmia.\\n\\nFinally, potential differences in the NVAF prevalence in adequately and inadequately controlled hypertensives will be documented.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Female and male outpatients aged 60 years and older\\n* Patients having being diagnosed with arterial hypertension\\n* For patients without a history of AF diagnosis, the decision to perform electrocardiography testing, either standard 12-lead ECG or ambulatory ECG, at the study visit has been made as per the investigator's routine practice\\n* Patients with available medical records\\n* Written signed and dated informed consent\\n\\nExclusion Criteria\\n\\n* Presence of any condition/circumstance which in the opinion of the investigator would make the patient unfit to participate in the study or would compromise the quality of the study data (e.g., non-native speaker or patient who does not understand the local language unless reliable interpreter services are available; failure to cooperate due to major psychiatric disturbances, dementia, or substance use disorder)\\n* Patients currently participating in any investigational program with interventions outside of routine clinical practice or who have received any investigational product within 1 month or 5 half-lives of the investigational agent (whichever is longer) prior to enrollment\", \"conditions\": [\"Hypertension\", \"Atrial Fibrillation\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"Bayer\", \"sponsor_class\": \"INDUSTRY\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"city\": \"Many Locations\", \"country\": \"Greece\"}], \"phases\": [], \"enrollment\": 1119, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Frequency of non-valvular atrial fibrillation (NAVF) among hypertensive outpatients\", \"timeFrame\": \"At enrollment\"}], \"secondaryOutcomes\": [{\"measure\": \"Proportion of NVAF patients for whom the HAS-BLED score has been estimated by the physicians as part of the decision for antithrombotic treatment\", \"description\": \"HAS-BLED: Hypertension, Abnormal renal/liver function, Stroke, Bleeding history or predisposition, Labile INR, Elderly, Drugs/alcohol concomitantly\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Frequency of oral anticoagulation therapy among the study population diagnosed with NVAF\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Proportion of untreated patients among the study population diagnosed with NVAF\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Proportion of antiplatelet therapy treated patients among the study population diagnosed with NVAF\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"CHADS2 scores\", \"description\": \"CHADS2 : Congestive heart failure, Hypertension, Age 75 years or older, Diabetes mellitus and prior Stroke or transient ischemic attack (doubled)\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"CHA2DS2-VASc scores\", \"description\": \"CHA2DS2-VASc: Congestive heart failure, Hypertension, Age 75 years or older (doubled), Diabetes mellitus, previous Stroke/transient ischemic attack (doubled), Vascular disease, Age 65-74 years and Sex category\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Degree of agreement between the proportions of patients classified at intermediate and high stroke risk according to the two risk stratification systems\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"CHA2DS2-VASc score in hypertensives without NVAF\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Correlation of the CHA2DS2-VASc-assessed risk with the average annual stroke risk as calculated by the Framingham stroke risk scoring system in hypertensives without NVAF\", \"description\": \"A Poisson regression model or negative binomial model will be applied in order to examine the potential association of the Framingham stroke risk score with the CHA2DS2-VASc score\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"CHA2DS2-VASc score in hypertensives without AF\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Correlation of the CHA2DS2-VASc-assessed risk with the average annual AF risk as calculated by the Framingham AF risk scoring system in hypertensives without AF\", \"description\": \"A Poisson regression model or negative binomial model will be applied in order to examine the potential association of the Framingham AF risk score with the CHA2DS2-VASc score\", \"timeFrame\": \"At enrollment\"}, {\"measure\": \"Frequency of NVAF among the subpopulations of hypertensives adequately versus those inadequately controlled according to the physicians' medical judgement\", \"timeFrame\": \"At enrollment\"}]}, \"intervention_types\": [\"OTHER\"], \"risk\": null, \"interventions\": [{\"type\": \"OTHER\", \"name\": \"Standard of care\", \"description\": \"As prescribed by treated physician\", \"armGroupLabels\": [\"Cohort 1\"]}]}",
+  "coded_variables": {
+    "trial_helps_understand_hypertensive_disorder_inthefuture": {
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Arterial hypertension",
+      "entity_name": "hypertension",
+      "type": "Clinical finding",
+      "offset": [
+        189,
+        210
+      ],
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "entity_canonical_form": "hypertensive_disorder",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_understand_atrial_fibrillation_inthefuture": {
+      "conceptId": "49436004",
+      "preferred_term": "Atrial fibrillation",
+      "fully_specified_name": "Atrial fibrillation (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "atrial fibrillation (AF)",
+      "entity_name": "atrial fibrillation",
+      "type": "Clinical finding",
+      "offset": [
+        260,
+        284
+      ],
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "entity_canonical_form": "atrial_fibrillation",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_understand_cardiac_arrhythmia_inthefuture": {
+      "conceptId": "698247007",
+      "preferred_term": "Cardiac arrhythmia",
+      "fully_specified_name": "Cardiac arrhythmia (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "cardiac arrhythmia",
+      "entity_name": "cardiac arrhythmia",
+      "type": "Clinical finding",
+      "offset": [
+        312,
+        330
+      ],
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "entity_canonical_form": "cardiac_arrhythmia",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_prevent_cerebrovascular_accident_inthefuture": {
+      "conceptId": "230690007",
+      "preferred_term": "Cerebrovascular accident",
+      "fully_specified_name": "Cerebrovascular accident (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "stroke",
+      "entity_name": "stroke",
+      "type": "Clinical finding",
+      "offset": [
+        438,
+        444
+      ],
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "entity_canonical_form": "cerebrovascular_accident",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_cerebrovascular_accident_now": {
+      "conceptId": "230690007",
+      "preferred_term": "Cerebrovascular accident",
+      "fully_specified_name": "Cerebrovascular accident (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "stroke",
+      "entity_name": "stroke",
+      "type": "Clinical finding",
+      "offset": [
+        3337,
+        3343
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "entity_canonical_form": "cerebrovascular_accident",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_helps_prevent_thromboembolic_disorder_inthefuture": {
+      "conceptId": "371039008",
+      "preferred_term": "Thromboembolic disorder",
+      "fully_specified_name": "Thromboembolic disorder (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "thromboembolic events",
+      "entity_name": "thromboembolic events",
+      "type": "Clinical finding",
+      "offset": [
+        446,
+        467
+      ],
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thromboembolic_disorder"
+      },
+      "entity_canonical_form": "thromboembolic_disorder",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_non_rheumatic_atrial_fibrillation_now": {
+      "conceptId": "233911009",
+      "preferred_term": "Non-rheumatic atrial fibrillation",
+      "fully_specified_name": "Non-rheumatic atrial fibrillation (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "non-valvular atrial fibrillation (NVAF)",
+      "entity_name": "non-valvular atrial fibrillation",
+      "type": "Clinical finding",
+      "offset": [
+        959,
+        998
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "non_rheumatic_atrial_fibrillation"
+      },
+      "entity_canonical_form": "non_rheumatic_atrial_fibrillation",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_good_hypertension_control_now": {
+      "conceptId": "170577003",
+      "preferred_term": "Good hypertension control",
+      "fully_specified_name": "Good hypertension control (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "adequately controlled hypertensives",
+      "entity_name": "adequately controlled hypertensives",
+      "type": "Clinical finding",
+      "offset": [
+        1337,
+        1372
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "good_hypertension_control"
+      },
+      "entity_canonical_form": "good_hypertension_control",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_poor_hypertension_control_now": {
+      "conceptId": "170578008",
+      "preferred_term": "Poor hypertension control",
+      "fully_specified_name": "Poor hypertension control (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "inadequately controlled hypertensives",
+      "entity_name": "inadequately controlled hypertensives",
+      "type": "Clinical finding",
+      "offset": [
+        1335,
+        1372
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "poor_hypertension_control"
+      },
+      "entity_canonical_form": "poor_hypertension_control",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_helps_monitor_electrocardiographic_procedure_inthefuture": {
+      "conceptId": "29303009",
+      "preferred_term": "Electrocardiographic procedure",
+      "fully_specified_name": "Electrocardiographic procedure (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "electrocardiography testing",
+      "entity_name": "electrocardiography testing",
+      "type": "Procedure",
+      "offset": [
+        1634,
+        1661
+      ],
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrocardiographic_procedure"
+      },
+      "entity_canonical_form": "electrocardiographic_procedure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_monitor_12_lead_ecg_inthefuture": {
+      "conceptId": "268400002",
+      "preferred_term": "12 lead ECG",
+      "fully_specified_name": "12 lead electrocardiogram (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "standard 12-lead ECG",
+      "entity_name": "ECG",
+      "type": "Procedure",
+      "offset": [
+        1670,
+        1690
+      ],
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "12_lead_ecg"
+      },
+      "entity_canonical_form": "12_lead_ecg",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_monitor_ambulatory_ecg_inthefuture": {
+      "conceptId": "164850009",
+      "preferred_term": "Ambulatory ECG",
+      "fully_specified_name": "Ambulatory electrocardiogram (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "ambulatory ECG",
+      "entity_name": "ambulatory ECG",
+      "type": "Procedure",
+      "offset": [
+        1694,
+        1708
+      ],
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ambulatory_ecg"
+      },
+      "entity_canonical_form": "ambulatory_ecg",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_prevent_dementia_inthefuture": {
+      "conceptId": "52448006",
+      "preferred_term": "Dementia",
+      "fully_specified_name": "Dementia (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "dementia",
+      "entity_name": "dementia",
+      "type": "Clinical finding",
+      "offset": [
+        2280,
+        2288
+      ],
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dementia"
+      },
+      "entity_canonical_form": "dementia",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_prevent_substance_use_disorder_inthefuture": {
+      "conceptId": "1306691007",
+      "preferred_term": "Substance use disorder",
+      "fully_specified_name": "Substance use disorder (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "substance use disorder",
+      "entity_name": "substance use disorder",
+      "type": "Clinical finding",
+      "offset": [
+        2293,
+        2315
+      ],
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_use_disorder"
+      },
+      "entity_canonical_form": "substance_use_disorder",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 14
+  }
+}

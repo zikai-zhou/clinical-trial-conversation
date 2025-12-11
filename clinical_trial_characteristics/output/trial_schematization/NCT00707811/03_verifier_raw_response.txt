@@ -1,0 +1,602 @@
+[
+  {
+    "extracted_span": "blood markers",
+    "entity_name": "blood markers",
+    "offset": [609, 622],
+    "decision": "REJECT",
+    "preferred_term": "Serum marker status",
+    "synonyms": ["Serum marker status", "Serum marker status (observable entity)"],
+    "definition": null,
+    "why": "The extracted span refers to the actual substances (proteins or compounds) in the blood, not the status or result of a test for those markers. The SNOMED concept refers to the status, which is not a semantic match for the span in this context."
+  },
+  {
+    "extracted_span": "blood markers",
+    "entity_name": "blood markers",
+    "offset": [645, 658],
+    "decision": "REJECT",
+    "preferred_term": "Serum marker status",
+    "synonyms": ["Serum marker status", "Serum marker status (observable entity)"],
+    "definition": null,
+    "why": "Same as above: the context is about the substances themselves, not the status or result of a test. The SNOMED concept does not match the meaning of the extracted span."
+  },
+  {
+    "extracted_span": "dyspnea",
+    "entity_name": "dyspnea",
+    "offset": [167, 174],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": ["Breathless", "Breathlessness", "Dyspnea", "Dyspnea (finding)", "Dyspnoea", "SOB - Shortness of breath", "Shortness of breath"],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span and SNOMED concept both refer to the clinical finding of dyspnea, which is appropriate in this context."
+  },
+  {
+    "extracted_span": "dyspnea",
+    "entity_name": "dyspnea",
+    "offset": [1279, 1286],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": ["Breathless", "Breathlessness", "Dyspnea", "Dyspnea (finding)", "Dyspnoea", "SOB - Shortness of breath", "Shortness of breath"],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span refers to the clinical finding of dyspnea, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "Trouble breathing",
+    "entity_name": "Trouble breathing",
+    "offset": [116, 133],
+    "decision": "KEEP",
+    "preferred_term": "Difficulty breathing",
+    "synonyms": ["DIB - Difficulty in breathing", "Difficulty breathing", "Difficulty breathing (finding)", "Respiration difficult"],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span is a lay term for 'difficulty breathing', which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Trouble breathing",
+    "entity_name": "Trouble breathing",
+    "offset": [148, 165],
+    "decision": "KEEP",
+    "preferred_term": "Difficulty breathing",
+    "synonyms": ["DIB - Difficulty in breathing", "Difficulty breathing", "Difficulty breathing (finding)", "Respiration difficult"],
+    "definition": "Difficult or labored breathing.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for difficulty breathing."
+  },
+  {
+    "extracted_span": "chronic obstructive pulmonary disease",
+    "entity_name": "chronic obstructive pulmonary disease",
+    "offset": [239, 276],
+    "decision": "KEEP",
+    "preferred_term": "Chronic obstructive pulmonary disease",
+    "synonyms": ["CAFL - Chronic airflow limitation", "CAL - Chronic airflow limitation", "CAO - Chronic airflow obstruction", "COAD - Chronic obstructive airways disease", "COLD", "COLD - Chronic obstructive lung disease", "COPD", "COPD - Chronic obstructive pulmonary disease", "Chronic airflow limitation", "Chronic airflow obstruction", "Chronic airway disease", "Chronic airway obstruction", "Chronic irreversible airway obstruction", "Chronic obstructive airway disease", "Chronic obstructive lung disease", "Chronic obstructive lung disease (disorder)", "Chronic obstructive pulmonary disease", "Chronic obstructive pulmonary disease (disorder)"],
+    "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA.",
+    "why": "The extracted span and SNOMED concept both refer to COPD, a clinical finding."
+  },
+  {
+    "extracted_span": "chronic obstructive pulmonary disease",
+    "entity_name": "chronic obstructive pulmonary disease",
+    "offset": [2026, 2063],
+    "decision": "KEEP",
+    "preferred_term": "Chronic obstructive pulmonary disease",
+    "synonyms": ["CAFL - Chronic airflow limitation", "CAL - Chronic airflow limitation", "CAO - Chronic airflow obstruction", "COAD - Chronic obstructive airways disease", "COLD", "COLD - Chronic obstructive lung disease", "COPD", "COPD - Chronic obstructive pulmonary disease", "Chronic airflow limitation", "Chronic airflow obstruction", "Chronic airway disease", "Chronic airway obstruction", "Chronic irreversible airway obstruction", "Chronic obstructive airway disease", "Chronic obstructive lung disease", "Chronic obstructive lung disease (disorder)", "Chronic obstructive pulmonary disease", "Chronic obstructive pulmonary disease (disorder)"],
+    "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for COPD."
+  },
+  {
+    "extracted_span": "lung disorder",
+    "entity_name": "lung disorder",
+    "offset": [278, 291],
+    "decision": "KEEP",
+    "preferred_term": "Disorder of lung",
+    "synonyms": ["Disease of lung", "Disease of lung (disorder)", "Disorder of lung", "Disorder of lung (disorder)", "Lung disorder", "Pulmonary disease"],
+    "definition": "Pathological processes involving any part of the LUNG.",
+    "why": "The extracted span refers to a disorder of the lung, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "asthma",
+    "entity_name": "asthma",
+    "offset": [343, 349],
+    "decision": "KEEP",
+    "preferred_term": "Asthma",
+    "synonyms": ["Airway hyperreactivity", "Asthma", "Asthma (disorder)", "Asthmatic", "BHR - Bronchial hyperreactivity", "Bronchial asthma", "Bronchial hyperreactivity", "Bronchial hyperresponsiveness", "Bronchial hypersensitivity", "Hyperreactive airway disease"],
+    "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory.",
+    "why": "The extracted span and SNOMED concept both refer to the clinical finding of asthma."
+  },
+  {
+    "extracted_span": "asthma",
+    "entity_name": "asthma",
+    "offset": [2067, 2073],
+    "decision": "KEEP",
+    "preferred_term": "Asthma",
+    "synonyms": ["Airway hyperreactivity", "Asthma", "Asthma (disorder)", "Asthmatic", "BHR - Bronchial hyperreactivity", "Bronchial asthma", "Bronchial hyperreactivity", "Bronchial hyperresponsiveness", "Bronchial hypersensitivity", "Hyperreactive airway disease"],
+    "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for asthma."
+  },
+  {
+    "extracted_span": "pneumonia",
+    "entity_name": "pneumonia",
+    "offset": [351, 360],
+    "decision": "KEEP",
+    "preferred_term": "Pneumonia",
+    "synonyms": ["Pneumonia", "Pneumonia (disorder)"],
+    "definition": "Infection of the lung often accompanied by inflammation.",
+    "why": "The extracted span and SNOMED concept both refer to pneumonia, a clinical finding."
+  },
+  {
+    "extracted_span": "pneumonia",
+    "entity_name": "pneumonia",
+    "offset": [2099, 2108],
+    "decision": "KEEP",
+    "preferred_term": "Pneumonia",
+    "synonyms": ["Pneumonia", "Pneumonia (disorder)"],
+    "definition": "Infection of the lung often accompanied by inflammation.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for pneumonia."
+  },
+  {
+    "extracted_span": "pneumonia",
+    "entity_name": "pneumonia",
+    "offset": [2780, 2789],
+    "decision": "KEEP",
+    "preferred_term": "Pneumonia",
+    "synonyms": ["Pneumonia", "Pneumonia (disorder)"],
+    "definition": "Infection of the lung often accompanied by inflammation.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for pneumonia."
+  },
+  {
+    "extracted_span": "pulmonary hypertension",
+    "entity_name": "pulmonary hypertension",
+    "offset": [362, 384],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary hypertension",
+    "synonyms": ["PHT - Pulmonary hypertension", "Pulmonary hypertension", "Pulmonary hypertension (disorder)"],
+    "definition": "Increased VASCULAR RESISTANCE in the PULMONARY CIRCULATION, usually secondary to HEART DISEASES or LUNG DISEASES.",
+    "why": "The extracted span and SNOMED concept both refer to pulmonary hypertension, a clinical finding."
+  },
+  {
+    "extracted_span": "pulmonary hypertension",
+    "entity_name": "pulmonary hypertension",
+    "offset": [2791, 2813],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary hypertension",
+    "synonyms": ["PHT - Pulmonary hypertension", "Pulmonary hypertension", "Pulmonary hypertension (disorder)"],
+    "definition": "Increased VASCULAR RESISTANCE in the PULMONARY CIRCULATION, usually secondary to HEART DISEASES or LUNG DISEASES.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for pulmonary hypertension."
+  },
+  {
+    "extracted_span": "high blood pressure in the lungs",
+    "entity_name": "high blood pressure in the lungs",
+    "offset": [386, 418],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary hypertension",
+    "synonyms": ["PHT - Pulmonary hypertension", "Pulmonary hypertension", "Pulmonary hypertension (disorder)"],
+    "definition": "Increased VASCULAR RESISTANCE in the PULMONARY CIRCULATION, usually secondary to HEART DISEASES or LUNG DISEASES.",
+    "why": "The extracted span is a lay description of pulmonary hypertension, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "congestive heart failure",
+    "entity_name": "congestive heart failure",
+    "offset": [421, 445],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": ["CCF - Congestive cardiac failure", "CHF - Congestive heart failure", "Congestive cardiac failure", "Congestive heart disease", "Congestive heart failure", "Congestive heart failure (disorder)"],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The extracted span and SNOMED concept both refer to congestive heart failure, a clinical finding."
+  },
+  {
+    "extracted_span": "congestive heart failure",
+    "entity_name": "congestive heart failure",
+    "offset": [1817, 1841],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": ["CCF - Congestive cardiac failure", "CHF - Congestive heart failure", "Congestive cardiac failure", "Congestive heart disease", "Congestive heart failure", "Congestive heart failure (disorder)"],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for congestive heart failure."
+  },
+  {
+    "extracted_span": "congestive heart failure",
+    "entity_name": "congestive heart failure",
+    "offset": [1983, 2007],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": ["CCF - Congestive cardiac failure", "CHF - Congestive heart failure", "Congestive cardiac failure", "Congestive heart disease", "Congestive heart failure", "Congestive heart failure (disorder)"],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for congestive heart failure."
+  },
+  {
+    "extracted_span": "congestive heart failure",
+    "entity_name": "congestive heart failure",
+    "offset": [2112, 2136],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": ["CCF - Congestive cardiac failure", "CHF - Congestive heart failure", "Congestive cardiac failure", "Congestive heart disease", "Congestive heart failure", "Congestive heart failure (disorder)"],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for congestive heart failure."
+  },
+  {
+    "extracted_span": "fluid build-up in the lungs",
+    "entity_name": "fluid build-up in the lungs",
+    "offset": [447, 474],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary edema",
+    "synonyms": ["Pulmonary edema", "Pulmonary edema (disorder)", "Pulmonary oedema"],
+    "definition": "Excessive accumulation of extravascular fluid in the lung, an indication of a serious underlying disease or disorder. Pulmonary edema prevents efficient PULMONARY GAS EXCHANGE in the PULMONARY ALVEOLI, and can be life-threatening.",
+    "why": "The extracted span is a lay description of pulmonary edema, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "pulmonary embolism",
+    "entity_name": "pulmonary embolism",
+    "offset": [522, 540],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary embolism",
+    "synonyms": ["PE - Pulmonary embolism", "Pulmonary embolism", "Pulmonary embolism (disorder)"],
+    "definition": "Blocking of the PULMONARY ARTERY or one of its branches by an EMBOLUS.",
+    "why": "The extracted span and SNOMED concept both refer to pulmonary embolism, a clinical finding."
+  },
+  {
+    "extracted_span": "pulmonary embolism",
+    "entity_name": "pulmonary embolism",
+    "offset": [2077, 2095],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary embolism",
+    "synonyms": ["PE - Pulmonary embolism", "Pulmonary embolism", "Pulmonary embolism (disorder)"],
+    "definition": "Blocking of the PULMONARY ARTERY or one of its branches by an EMBOLUS.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for pulmonary embolism."
+  },
+  {
+    "extracted_span": "blood clot in the lungs",
+    "entity_name": "blood clot in the lungs",
+    "offset": [542, 565],
+    "decision": "KEEP",
+    "preferred_term": "Pulmonary thromboembolism",
+    "synonyms": ["PE - Pulmonary thromboembolism", "PTE - Pulmonary thromboembolism", "Pulmonary thromboembolism", "Pulmonary thromboembolism (disorder)"],
+    "definition": "Pulmonary embolism is caused by emboli, which have originated from venous thrombi, traveling to and occluding the arteries of the lung. [PMID:29770793]",
+    "why": "The extracted span describes pulmonary thromboembolism, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "diseases",
+    "entity_name": "diseases",
+    "offset": [222, 230],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span refers to diseases in general, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "diseases",
+    "entity_name": "diseases",
+    "offset": [747, 755],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "diseases",
+    "entity_name": "diseases",
+    "offset": [913, 921],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "diseases",
+    "entity_name": "diseases",
+    "offset": [1151, 1159],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "proteins",
+    "entity_name": "proteins",
+    "offset": [663, 671],
+    "decision": "KEEP",
+    "preferred_term": "Protein",
+    "synonyms": ["Protein", "Protein (substance)", "Proteins"],
+    "definition": "Linear POLYPEPTIDES that are synthesized on RIBOSOMES and may be further modified, crosslinked, cleaved, or assembled into complex proteins with several subunits. The specific sequence of AMINO ACIDS determines the shape the polypeptide will take, during PROTEIN FOLDING, and the function of the protein.",
+    "why": "The extracted span refers to proteins as substances, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "compounds",
+    "entity_name": "compounds",
+    "offset": [681, 690],
+    "decision": "KEEP",
+    "preferred_term": "Organic compound",
+    "synonyms": ["Organic chemical", "Organic compound", "Organic compound (substance)"],
+    "definition": "A broad class of substances containing carbon and its derivatives. Many of these chemicals will frequently contain hydrogen with or without oxygen, nitrogen, sulfur, phosphorus, and other elements. They exist in either carbon chain or carbon ring form.",
+    "why": "The extracted span refers to compounds in the blood, and the SNOMED concept for organic compound is appropriate in this context."
+  },
+  {
+    "extracted_span": "illness",
+    "entity_name": "illness",
+    "offset": [795, 802],
+    "decision": "KEEP",
+    "preferred_term": "Illness",
+    "synonyms": ["Illness", "Illness (finding)", "Sickness"],
+    "definition": "A state of ill health, bodily malfunction, or discomfort.",
+    "why": "The extracted span refers to illness in general, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [222, 229],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span refers to disease in general, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [269, 276],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [747, 754],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [913, 920],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [1072, 1079],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [1151, 1158],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [2056, 2063],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": ["Clinical disease AND/OR syndrome", "Clinical disease AND/OR syndrome present", "Disease", "Disease (disorder)", "Disease AND/OR syndrome present", "Diseases", "Disorder", "Disorders", "Syndrome"],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "Same as above: the extracted span matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "lung diseases",
+    "entity_name": "lung diseases",
+    "offset": [1146, 1159],
+    "decision": "KEEP",
+    "preferred_term": "Disorder of lung",
+    "synonyms": ["Disease of lung", "Disease of lung (disorder)", "Disorder of lung", "Disorder of lung (disorder)", "Lung disorder", "Pulmonary disease"],
+    "definition": "Pathological processes involving any part of the LUNG.",
+    "why": "The extracted span refers to diseases of the lung, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "Emergency Department",
+    "entity_name": "Emergency Department",
+    "offset": [90, 110],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": ["Emergency department patient visit", "Emergency department patient visit (procedure)", "Seen by Accident and Emergency service", "Seen by accident and emergency - service", "Seen by casualty - service"],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span refers to the physical location (Emergency Department), not the act of visiting it. The SNOMED concept is a procedure (the visit), which does not match the span in this context."
+  },
+  {
+    "extracted_span": "Emergency Department",
+    "entity_name": "Emergency Department",
+    "offset": [1231, 1251],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": ["Emergency department patient visit", "Emergency department patient visit (procedure)", "Seen by Accident and Emergency service", "Seen by accident and emergency - service", "Seen by casualty - service"],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "Same as above: the extracted span refers to the location, not the procedure of visiting. The SNOMED concept does not match."
+  },
+  {
+    "extracted_span": "signs and symptoms of dyspnea (short of breath, tachypnea, hyperventilation, etc)",
+    "entity_name": "signs and symptoms of dyspnea",
+    "offset": [1257, 1338],
+    "decision": "REJECT",
+    "preferred_term": "Dyspnea",
+    "synonyms": ["Breathless", "Breathlessness", "Dyspnea", "Dyspnea (finding)", "Dyspnoea", "SOB - Shortness of breath", "Shortness of breath"],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span refers to a group of signs and symptoms, not just dyspnea. The SNOMED concept is only dyspnea, so it does not fully match the extracted span."
+  },
+  {
+    "extracted_span": "short of breath",
+    "entity_name": "short of breath",
+    "offset": [1288, 1303],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": ["Breathless", "Breathlessness", "Dyspnea", "Dyspnea (finding)", "Dyspnoea", "SOB - Shortness of breath", "Shortness of breath"],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span is a lay term for dyspnea, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "tachypnea",
+    "entity_name": "tachypnea",
+    "offset": [1305, 1314],
+    "decision": "KEEP",
+    "preferred_term": "Tachypnea",
+    "synonyms": ["Rapid breathing", "Rapid respiration", "Tachypnea", "Tachypnea (finding)", "Tachypneic", "Tachypnoea", "Tachypnoeic"],
+    "definition": "Increased RESPIRATORY RATE.",
+    "why": "The extracted span and SNOMED concept both refer to tachypnea, a clinical finding."
+  },
+  {
+    "extracted_span": "hyperventilation",
+    "entity_name": "hyperventilation",
+    "offset": [1316, 1332],
+    "decision": "KEEP",
+    "preferred_term": "Hyperventilation",
+    "synonyms": ["HV - Hyperventilation", "Hyperventilating", "Hyperventilation", "Hyperventilation (finding)", "Overbreathing"],
+    "definition": "A pulmonary ventilation rate faster than is metabolically necessary for the exchange of gases. It is the result of an increased frequency of breathing, an increased tidal volume, or a combination of both. It causes an excess intake of oxygen and the blowing off of carbon dioxide.",
+    "why": "The extracted span and SNOMED concept both refer to hyperventilation, a clinical finding."
+  },
+  {
+    "extracted_span": "cardiac output",
+    "entity_name": "cardiac output",
+    "offset": [1374, 1388],
+    "decision": "KEEP",
+    "preferred_term": "Cardiac output",
+    "synonyms": ["CO - Cardiac output", "Cardiac output", "Cardiac output (observable entity)"],
+    "definition": "The volume of BLOOD passing through the HEART per unit of time. It is usually expressed as liters (volume) per minute so as not to be confused with STROKE VOLUME (volume per beat).",
+    "why": "The extracted span and SNOMED concept both refer to cardiac output as an observable entity."
+  },
+  {
+    "extracted_span": "noninvasive bioimpedance",
+    "entity_name": "noninvasive bioimpedance",
+    "offset": [1404, 1428],
+    "decision": "REJECT",
+    "preferred_term": "Impedance plethysmography",
+    "synonyms": ["Impedance plethysmography", "Impedance plethysmography (procedure)"],
+    "definition": "Recording changes in electrical impedance between electrodes placed on opposite sides of a part of the body, as a measure of volume changes in the path of the current. (Stedman, 25th ed)",
+    "why": "The extracted span refers to a measurement method (bioimpedance), not specifically to impedance plethysmography, which is a particular procedure. The match is not exact in this context."
+  },
+  {
+    "extracted_span": "ECG changes",
+    "entity_name": "ECG changes",
+    "offset": [1614, 1625],
+    "decision": "KEEP",
+    "preferred_term": "Electrocardiogram abnormal",
+    "synonyms": ["Abnormal ECG", "Abnormal ECG (finding)", "Abnormal EKG finding", "Electrocardiogram abnormal", "Electrocardiogram abnormal (finding)"],
+    "definition": "A history of having had an abnormal electrocardiogram (ECG).",
+    "why": "The extracted span refers to abnormal changes in ECG, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "acute myocardial ischemia/infarction",
+    "entity_name": "infarction",
+    "offset": [1640, 1676],
+    "decision": "REJECT",
+    "preferred_term": "Myocardial infarction",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to both ischemia and infarction, but the SNOMED concept is only for infarction. The match is not exact."
+  },
+  {
+    "extracted_span": "Ischemic chest pain",
+    "entity_name": "chest pain",
+    "offset": [1680, 1699],
+    "decision": "REJECT",
+    "preferred_term": "Chest pain",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to ischemic chest pain, which is a specific type of chest pain. The SNOMED concept is for general chest pain, so the match is not exact."
+  },
+  {
+    "extracted_span": "chest trauma",
+    "entity_name": "chest trauma",
+    "offset": [1748, 1760],
+    "decision": "KEEP",
+    "preferred_term": "Chest injury",
+    "synonyms": ["Chest injury", "Chest injury (disorder)"],
+    "definition": "General or unspecified injuries to the chest area.",
+    "why": "The extracted span refers to trauma/injury to the chest, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "Blood Draw",
+    "entity_name": "blood draw",
+    "offset": [1787, 1797],
+    "decision": "KEEP",
+    "preferred_term": "Phlebotomy",
+    "synonyms": ["Blood draw", "Phlebotomy", "Phlebotomy (procedure)", "Venous blood draw"],
+    "definition": "The techniques used to draw blood from a vein for diagnostic purposes or for treatment of certain blood disorders such as erythrocytosis, hemochromatosis, polycythemia vera, and porphyria cutanea tarda.",
+    "why": "The extracted span refers to the procedure of drawing blood, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "new onset congestive heart failure",
+    "entity_name": "new onset congestive heart failure",
+    "offset": [1973, 2007],
+    "decision": "KEEP",
+    "preferred_term": "Acute congestive heart failure",
+    "synonyms": ["Acute congestive heart failure", "Acute congestive heart failure (disorder)"],
+    "definition": null,
+    "why": "The extracted span refers to new onset (acute) congestive heart failure, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "Any cause of mortality",
+    "entity_name": "mortality",
+    "offset": [2586, 2608],
+    "decision": "REJECT",
+    "preferred_term": "Mortality rate",
+    "synonyms": ["Death rate", "Mortality rate", "Mortality rate (observable entity)"],
+    "definition": "All deaths reported in a given population.",
+    "why": "The extracted span refers to the event of death (mortality), not the rate. The SNOMED concept is for the rate, so the match is not exact."
+  },
+  {
+    "extracted_span": "significant lung morbidity (transplant, intubation, ARDS, pneumonia, pulmonary hypertension, etc)",
+    "entity_name": "lung morbidity",
+    "offset": [2722, 2819],
+    "decision": "KEEP",
+    "preferred_term": "Respiratory morbidity",
+    "synonyms": ["Respiratory morbidity", "Respiratory morbidity (disorder)"],
+    "definition": null,
+    "why": "The extracted span refers to significant morbidity related to the lungs, matching the SNOMED concept for respiratory morbidity."
+  },
+  {
+    "extracted_span": "transplant",
+    "entity_name": "transplant",
+    "offset": [2750, 2760],
+    "decision": "KEEP",
+    "preferred_term": "Transplantation to recipient",
+    "synonyms": ["Transplant procedure", "Transplantation", "Transplantation (procedure)", "Transplantation to recipient", "Transplantation to recipient (procedure)"],
+    "definition": "To move body tissue or cells from donor site to recipient site",
+    "why": "The extracted span refers to the procedure of transplantation, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "intubation",
+    "entity_name": "intubation",
+    "offset": [2762, 2772],
+    "decision": "KEEP",
+    "preferred_term": "Intubation",
+    "synonyms": ["Intubation", "Intubation (procedure)"],
+    "definition": "Introduction of a tube into a hollow organ to restore or maintain patency if obstructed. It is differentiated from CATHETERIZATION in that the insertion of a catheter is usually performed for the introducing or withdrawing of fluids from the body.",
+    "why": "The extracted span refers to the procedure of intubation, matching the SNOMED concept."
+  },
+  {
+    "extracted_span": "ARDS",
+    "entity_name": "ARDS",
+    "offset": [2774, 2778],
+    "decision": "KEEP",
+    "preferred_term": "Acute respiratory distress syndrome",
+    "synonyms": ["ARDS", "ARDS - Adult respiratory distress syndrome", "Acquired respiratory distress syndrome", "Acute respiratory distress syndrome", "Acute respiratory distress syndrome (disorder)", "Adult hyaline membrane disease", "Adult respiratory distress syndrome", "Adult respiratory distress syndrome (disorder)", "Congestive atelectasis", "DaNang lung", "Non-cardiogenic pulmonary edema", "Non-cardiogenic pulmonary oedema", "Post-traumatic pulmonary insufficiency", "Pulmonary capillary leak syndrome", "Pulmonary insufficiency following shock", "Pulmonary insufficiency following surgery", "Pulmonary insufficiency following trauma", "Shock lung", "Traumatic wet lung", "Vietnam lung"],
+    "definition": "Progressive and life-threatening pulmonary distress in the absence of an underlying pulmonary condition, usually following major trauma or surgery. Cases of neonatal respiratory distress syndrome are not included in this definition.",
+    "why": "The extracted span refers to ARDS, matching the SNOMED concept for acute respiratory distress syndrome."
+  },
+  {
+    "extracted_span": "Any cause morbidity",
+    "entity_name": "morbidity",
+    "offset": [2947, 2966],
+    "decision": "REJECT",
+    "preferred_term": "Morbidity index",
+    "synonyms": ["Morbidity index", "Morbidity index (observable entity)"],
+    "definition": null,
+    "why": "The extracted span refers to the event or state of morbidity, not an index or rate. The SNOMED concept is for the index, so the match is not exact."
+  }
+]

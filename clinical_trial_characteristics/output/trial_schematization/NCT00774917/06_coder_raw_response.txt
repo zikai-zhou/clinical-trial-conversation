@@ -1,0 +1,390 @@
+[
+  {
+    "variable_name": "trial_uses_placement_of_stent_in_coronary_artery",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "placement_of_stent_in_coronary_artery"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Placement of stent in coronary artery",
+    "conceptId": "36969009",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_measures_procedure_optical_coherence_tomography_inthefuture6months",
+    "template": "trial_measures_procedure_{procedure_entity}_{timeframe}",
+    "slot_values": {
+      "procedure_entity": "optical_coherence_tomography",
+      "timeframe": "inthefuture6months"
+    },
+    "timeframe": "inthefuture6months",
+    "likelihood": "",
+    "preferred_term": "Optical coherence tomography",
+    "conceptId": "392010000",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_measures_procedure_angiography_inthefuture6months",
+    "template": "trial_measures_procedure_{procedure_entity}_{timeframe}",
+    "slot_values": {
+      "procedure_entity": "angiography",
+      "timeframe": "inthefuture6months"
+    },
+    "timeframe": "inthefuture6months",
+    "likelihood": "",
+    "preferred_term": "Angiography",
+    "conceptId": "77343006",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_helps_treat_abnormal_diffuse_intimal_thickening_of_artery_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "abnormal_diffuse_intimal_thickening_of_artery",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Abnormal diffuse intimal thickening of artery",
+    "conceptId": "449831000",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_measures_incidence_of_abnormal_diffuse_intimal_thickening_of_artery_inthefuture6months",
+    "template": "trial_measures_incidence_of_{condition_entity}_{timeframe}",
+    "slot_values": {
+      "condition_entity": "abnormal_diffuse_intimal_thickening_of_artery",
+      "timeframe": "inthefuture6months"
+    },
+    "timeframe": "inthefuture6months",
+    "likelihood": "",
+    "preferred_term": "Abnormal diffuse intimal thickening of artery",
+    "conceptId": "449831000",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_helps_treat_restenosis_of_coronary_artery_following_insertion_of_stent_into_coronary_artery_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "restenosis_of_coronary_artery_following_insertion_of_stent_into_coronary_artery",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Restenosis of coronary artery following insertion of stent into coronary artery",
+    "conceptId": "1335844007",
+    "context_role": "secondary_goal"
+  },
+  {
+    "variable_name": "trial_measures_incidence_of_restenosis_of_coronary_artery_following_insertion_of_stent_into_coronary_artery_inthefuture6months",
+    "template": "trial_measures_incidence_of_{condition_entity}_{timeframe}",
+    "slot_values": {
+      "condition_entity": "restenosis_of_coronary_artery_following_insertion_of_stent_into_coronary_artery",
+      "timeframe": "inthefuture6months"
+    },
+    "timeframe": "inthefuture6months",
+    "likelihood": "",
+    "preferred_term": "Restenosis of coronary artery following insertion of stent into coronary artery",
+    "conceptId": "1335844007",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "disorder_of_coronary_artery",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Disorder of coronary artery",
+    "conceptId": "414024009",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_stable_angina_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "stable_angina",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Stable angina",
+    "conceptId": "233819005",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_angina_pectoris_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "angina_pectoris",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Angina pectoris",
+    "conceptId": "194828000",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_acute_st_segment_elevation_myocardial_infarction_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "acute_st_segment_elevation_myocardial_infarction",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Acute ST segment elevation myocardial infarction",
+    "conceptId": "401303003",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "coronary_artery_bypass_graft",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Coronary artery bypass graft",
+    "conceptId": "232717009",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_informed_consent_for_procedure_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "informed_consent_for_procedure",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Informed consent for procedure",
+    "conceptId": "182771004",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_multiple_lesions_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "multiple_lesions",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Multiple lesions",
+    "conceptId": "300582001",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_stenosis_of_artery_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "stenosis_of_artery",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Stenosis of artery",
+    "conceptId": "726490008",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_measures_incidence_of_stenosis_of_artery_inthefuture6months",
+    "template": "trial_measures_incidence_of_{condition_entity}_{timeframe}",
+    "slot_values": {
+      "condition_entity": "stenosis_of_artery",
+      "timeframe": "inthefuture6months"
+    },
+    "timeframe": "inthefuture6months",
+    "likelihood": "",
+    "preferred_term": "Stenosis of artery",
+    "conceptId": "726490008",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_helps_treat_left_ventricular_ejection_fraction_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "left_ventricular_ejection_fraction",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Left ventricular ejection fraction",
+    "conceptId": "250908004",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_renal_impairment_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "renal_impairment",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Renal impairment",
+    "conceptId": "236423003",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_transplantation_of_heart_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "transplantation_of_heart",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Transplantation of heart",
+    "conceptId": "32413006",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_aspirin_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "aspirin",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Aspirin",
+    "conceptId": "387458008",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_clopidogrel_containing_product_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "clopidogrel_containing_product",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Clopidogrel-containing product",
+    "conceptId": "108979001",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_ticlopidine_containing_product_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "ticlopidine_containing_product",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Ticlopidine-containing product",
+    "conceptId": "108971003",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_heparin_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "heparin",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Heparin",
+    "conceptId": "372877000",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_cobalt_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "cobalt",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Cobalt",
+    "conceptId": "54808007",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_chromium_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "chromium",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Chromium",
+    "conceptId": "111070004",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_contrast_media_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "contrast_media",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Contrast media",
+    "conceptId": "385420005",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "cerebrovascular_accident",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Cerebrovascular accident",
+    "conceptId": "230690007",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_intracranial_hemorrhage_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "intracranial_hemorrhage",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Intracranial hemorrhage",
+    "conceptId": "1386000",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_uses_insertion_of_arterial_stent",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "insertion_of_arterial_stent"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Insertion of arterial stent",
+    "conceptId": "233404000",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_measures_incidence_of_thrombosis_inthefuture6months",
+    "template": "trial_measures_incidence_of_{condition_entity}_{timeframe}",
+    "slot_values": {
+      "condition_entity": "thrombosis",
+      "timeframe": "inthefuture6months"
+    },
+    "timeframe": "inthefuture6months",
+    "likelihood": "",
+    "preferred_term": "Thrombosis",
+    "conceptId": "439127006",
+    "context_role": "endpoint"
+  }
+]

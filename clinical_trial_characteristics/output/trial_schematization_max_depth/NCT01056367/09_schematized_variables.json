@@ -1,0 +1,179 @@
+{
+  "trial_id": "NCT01056367",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_type_2_diabetes_mellitus_inthefuture": {
+        "conceptId": "44054006",
+        "preferred_term": "Type 2 diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_monitor_blood_pressure_inthefuture": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_helps_monitor_non_compliant_behavior_inthefuture": {
+        "conceptId": "248043008",
+        "preferred_term": "Non-compliant behavior",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "non_compliant_behavior"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_treat_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_monitor_cardiovascular_measure_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_helps_monitor_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_finding_relating_to_complex_and_social_behaviors_inthefuture": {
+        "conceptId": "284490008",
+        "preferred_term": "Finding relating to complex and social behaviors",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_non_compliant_behavior_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_relating_to_complex_and_social_behaviors"
+      },
+      "trial_helps_monitor_behavior_finding_inthefuture": {
+        "conceptId": "844005",
+        "preferred_term": "Behavior finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_non_compliant_behavior_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavior_finding"
+      },
+      "trial_helps_monitor_mental_state_behavior_and_or_psychosocial_function_finding_inthefuture": {
+        "conceptId": "384821006",
+        "preferred_term": "Mental state, behavior and/or psychosocial function finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_non_compliant_behavior_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_state_behavior_and_or_psychosocial_function_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 16,
+      "original_variables": 4,
+      "entailed_variables": 12
+    }
+  }
+}

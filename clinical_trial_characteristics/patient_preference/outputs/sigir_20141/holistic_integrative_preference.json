@@ -1,0 +1,203 @@
+{
+  "user_type_id": "holistic_integrative",
+  "primary_goal": [
+    {
+      "goal_type": "understand",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "As someone who values a whole-person approach, my top priority is to understand the underlying mechanisms and root causes of my acute coronary syndrome. I want to know not just what is happening, but why, so I can address contributing factors and make sustainable changes for my long-term health."
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "improve_qol",
+      "clinical_entity": "health-related quality of life",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "While understanding my condition is most important, my next priority is to enhance my daily functioning and well-being. Improving my quality of life matters because I want to feel better and maintain independence, not just treat symptoms in the short term."
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "cardiac troponin I",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Measuring changes in cardiac troponin I helps clarify if there is ongoing myocardial injury, which is essential for understanding the severity and progression of my condition."
+    },
+    {
+      "endpoint_type": "score_on_scale",
+      "clinical_entity": "Seattle Angina Questionnaire",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Tracking my score on the Seattle Angina Questionnaire allows me to see how interventions affect my symptoms and daily life, aligning with my focus on quality of life and functional improvement."
+    },
+    {
+      "endpoint_type": "incidence",
+      "clinical_entity": "major adverse cardiac events",
+      "timeframe": "inthefuture1year",
+      "preference_level": 1,
+      "description": "I want to know how often major adverse cardiac events occur, as preventing these is crucial for my long-term health and aligns with my desire for sustainable, holistic outcomes."
+    },
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "low-density lipoprotein cholesterol",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Monitoring LDL cholesterol changes helps me understand how lifestyle and medical interventions are impacting my cardiovascular risk profile."
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "improve",
+      "clinical_entity": "health-related quality of life",
+      "likelihood": "common",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Improving my quality of life is a key motivator for participating in a trial, as I want to feel better and function well in my daily activities."
+    },
+    {
+      "effect_type": "reduce",
+      "clinical_entity": "chest pain",
+      "likelihood": "common",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Reducing chest pain is important for my immediate comfort and peace of mind, but I also want to address the underlying causes."
+    },
+    {
+      "effect_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "likelihood": "common",
+      "timeframe": "inthefuture1year",
+      "preference_level": 1,
+      "description": "Preventing a future myocardial infarction is essential for my long-term health and aligns with my focus on sustainable, preventive strategies."
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "bleeding",
+      "likelihood": "common",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "I am concerned about common side effects like bleeding, especially if they result from medications, as I prefer to minimize harm and avoid unnecessary interventions."
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "fatigue",
+      "likelihood": "common",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "Fatigue is a side effect that would negatively impact my quality of life and ability to engage in lifestyle changes, so I am particularly wary of interventions that commonly cause it."
+    },
+    {
+      "effect_type": "complication",
+      "clinical_entity": "acute kidney injury",
+      "likelihood": "uncommon",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "Even if uncommon, I am concerned about complications like acute kidney injury, especially from contrast agents or medications, as they can have long-term health consequences."
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "troponin measurement",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I actively want troponin measurement because it provides essential information about myocardial injury and helps guide both immediate and long-term management."
+      },
+      {
+        "clinical_entity": "echocardiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 1,
+        "description": "I prefer echocardiography as it is non-invasive and helps assess cardiac function, which is important for understanding the whole picture of my heart health."
+      },
+      {
+        "clinical_entity": "electrocardiography",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I want electrocardiography because it is a quick, non-invasive way to detect ischemia or arrhythmias, which is crucial in the acute setting."
+      },
+      {
+        "clinical_entity": "chest X-ray",
+        "timeframe": "now",
+        "preference_level": 0,
+        "description": "I am willing to have a chest X-ray if recommended to rule out other causes of chest pain, but I prefer to minimize radiation exposure when possible."
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "aspirin",
+        "timeframe": "foradurationof3months",
+        "preference_level": 0,
+        "description": "I am willing to take aspirin if necessary for acute management, but I prefer to use medications judiciously and in combination with lifestyle changes."
+      },
+      {
+        "clinical_entity": "atorvastatin",
+        "timeframe": "foradurationof6months",
+        "preference_level": 0,
+        "description": "I am open to statin therapy if my risk is high, but I would like to pair it with dietary and lifestyle interventions and monitor for side effects."
+      },
+      {
+        "clinical_entity": "beta-adrenergic blocking agent",
+        "timeframe": "foradurationof3months",
+        "preference_level": 0,
+        "description": "I am willing to use a beta-blocker if clearly indicated, but I want to ensure it is necessary and that non-pharmacologic options are also considered."
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "percutaneous coronary intervention",
+        "timeframe": "now",
+        "preference_level": 0,
+        "description": "I am willing to undergo percutaneous coronary intervention if it is clearly indicated for my safety, but I prefer to avoid invasive procedures unless absolutely necessary."
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "dietary modification",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I strongly prefer dietary modification as a core intervention, as it empowers me to address root causes and supports long-term cardiovascular health."
+      },
+      {
+        "clinical_entity": "aerobic exercise",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I actively want to participate in aerobic exercise programs, as they improve heart health, reduce risk factors, and align with my holistic values."
+      },
+      {
+        "clinical_entity": "stress management",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I highly value stress management interventions, such as mindfulness or relaxation techniques, because they address the mind-body connection and support overall well-being."
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "diagnostic_strategies",
+      "clinical_entity": "echocardiography vs. coronary angiography",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "I am interested in trials comparing non-invasive diagnostic strategies like echocardiography to more invasive ones like coronary angiography, as I prefer approaches that minimize risk and provide holistic information."
+    },
+    {
+      "comparison_type": "aggressive_vs_conservative",
+      "clinical_entity": "early invasive strategy vs. conservative medical management",
+      "timeframe": "foradurationof3months",
+      "preference_level": 1,
+      "description": "I want to see comparisons between aggressive and conservative management, as I value integrating conventional and lifestyle approaches and want to understand the benefits and risks of each."
+    },
+    {
+      "comparison_type": "novel_vs_established",
+      "clinical_entity": "novel lifestyle intervention vs. standard care",
+      "timeframe": "foradurationof6months",
+      "preference_level": 1,
+      "description": "I am interested in trials comparing novel lifestyle interventions to standard care, as I believe innovative, holistic approaches may offer sustainable benefits beyond traditional treatments."
+    }
+  ],
+  "patient_id": "sigir_20141"
+}

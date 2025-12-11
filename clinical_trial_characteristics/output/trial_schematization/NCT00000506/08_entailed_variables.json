@@ -1,0 +1,229 @@
+{
+  "trial_id": "NCT00000506",
+  "original_variables": [
+    "trial_helps_treat_heart_disease_inthefuture",
+    "trial_helps_treat_obesity_inthefuture",
+    "trial_helps_treat_vascular_disorder_inthefuture",
+    "trial_measures_change_in_body_weight_inthefuture",
+    "trial_measures_change_in_ideal_body_weight_inthefuture",
+    "trial_uses_fenfluramine_containing_product",
+    "trial_uses_phentermine_containing_product"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_obesity_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_amphetamine_and_or_amphetamine_derivative_containing_product",
+      "base_name": "trial_uses_amphetamine_and_or_amphetamine_derivative_containing_product",
+      "conceptId": "785276005",
+      "preferred_term": "Amphetamine and/or amphetamine derivative-containing product",
+      "source_variable": "trial_uses_phentermine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "base_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "source_variable": "trial_uses_phentermine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "base_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "source_variable": "trial_uses_phentermine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product",
+      "base_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_phentermine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_serotonin_receptor_agonist_containing_product",
+      "base_name": "trial_uses_serotonin_receptor_agonist_containing_product",
+      "conceptId": "870489008",
+      "preferred_term": "Serotonin receptor agonist-containing product",
+      "source_variable": "trial_uses_fenfluramine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_serotonin_uptake_inhibitor_containing_product",
+      "base_name": "trial_uses_serotonin_uptake_inhibitor_containing_product",
+      "conceptId": "785338002",
+      "preferred_term": "Serotonin uptake inhibitor-containing product",
+      "source_variable": "trial_uses_fenfluramine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_uses_fenfluramine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_measures_change_in_body_weight_characteristic_inthefuture",
+      "base_name": "trial_measures_change_in_body_weight_characteristic",
+      "conceptId": "363804004",
+      "preferred_term": "Body weight characteristic",
+      "source_variable": "trial_measures_change_in_body_weight_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_general_characteristic_of_patient_inthefuture",
+      "base_name": "trial_measures_change_in_general_characteristic_of_patient",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "source_variable": "trial_measures_change_in_body_weight_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture",
+      "base_name": "trial_measures_change_in_clinical_history_examination_observable",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_change_in_body_weight_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_body_measure_inthefuture",
+      "base_name": "trial_measures_change_in_body_measure",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "source_variable": "trial_measures_change_in_body_weight_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_reference_weight_inthefuture",
+      "base_name": "trial_measures_change_in_reference_weight",
+      "conceptId": "248350002",
+      "preferred_term": "Reference weight",
+      "source_variable": "trial_measures_change_in_ideal_body_weight_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_observation_parameter_inthefuture",
+      "base_name": "trial_measures_change_in_observation_parameter",
+      "conceptId": "252116004",
+      "preferred_term": "Observation parameter",
+      "source_variable": "trial_measures_change_in_ideal_body_weight_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_soft_tissue",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_helps_treat_vascular_disorder_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 7,
+    "entailed_count": 21,
+    "total_count": 28
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "trial_id": "NCT00188435",
+  "schematization_version": "1.1",
+  "families": {
+    "active_intervention": {
+      "trial_uses_low_dose_computed_tomography_of_thorax": {
+        "conceptId": "713548006",
+        "preferred_term": "Low dose computed tomography of thorax",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "low_dose_computed_tomography_of_thorax"
+      },
+      "trial_uses_ct_of_chest": {
+        "conceptId": "169069000",
+        "preferred_term": "CT of chest",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_dose_computed_tomography_of_thorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "ct_of_chest"
+      },
+      "trial_uses_chest_imaging": {
+        "conceptId": "413815006",
+        "preferred_term": "Chest imaging",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_dose_computed_tomography_of_thorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chest_imaging"
+      },
+      "trial_uses_computed_tomography": {
+        "conceptId": "77477000",
+        "preferred_term": "Computed tomography",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_dose_computed_tomography_of_thorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "computed_tomography"
+      },
+      "trial_uses_radiographic_imaging_procedure": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_dose_computed_tomography_of_thorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_uses_imaging": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_dose_computed_tomography_of_thorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_uses_procedure_on_thorax": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_dose_computed_tomography_of_thorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_thorax"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_plain_x_ray_of_chest_inthefuture": {
+        "conceptId": "399208008",
+        "preferred_term": "Plain X-ray of chest",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray_of_chest"
+      },
+      "trial_uses_control_chest_imaging_inthefuture": {
+        "conceptId": "413815006",
+        "preferred_term": "Chest imaging",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_imaging"
+      },
+      "trial_uses_control_plain_x_ray_inthefuture": {
+        "conceptId": "168537006",
+        "preferred_term": "Plain X-ray",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray"
+      },
+      "trial_uses_control_radiographic_imaging_procedure_inthefuture": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_uses_control_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_uses_control_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_uses_control_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_uses_control_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      }
+    }
+  },
+  "stats": {
+    "active_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    },
+    "comparator_intervention": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    }
+  }
+}

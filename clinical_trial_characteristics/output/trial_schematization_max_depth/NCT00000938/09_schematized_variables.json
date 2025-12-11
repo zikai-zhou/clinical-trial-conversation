@@ -1,0 +1,143 @@
+{
+  "trial_id": "NCT00000938",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_lyme_disease_inthefuture": {
+        "conceptId": "23502006",
+        "preferred_term": "Lyme disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lyme_disease"
+      },
+      "trial_helps_treat_borreliosis_inthefuture": {
+        "conceptId": "240668005",
+        "preferred_term": "Borreliosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lyme_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "borreliosis"
+      },
+      "trial_helps_treat_spirochetal_infection_inthefuture": {
+        "conceptId": "41116009",
+        "preferred_term": "Spirochetal infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lyme_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "spirochetal_infection"
+      },
+      "trial_helps_treat_bacterial_infectious_disease_inthefuture": {
+        "conceptId": "87628006",
+        "preferred_term": "Bacterial infectious disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lyme_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_infectious_disease"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_ceftriaxone_containing_product": {
+        "conceptId": "19841008",
+        "preferred_term": "Ceftriaxone-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "ceftriaxone_containing_product"
+      },
+      "trial_uses_doxycycline_containing_product": {
+        "conceptId": "10504007",
+        "preferred_term": "Doxycycline-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "doxycycline_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ceftriaxone_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_beta_lactam_containing_product": {
+        "conceptId": "765422000",
+        "preferred_term": "Beta-lactam-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ceftriaxone_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "beta_lactam_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ceftriaxone_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ceftriaxone_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ceftriaxone_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_tetracycline_structure_containing_product": {
+        "conceptId": "771259006",
+        "preferred_term": "Tetracycline structure-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_doxycycline_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "tetracycline_structure_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "active_intervention": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    }
+  }
+}

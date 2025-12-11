@@ -1,0 +1,208 @@
+{
+  "trial_id": "NCT01148719",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_impaired_exercise_tolerance_inthefuture": {
+        "conceptId": "267044007",
+        "preferred_term": "Impaired exercise tolerance",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "impaired_exercise_tolerance"
+      },
+      "trial_helps_treat_dyspnea_on_exertion_inthefuture": {
+        "conceptId": "60845006",
+        "preferred_term": "Dyspnea on exertion",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea_on_exertion"
+      },
+      "trial_helps_treat_reduced_mobility_inthefuture": {
+        "conceptId": "8510008",
+        "preferred_term": "Reduced mobility",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "reduced_mobility"
+      },
+      "trial_helps_treat_exercise_tolerance_finding_inthefuture": {
+        "conceptId": "365386006",
+        "preferred_term": "Exercise tolerance finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_impaired_exercise_tolerance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "exercise_tolerance_finding"
+      },
+      "trial_helps_treat_energy_and_stamina_finding_inthefuture": {
+        "conceptId": "359752005",
+        "preferred_term": "Energy and stamina finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_impaired_exercise_tolerance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_and_stamina_finding"
+      },
+      "trial_helps_treat_metabolic_finding_inthefuture": {
+        "conceptId": "106089007",
+        "preferred_term": "Metabolic finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_impaired_exercise_tolerance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_finding"
+      },
+      "trial_helps_treat_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_on_exertion_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_helps_treat_finding_related_to_exertion_inthefuture": {
+        "conceptId": "118209003",
+        "preferred_term": "Finding related to exertion",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_on_exertion_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_exertion"
+      },
+      "trial_helps_treat_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_on_exertion_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_helps_treat_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_on_exertion_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_helps_treat_impaired_mobility_inthefuture": {
+        "conceptId": "82971005",
+        "preferred_term": "Impaired mobility",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_reduced_mobility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "impaired_mobility"
+      },
+      "trial_helps_treat_finding_related_to_ability_to_mobilize_inthefuture": {
+        "conceptId": "365092005",
+        "preferred_term": "Finding related to ability to mobilize",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_reduced_mobility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_ability_to_mobilize"
+      },
+      "trial_helps_treat_finding_related_to_ability_to_move_inthefuture": {
+        "conceptId": "364833005",
+        "preferred_term": "Finding related to ability to move",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_reduced_mobility_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_ability_to_move"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_heart_failure_inthefuture6months": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture6months": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture6months": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture6months": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture6months": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 13,
+      "original_variables": 3,
+      "entailed_variables": 10
+    },
+    "endpoint": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    }
+  }
+}

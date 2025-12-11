@@ -1,0 +1,161 @@
+{
+  "trial_id": "NCT02232607",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_lacidipine_containing_product_inthefuture": {
+        "conceptId": "319299000",
+        "preferred_term": "Lacidipine-containing product",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lacidipine_containing_product"
+      },
+      "trial_helps_treat_nitrogen_and_or_nitrogen_compound_containing_product_inthefuture": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lacidipine_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_helps_treat_calcium_channel_blocker_containing_product_inthefuture": {
+        "conceptId": "48698004",
+        "preferred_term": "Calcium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lacidipine_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "calcium_channel_blocker_containing_product"
+      },
+      "trial_helps_treat_medicinal_product_categorized_by_structure_inthefuture": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lacidipine_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_helps_treat_medicinal_product_categorized_by_disposition_inthefuture": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lacidipine_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_helps_treat_medicinal_product_inthefuture": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lacidipine_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medicinal_product"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_lacidipine_containing_product@@low_dose": {
+        "conceptId": "319299000",
+        "preferred_term": "Lacidipine-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "lacidipine_containing_product@@low_dose"
+      },
+      "trial_uses_lacidipine_containing_product@@medium_dose": {
+        "conceptId": "319299000",
+        "preferred_term": "Lacidipine-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "lacidipine_containing_product@@medium_dose"
+      },
+      "trial_uses_lacidipine_containing_product@@high_dose": {
+        "conceptId": "319299000",
+        "preferred_term": "Lacidipine-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "lacidipine_containing_product@@high_dose"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lacidipine_containing_product@@low_dose",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_calcium_channel_blocker_containing_product": {
+        "conceptId": "48698004",
+        "preferred_term": "Calcium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lacidipine_containing_product@@low_dose",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calcium_channel_blocker_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lacidipine_containing_product@@low_dose",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lacidipine_containing_product@@low_dose",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lacidipine_containing_product@@low_dose",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    },
+    "active_intervention": {
+      "total_variables": 8,
+      "original_variables": 3,
+      "entailed_variables": 5
+    }
+  }
+}

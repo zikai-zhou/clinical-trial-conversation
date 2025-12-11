@@ -1,0 +1,492 @@
+{
+  "trial_id": "NCT02390765",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_understand_sleep_inthefuture": {
+        "conceptId": "258158006",
+        "preferred_term": "Sleep",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep"
+      },
+      "trial_helps_understand_fatigue_inthefuture": {
+        "conceptId": "84229001",
+        "preferred_term": "Fatigue",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fatigue"
+      },
+      "trial_helps_understand_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_sleep_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_understand_energy_and_stamina_finding_inthefuture": {
+        "conceptId": "359752005",
+        "preferred_term": "Energy and stamina finding",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_fatigue_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_and_stamina_finding"
+      },
+      "trial_helps_understand_general_problem_and_or_complaint_inthefuture": {
+        "conceptId": "105721009",
+        "preferred_term": "General problem AND/OR complaint",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_fatigue_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_problem_and_or_complaint"
+      },
+      "trial_helps_understand_metabolic_finding_inthefuture": {
+        "conceptId": "106089007",
+        "preferred_term": "Metabolic finding",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_fatigue_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_obesity_inthefuture6years": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6years",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_measures_change_in_sleep_inthefuture2hours": {
+        "conceptId": "258158006",
+        "preferred_term": "Sleep",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "sleep"
+      },
+      "trial_measures_change_in_fatigue_inthefuture2hours": {
+        "conceptId": "84229001",
+        "preferred_term": "Fatigue",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "fatigue"
+      },
+      "trial_measures_change_in_food_inthefuture2hours": {
+        "conceptId": "255620007",
+        "preferred_term": "Food",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "food"
+      },
+      "trial_measures_change_in_function_inthefuture2hours": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_sleep_inthefuture2hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_change_in_energy_and_stamina_finding_inthefuture2hours": {
+        "conceptId": "359752005",
+        "preferred_term": "Energy and stamina finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_fatigue_inthefuture2hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "energy_and_stamina_finding"
+      },
+      "trial_measures_change_in_general_problem_and_or_complaint_inthefuture2hours": {
+        "conceptId": "105721009",
+        "preferred_term": "General problem AND/OR complaint",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_fatigue_inthefuture2hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "general_problem_and_or_complaint"
+      },
+      "trial_measures_change_in_metabolic_finding_inthefuture2hours": {
+        "conceptId": "106089007",
+        "preferred_term": "Metabolic finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_fatigue_inthefuture2hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "metabolic_finding"
+      },
+      "trial_measures_change_in_edible_substance_inthefuture2hours": {
+        "conceptId": "762766007",
+        "preferred_term": "Edible substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_food_inthefuture2hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2hours",
+        "entity_canonical_form": "edible_substance"
+      }
+    },
+    "active_intervention": {
+      "trial_includes_procedure_physical_examination_inthefuture": {
+        "conceptId": "5880005",
+        "preferred_term": "Physical examination",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "physical_examination"
+      },
+      "trial_includes_procedure_body_measurement_inthefuture": {
+        "conceptId": "54709006",
+        "preferred_term": "Body measurement",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measurement"
+      },
+      "trial_includes_procedure_collection_of_stool_specimen_inthefuture": {
+        "conceptId": "225105004",
+        "preferred_term": "Collection of stool specimen",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "collection_of_stool_specimen"
+      },
+      "trial_includes_procedure_cardiac_function_testing_inthefuture": {
+        "conceptId": "55574009",
+        "preferred_term": "Cardiac function testing",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_function_testing"
+      },
+      "trial_includes_procedure_imaging_of_brain_inthefuture": {
+        "conceptId": "441986001",
+        "preferred_term": "Imaging of brain",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_brain"
+      },
+      "trial_includes_procedure_magnetic_resonance_imaging_inthefuture": {
+        "conceptId": "113091000",
+        "preferred_term": "Magnetic resonance imaging",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "magnetic_resonance_imaging"
+      },
+      "trial_uses_food": {
+        "conceptId": "255620007",
+        "preferred_term": "Food",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "food"
+      },
+      "trial_includes_procedure_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_physical_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_includes_procedure_examination_by_method_inthefuture": {
+        "conceptId": "315306007",
+        "preferred_term": "Examination by method",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_physical_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_by_method"
+      },
+      "trial_includes_procedure_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_physical_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_includes_procedure_interview_history_and_or_physical_examination_inthefuture": {
+        "conceptId": "108217004",
+        "preferred_term": "Interview, history AND/OR physical examination",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_physical_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "interview_history_and_or_physical_examination"
+      },
+      "trial_includes_procedure_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_physical_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_includes_procedure_measurement_inthefuture": {
+        "conceptId": "122869004",
+        "preferred_term": "Measurement",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_body_measurement_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "measurement"
+      },
+      "trial_includes_procedure_specimen_collection_inthefuture": {
+        "conceptId": "17636008",
+        "preferred_term": "Specimen collection",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_collection_of_stool_specimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "specimen_collection"
+      },
+      "trial_includes_procedure_removal_inthefuture": {
+        "conceptId": "118292001",
+        "preferred_term": "Removal",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_collection_of_stool_specimen_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "removal"
+      },
+      "trial_includes_procedure_cardiovascular_investigation_inthefuture": {
+        "conceptId": "276341003",
+        "preferred_term": "Cardiovascular investigation",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_cardiac_function_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_investigation"
+      },
+      "trial_includes_procedure_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_cardiac_function_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_includes_procedure_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_cardiac_function_testing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_includes_procedure_imaging_of_central_nervous_system_inthefuture": {
+        "conceptId": "720364002",
+        "preferred_term": "Imaging of central nervous system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_central_nervous_system"
+      },
+      "trial_includes_procedure_imaging_of_head_inthefuture": {
+        "conceptId": "441875004",
+        "preferred_term": "Imaging of head",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_head"
+      },
+      "trial_includes_procedure_procedure_on_brain_inthefuture": {
+        "conceptId": "118885003",
+        "preferred_term": "Procedure on brain",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_brain"
+      },
+      "trial_includes_procedure_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_includes_procedure_procedure_on_head_inthefuture": {
+        "conceptId": "118690002",
+        "preferred_term": "Procedure on head",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_head"
+      },
+      "trial_includes_procedure_intracranial_procedure_inthefuture": {
+        "conceptId": "372246008",
+        "preferred_term": "Intracranial procedure",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intracranial_procedure"
+      },
+      "trial_includes_procedure_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_includes_procedure_procedure_on_central_nervous_system_inthefuture": {
+        "conceptId": "118679007",
+        "preferred_term": "Procedure on central nervous system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_central_nervous_system"
+      },
+      "trial_includes_procedure_neurological_investigation_inthefuture": {
+        "conceptId": "399210005",
+        "preferred_term": "Neurological investigation",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neurological_investigation"
+      },
+      "trial_includes_procedure_procedure_on_body_region_inthefuture": {
+        "conceptId": "771329004",
+        "preferred_term": "Procedure on body region",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_region"
+      },
+      "trial_includes_procedure_procedure_on_nervous_system_inthefuture": {
+        "conceptId": "118678004",
+        "preferred_term": "Procedure on nervous system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_imaging_of_brain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_nervous_system"
+      },
+      "trial_uses_edible_substance": {
+        "conceptId": "762766007",
+        "preferred_term": "Edible substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_food",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "edible_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 7,
+      "original_variables": 3,
+      "entailed_variables": 4
+    },
+    "endpoint": {
+      "total_variables": 9,
+      "original_variables": 4,
+      "entailed_variables": 5
+    },
+    "active_intervention": {
+      "total_variables": 30,
+      "original_variables": 7,
+      "entailed_variables": 23
+    }
+  }
+}

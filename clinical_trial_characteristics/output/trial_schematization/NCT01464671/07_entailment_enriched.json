@@ -1,0 +1,336 @@
+{
+  "trial_id": "NCT01464671",
+  "original_count": 2,
+  "enriched_count": 13,
+  "variables": [
+    {
+      "entity_variable_name": "trial_uses_bivalirudin_containing_product",
+      "conceptId": "400610005",
+      "preferred_term": "Bivalirudin-containing product",
+      "fully_specified_name": "Product containing bivalirudin (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "bivalirudin_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "764885002",
+          "preferred_term": "Direct thrombin inhibitor-containing product",
+          "fully_specified_name": "Product containing direct thrombin inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764885002",
+          "preferred_term": "Direct thrombin inhibitor-containing product",
+          "fully_specified_name": "Product containing direct thrombin inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "427395002",
+          "preferred_term": "Hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_heparin_containing_product",
+      "conceptId": "84812008",
+      "preferred_term": "Heparin-containing product",
+      "fully_specified_name": "Product containing heparin (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heparin_containing_product",
+      "context_role": "comparator_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "768465000",
+          "preferred_term": "Protein-containing product",
+          "fully_specified_name": "Product containing protein (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "1157189002",
+          "preferred_term": "Protein and/or protein derivative-containing product",
+          "fully_specified_name": "Product containing protein and/or protein derivative (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768466004",
+          "preferred_term": "Polypeptide-containing product",
+          "fully_specified_name": "Product containing polypeptide (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768465000",
+          "preferred_term": "Protein-containing product",
+          "fully_specified_name": "Product containing protein (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_direct_thrombin_inhibitor_containing_product",
+      "conceptId": "764885002",
+      "preferred_term": "Direct thrombin inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "direct_thrombin_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_bivalirudin_containing_product",
+      "source_conceptId": "400610005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_bivalirudin_containing_product",
+      "source_conceptId": "400610005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_bivalirudin_containing_product",
+      "source_conceptId": "400610005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_hydrolase_inhibitor_containing_product",
+      "conceptId": "427395002",
+      "preferred_term": "Hydrolase inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "hydrolase_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_bivalirudin_containing_product",
+      "source_conceptId": "400610005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "enzyme_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_bivalirudin_containing_product",
+      "source_conceptId": "400610005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_protein_containing_product_now",
+      "conceptId": "768465000",
+      "preferred_term": "Protein-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "protein_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_control_heparin_containing_product",
+      "source_conceptId": "84812008",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_protein_and_or_protein_derivative_containing_product_now",
+      "conceptId": "1157189002",
+      "preferred_term": "Protein and/or protein derivative-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "protein_and_or_protein_derivative_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_control_heparin_containing_product",
+      "source_conceptId": "84812008",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_nitrogen_and_or_nitrogen_compound_containing_product_now",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_control_heparin_containing_product",
+      "source_conceptId": "84812008",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_polypeptide_containing_product_now",
+      "conceptId": "768466004",
+      "preferred_term": "Polypeptide-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "polypeptide_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_control_heparin_containing_product",
+      "source_conceptId": "84812008",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_medicinal_product_categorized_by_structure_now",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_control_heparin_containing_product",
+      "source_conceptId": "84812008",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_control_medicinal_product_now",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_control_heparin_containing_product",
+      "source_conceptId": "84812008",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    }
+  ]
+}

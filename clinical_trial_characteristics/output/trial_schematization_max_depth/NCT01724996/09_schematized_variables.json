@@ -1,0 +1,573 @@
+{
+  "trial_id": "NCT01724996",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture": {
+        "conceptId": "102591006",
+        "preferred_term": "Tenderness of chest wall",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_chest_wall"
+      },
+      "trial_helps_exclude_myocardial_ischemia_inthefuture": {
+        "conceptId": "414795007",
+        "preferred_term": "Myocardial ischemia",
+        "is_original": true
+      },
+      "trial_helps_diagnose_tenderness_of_truncal_structure_inthefuture": {
+        "conceptId": "301402008",
+        "preferred_term": "Tenderness of truncal structure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_truncal_structure"
+      },
+      "trial_helps_diagnose_finding_of_region_of_thorax_inthefuture": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_helps_diagnose_finding_of_upper_trunk_inthefuture": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_helps_diagnose_finding_of_trunk_structure_inthefuture": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_helps_diagnose_tenderness_of_body_region_inthefuture": {
+        "conceptId": "301400000",
+        "preferred_term": "Tenderness of body region",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_body_region"
+      },
+      "trial_helps_diagnose_tenderness_of_body_structure_inthefuture": {
+        "conceptId": "301386009",
+        "preferred_term": "Tenderness of body structure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_tenderness_of_chest_wall_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tenderness_of_body_structure"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_exclude_fibromyalgia_inthehistory": {
+        "conceptId": "203082005",
+        "preferred_term": "Fibromyalgia",
+        "is_original": true
+      },
+      "trial_helps_exclude_cardiogenic_shock_inthehistory": {
+        "conceptId": "89138009",
+        "preferred_term": "Cardiogenic shock",
+        "is_original": true
+      },
+      "trial_helps_monitor_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours": {
+        "conceptId": "102591006",
+        "preferred_term": "Tenderness of chest wall",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "tenderness_of_chest_wall"
+      },
+      "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours": {
+        "conceptId": "102587001",
+        "preferred_term": "Acute chest pain",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_chest_pain"
+      },
+      "trial_measures_incidence_of_chest_pain_foradurationof6to12hours": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours": {
+        "conceptId": "394659003",
+        "preferred_term": "Acute coronary syndrome",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "trial_measures_incidence_of_acute_st_segment_elevation_myocardial_infarction_foradurationof6to12hours": {
+        "conceptId": "401303003",
+        "preferred_term": "Acute ST segment elevation myocardial infarction",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_st_segment_elevation_myocardial_infarction"
+      },
+      "trial_measures_incidence_of_acute_non_st_segment_elevation_myocardial_infarction_foradurationof6to12hours": {
+        "conceptId": "401314000",
+        "preferred_term": "Acute non-ST segment elevation myocardial infarction",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_non_st_segment_elevation_myocardial_infarction"
+      },
+      "trial_measures_patient_reported_characteristic_of_pain_foradurationof6to12hours": {
+        "conceptId": "364625007",
+        "preferred_term": "Characteristic of pain",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "characteristic_of_pain"
+      },
+      "trial_measures_rate_of_tenderness_of_truncal_structure_foradurationof6to12hours": {
+        "conceptId": "301402008",
+        "preferred_term": "Tenderness of truncal structure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "tenderness_of_truncal_structure"
+      },
+      "trial_measures_rate_of_finding_of_region_of_thorax_foradurationof6to12hours": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_rate_of_finding_of_upper_trunk_foradurationof6to12hours": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_rate_of_finding_of_trunk_structure_foradurationof6to12hours": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_rate_of_tenderness_of_body_region_foradurationof6to12hours": {
+        "conceptId": "301400000",
+        "preferred_term": "Tenderness of body region",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "tenderness_of_body_region"
+      },
+      "trial_measures_rate_of_tenderness_of_body_structure_foradurationof6to12hours": {
+        "conceptId": "301386009",
+        "preferred_term": "Tenderness of body structure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tenderness_of_chest_wall_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "tenderness_of_body_structure"
+      },
+      "trial_measures_incidence_of_acute_pain_foradurationof6to12hours": {
+        "conceptId": "274663001",
+        "preferred_term": "Acute pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_pain"
+      },
+      "trial_measures_incidence_of_pain_of_truncal_structure_foradurationof6to12hours": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_measures_incidence_of_finding_of_region_of_thorax_foradurationof6to12hours": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_incidence_of_pain_foradurationof6to12hours": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_incidence_of_finding_of_upper_trunk_foradurationof6to12hours": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_incidence_of_finding_of_trunk_structure_foradurationof6to12hours": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_incidence_of_pain_finding_at_anatomical_site_foradurationof6to12hours": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_measures_incidence_of_pain_sensation_finding_foradurationof6to12hours": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_by_site_foradurationof6to12hours": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_incidence_of_acute_ischemic_heart_disease_foradurationof6to12hours": {
+        "conceptId": "413439005",
+        "preferred_term": "Acute ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_foradurationof6to12hours": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_acute_heart_disease_foradurationof6to12hours": {
+        "conceptId": "127337006",
+        "preferred_term": "Acute heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_heart_disease"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_foradurationof6to12hours": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_foradurationof6to12hours": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_acute_disease_of_cardiovascular_system_foradurationof6to12hours": {
+        "conceptId": "128487001",
+        "preferred_term": "Acute disease of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_disease_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_heart_disease_foradurationof6to12hours": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_coronary_syndrome_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_acute_myocardial_infarction_foradurationof6to12hours": {
+        "conceptId": "57054005",
+        "preferred_term": "Acute myocardial infarction",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_st_segment_elevation_myocardial_infarction_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "acute_myocardial_infarction"
+      },
+      "trial_measures_incidence_of_myocardial_infarction_foradurationof6to12hours": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_st_segment_elevation_myocardial_infarction_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_measures_incidence_of_myocardial_necrosis_foradurationof6to12hours": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_st_segment_elevation_myocardial_infarction_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_measures_patient_reported_pain_observable_foradurationof6to12hours": {
+        "conceptId": "406189006",
+        "preferred_term": "Pain observable",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_characteristic_of_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "pain_observable"
+      },
+      "trial_measures_patient_reported_pain_sensation_observable_foradurationof6to12hours": {
+        "conceptId": "364624006",
+        "preferred_term": "Pain / sensation observable",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_characteristic_of_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "pain_sensation_observable"
+      },
+      "trial_measures_patient_reported_clinical_history_examination_observable_foradurationof6to12hours": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_characteristic_of_pain_foradurationof6to12hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof6to12hours",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_tenderness_of_chest_wall": {
+        "conceptId": "102591006",
+        "preferred_term": "Tenderness of chest wall",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "tenderness_of_chest_wall"
+      },
+      "trial_uses_tenderness_of_truncal_structure": {
+        "conceptId": "301402008",
+        "preferred_term": "Tenderness of truncal structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tenderness_of_chest_wall",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "tenderness_of_truncal_structure"
+      },
+      "trial_uses_finding_of_region_of_thorax": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tenderness_of_chest_wall",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_uses_finding_of_upper_trunk": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tenderness_of_chest_wall",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_uses_finding_of_trunk_structure": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tenderness_of_chest_wall",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_uses_tenderness_of_body_region": {
+        "conceptId": "301400000",
+        "preferred_term": "Tenderness of body region",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tenderness_of_chest_wall",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "tenderness_of_body_region"
+      },
+      "trial_uses_tenderness_of_body_structure": {
+        "conceptId": "301386009",
+        "preferred_term": "Tenderness of body structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_tenderness_of_chest_wall",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "tenderness_of_body_structure"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    },
+    "secondary_goal": {
+      "total_variables": 3,
+      "original_variables": 3,
+      "entailed_variables": 0
+    },
+    "endpoint": {
+      "total_variables": 35,
+      "original_variables": 6,
+      "entailed_variables": 29
+    },
+    "active_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    }
+  }
+}

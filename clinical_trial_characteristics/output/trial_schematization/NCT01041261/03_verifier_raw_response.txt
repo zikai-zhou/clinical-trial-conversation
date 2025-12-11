@@ -1,0 +1,634 @@
+[
+  {
+    "extracted_span": "novel medical food",
+    "entity_name": "novel medical food",
+    "offset": [209, 227],
+    "decision": "KEEP",
+    "preferred_term": "Medical food",
+    "synonyms": [
+      "Medical food",
+      "Medical food (substance)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a medical food product, and the SNOMED concept 'Medical food' matches this meaning. The 'novel' modifier does not change the core concept."
+  },
+  {
+    "extracted_span": "bariatric surgery",
+    "entity_name": "bariatric surgery",
+    "offset": [233, 250],
+    "decision": "KEEP",
+    "preferred_term": "Bariatric operative procedure",
+    "synonyms": [
+      "Bariatric operative procedure",
+      "Bariatric operative procedure (procedure)",
+      "Bariatric surgery"
+    ],
+    "definition": "Surgical procedures aimed at affecting metabolism and producing major WEIGHT REDUCTION in patients with MORBID OBESITY.",
+    "why": "The extracted span refers to bariatric surgery, and the SNOMED concept is a direct match for this procedure."
+  },
+  {
+    "extracted_span": "body composition",
+    "entity_name": "body composition",
+    "offset": [75, 91],
+    "decision": "KEEP",
+    "preferred_term": "Body composition",
+    "synonyms": [
+      "Body composition",
+      "Body composition (observable entity)"
+    ],
+    "definition": "The relative amounts of various components in the body, such as percentage of body fat.",
+    "why": "The extracted span refers to the measurement of body composition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "body composition",
+    "entity_name": "body composition",
+    "offset": [285, 301],
+    "decision": "KEEP",
+    "preferred_term": "Body composition",
+    "synonyms": [
+      "Body composition",
+      "Body composition (observable entity)"
+    ],
+    "definition": "The relative amounts of various components in the body, such as percentage of body fat.",
+    "why": "The extracted span refers to body composition as an outcome, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "quality of life",
+    "entity_name": "quality of life",
+    "offset": [303, 318],
+    "decision": "KEEP",
+    "preferred_term": "Quality of life satisfaction",
+    "synonyms": [
+      "Quality of life",
+      "Quality of life satisfaction",
+      "Quality of life satisfaction (observable entity)"
+    ],
+    "definition": "The subjective measurement of an individual's sense of well-being and ability to enjoy life. The concept holds varying meanings for different people and may evolve over time. For some individuals it implies autonomy, empowerment, capability, and choice; for others, security, social integration, or freedom from stress or illness.",
+    "why": "The extracted span refers to quality of life as an outcome, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "hair loss",
+    "entity_name": "hair loss",
+    "offset": [320, 329],
+    "decision": "KEEP",
+    "preferred_term": "Loss of hair",
+    "synonyms": [
+      "Falling hair",
+      "Loss of hair",
+      "Loss of hair (finding)",
+      "Thinning hair"
+    ],
+    "definition": "Absence of hair from areas where it is normally present.",
+    "why": "The extracted span refers to hair loss, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "hair loss",
+    "entity_name": "hair loss",
+    "offset": [1770, 1779],
+    "decision": "KEEP",
+    "preferred_term": "Loss of hair",
+    "synonyms": [
+      "Falling hair",
+      "Loss of hair",
+      "Loss of hair (finding)",
+      "Thinning hair"
+    ],
+    "definition": "Absence of hair from areas where it is normally present.",
+    "why": "The extracted span refers to hair loss, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "muscle strength",
+    "entity_name": "muscle strength",
+    "offset": [331, 346],
+    "decision": "REJECT",
+    "preferred_term": "Tensile strength",
+    "synonyms": [
+      "Muscle tensile strength (function)",
+      "Muscle tensile strength, function",
+      "Muscle tensile strength, function (observable entity)",
+      "Tensile strength"
+    ],
+    "definition": null,
+    "why": "The SNOMED concept refers to tensile strength, which is a physical property of materials, not specifically muscle strength as measured in a clinical context."
+  },
+  {
+    "extracted_span": "muscle strength",
+    "entity_name": "muscle strength",
+    "offset": [2053, 2068],
+    "decision": "REJECT",
+    "preferred_term": "Tensile strength",
+    "synonyms": [
+      "Muscle tensile strength (function)",
+      "Muscle tensile strength, function",
+      "Muscle tensile strength, function (observable entity)",
+      "Tensile strength"
+    ],
+    "definition": null,
+    "why": "The SNOMED concept refers to tensile strength, which is not the same as muscle strength as measured in clinical trials."
+  },
+  {
+    "extracted_span": "resting energy expenditure",
+    "entity_name": "resting energy expenditure",
+    "offset": [348, 374],
+    "decision": "KEEP",
+    "preferred_term": "Resting energy expenditure",
+    "synonyms": [
+      "REE - resting energy expenditure",
+      "RMR - resting metabolic rate",
+      "Resting energy expenditure",
+      "Resting energy expenditure (observable entity)",
+      "Resting metabolic rate"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to resting energy expenditure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "resting energy expenditure",
+    "entity_name": "resting energy expenditure",
+    "offset": [2170, 2196],
+    "decision": "KEEP",
+    "preferred_term": "Resting energy expenditure",
+    "synonyms": [
+      "REE - resting energy expenditure",
+      "RMR - resting metabolic rate",
+      "Resting energy expenditure",
+      "Resting energy expenditure (observable entity)",
+      "Resting metabolic rate"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to resting energy expenditure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "biochemical parameters",
+    "entity_name": "biochemical parameters",
+    "offset": [380, 402],
+    "decision": "REJECT",
+    "preferred_term": "Biochemistry test interpretation",
+    "synonyms": [
+      "Biochemistry interpretation",
+      "Biochemistry test interpretation",
+      "Biochemistry test interpretation (observable entity)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to biochemical parameters (measured values), not the interpretation of biochemistry tests."
+  },
+  {
+    "extracted_span": "Obese",
+    "entity_name": "Obese",
+    "offset": [456, 461],
+    "decision": "KEEP",
+    "preferred_term": "Obese",
+    "synonyms": [
+      "Obese",
+      "Obese (finding)"
+    ],
+    "definition": "A status with BODY WEIGHT that is grossly above the recommended standards, usually due to accumulation of excess FATS in the body. The standards may vary with age, sex, genetic or cultural background. In the BODY MASS INDEX, a BMI greater than 30.0 kg/m2 is considered obese, and a BMI greater than 40.0 kg/m2 is considered morbidly obese (MORBID OBESITY).",
+    "why": "The extracted span refers to obese individuals, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Obese",
+    "entity_name": "Obese",
+    "offset": [475, 480],
+    "decision": "KEEP",
+    "preferred_term": "Obese",
+    "synonyms": [
+      "Obese",
+      "Obese (finding)"
+    ],
+    "definition": "A status with BODY WEIGHT that is grossly above the recommended standards, usually due to accumulation of excess FATS in the body. The standards may vary with age, sex, genetic or cultural background. In the BODY MASS INDEX, a BMI greater than 30.0 kg/m2 is considered obese, and a BMI greater than 40.0 kg/m2 is considered morbidly obese (MORBID OBESITY).",
+    "why": "The extracted span refers to obese individuals, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "morbidly obese",
+    "entity_name": "Morbidly obese",
+    "offset": [466, 480],
+    "decision": "KEEP",
+    "preferred_term": "Morbid obesity",
+    "synonyms": [
+      "Morbid obesity",
+      "Morbid obesity (disorder)"
+    ],
+    "definition": "The condition of weighing two, three, or more times the ideal weight, so called because it is associated with many serious and life-threatening disorders. In the BODY MASS INDEX, morbid obesity is defined as having a BMI greater than 40.0 kg/m2.",
+    "why": "The extracted span refers to morbidly obese individuals, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "BMI 30 - 50",
+    "entity_name": "BMI",
+    "offset": [488, 499],
+    "decision": "KEEP",
+    "preferred_term": "Body mass index",
+    "synonyms": [
+      "BMI - Body mass index",
+      "Body mass index",
+      "Body mass index (observable entity)",
+      "Quetelet index",
+      "Weight: body mass"
+    ],
+    "definition": "An indicator of body density as determined by the relationship of BODY WEIGHT to BODY HEIGHT. BMI=weight (kg)/height squared (m2). BMI correlates with body fat (ADIPOSE TISSUE). Their relationship varies with age and gender. For adults, BMI falls into these categories: below 18.5 (underweight); 18.5-24.9 (normal); 25.0-29.9 (overweight); 30.0 and above (obese). (National Center for Health Statistics, Centers for Disease Control and Prevention)",
+    "why": "The extracted span refers to BMI, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "laparoscopic gastric bypass surgery",
+    "entity_name": "laparoscopic gastric bypass surgery",
+    "offset": [98, 133],
+    "decision": "KEEP",
+    "preferred_term": "Laparoscopic bypass of stomach",
+    "synonyms": [
+      "Laparoscopic bypass of stomach",
+      "Laparoscopic bypass of stomach (procedure)",
+      "Laparoscopic gastric bypass"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to laparoscopic gastric bypass surgery, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "laparoscopic gastric bypass surgery",
+    "entity_name": "laparoscopic gastric bypass surgery",
+    "offset": [534, 569],
+    "decision": "KEEP",
+    "preferred_term": "Laparoscopic bypass of stomach",
+    "synonyms": [
+      "Laparoscopic bypass of stomach",
+      "Laparoscopic bypass of stomach (procedure)",
+      "Laparoscopic gastric bypass"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to laparoscopic gastric bypass surgery, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "metabolic syndrome",
+    "entity_name": "metabolic syndrome",
+    "offset": [602, 620],
+    "decision": "KEEP",
+    "preferred_term": "Metabolic syndrome X",
+    "synonyms": [
+      "Dysmetabolic syndrome X",
+      "Insulin resistance syndrome",
+      "Metabolic syndrome",
+      "Metabolic syndrome X",
+      "Metabolic syndrome X (disorder)",
+      "Reaven's syndrome"
+    ],
+    "definition": "A cluster of symptoms that are risk factors for CARDIOVASCULAR DISEASES and TYPE 2 DIABETES MELLITUS. The major components of metabolic syndrome include ABDOMINAL OBESITY; atherogenic DYSLIPIDEMIA; HYPERTENSION; HYPERGLYCEMIA; INSULIN RESISTANCE; a proinflammatory state; and a prothrombotic (THROMBOSIS) state.",
+    "why": "The extracted span refers to metabolic syndrome, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "diabetes",
+    "entity_name": "diabetes",
+    "offset": [624, 632],
+    "decision": "KEEP",
+    "preferred_term": "Diabetes mellitus",
+    "synonyms": [
+      "DM - Diabetes mellitus",
+      "Diabetes mellitus",
+      "Diabetes mellitus (disorder)"
+    ],
+    "definition": "A heterogeneous group of disorders characterized by HYPERGLYCEMIA and GLUCOSE INTOLERANCE.",
+    "why": "The extracted span refers to diabetes, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "smoked",
+    "entity_name": "smoked",
+    "offset": [666, 672],
+    "decision": "REJECT",
+    "preferred_term": "Smoker",
+    "synonyms": [
+      "Current smoker",
+      "Smoker",
+      "Smoker (finding)",
+      "Smoker (life style)",
+      "Smoker, NOS",
+      "Smoking"
+    ],
+    "definition": "An adult who has smoked 100 cigarettes in his or her lifetime and who currently smokes cigarettes. Includes daily smokers and non-daily smokers (also known as occasional smokers).",
+    "why": "The extracted span 'smoked' refers to the act of smoking in the past, not the status of being a smoker. The SNOMED concept refers to a current smoker, which is not the same."
+  },
+  {
+    "extracted_span": "Pregnant",
+    "entity_name": "Pregnant",
+    "offset": [696, 704],
+    "decision": "KEEP",
+    "preferred_term": "Pregnancy",
+    "synonyms": [
+      "Gestation",
+      "Patient currently pregnant",
+      "Patient currently pregnant (finding)",
+      "Pregnancy",
+      "Pregnancy (finding)",
+      "Pregnancy confirmed",
+      "Pregnancy not delivered",
+      "Pregnant",
+      "Pregnant (finding)"
+    ],
+    "definition": "The status during which female mammals carry their developing young (EMBRYOS or FETUSES) in utero before birth, beginning from FERTILIZATION to BIRTH.",
+    "why": "The extracted span refers to being pregnant, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Allergic",
+    "entity_name": "Allergic",
+    "offset": [708, 716],
+    "decision": "KEEP",
+    "preferred_term": "Allergic condition",
+    "synonyms": [
+      "Allergic condition",
+      "Allergic condition (disorder)",
+      "Allergic condition (finding)"
+    ],
+    "definition": "The disposition to develop an allergic reaction, the allergic reaction itself or its consequences.",
+    "why": "The extracted span refers to being allergic, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "intolerant",
+    "entity_name": "intolerant",
+    "offset": [720, 730],
+    "decision": "KEEP",
+    "preferred_term": "Intolerance",
+    "synonyms": [
+      "Intolerance",
+      "Intolerance (function)",
+      "Intolerance, function",
+      "Intolerance, function (observable entity)"
+    ],
+    "definition": "extreme sensitivity or allergy to a drug, food, or other stuffs",
+    "why": "The extracted span refers to intolerance, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "soy",
+    "entity_name": "soy",
+    "offset": [770, 773],
+    "decision": "KEEP",
+    "preferred_term": "Soyabean",
+    "synonyms": [
+      "Glycine max",
+      "Glycine max (substance)",
+      "Soy bean",
+      "Soya",
+      "Soya bean",
+      "Soya bean (substance)",
+      "Soyabean"
+    ],
+    "definition": "An annual legume. The SEEDS of this plant are edible and used to produce a variety of SOY FOODS.",
+    "why": "The extracted span refers to soy, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "sound medical, psychiatric and/or social reason",
+    "entity_name": "social reason",
+    "offset": [799, 846],
+    "decision": "REJECT",
+    "preferred_term": "Social factor",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to a reason (which could be medical, psychiatric, or social), not specifically a social factor. The SNOMED concept is too narrow for this context."
+  },
+  {
+    "extracted_span": "Obesity",
+    "entity_name": "Obesity",
+    "offset": [962, 969],
+    "decision": "KEEP",
+    "preferred_term": "Obesity",
+    "synonyms": [
+      "Adiposis",
+      "Adiposity",
+      "Obesity",
+      "Obesity (disorder)"
+    ],
+    "definition": "The amount of fat or lipid deposit at a site or an organ in the body, an indicator of body fat status.",
+    "why": "The extracted span refers to obesity, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Obesity",
+    "entity_name": "Obesity",
+    "offset": [980, 987],
+    "decision": "KEEP",
+    "preferred_term": "Obesity",
+    "synonyms": [
+      "Adiposis",
+      "Adiposity",
+      "Obesity",
+      "Obesity (disorder)"
+    ],
+    "definition": "The amount of fat or lipid deposit at a site or an organ in the body, an indicator of body fat status.",
+    "why": "The extracted span refers to obesity, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Morbid Obesity",
+    "entity_name": "Morbid Obesity",
+    "offset": [973, 987],
+    "decision": "KEEP",
+    "preferred_term": "Morbid obesity",
+    "synonyms": [
+      "Morbid obesity",
+      "Morbid obesity (disorder)"
+    ],
+    "definition": "The condition of weighing two, three, or more times the ideal weight, so called because it is associated with many serious and life-threatening disorders. In the BODY MASS INDEX, morbid obesity is defined as having a BMI greater than 40.0 kg/m2.",
+    "why": "The extracted span refers to morbid obesity, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Total and extracellular water (by cold bromide and deuterium method)",
+    "entity_name": "extracellular water",
+    "offset": [1464, 1532],
+    "decision": "KEEP",
+    "preferred_term": "Extracellular fluid",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to extracellular water, which is equivalent to extracellular fluid in this context."
+  },
+  {
+    "extracted_span": "cold bromide",
+    "entity_name": "cold bromide",
+    "offset": [1498, 1510],
+    "decision": "KEEP",
+    "preferred_term": "Bromide salt",
+    "synonyms": [
+      "Bromide",
+      "Bromide salt",
+      "Bromide salt (substance)"
+    ],
+    "definition": "Salts of hydrobromic acid, HBr, with the bromine atom in the 1- oxidation state. (From McGraw-Hill Dictionary of Scientific and Technical Terms, 4th ed)",
+    "why": "The extracted span refers to bromide salt used in the measurement method, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "deuterium method",
+    "entity_name": "deuterium method",
+    "offset": [1515, 1531],
+    "decision": "REJECT",
+    "preferred_term": "Deuterium oxide",
+    "synonyms": [
+      "Deuterium oxide",
+      "Deuterium oxide (substance)",
+      "Heavy water"
+    ],
+    "definition": "The isotopic compound of hydrogen of mass 2 (deuterium) with oxygen. (From Grant & Hackh's Chemical Dictionary, 5th ed) It is used to study mechanisms and rates of chemical or nuclear reactions, as well as biological processes.",
+    "why": "The extracted span refers to a method using deuterium, not the substance itself. The SNOMED concept is for the substance, not the method."
+  },
+  {
+    "extracted_span": "Dual energy X-ray absorptiometry (DEXA)",
+    "entity_name": "DEXA",
+    "offset": [1620, 1659],
+    "decision": "KEEP",
+    "preferred_term": "Dual energy X-ray absorptiometry of whole body",
+    "synonyms": [
+      "Dual energy X-ray absorptiometry of whole body",
+      "Dual energy X-ray absorptiometry of whole body (procedure)",
+      "Dual energy X-ray photon absorptiometry scan of whole body",
+      "Dual energy X-ray photon absorptiometry scan of whole body (procedure)",
+      "Whole body DEXA",
+      "Whole body DXA",
+      "Whole body DXA scan"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the DEXA procedure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Hair loss (by photographic method and Hair-Scalp Questionnaire)",
+    "entity_name": "Hair loss",
+    "offset": [1770, 1833],
+    "decision": "KEEP",
+    "preferred_term": "Loss of hair",
+    "synonyms": [
+      "Falling hair",
+      "Loss of hair",
+      "Loss of hair (finding)",
+      "Thinning hair"
+    ],
+    "definition": "Absence of hair from areas where it is normally present.",
+    "why": "The extracted span refers to hair loss, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "photographic method",
+    "entity_name": "photographic method",
+    "offset": [1784, 1803],
+    "decision": "KEEP",
+    "preferred_term": "Medical photography",
+    "synonyms": [
+      "Clinical photography",
+      "Medical photography",
+      "Medical photography (procedure)"
+    ],
+    "definition": "An observation that generates a recording made from energy of the light spectrum",
+    "why": "The extracted span refers to a photographic method for assessment, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Impedance plethysmography (by distal and proximal electrode placement)",
+    "entity_name": "Impedance plethysmography",
+    "offset": [1899, 1969],
+    "decision": "KEEP",
+    "preferred_term": "Impedance plethysmography",
+    "synonyms": [
+      "Impedance plethysmography",
+      "Impedance plethysmography (procedure)"
+    ],
+    "definition": "Recording changes in electrical impedance between electrodes placed on opposite sides of a part of the body, as a measure of volume changes in the path of the current. (Stedman, 25th ed)",
+    "why": "The extracted span refers to impedance plethysmography, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "handgrip dynamometer",
+    "entity_name": "handgrip dynamometer",
+    "offset": [2075, 2095],
+    "decision": "REJECT",
+    "preferred_term": "Assessment using Jamar hydraulic hand dynamometer",
+    "synonyms": [
+      "Assessment using Jamar hydraulic hand dynamometer",
+      "Assessment using Jamar hydraulic hand dynamometer (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a handgrip dynamometer in general, not specifically the Jamar brand or a specific assessment procedure."
+  },
+  {
+    "extracted_span": "Pulse after a 6-minute walk",
+    "entity_name": "Pulse",
+    "offset": [2296, 2323],
+    "decision": "KEEP",
+    "preferred_term": "Pulse",
+    "synonyms": [
+      "Pulse",
+      "Pulse (function)",
+      "Pulse, function",
+      "Pulse, function (observable entity)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to pulse, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "6-minute walk",
+    "entity_name": "6-minute walk",
+    "offset": [2310, 2323],
+    "decision": "KEEP",
+    "preferred_term": "6-minute walk test",
+    "synonyms": [
+      "6-minute walk test",
+      "6-minute walk test (procedure)",
+      "6MWT - 6 minute walk test",
+      "Timed six minute walk"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the 6-minute walk test, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "insulin resistance",
+    "entity_name": "insulin resistance",
+    "offset": [2410, 2428],
+    "decision": "KEEP",
+    "preferred_term": "Insulin resistance",
+    "synonyms": [
+      "Insulin resistance",
+      "Insulin resistance (disorder)"
+    ],
+    "definition": "Diminished effectiveness of INSULIN in lowering blood sugar levels: requiring the use of 200 units or more of insulin per day to prevent HYPERGLYCEMIA or KETOSIS.",
+    "why": "The extracted span refers to insulin resistance, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "visceral protein/nutritional status",
+    "entity_name": "nutritional status",
+    "offset": [2430, 2465],
+    "decision": "KEEP",
+    "preferred_term": "Nutritional status",
+    "synonyms": [
+      "Dietary status",
+      "Nutritional status",
+      "Nutritional status (observable entity)"
+    ],
+    "definition": "State of the body in relation to the consumption and utilization of nutrients.",
+    "why": "The extracted span includes nutritional status, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "inflammation",
+    "entity_name": "inflammation",
+    "offset": [2471, 2483],
+    "decision": "KEEP",
+    "preferred_term": "Inflammatory disorder",
+    "synonyms": [
+      "Inflammatory disease",
+      "Inflammatory disorder",
+      "Inflammatory disorder (disorder)"
+    ],
+    "definition": "An infectious or non infectious disorder characterized by signs and symptoms derived from focal or extensive tissue infiltration by acute (e.g., polymorphonuclear) or chronic (e.g., lymphocytic-plasmacytic) inflammatory cells. Representative examples of infectious disorders include viral infections, bacterial infections, and parasitic infections. Representative examples of non-infectious inflammatory disorders include inflammatory bowel disease and inflammatory polyps.",
+    "why": "The extracted span refers to inflammation, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Medical food",
+    "entity_name": "Medical food",
+    "offset": [215, 227],
+    "decision": "KEEP",
+    "preferred_term": "Medical food",
+    "synonyms": [
+      "Medical food",
+      "Medical food (substance)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to medical food, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Medical food",
+    "entity_name": "Medical food",
+    "offset": [2709, 2721],
+    "decision": "KEEP",
+    "preferred_term": "Medical food",
+    "synonyms": [
+      "Medical food",
+      "Medical food (substance)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to medical food, which matches the SNOMED concept."
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "trial_id": "NCT01701453",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_acute_coronary_syndrome_inthefuture": {
+        "conceptId": "394659003",
+        "preferred_term": "Acute coronary syndrome",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "trial_helps_treat_acute_ischemic_heart_disease_inthefuture": {
+        "conceptId": "413439005",
+        "preferred_term": "Acute ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_ischemic_heart_disease"
+      },
+      "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_treat_acute_heart_disease_inthefuture": {
+        "conceptId": "127337006",
+        "preferred_term": "Acute heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_heart_disease"
+      },
+      "trial_helps_treat_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_treat_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_treat_acute_disease_of_cardiovascular_system_inthefuture": {
+        "conceptId": "128487001",
+        "preferred_term": "Acute disease of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease_of_cardiovascular_system"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_platelet_aggregation_inhibitor_therapy": {
+        "conceptId": "840595002",
+        "preferred_term": "Platelet aggregation inhibitor therapy",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "platelet_aggregation_inhibitor_therapy"
+      },
+      "trial_uses_drug_eluting_stent": {
+        "conceptId": "411191007",
+        "preferred_term": "Drug eluting stent",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "drug_eluting_stent"
+      },
+      "trial_uses_insertion_of_stent": {
+        "conceptId": "1296925008",
+        "preferred_term": "Insertion of stent",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "insertion_of_stent"
+      },
+      "trial_uses_drug_therapy": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_aggregation_inhibitor_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_uses_therapeutic_procedure": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_aggregation_inhibitor_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_uses_administration_of_medication": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_aggregation_inhibitor_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_aggregation_inhibitor_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_uses_procedure_by_intent": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_aggregation_inhibitor_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_uses_drug_coated_stent": {
+        "conceptId": "411114003",
+        "preferred_term": "Drug coated stent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_drug_eluting_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_coated_stent"
+      },
+      "trial_uses_drug_device_combination_product": {
+        "conceptId": "411115002",
+        "preferred_term": "Drug-device combination product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_drug_eluting_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_device_combination_product"
+      },
+      "trial_uses_stent": {
+        "conceptId": "65818007",
+        "preferred_term": "Stent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_drug_eluting_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "stent"
+      },
+      "trial_uses_biomedical_device": {
+        "conceptId": "63653004",
+        "preferred_term": "Biomedical device",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_drug_eluting_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "biomedical_device"
+      },
+      "trial_uses_probe_sound_bougie_and_or_airway": {
+        "conceptId": "105788000",
+        "preferred_term": "Probe, sound, bougie AND/OR airway",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_drug_eluting_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "probe_sound_bougie_and_or_airway"
+      },
+      "trial_uses_implant": {
+        "conceptId": "40388003",
+        "preferred_term": "Implant",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_drug_eluting_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "implant"
+      },
+      "trial_uses_insertion_procedure": {
+        "conceptId": "782901001",
+        "preferred_term": "Insertion procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_procedure"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    },
+    "active_intervention": {
+      "total_variables": 16,
+      "original_variables": 3,
+      "entailed_variables": 13
+    }
+  }
+}

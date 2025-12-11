@@ -1,0 +1,1076 @@
+{
+  "trial_id": "NCT01868113",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_inhaled_steroid_therapy_inthefuture": {
+        "conceptId": "710818004",
+        "preferred_term": "Inhaled steroid therapy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inhaled_steroid_therapy"
+      },
+      "trial_helps_treat_cough_inthefuture": {
+        "conceptId": "49727002",
+        "preferred_term": "Cough",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cough"
+      },
+      "trial_helps_treat_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_helps_treat_meningitis_inthefuture": {
+        "conceptId": "7180009",
+        "preferred_term": "Meningitis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "meningitis"
+      },
+      "trial_helps_treat_pulmonary_tuberculosis_inthefuture": {
+        "conceptId": "154283005",
+        "preferred_term": "Pulmonary tuberculosis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_tuberculosis"
+      },
+      "trial_helps_treat_bacterial_pneumonia_inthefuture": {
+        "conceptId": "53084003",
+        "preferred_term": "Bacterial pneumonia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_pneumonia"
+      },
+      "trial_helps_treat_viral_pneumonia_inthefuture": {
+        "conceptId": "75570004",
+        "preferred_term": "Viral pneumonia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "viral_pneumonia"
+      },
+      "trial_helps_treat_acute_asthma_inthefuture": {
+        "conceptId": "281239006",
+        "preferred_term": "Acute asthma",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_asthma"
+      },
+      "trial_helps_treat_pneumonia_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bacterial_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_helps_treat_asthma_inthefuture": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_helps_treat_administration_via_specific_route_inthefuture": {
+        "conceptId": "1285465008",
+        "preferred_term": "Administration via specific route",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_via_specific_route"
+      },
+      "trial_helps_treat_administration_of_steroid_inthefuture": {
+        "conceptId": "297279009",
+        "preferred_term": "Administration of steroid",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_steroid"
+      },
+      "trial_helps_treat_procedure_on_respiratory_system_inthefuture": {
+        "conceptId": "118669005",
+        "preferred_term": "Procedure on respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_respiratory_system"
+      },
+      "trial_helps_treat_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_treat_drug_therapy_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_helps_treat_introduction_procedure_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_helps_treat_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_treat_administration_of_medication_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_helps_treat_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_treat_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_inhaled_steroid_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_treat_finding_of_respiratory_function_inthefuture": {
+        "conceptId": "365852007",
+        "preferred_term": "Finding of respiratory function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiratory_function"
+      },
+      "trial_helps_treat_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_helps_treat_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_helps_treat_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_helps_treat_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_difficulty_breathing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_helps_treat_inflammatory_disease_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "39367000",
+        "preferred_term": "Inflammatory disease of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disease_of_the_central_nervous_system"
+      },
+      "trial_helps_treat_disorder_of_meninges_inthefuture": {
+        "conceptId": "15758002",
+        "preferred_term": "Disorder of meninges",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_meninges"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_systems_inthefuture": {
+        "conceptId": "363171009",
+        "preferred_term": "Inflammation of specific body systems",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_systems"
+      },
+      "trial_helps_treat_disorder_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_helps_treat_disorder_of_nervous_system_inthefuture": {
+        "conceptId": "118940003",
+        "preferred_term": "Disorder of nervous system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_nervous_system"
+      },
+      "trial_helps_treat_inflammatory_disorder_inthefuture": {
+        "conceptId": "128139000",
+        "preferred_term": "Inflammatory disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_meningitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_respiratory_tuberculosis_inthefuture": {
+        "conceptId": "700272008",
+        "preferred_term": "Respiratory tuberculosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tuberculosis"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_pulmonary_disease_caused_by_mycobacteria_inthefuture": {
+        "conceptId": "84353005",
+        "preferred_term": "Pulmonary disease caused by Mycobacteria",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_disease_caused_by_mycobacteria"
+      },
+      "trial_helps_treat_bacterial_lower_respiratory_infection_inthefuture": {
+        "conceptId": "312119006",
+        "preferred_term": "Bacterial lower respiratory infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_lower_respiratory_infection"
+      },
+      "trial_helps_treat_infectious_disease_of_lung_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_helps_treat_mycobacteriosis_inthefuture": {
+        "conceptId": "88415009",
+        "preferred_term": "Mycobacteriosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mycobacteriosis"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_system_inthefuture": {
+        "conceptId": "373405005",
+        "preferred_term": "Inflammatory disorder of the respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_system"
+      },
+      "trial_helps_treat_bacterial_respiratory_infection_inthefuture": {
+        "conceptId": "312117008",
+        "preferred_term": "Bacterial respiratory infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_respiratory_infection"
+      },
+      "trial_helps_treat_granulomatous_disorder_inthefuture": {
+        "conceptId": "128561003",
+        "preferred_term": "Granulomatous disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "granulomatous_disorder"
+      },
+      "trial_helps_treat_tuberculosis_inthefuture": {
+        "conceptId": "56717001",
+        "preferred_term": "Tuberculosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tuberculosis"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_bacterial_infectious_disease_inthefuture": {
+        "conceptId": "87628006",
+        "preferred_term": "Bacterial infectious disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bacterial_infectious_disease"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_helps_treat_respiratory_tract_infection_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pulmonary_tuberculosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_pneumonitis_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bacterial_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_helps_treat_viral_lower_respiratory_infection_inthefuture": {
+        "conceptId": "312134000",
+        "preferred_term": "Viral lower respiratory infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_viral_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "viral_lower_respiratory_infection"
+      },
+      "trial_helps_treat_viral_respiratory_infection_inthefuture": {
+        "conceptId": "312133006",
+        "preferred_term": "Viral respiratory infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_viral_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "viral_respiratory_infection"
+      },
+      "trial_helps_treat_viral_disease_inthefuture": {
+        "conceptId": "34014006",
+        "preferred_term": "Viral disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_viral_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "viral_disease"
+      },
+      "trial_helps_treat_acute_respiratory_disease_inthefuture": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_helps_treat_acute_disease_inthefuture": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "195742007",
+        "preferred_term": "Acute lower respiratory tract infection",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_lower_respiratory_tract_infection"
+      },
+      "trial_measures_rate_of_died_in_hospital_inthefuture": {
+        "conceptId": "183676005",
+        "preferred_term": "Died in hospital",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "died_in_hospital"
+      },
+      "trial_measures_change_in_duration_of_inpatient_stay_inthefuture": {
+        "conceptId": "183797002",
+        "preferred_term": "Duration of inpatient stay",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "duration_of_inpatient_stay"
+      },
+      "trial_measures_change_in_inpatient_stay_inthefuture": {
+        "conceptId": "308540004",
+        "preferred_term": "Inpatient stay",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inpatient_stay"
+      },
+      "trial_measures_incidence_of_pneumonia_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_measures_incidence_of_asthma_inthefuture": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_measures_incidence_of_acute_respiratory_infections_inthefuture": {
+        "conceptId": "195647007",
+        "preferred_term": "Acute respiratory infections",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_respiratory_infections"
+      },
+      "trial_measures_incidence_of_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_measures_incidence_of_respiratory_tract_infection_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_measures_incidence_of_acute_respiratory_disease_inthefuture": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_measures_incidence_of_acute_infectious_disease_inthefuture": {
+        "conceptId": "63171007",
+        "preferred_term": "Acute infectious disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_infectious_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_acute_disease_inthefuture": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_measures_incidence_of_infectious_disease_inthefuture": {
+        "conceptId": "40733004",
+        "preferred_term": "Infectious disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease"
+      },
+      "trial_measures_rate_of_place_of_death_finding_inthefuture": {
+        "conceptId": "366044004",
+        "preferred_term": "Place of death - finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_died_in_hospital_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "place_of_death_finding"
+      },
+      "trial_measures_rate_of_dead_inthefuture": {
+        "conceptId": "419099009",
+        "preferred_term": "Dead",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_died_in_hospital_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dead"
+      },
+      "trial_measures_change_in_temporal_observable_inthefuture": {
+        "conceptId": "364713004",
+        "preferred_term": "Temporal observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_duration_of_inpatient_stay_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "temporal_observable"
+      },
+      "trial_measures_change_in_admission_statuses_inthefuture": {
+        "conceptId": "308277006",
+        "preferred_term": "Admission statuses",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_inpatient_stay_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "admission_statuses"
+      },
+      "trial_measures_change_in_administrative_statuses_inthefuture": {
+        "conceptId": "307824009",
+        "preferred_term": "Administrative statuses",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_inpatient_stay_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administrative_statuses"
+      },
+      "trial_measures_incidence_of_pneumonitis_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_measures_incidence_of_infectious_disease_of_lung_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_measures_incidence_of_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_measures_incidence_of_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_measures_incidence_of_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_fluticasone_propionate": {
+        "conceptId": "396064000",
+        "preferred_term": "Fluticasone propionate",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "fluticasone_propionate"
+      },
+      "trial_uses_glucocorticoid": {
+        "conceptId": "419933005",
+        "preferred_term": "Glucocorticoid",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "glucocorticoid"
+      },
+      "trial_uses_fluorinated_corticosteroid": {
+        "conceptId": "363733008",
+        "preferred_term": "Fluorinated corticosteroid",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "fluorinated_corticosteroid"
+      },
+      "trial_uses_androstane": {
+        "conceptId": "126087002",
+        "preferred_term": "Androstane",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "androstane"
+      },
+      "trial_uses_steroid": {
+        "conceptId": "116566001",
+        "preferred_term": "Steroid",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "steroid"
+      },
+      "trial_uses_corticosteroid_and_or_corticosteroid_derivative": {
+        "conceptId": "304275008",
+        "preferred_term": "Corticosteroid and/or corticosteroid derivative",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "corticosteroid_and_or_corticosteroid_derivative"
+      },
+      "trial_uses_steroid_hormone": {
+        "conceptId": "112113009",
+        "preferred_term": "Steroid hormone",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "steroid_hormone"
+      },
+      "trial_uses_hormone": {
+        "conceptId": "87568004",
+        "preferred_term": "Hormone",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone"
+      },
+      "trial_uses_polycyclic_compound": {
+        "conceptId": "417174002",
+        "preferred_term": "Polycyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "polycyclic_compound"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fluticasone_propionate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_drug_propellant_inthefuture": {
+        "conceptId": "412369009",
+        "preferred_term": "Drug propellant",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_propellant"
+      },
+      "trial_uses_control_drug_excipient_inthefuture": {
+        "conceptId": "43747001",
+        "preferred_term": "Drug excipient",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_drug_propellant_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_excipient"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 58,
+      "original_variables": 8,
+      "entailed_variables": 50
+    },
+    "endpoint": {
+      "total_variables": 29,
+      "original_variables": 6,
+      "entailed_variables": 23
+    },
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 1,
+      "entailed_variables": 9
+    },
+    "comparator_intervention": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    }
+  }
+}

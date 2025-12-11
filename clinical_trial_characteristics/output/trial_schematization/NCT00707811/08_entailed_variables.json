@@ -1,0 +1,1449 @@
+{
+  "trial_id": "NCT00707811",
+  "original_variables": [
+    "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture",
+    "trial_helps_diagnose_asthma_inthefuture",
+    "trial_helps_diagnose_cardiac_output_inthefuture",
+    "trial_helps_diagnose_chest_injury_inthefuture",
+    "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+    "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+    "trial_helps_diagnose_difficulty_breathing_inthefuture",
+    "trial_helps_diagnose_disease_inthefuture",
+    "trial_helps_diagnose_disorder_of_lung_inthefuture",
+    "trial_helps_diagnose_dyspnea_inthefuture",
+    "trial_helps_diagnose_electrocardiogram_abnormal_inthefuture",
+    "trial_helps_diagnose_hyperventilation_inthefuture",
+    "trial_helps_diagnose_illness_inthefuture",
+    "trial_helps_diagnose_organic_compound_inthefuture",
+    "trial_helps_diagnose_phlebotomy_inthefuture",
+    "trial_helps_diagnose_pneumonia_inthefuture",
+    "trial_helps_diagnose_protein_inthefuture",
+    "trial_helps_diagnose_pulmonary_edema_inthefuture",
+    "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+    "trial_helps_diagnose_pulmonary_hypertension_inthefuture",
+    "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+    "trial_helps_diagnose_tachypnea_inthefuture",
+    "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+    "trial_measures_incidence_of_intubation_inthefuture180days",
+    "trial_measures_incidence_of_pneumonia_inthefuture180days",
+    "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days",
+    "trial_measures_incidence_of_transplantation_to_recipient_inthefuture180days"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_diagnose_difficulty_breathing_inthefuture",
+      "base_name": "trial_helps_diagnose_difficulty_breathing",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_ease_of_respiration_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_ease_of_respiration_finding",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_respiration_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_respiration",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_respiratory_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_respiratory_finding",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "source_variable": "trial_helps_diagnose_dyspnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_tracheobronchial_disorder_inthefuture",
+      "base_name": "trial_helps_diagnose_tracheobronchial_disorder",
+      "conceptId": "233776003",
+      "preferred_term": "Tracheobronchial disorder",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chronic_disease_of_respiratory_system_inthefuture",
+      "base_name": "trial_helps_diagnose_chronic_disease_of_respiratory_system",
+      "conceptId": "17097001",
+      "preferred_term": "Chronic disease of respiratory system",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_lower_respiratory_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_lower_respiratory_system",
+      "conceptId": "128272009",
+      "preferred_term": "Disorder of lower respiratory system",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_respiratory_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_respiratory_system",
+      "conceptId": "50043002",
+      "preferred_term": "Disorder of respiratory system",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chronic_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_chronic_disease",
+      "conceptId": "27624003",
+      "preferred_term": "Chronic disease",
+      "source_variable": "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_diagnose_disorder_of_lung_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_diagnose_disorder_of_lung_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_diagnose_disorder_of_lung_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pneumonitis_inthefuture",
+      "base_name": "trial_helps_diagnose_pneumonitis",
+      "conceptId": "205237003",
+      "preferred_term": "Pneumonitis",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_infectious_disease_of_lung_inthefuture",
+      "base_name": "trial_helps_diagnose_infectious_disease_of_lung",
+      "conceptId": "128601007",
+      "preferred_term": "Infectious disease of lung",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammatory_disorder_of_the_respiratory_system_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammatory_disorder_of_the_respiratory_system",
+      "conceptId": "373405005",
+      "preferred_term": "Inflammatory disorder of the respiratory system",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammatory_disorder_of_the_respiratory_tract_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammatory_disorder_of_the_respiratory_tract",
+      "conceptId": "363180009",
+      "preferred_term": "Inflammatory disorder of the respiratory tract",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammation_of_specific_body_systems_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammation_of_specific_body_systems",
+      "conceptId": "363171009",
+      "preferred_term": "Inflammation of specific body systems",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammation_of_specific_body_structures_or_tissue_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammation_of_specific_body_structures_or_tissue",
+      "conceptId": "363170005",
+      "preferred_term": "Inflammation of specific body structures or tissue",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammation_of_specific_body_organs_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammation_of_specific_body_organs",
+      "conceptId": "363169009",
+      "preferred_term": "Inflammation of specific body organs",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_respiratory_tract_infection_inthefuture",
+      "base_name": "trial_helps_diagnose_respiratory_tract_infection",
+      "conceptId": "275498002",
+      "preferred_term": "Respiratory tract infection",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammatory_disorder_of_lower_respiratory_tract_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammatory_disorder_of_lower_respiratory_tract",
+      "conceptId": "128997002",
+      "preferred_term": "Inflammatory disorder of lower respiratory tract",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_inflammatory_disorder_inthefuture",
+      "base_name": "trial_helps_diagnose_inflammatory_disorder",
+      "conceptId": "128139000",
+      "preferred_term": "Inflammatory disorder",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_lower_respiratory_tract_infection_inthefuture",
+      "base_name": "trial_helps_diagnose_lower_respiratory_tract_infection",
+      "conceptId": "50417007",
+      "preferred_term": "Lower respiratory tract infection",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_infectious_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_infectious_disease",
+      "conceptId": "40733004",
+      "preferred_term": "Infectious disease",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_lung_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_lung",
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "source_variable": "trial_helps_diagnose_pneumonia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_pneumonitis_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_pneumonitis_180days",
+      "conceptId": "205237003",
+      "preferred_term": "Pneumonitis",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_infectious_disease_of_lung_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_infectious_disease_of_lung_180days",
+      "conceptId": "128601007",
+      "preferred_term": "Infectious disease of lung",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_180days",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_system_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_system_180days",
+      "conceptId": "373405005",
+      "preferred_term": "Inflammatory disorder of the respiratory system",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_tract_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammatory_disorder_of_the_respiratory_tract_180days",
+      "conceptId": "363180009",
+      "preferred_term": "Inflammatory disorder of the respiratory tract",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammation_of_specific_body_systems_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammation_of_specific_body_systems_180days",
+      "conceptId": "363171009",
+      "preferred_term": "Inflammation of specific body systems",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammation_of_specific_body_structures_or_tissue_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammation_of_specific_body_structures_or_tissue_180days",
+      "conceptId": "363170005",
+      "preferred_term": "Inflammation of specific body structures or tissue",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammation_of_specific_body_organs_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammation_of_specific_body_organs_180days",
+      "conceptId": "363169009",
+      "preferred_term": "Inflammation of specific body organs",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_body_system_180days",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_respiratory_tract_infection_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_respiratory_tract_infection_180days",
+      "conceptId": "275498002",
+      "preferred_term": "Respiratory tract infection",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammatory_disorder_of_lower_respiratory_tract_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammatory_disorder_of_lower_respiratory_tract_180days",
+      "conceptId": "128997002",
+      "preferred_term": "Inflammatory disorder of lower respiratory tract",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_lower_respiratory_system_180days",
+      "conceptId": "128272009",
+      "preferred_term": "Disorder of lower respiratory system",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_inflammatory_disorder_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_inflammatory_disorder_180days",
+      "conceptId": "128139000",
+      "preferred_term": "Inflammatory disorder",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_trunk_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_trunk_180days",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_thorax_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_thorax_180days",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disease_180days",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_lower_respiratory_tract_infection_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_lower_respiratory_tract_infection_180days",
+      "conceptId": "50417007",
+      "preferred_term": "Lower respiratory tract infection",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_respiratory_system_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_respiratory_system_180days",
+      "conceptId": "50043002",
+      "preferred_term": "Disorder of respiratory system",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_infectious_disease_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_infectious_disease_180days",
+      "conceptId": "40733004",
+      "preferred_term": "Infectious disease",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_lung_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_lung_180days",
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "source_variable": "trial_measures_incidence_of_pneumonia_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_pulmonary_circulation_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_pulmonary_circulation",
+      "conceptId": "39785005",
+      "preferred_term": "Disorder of pulmonary circulation",
+      "source_variable": "trial_helps_diagnose_pulmonary_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_blood_vessels_of_thorax_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_blood_vessels_of_thorax",
+      "conceptId": "373434004",
+      "preferred_term": "Disorder of blood vessels of thorax",
+      "source_variable": "trial_helps_diagnose_pulmonary_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_diagnose_pulmonary_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_vascular_disorder_inthefuture",
+      "base_name": "trial_helps_diagnose_vascular_disorder",
+      "conceptId": "27550009",
+      "preferred_term": "Vascular disorder",
+      "source_variable": "trial_helps_diagnose_pulmonary_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_soft_tissue",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_helps_diagnose_pulmonary_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_pulmonary_circulation_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_pulmonary_circulation_180days",
+      "conceptId": "39785005",
+      "preferred_term": "Disorder of pulmonary circulation",
+      "source_variable": "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_blood_vessels_of_thorax_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_blood_vessels_of_thorax_180days",
+      "conceptId": "373434004",
+      "preferred_term": "Disorder of blood vessels of thorax",
+      "source_variable": "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_180days",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_vascular_disorder_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_vascular_disorder_180days",
+      "conceptId": "27550009",
+      "preferred_term": "Vascular disorder",
+      "source_variable": "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_soft_tissue_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_soft_tissue_180days",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_heart_failure_inthefuture",
+      "base_name": "trial_helps_diagnose_heart_failure",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiac_function_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiac_function",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_edema_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_edema_of_trunk",
+      "conceptId": "301867009",
+      "preferred_term": "Edema of trunk",
+      "source_variable": "trial_helps_diagnose_pulmonary_edema_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_characterized_by_edema_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_characterized_by_edema",
+      "conceptId": "118654009",
+      "preferred_term": "Disorder characterized by edema",
+      "source_variable": "trial_helps_diagnose_pulmonary_edema_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_trunk_arterial_embolus_inthefuture",
+      "base_name": "trial_helps_diagnose_trunk_arterial_embolus",
+      "conceptId": "312593004",
+      "preferred_term": "Trunk arterial embolus",
+      "source_variable": "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_embolism_inthefuture",
+      "base_name": "trial_helps_diagnose_embolism",
+      "conceptId": "414086009",
+      "preferred_term": "Embolism",
+      "source_variable": "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_artery_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_artery",
+      "conceptId": "359557001",
+      "preferred_term": "Disorder of artery",
+      "source_variable": "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_lesion_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_diagnose_lesion_of_soft_tissue",
+      "conceptId": "239953001",
+      "preferred_term": "Lesion of soft tissue",
+      "source_variable": "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_arterial_embolism_inthefuture",
+      "base_name": "trial_helps_diagnose_arterial_embolism",
+      "conceptId": "54687002",
+      "preferred_term": "Arterial embolism",
+      "source_variable": "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_arterial_embolus_and_thrombosis_inthefuture",
+      "base_name": "trial_helps_diagnose_arterial_embolus_and_thrombosis",
+      "conceptId": "266262004",
+      "preferred_term": "Arterial embolus and thrombosis",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pulmonary_thrombosis_inthefuture",
+      "base_name": "trial_helps_diagnose_pulmonary_thrombosis",
+      "conceptId": "69357003",
+      "preferred_term": "Pulmonary thrombosis",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pulmonary_embolism_inthefuture",
+      "base_name": "trial_helps_diagnose_pulmonary_embolism",
+      "conceptId": "59282003",
+      "preferred_term": "Pulmonary embolism",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_thrombosis_of_blood_vessel_inthefuture",
+      "base_name": "trial_helps_diagnose_thrombosis_of_blood_vessel",
+      "conceptId": "439129009",
+      "preferred_term": "Thrombosis of blood vessel",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_thrombosis_inthefuture",
+      "base_name": "trial_helps_diagnose_thrombosis",
+      "conceptId": "439127006",
+      "preferred_term": "Thrombosis",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_thromboembolic_disorder_inthefuture",
+      "base_name": "trial_helps_diagnose_thromboembolic_disorder",
+      "conceptId": "371039008",
+      "preferred_term": "Thromboembolic disorder",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_arterial_thrombosis_inthefuture",
+      "base_name": "trial_helps_diagnose_arterial_thrombosis",
+      "conceptId": "65198009",
+      "preferred_term": "Arterial thrombosis",
+      "source_variable": "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_protein_and_or_protein_derivative_inthefuture",
+      "base_name": "trial_helps_diagnose_protein_and_or_protein_derivative",
+      "conceptId": "735252001",
+      "preferred_term": "Protein and/or protein derivative",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_polypeptide_inthefuture",
+      "base_name": "trial_helps_diagnose_polypeptide",
+      "conceptId": "70354003",
+      "preferred_term": "Polypeptide",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_nitrogen_and_or_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_nitrogen_and_or_nitrogen_compound",
+      "conceptId": "767307008",
+      "preferred_term": "Nitrogen and/or nitrogen compound",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chemical_inthefuture",
+      "base_name": "trial_helps_diagnose_chemical",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_substituted_amide_inthefuture",
+      "base_name": "trial_helps_diagnose_substituted_amide",
+      "conceptId": "415664003",
+      "preferred_term": "Substituted amide",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chemical_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_diagnose_chemical_categorized_by_structure",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_substance_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_diagnose_substance_categorized_by_structure",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_amide_and_or_amide_derivative_inthefuture",
+      "base_name": "trial_helps_diagnose_amide_and_or_amide_derivative",
+      "conceptId": "299987008",
+      "preferred_term": "Amide and/or amide derivative",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_organic_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_organic_nitrogen_compound",
+      "conceptId": "299979007",
+      "preferred_term": "Organic nitrogen compound",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_biological_substance_inthefuture",
+      "base_name": "trial_helps_diagnose_biological_substance",
+      "conceptId": "115668003",
+      "preferred_term": "Biological substance",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_organic_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_organic_compound",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_nitrogen_compound",
+      "conceptId": "11257001",
+      "preferred_term": "Nitrogen compound",
+      "source_variable": "trial_helps_diagnose_protein_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_respiratory_rate_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_respiratory_rate",
+      "conceptId": "301283003",
+      "preferred_term": "Finding of respiratory rate",
+      "source_variable": "trial_helps_diagnose_tachypnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_respiratory_measurements_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_respiratory_measurements_finding",
+      "conceptId": "366147009",
+      "preferred_term": "Respiratory measurements - finding",
+      "source_variable": "trial_helps_diagnose_tachypnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_vital_signs_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_vital_signs_finding",
+      "conceptId": "118227000",
+      "preferred_term": "Vital signs finding",
+      "source_variable": "trial_helps_diagnose_tachypnea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_respiratory_pattern_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_respiratory_pattern",
+      "conceptId": "366143008",
+      "preferred_term": "Finding of respiratory pattern",
+      "source_variable": "trial_helps_diagnose_hyperventilation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_respiratory_function_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_respiratory_function",
+      "conceptId": "365852007",
+      "preferred_term": "Finding of respiratory function",
+      "source_variable": "trial_helps_diagnose_hyperventilation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_ventilation_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_ventilation_finding",
+      "conceptId": "128258000",
+      "preferred_term": "Ventilation finding",
+      "source_variable": "trial_helps_diagnose_hyperventilation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_functional_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_functional_finding",
+      "conceptId": "118228005",
+      "preferred_term": "Functional finding",
+      "source_variable": "trial_helps_diagnose_hyperventilation_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_left_ventricular_function_inthefuture",
+      "base_name": "trial_helps_diagnose_left_ventricular_function",
+      "conceptId": "250907009",
+      "preferred_term": "Left ventricular function",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_feature_of_entity_inthefuture",
+      "base_name": "trial_helps_diagnose_feature_of_entity",
+      "conceptId": "414237002",
+      "preferred_term": "Feature of entity",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_feature_of_anatomical_entity_inthefuture",
+      "base_name": "trial_helps_diagnose_feature_of_anatomical_entity",
+      "conceptId": "414236006",
+      "preferred_term": "Feature of anatomical entity",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_feature_of_left_ventricle_inthefuture",
+      "base_name": "trial_helps_diagnose_feature_of_left_ventricle",
+      "conceptId": "364080001",
+      "preferred_term": "Feature of left ventricle",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_cardiac_feature_inthefuture",
+      "base_name": "trial_helps_diagnose_cardiac_feature",
+      "conceptId": "364072008",
+      "preferred_term": "Cardiac feature",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_cardiovascular_observable_inthefuture",
+      "base_name": "trial_helps_diagnose_cardiovascular_observable",
+      "conceptId": "364066008",
+      "preferred_term": "Cardiovascular observable",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_clinical_history_examination_observable_inthefuture",
+      "base_name": "trial_helps_diagnose_clinical_history_examination_observable",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_function_inthefuture",
+      "base_name": "trial_helps_diagnose_function",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_cardiac_function_inthefuture",
+      "base_name": "trial_helps_diagnose_cardiac_function",
+      "conceptId": "86185002",
+      "preferred_term": "Cardiac function",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_cardiovascular_function_inthefuture",
+      "base_name": "trial_helps_diagnose_cardiovascular_function",
+      "conceptId": "70337006",
+      "preferred_term": "Cardiovascular function",
+      "source_variable": "trial_helps_diagnose_cardiac_output_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_abnormal_finding_on_evaluation_procedure_inthefuture",
+      "base_name": "trial_helps_diagnose_abnormal_finding_on_evaluation_procedure",
+      "conceptId": "442618008",
+      "preferred_term": "Abnormal finding on evaluation procedure",
+      "source_variable": "trial_helps_diagnose_electrocardiogram_abnormal_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_electrocardiogram_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_electrocardiogram_finding",
+      "conceptId": "301120008",
+      "preferred_term": "Electrocardiogram finding",
+      "source_variable": "trial_helps_diagnose_electrocardiogram_abnormal_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_evaluation_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_evaluation_finding",
+      "conceptId": "441742003",
+      "preferred_term": "Evaluation finding",
+      "source_variable": "trial_helps_diagnose_electrocardiogram_abnormal_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_related_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_related_finding",
+      "conceptId": "127325009",
+      "preferred_term": "Procedure related finding",
+      "source_variable": "trial_helps_diagnose_electrocardiogram_abnormal_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_diagnose_chest_injury_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_diagnose_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_diagnose_chest_injury_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_on_vein_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_on_vein",
+      "conceptId": "386609006",
+      "preferred_term": "Procedure on vein",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_removal_inthefuture",
+      "base_name": "trial_helps_diagnose_removal",
+      "conceptId": "118292001",
+      "preferred_term": "Removal",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_by_site_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_by_method_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_on_blood_vessel_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_on_blood_vessel",
+      "conceptId": "118804001",
+      "preferred_term": "Procedure on blood vessel",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_on_soft_tissue_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_on_soft_tissue",
+      "conceptId": "118738001",
+      "preferred_term": "Procedure on soft tissue",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_on_organ_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_on_organ",
+      "conceptId": "118717007",
+      "preferred_term": "Procedure on organ",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_on_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_on_cardiovascular_system",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_procedure_on_body_system_inthefuture",
+      "base_name": "trial_helps_diagnose_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "source_variable": "trial_helps_diagnose_phlebotomy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_heart_failure_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_heart_failure",
+      "conceptId": "56675007",
+      "preferred_term": "Acute heart failure",
+      "source_variable": "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "base_name": "trial_helps_diagnose_congestive_heart_failure",
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "source_variable": "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_disease_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_disease_of_cardiovascular_system",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_heart_disease",
+      "conceptId": "127337006",
+      "preferred_term": "Acute heart disease",
+      "source_variable": "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_disease",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_implantation_procedure_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_implantation_procedure_180days",
+      "conceptId": "782902008",
+      "preferred_term": "Implantation procedure",
+      "source_variable": "trial_measures_incidence_of_transplantation_to_recipient_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_procedure_by_method_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_procedure_by_method_180days",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_measures_incidence_of_transplantation_to_recipient_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_introduction_procedure_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_introduction_procedure_180days",
+      "conceptId": "107733003",
+      "preferred_term": "Introduction procedure",
+      "source_variable": "trial_measures_incidence_of_transplantation_to_recipient_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_insertion_of_tube_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_insertion_of_tube_180days",
+      "conceptId": "1263464003",
+      "preferred_term": "Insertion of tube",
+      "source_variable": "trial_measures_incidence_of_intubation_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_procedure_by_site_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_procedure_by_site_180days",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_measures_incidence_of_intubation_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_insertion_procedure_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_insertion_procedure_180days",
+      "conceptId": "782901001",
+      "preferred_term": "Insertion procedure",
+      "source_variable": "trial_measures_incidence_of_intubation_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_interstitial_lung_disease_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_interstitial_lung_disease_180days",
+      "conceptId": "233703007",
+      "preferred_term": "Interstitial lung disease",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_respiratory_disease_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_acute_respiratory_disease_180days",
+      "conceptId": "111273006",
+      "preferred_term": "Acute respiratory disease",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_pulmonary_edema_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_pulmonary_edema_180days",
+      "conceptId": "19242006",
+      "preferred_term": "Pulmonary edema",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_edema_of_trunk_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_edema_of_trunk_180days",
+      "conceptId": "301867009",
+      "preferred_term": "Edema of trunk",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_soft_tissue_of_trunk_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_soft_tissue_of_trunk_180days",
+      "conceptId": "280133005",
+      "preferred_term": "Disorder of soft tissue of trunk",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_soft_tissue_of_thoracic_cavity_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_soft_tissue_of_thoracic_cavity_180days",
+      "conceptId": "280129003",
+      "preferred_term": "Disorder of soft tissue of thoracic cavity",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_soft_tissue_of_body_cavity_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_soft_tissue_of_body_cavity_180days",
+      "conceptId": "280128006",
+      "preferred_term": "Disorder of soft tissue of body cavity",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_characterized_by_edema_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_characterized_by_edema_180days",
+      "conceptId": "118654009",
+      "preferred_term": "Disorder characterized by edema",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_connective_tissue_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_disorder_of_connective_tissue_180days",
+      "conceptId": "105969002",
+      "preferred_term": "Disorder of connective tissue",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_acute_disease_inthefuture180days",
+      "base_name": "trial_measures_incidence_of_acute_disease_180days",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 27,
+    "entailed_count": 141,
+    "total_count": 168
+  }
+}

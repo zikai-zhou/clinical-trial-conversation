@@ -1,0 +1,1278 @@
+{
+  "trial_id": "NCT01589926",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_dual_pressure_spontaneous_ventilation_support_inthefuture": {
+        "conceptId": "243142003",
+        "preferred_term": "Dual pressure spontaneous ventilation support",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dual_pressure_spontaneous_ventilation_support"
+      },
+      "trial_helps_treat_acute_chest_syndrome_inthefuture": {
+        "conceptId": "372146004",
+        "preferred_term": "Acute chest syndrome",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_chest_syndrome"
+      },
+      "trial_helps_treat_sickling_disorder_due_to_hemoglobin_s_inthefuture": {
+        "conceptId": "417357006",
+        "preferred_term": "Sickling disorder due to hemoglobin S",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sickling_disorder_due_to_hemoglobin_s"
+      },
+      "trial_helps_treat_chest_pain_inthefuture": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_helps_treat_fever_inthefuture": {
+        "conceptId": "386661006",
+        "preferred_term": "Fever",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fever"
+      },
+      "trial_helps_treat_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_labored_breathing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture": {
+        "conceptId": "127040003",
+        "preferred_term": "Sickle cell-hemoglobin SS disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sickle_cell_hemoglobin_ss_disease"
+      },
+      "trial_helps_treat_sickle_cell_hemoglobin_c_disease_inthefuture": {
+        "conceptId": "35434009",
+        "preferred_term": "Sickle cell-hemoglobin C disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sickle_cell_hemoglobin_c_disease"
+      },
+      "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture": {
+        "conceptId": "127043001",
+        "preferred_term": "Sickle cell-beta^0^-thalassemia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sickle_cell_beta0_thalassemia"
+      },
+      "trial_helps_treat_sickle_cell_thalassemia_disease_inthefuture": {
+        "conceptId": "36472007",
+        "preferred_term": "Sickle cell-thalassemia disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sickle_cell_thalassemia_disease"
+      },
+      "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture": {
+        "conceptId": "399208008",
+        "preferred_term": "Plain X-ray of chest",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray_of_chest"
+      },
+      "trial_helps_treat_tachypnea_inthefuture": {
+        "conceptId": "271823003",
+        "preferred_term": "Tachypnea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tachypnea"
+      },
+      "trial_helps_treat_cough_inthefuture": {
+        "conceptId": "49727002",
+        "preferred_term": "Cough",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cough"
+      },
+      "trial_helps_treat_labored_breathing_inthefuture": {
+        "conceptId": "248549001",
+        "preferred_term": "Labored breathing",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "labored_breathing"
+      },
+      "trial_helps_treat_mechanically_assisted_spontaneous_ventilation_inthefuture": {
+        "conceptId": "243141005",
+        "preferred_term": "Mechanically assisted spontaneous ventilation",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dual_pressure_spontaneous_ventilation_support_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mechanically_assisted_spontaneous_ventilation"
+      },
+      "trial_helps_treat_artificial_ventilation_inthefuture": {
+        "conceptId": "40617009",
+        "preferred_term": "Artificial ventilation",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dual_pressure_spontaneous_ventilation_support_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "artificial_ventilation"
+      },
+      "trial_helps_treat_assisted_breathing_inthefuture": {
+        "conceptId": "266700009",
+        "preferred_term": "Assisted breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dual_pressure_spontaneous_ventilation_support_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "assisted_breathing"
+      },
+      "trial_helps_treat_sequelae_of_hereditary_diseases_inthefuture": {
+        "conceptId": "363299008",
+        "preferred_term": "Sequelae of hereditary diseases",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sequelae_of_hereditary_diseases"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_sequela_of_disorder_inthefuture": {
+        "conceptId": "302049001",
+        "preferred_term": "Sequela of disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sequela_of_disorder"
+      },
+      "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_chest_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_hereditary_hemoglobin_s_inthefuture": {
+        "conceptId": "416417002",
+        "preferred_term": "Hereditary hemoglobin S",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickling_disorder_due_to_hemoglobin_s_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_hemoglobin_s"
+      },
+      "trial_helps_treat_hereditary_hemoglobinopathy_due_to_globin_chain_mutation_inthefuture": {
+        "conceptId": "127038008",
+        "preferred_term": "Hereditary hemoglobinopathy due to globin chain mutation",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickling_disorder_due_to_hemoglobin_s_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_hemoglobinopathy_due_to_globin_chain_mutation"
+      },
+      "trial_helps_treat_hereditary_hemoglobinopathy_inthefuture": {
+        "conceptId": "427306008",
+        "preferred_term": "Hereditary hemoglobinopathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickling_disorder_due_to_hemoglobin_s_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_hemoglobinopathy"
+      },
+      "trial_helps_treat_pain_of_truncal_structure_inthefuture": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_helps_treat_finding_of_region_of_thorax_inthefuture": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_helps_treat_finding_of_upper_trunk_inthefuture": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_helps_treat_finding_of_trunk_structure_inthefuture": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_helps_treat_pain_finding_at_anatomical_site_inthefuture": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_helps_treat_finding_of_sensation_by_site_inthefuture": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_helps_treat_pain_inthefuture": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain"
+      },
+      "trial_helps_treat_body_temperature_above_reference_range_inthefuture": {
+        "conceptId": "50177009",
+        "preferred_term": "Body temperature above reference range",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_fever_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_temperature_above_reference_range"
+      },
+      "trial_helps_treat_abnormal_body_temperature_inthefuture": {
+        "conceptId": "123979008",
+        "preferred_term": "Abnormal body temperature",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_fever_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abnormal_body_temperature"
+      },
+      "trial_helps_treat_body_temperature_finding_inthefuture": {
+        "conceptId": "105723007",
+        "preferred_term": "Body temperature finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_fever_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_temperature_finding"
+      },
+      "trial_helps_treat_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_difficulty_breathing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_helps_treat_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_difficulty_breathing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_helps_treat_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_difficulty_breathing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_helps_treat_anemia_due_to_intrinsic_red_cell_abnormality_inthefuture": {
+        "conceptId": "323666000",
+        "preferred_term": "Anemia due to intrinsic red cell abnormality",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anemia_due_to_intrinsic_red_cell_abnormality"
+      },
+      "trial_helps_treat_homozygous_hemoglobinopathy_inthefuture": {
+        "conceptId": "123772008",
+        "preferred_term": "Homozygous hemoglobinopathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "homozygous_hemoglobinopathy"
+      },
+      "trial_helps_treat_anemia_due_to_disturbance_of_hemoglobin_synthesis_inthefuture": {
+        "conceptId": "14514008",
+        "preferred_term": "Anemia due to disturbance of hemoglobin synthesis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anemia_due_to_disturbance_of_hemoglobin_synthesis"
+      },
+      "trial_helps_treat_anemia_inthefuture": {
+        "conceptId": "271737000",
+        "preferred_term": "Anemia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anemia"
+      },
+      "trial_helps_treat_hereditary_red_blood_cell_disorder_inthefuture": {
+        "conceptId": "414394009",
+        "preferred_term": "Hereditary red blood cell disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_red_blood_cell_disorder"
+      },
+      "trial_helps_treat_hemoglobinopathy_inthefuture": {
+        "conceptId": "80141007",
+        "preferred_term": "Hemoglobinopathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemoglobinopathy"
+      },
+      "trial_helps_treat_congenital_disease_inthefuture": {
+        "conceptId": "66091009",
+        "preferred_term": "Congenital disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_disease"
+      },
+      "trial_helps_treat_disorder_of_cellular_component_of_blood_inthefuture": {
+        "conceptId": "414022008",
+        "preferred_term": "Disorder of cellular component of blood",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_ss_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cellular_component_of_blood"
+      },
+      "trial_helps_treat_mixed_hemoglobin_disorder_inthefuture": {
+        "conceptId": "38589006",
+        "preferred_term": "Mixed hemoglobin disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_c_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mixed_hemoglobin_disorder"
+      },
+      "trial_helps_treat_double_heterozygous_sickling_disorder_inthefuture": {
+        "conceptId": "23269001",
+        "preferred_term": "Double heterozygous sickling disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_c_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "double_heterozygous_sickling_disorder"
+      },
+      "trial_helps_treat_red_blood_cell_disorder_inthefuture": {
+        "conceptId": "38292009",
+        "preferred_term": "Red blood cell disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_hemoglobin_c_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "red_blood_cell_disorder"
+      },
+      "trial_helps_treat_sickle_cell_beta_thalassemia_inthefuture": {
+        "conceptId": "127041004",
+        "preferred_term": "Sickle cell-beta-thalassemia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sickle_cell_beta_thalassemia"
+      },
+      "trial_helps_treat_beta_zero_thalassemia_inthefuture": {
+        "conceptId": "86715000",
+        "preferred_term": "Beta zero thalassemia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "beta_zero_thalassemia"
+      },
+      "trial_helps_treat_beta_thalassemia_inthefuture": {
+        "conceptId": "65959000",
+        "preferred_term": "Beta thalassemia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "beta_thalassemia"
+      },
+      "trial_helps_treat_disorder_of_hematopoietic_structure_inthefuture": {
+        "conceptId": "414027002",
+        "preferred_term": "Disorder of hematopoietic structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_hematopoietic_structure"
+      },
+      "trial_helps_treat_thalassemia_with_other_hemoglobinopathy_inthefuture": {
+        "conceptId": "47047009",
+        "preferred_term": "Thalassemia with other hemoglobinopathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thalassemia_with_other_hemoglobinopathy"
+      },
+      "trial_helps_treat_thalassemia_inthefuture": {
+        "conceptId": "40108008",
+        "preferred_term": "Thalassemia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_beta0_thalassemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thalassemia"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sickle_cell_thalassemia_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_diagnose_chest_imaging_inthefuture": {
+        "conceptId": "413815006",
+        "preferred_term": "Chest imaging",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_imaging"
+      },
+      "trial_helps_diagnose_plain_x_ray_inthefuture": {
+        "conceptId": "168537006",
+        "preferred_term": "Plain X-ray",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plain_x_ray"
+      },
+      "trial_helps_diagnose_radiographic_imaging_procedure_inthefuture": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_helps_diagnose_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_helps_diagnose_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_diagnose_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_helps_diagnose_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_plain_x_ray_of_chest_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_helps_treat_finding_of_respiratory_rate_inthefuture": {
+        "conceptId": "301283003",
+        "preferred_term": "Finding of respiratory rate",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiratory_rate"
+      },
+      "trial_helps_treat_respiratory_measurements_finding_inthefuture": {
+        "conceptId": "366147009",
+        "preferred_term": "Respiratory measurements - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_measurements_finding"
+      },
+      "trial_helps_treat_vital_signs_finding_inthefuture": {
+        "conceptId": "118227000",
+        "preferred_term": "Vital signs finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_tachypnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vital_signs_finding"
+      },
+      "trial_helps_treat_finding_of_respiratory_function_inthefuture": {
+        "conceptId": "365852007",
+        "preferred_term": "Finding of respiratory function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiratory_function"
+      },
+      "trial_helps_treat_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_artificial_ventilation_inthefuture": {
+        "conceptId": "40617009",
+        "preferred_term": "Artificial ventilation",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "artificial_ventilation"
+      },
+      "trial_helps_treat_regimes_and_therapies_inthefuture": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_artificial_ventilation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "regimes_and_therapies"
+      },
+      "trial_helps_treat_respiratory_therapy_inthefuture": {
+        "conceptId": "53950000",
+        "preferred_term": "Respiratory therapy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_artificial_ventilation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_therapy"
+      },
+      "trial_helps_treat_procedure_on_respiratory_system_inthefuture": {
+        "conceptId": "118669005",
+        "preferred_term": "Procedure on respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_artificial_ventilation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_respiratory_system"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_exchange_transfusion_inthefuture7days": {
+        "conceptId": "39188002",
+        "preferred_term": "Exchange transfusion",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "exchange_transfusion"
+      },
+      "trial_measures_change_in_duration_of_inpatient_stay_inthefuture7days": {
+        "conceptId": "183797002",
+        "preferred_term": "Duration of inpatient stay",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "duration_of_inpatient_stay"
+      },
+      "trial_measures_change_in_respiratory_rate_inthefuture48hours": {
+        "conceptId": "86290005",
+        "preferred_term": "Respiratory rate",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "respiratory_rate"
+      },
+      "trial_measures_change_in_measurement_of_respiratory_function_inthefuture48hours": {
+        "conceptId": "23426006",
+        "preferred_term": "Measurement of respiratory function",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "measurement_of_respiratory_function"
+      },
+      "trial_measures_change_in_peripheral_oxygen_saturation_inthefuture48hours": {
+        "conceptId": "431314004",
+        "preferred_term": "Peripheral oxygen saturation",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "peripheral_oxygen_saturation"
+      },
+      "trial_measures_change_in_oxyhemoglobin_inthefuture48hours": {
+        "conceptId": "80873004",
+        "preferred_term": "Oxyhemoglobin",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "oxyhemoglobin"
+      },
+      "trial_measures_change_in_deoxyhemoglobin_inthefuture48hours": {
+        "conceptId": "9865006",
+        "preferred_term": "Deoxyhemoglobin",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "deoxyhemoglobin"
+      },
+      "trial_measures_rate_of_transfusion_of_blood_product_inthefuture7days": {
+        "conceptId": "116859006",
+        "preferred_term": "Transfusion of blood product",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_exchange_transfusion_inthefuture7days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "transfusion_of_blood_product"
+      },
+      "trial_measures_rate_of_administration_of_blood_product_inthefuture7days": {
+        "conceptId": "116762002",
+        "preferred_term": "Administration of blood product",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_exchange_transfusion_inthefuture7days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "administration_of_blood_product"
+      },
+      "trial_measures_rate_of_transfusion_inthefuture7days": {
+        "conceptId": "5447007",
+        "preferred_term": "Transfusion",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_exchange_transfusion_inthefuture7days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "transfusion"
+      },
+      "trial_measures_rate_of_introduction_procedure_inthefuture7days": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_exchange_transfusion_inthefuture7days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_measures_rate_of_infusion_inthefuture7days": {
+        "conceptId": "36576007",
+        "preferred_term": "Infusion",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_exchange_transfusion_inthefuture7days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "infusion"
+      },
+      "trial_measures_change_in_temporal_observable_inthefuture7days": {
+        "conceptId": "364713004",
+        "preferred_term": "Temporal observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_duration_of_inpatient_stay_inthefuture7days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture7days",
+        "entity_canonical_form": "temporal_observable"
+      },
+      "trial_measures_change_in_respiratory_measure_inthefuture48hours": {
+        "conceptId": "251880004",
+        "preferred_term": "Respiratory measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_respiratory_rate_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "respiratory_measure"
+      },
+      "trial_measures_change_in_respiration_observable_inthefuture48hours": {
+        "conceptId": "364062005",
+        "preferred_term": "Respiration observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_respiratory_rate_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "respiration_observable"
+      },
+      "trial_measures_change_in_respiratory_observable_inthefuture48hours": {
+        "conceptId": "364048003",
+        "preferred_term": "Respiratory observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_respiratory_rate_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "respiratory_observable"
+      },
+      "trial_measures_change_in_measurement_inthefuture48hours": {
+        "conceptId": "122869004",
+        "preferred_term": "Measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_measurement_of_respiratory_function_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "measurement"
+      },
+      "trial_measures_change_in_evaluation_procedure_inthefuture48hours": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_measurement_of_respiratory_function_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_change_in_procedure_by_method_inthefuture48hours": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_measurement_of_respiratory_function_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_change_in_hemoglobin_saturation_with_oxygen_inthefuture48hours": {
+        "conceptId": "103228002",
+        "preferred_term": "Hemoglobin saturation with oxygen",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_peripheral_oxygen_saturation_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "hemoglobin_saturation_with_oxygen"
+      },
+      "trial_measures_change_in_oxygenation_observable_inthefuture48hours": {
+        "conceptId": "736015003",
+        "preferred_term": "Oxygenation observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_peripheral_oxygen_saturation_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "oxygenation_observable"
+      },
+      "trial_measures_change_in_hematologic_function_inthefuture48hours": {
+        "conceptId": "86084001",
+        "preferred_term": "Hematologic function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_peripheral_oxygen_saturation_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "hematologic_function"
+      },
+      "trial_measures_change_in_anesthetic_observable_inthefuture48hours": {
+        "conceptId": "364676005",
+        "preferred_term": "Anesthetic observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_peripheral_oxygen_saturation_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "anesthetic_observable"
+      },
+      "trial_measures_change_in_function_inthefuture48hours": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_peripheral_oxygen_saturation_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_change_in_hemoglobin_inthefuture48hours": {
+        "conceptId": "38082009",
+        "preferred_term": "Hemoglobin",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_oxyhemoglobin_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "hemoglobin"
+      },
+      "trial_measures_change_in_binding_protein_inthefuture48hours": {
+        "conceptId": "304372009",
+        "preferred_term": "Binding protein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_oxyhemoglobin_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "binding_protein"
+      },
+      "trial_measures_change_in_protein_inthefuture48hours": {
+        "conceptId": "88878007",
+        "preferred_term": "Protein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_oxyhemoglobin_inthefuture48hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture48hours",
+        "entity_canonical_form": "protein"
+      }
+    },
+    "beneficial_effect": {
+      "trial_can_reduce_inpatient_stay_unknown_inthefuture": {
+        "conceptId": "308540004",
+        "preferred_term": "Inpatient stay",
+        "is_original": true,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inpatient_stay"
+      },
+      "trial_can_reduce_exchange_transfusion_unknown_inthefuture": {
+        "conceptId": "39188002",
+        "preferred_term": "Exchange transfusion",
+        "is_original": true,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "exchange_transfusion"
+      },
+      "trial_can_reduce_admission_statuses_{likelihood}_inthefuture": {
+        "conceptId": "308277006",
+        "preferred_term": "Admission statuses",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_inpatient_stay_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "admission_statuses"
+      },
+      "trial_can_reduce_administrative_statuses_{likelihood}_inthefuture": {
+        "conceptId": "307824009",
+        "preferred_term": "Administrative statuses",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_inpatient_stay_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administrative_statuses"
+      },
+      "trial_can_reduce_transfusion_of_blood_product_{likelihood}_inthefuture": {
+        "conceptId": "116859006",
+        "preferred_term": "Transfusion of blood product",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_exchange_transfusion_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "transfusion_of_blood_product"
+      },
+      "trial_can_reduce_administration_of_blood_product_{likelihood}_inthefuture": {
+        "conceptId": "116762002",
+        "preferred_term": "Administration of blood product",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_exchange_transfusion_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_blood_product"
+      },
+      "trial_can_reduce_transfusion_{likelihood}_inthefuture": {
+        "conceptId": "5447007",
+        "preferred_term": "Transfusion",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_exchange_transfusion_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "transfusion"
+      },
+      "trial_can_reduce_introduction_procedure_{likelihood}_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_exchange_transfusion_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_can_reduce_infusion_{likelihood}_inthefuture": {
+        "conceptId": "36576007",
+        "preferred_term": "Infusion",
+        "is_original": false,
+        "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_can_reduce_exchange_transfusion_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infusion"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_dual_pressure_spontaneous_ventilation_support": {
+        "conceptId": "243142003",
+        "preferred_term": "Dual pressure spontaneous ventilation support",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "dual_pressure_spontaneous_ventilation_support"
+      },
+      "trial_uses_mechanically_assisted_spontaneous_ventilation": {
+        "conceptId": "243141005",
+        "preferred_term": "Mechanically assisted spontaneous ventilation",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_dual_pressure_spontaneous_ventilation_support",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "mechanically_assisted_spontaneous_ventilation"
+      },
+      "trial_uses_artificial_ventilation": {
+        "conceptId": "40617009",
+        "preferred_term": "Artificial ventilation",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_dual_pressure_spontaneous_ventilation_support",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "artificial_ventilation"
+      },
+      "trial_uses_assisted_breathing": {
+        "conceptId": "266700009",
+        "preferred_term": "Assisted breathing",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_dual_pressure_spontaneous_ventilation_support",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "assisted_breathing"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_providing_care_according_to_standard_inthefuture": {
+        "conceptId": "372921003",
+        "preferred_term": "Providing care according to standard",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "providing_care_according_to_standard"
+      },
+      "trial_uses_control_care_provision_regime_inthefuture": {
+        "conceptId": "225351009",
+        "preferred_term": "Care provision regime",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_providing_care_according_to_standard_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_provision_regime"
+      },
+      "trial_uses_control_care_regime_inthefuture": {
+        "conceptId": "225365006",
+        "preferred_term": "Care regime",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_providing_care_according_to_standard_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_regime"
+      },
+      "trial_uses_control_regimes_and_therapies_inthefuture": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_providing_care_according_to_standard_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "regimes_and_therapies"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 70,
+      "original_variables": 11,
+      "entailed_variables": 59
+    },
+    "secondary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 27,
+      "original_variables": 7,
+      "entailed_variables": 20
+    },
+    "beneficial_effect": {
+      "total_variables": 9,
+      "original_variables": 2,
+      "entailed_variables": 7
+    },
+    "active_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "comparator_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

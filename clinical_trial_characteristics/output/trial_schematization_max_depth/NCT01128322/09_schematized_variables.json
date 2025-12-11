@@ -1,0 +1,1004 @@
+{
+  "trial_id": "NCT01128322",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_essential_hypertension_inthefuture": {
+        "conceptId": "59621000",
+        "preferred_term": "Essential hypertension",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "essential_hypertension"
+      },
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks": {
+        "conceptId": "271650006",
+        "preferred_term": "Diastolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "diastolic_blood_pressure"
+      },
+      "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture8weeks": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_pressure_inthefuture8weeks": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture8weeks": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture8weeks": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture8weeks": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture8weeks",
+        "entity_canonical_form": "cardiovascular_observable"
+      }
+    },
+    "adverse_effect": {
+      "trial_has_side_effect_secondary_hypertension_unknown_inthefuture": {
+        "conceptId": "31992008",
+        "preferred_term": "Secondary hypertension",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "secondary_hypertension"
+      },
+      "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture": {
+        "conceptId": "7305005",
+        "preferred_term": "Coarctation of aorta",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "coarctation_of_aorta"
+      },
+      "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture": {
+        "conceptId": "190507007",
+        "preferred_term": "Primary aldosteronism",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "primary_aldosteronism"
+      },
+      "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture": {
+        "conceptId": "302233006",
+        "preferred_term": "Renal artery stenosis",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_artery_stenosis"
+      },
+      "trial_has_side_effect_pheochromocytoma_unknown_inthefuture": {
+        "conceptId": "302835009",
+        "preferred_term": "Pheochromocytoma",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pheochromocytoma"
+      },
+      "trial_has_side_effect_hypertensive_disorder_{likelihood}_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_secondary_hypertension_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_has_side_effect_disorder_of_cardiovascular_system_{likelihood}_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_secondary_hypertension_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_has_side_effect_disorder_of_body_system_{likelihood}_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_secondary_hypertension_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_has_side_effect_lesion_of_soft_tissue_{likelihood}_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_has_side_effect_congenital_anomaly_of_aorta_{likelihood}_inthefuture": {
+        "conceptId": "59877000",
+        "preferred_term": "Congenital anomaly of aorta",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_aorta"
+      },
+      "trial_has_side_effect_congenital_anomaly_of_great_vessel_{likelihood}_inthefuture": {
+        "conceptId": "762250009",
+        "preferred_term": "Congenital anomaly of great vessel",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_great_vessel"
+      },
+      "trial_has_side_effect_congenital_abnormality_of_systemic_artery_{likelihood}_inthefuture": {
+        "conceptId": "461440001",
+        "preferred_term": "Congenital abnormality of systemic artery",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_abnormality_of_systemic_artery"
+      },
+      "trial_has_side_effect_congenital_anomaly_of_cardiovascular_structure_of_trunk_{likelihood}_inthefuture": {
+        "conceptId": "363028003",
+        "preferred_term": "Congenital anomaly of cardiovascular structure of trunk",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_cardiovascular_structure_of_trunk"
+      },
+      "trial_has_side_effect_disorder_of_aorta_{likelihood}_inthefuture": {
+        "conceptId": "47040006",
+        "preferred_term": "Disorder of aorta",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_aorta"
+      },
+      "trial_has_side_effect_disorder_of_soft_tissue_{likelihood}_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      },
+      "trial_has_side_effect_disease_of_non_coronary_systemic_artery_{likelihood}_inthefuture": {
+        "conceptId": "473449006",
+        "preferred_term": "Disease of non-coronary systemic artery",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_non_coronary_systemic_artery"
+      },
+      "trial_has_side_effect_disorder_of_trunk_{likelihood}_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_has_side_effect_congenital_anomaly_of_trunk_{likelihood}_inthefuture": {
+        "conceptId": "78626001",
+        "preferred_term": "Congenital anomaly of trunk",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_trunk"
+      },
+      "trial_has_side_effect_congenital_anomaly_of_cardiovascular_system_{likelihood}_inthefuture": {
+        "conceptId": "9904008",
+        "preferred_term": "Congenital anomaly of cardiovascular system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_anomaly_of_cardiovascular_system"
+      },
+      "trial_has_side_effect_congenital_vascular_malformation_{likelihood}_inthefuture": {
+        "conceptId": "400159008",
+        "preferred_term": "Congenital vascular malformation",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congenital_vascular_malformation"
+      },
+      "trial_has_side_effect_arterial_malformation_{likelihood}_inthefuture": {
+        "conceptId": "234119001",
+        "preferred_term": "Arterial malformation",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_coarctation_of_aorta_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "arterial_malformation"
+      },
+      "trial_has_side_effect_disorder_of_adrenal_cortex_{likelihood}_inthefuture": {
+        "conceptId": "129636003",
+        "preferred_term": "Disorder of adrenal cortex",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_adrenal_cortex"
+      },
+      "trial_has_side_effect_hyperaldosteronism_{likelihood}_inthefuture": {
+        "conceptId": "88213004",
+        "preferred_term": "Hyperaldosteronism",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hyperaldosteronism"
+      },
+      "trial_has_side_effect_disorder_of_adrenal_gland_{likelihood}_inthefuture": {
+        "conceptId": "30171000",
+        "preferred_term": "Disorder of adrenal gland",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_adrenal_gland"
+      },
+      "trial_has_side_effect_aldosterone_disorder_{likelihood}_inthefuture": {
+        "conceptId": "123765007",
+        "preferred_term": "Aldosterone disorder",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "aldosterone_disorder"
+      },
+      "trial_has_side_effect_disorder_of_retroperitoneum_{likelihood}_inthefuture": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_has_side_effect_disorder_of_endocrine_system_{likelihood}_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_primary_aldosteronism_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_has_side_effect_stenosis_of_artery_{likelihood}_inthefuture": {
+        "conceptId": "726490008",
+        "preferred_term": "Stenosis of artery",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stenosis_of_artery"
+      },
+      "trial_has_side_effect_peripheral_arterial_occlusive_disease_{likelihood}_inthefuture": {
+        "conceptId": "399957001",
+        "preferred_term": "Peripheral arterial occlusive disease",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_occlusive_disease"
+      },
+      "trial_has_side_effect_renal_vascular_disorder_{likelihood}_inthefuture": {
+        "conceptId": "16934004",
+        "preferred_term": "Renal vascular disorder",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_vascular_disorder"
+      },
+      "trial_has_side_effect_disorder_of_artery_{likelihood}_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_has_side_effect_peripheral_arterial_disease_{likelihood}_inthefuture": {
+        "conceptId": "840580004",
+        "preferred_term": "Peripheral arterial disease",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_disease"
+      },
+      "trial_has_side_effect_disorder_of_soft_tissue_of_abdominal_cavity_{likelihood}_inthefuture": {
+        "conceptId": "280130008",
+        "preferred_term": "Disorder of soft tissue of abdominal cavity",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_abdominal_cavity"
+      },
+      "trial_has_side_effect_disorder_of_retroperitoneal_region_excluding_major_organs_{likelihood}_inthefuture": {
+        "conceptId": "128071005",
+        "preferred_term": "Disorder of retroperitoneal region, excluding major organs",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneal_region_excluding_major_organs"
+      },
+      "trial_has_side_effect_vascular_disease_of_abdomen_{likelihood}_inthefuture": {
+        "conceptId": "128052008",
+        "preferred_term": "Vascular disease of abdomen",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disease_of_abdomen"
+      },
+      "trial_has_side_effect_peripheral_vascular_disease_{likelihood}_inthefuture": {
+        "conceptId": "400047006",
+        "preferred_term": "Peripheral vascular disease",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_vascular_disease"
+      },
+      "trial_has_side_effect_vascular_disorder_{likelihood}_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_has_side_effect_disorder_of_soft_tissue_of_trunk_{likelihood}_inthefuture": {
+        "conceptId": "280133005",
+        "preferred_term": "Disorder of soft tissue of trunk",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_trunk"
+      },
+      "trial_has_side_effect_disorder_of_soft_tissue_of_body_cavity_{likelihood}_inthefuture": {
+        "conceptId": "280128006",
+        "preferred_term": "Disorder of soft tissue of body cavity",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_body_cavity"
+      },
+      "trial_has_side_effect_disorder_of_abdomen_{likelihood}_inthefuture": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_renal_artery_stenosis_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_has_side_effect_neuroendocrine_neoplasm_{likelihood}_inthefuture": {
+        "conceptId": "1290052006",
+        "preferred_term": "Neuroendocrine neoplasm",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pheochromocytoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neuroendocrine_neoplasm"
+      },
+      "trial_has_side_effect_neoplastic_disease_{likelihood}_inthefuture": {
+        "conceptId": "55342001",
+        "preferred_term": "Neoplastic disease",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pheochromocytoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplastic_disease"
+      },
+      "trial_has_side_effect_neoplasm_and_or_hamartoma_{likelihood}_inthefuture": {
+        "conceptId": "399981008",
+        "preferred_term": "Neoplasm and/or hamartoma",
+        "is_original": false,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "source_variable": "trial_has_side_effect_pheochromocytoma_unknown_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_and_or_hamartoma"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_levamlodipine": {
+        "conceptId": "1217308000",
+        "preferred_term": "Levamlodipine",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "levamlodipine"
+      },
+      "trial_uses_telmisartan": {
+        "conceptId": "387069000",
+        "preferred_term": "Telmisartan",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "telmisartan"
+      },
+      "trial_uses_amlodipine_and_telmisartan_containing_product": {
+        "conceptId": "444334000",
+        "preferred_term": "Amlodipine- and telmisartan-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "amlodipine_and_telmisartan_containing_product"
+      },
+      "trial_uses_telmisartan_40_mg_oral_tablet": {
+        "conceptId": "318986004",
+        "preferred_term": "Telmisartan 40 mg oral tablet",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "telmisartan_40_mg_oral_tablet"
+      },
+      "trial_uses_telmisartan_80_mg_oral_tablet": {
+        "conceptId": "318987008",
+        "preferred_term": "Telmisartan 80 mg oral tablet",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "telmisartan_80_mg_oral_tablet"
+      },
+      "trial_uses_dihydropyridine_derivative_calcium_channel_blocker": {
+        "conceptId": "406769001",
+        "preferred_term": "Dihydropyridine derivative calcium channel blocker",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "dihydropyridine_derivative_calcium_channel_blocker"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_dihydropyridine_derivative": {
+        "conceptId": "766988001",
+        "preferred_term": "Dihydropyridine derivative",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "dihydropyridine_derivative"
+      },
+      "trial_uses_calcium_channel_blocker": {
+        "conceptId": "373304005",
+        "preferred_term": "Calcium channel blocker",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calcium_channel_blocker"
+      },
+      "trial_uses_pyridine_and_or_pyridine_derivative": {
+        "conceptId": "300067003",
+        "preferred_term": "Pyridine and/or pyridine derivative",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pyridine_and_or_pyridine_derivative"
+      },
+      "trial_uses_cellular_transport_inhibitor": {
+        "conceptId": "771357006",
+        "preferred_term": "Cellular transport inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cellular_transport_inhibitor"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_levamlodipine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_benzimidazole": {
+        "conceptId": "420898009",
+        "preferred_term": "Benzimidazole",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzimidazole"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist": {
+        "conceptId": "372913009",
+        "preferred_term": "Angiotensin II receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist"
+      },
+      "trial_uses_diphenyl": {
+        "conceptId": "34053002",
+        "preferred_term": "Diphenyl",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "diphenyl"
+      },
+      "trial_uses_renin_angiotensin_system_inhibitor": {
+        "conceptId": "866173006",
+        "preferred_term": "Renin-angiotensin system inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "renin_angiotensin_system_inhibitor"
+      },
+      "trial_uses_antihormone": {
+        "conceptId": "103022008",
+        "preferred_term": "Antihormone",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "antihormone"
+      },
+      "trial_uses_heterocyclic_compound": {
+        "conceptId": "116280007",
+        "preferred_term": "Heterocyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "heterocyclic_compound"
+      },
+      "trial_uses_aromatic_hydrocarbon": {
+        "conceptId": "34862004",
+        "preferred_term": "Aromatic hydrocarbon",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "aromatic_hydrocarbon"
+      },
+      "trial_uses_enzyme_inhibitor": {
+        "conceptId": "407312007",
+        "preferred_term": "Enzyme inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor"
+      },
+      "trial_uses_hydrocarbon": {
+        "conceptId": "80382003",
+        "preferred_term": "Hydrocarbon",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrocarbon"
+      },
+      "trial_uses_receptor_antagonist": {
+        "conceptId": "771382006",
+        "preferred_term": "Receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "receptor_antagonist"
+      },
+      "trial_uses_organic_cyclic_compound": {
+        "conceptId": "767844004",
+        "preferred_term": "Organic cyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "organic_cyclic_compound"
+      },
+      "trial_uses_telmisartan_containing_product": {
+        "conceptId": "129487008",
+        "preferred_term": "Telmisartan-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "telmisartan_containing_product"
+      },
+      "trial_uses_amlodipine_containing_product": {
+        "conceptId": "108537001",
+        "preferred_term": "Amlodipine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "amlodipine_containing_product"
+      },
+      "trial_uses_benzimidazole_containing_product": {
+        "conceptId": "764889008",
+        "preferred_term": "Benzimidazole-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzimidazole_containing_product"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist_containing_product": {
+        "conceptId": "96308008",
+        "preferred_term": "Angiotensin II receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_calcium_channel_blocker_containing_product": {
+        "conceptId": "48698004",
+        "preferred_term": "Calcium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calcium_channel_blocker_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_enzyme_inhibitor_containing_product": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_hormone_receptor_antagonist_containing_product": {
+        "conceptId": "327298003",
+        "preferred_term": "Hormone receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone_receptor_antagonist_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_telmisartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_telmisartan_only_product_in_oral_dose_form": {
+        "conceptId": "780579000",
+        "preferred_term": "Telmisartan only product in oral dose form",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan_40_mg_oral_tablet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "telmisartan_only_product_in_oral_dose_form"
+      },
+      "trial_uses_telmisartan_only_product": {
+        "conceptId": "777696003",
+        "preferred_term": "Telmisartan only product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan_40_mg_oral_tablet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "telmisartan_only_product"
+      },
+      "trial_uses_telmisartan_containing_product_in_oral_dose_form": {
+        "conceptId": "768200005",
+        "preferred_term": "Telmisartan-containing product in oral dose form",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan_40_mg_oral_tablet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "telmisartan_containing_product_in_oral_dose_form"
+      },
+      "trial_uses_product_manufactured_as_oral_dose_form": {
+        "conceptId": "440131009",
+        "preferred_term": "Product manufactured as oral dose form",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telmisartan_40_mg_oral_tablet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "product_manufactured_as_oral_dose_form"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "adverse_effect": {
+      "total_variables": 43,
+      "original_variables": 5,
+      "entailed_variables": 38
+    },
+    "active_intervention": {
+      "total_variables": 38,
+      "original_variables": 5,
+      "entailed_variables": 33
+    }
+  }
+}

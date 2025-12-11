@@ -1,0 +1,836 @@
+{
+  "trial_id": "NCT00203450",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_weight_increased_inthefuture": {
+        "conceptId": "262286000",
+        "preferred_term": "Weight increased",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_increased"
+      },
+      "trial_helps_treat_weight_change_finding_inthefuture": {
+        "conceptId": "365921005",
+        "preferred_term": "Weight change finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_increased_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change_finding"
+      },
+      "trial_helps_treat_weight_trend_finding_inthefuture": {
+        "conceptId": "365910001",
+        "preferred_term": "Weight trend finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_increased_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend_finding"
+      },
+      "trial_helps_treat_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_increased_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_bipolar_disorder_inthefuture": {
+        "conceptId": "13746004",
+        "preferred_term": "Bipolar disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bipolar_disorder"
+      },
+      "trial_helps_treat_psychotic_disorder_inthefuture": {
+        "conceptId": "69322001",
+        "preferred_term": "Psychotic disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychotic_disorder"
+      },
+      "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture": {
+        "conceptId": "165172002",
+        "preferred_term": "Diagnostic psychiatric interview",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diagnostic_psychiatric_interview"
+      },
+      "trial_helps_treat_substance_use_disorder_inthefuture": {
+        "conceptId": "1306691007",
+        "preferred_term": "Substance use disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_use_disorder"
+      },
+      "trial_helps_prevent_pregnancy_inthefuture@@uses_barrier_contraception_method": {
+        "conceptId": "225370004",
+        "preferred_term": "Uses barrier contraception method",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture@@uses_barrier_contraception_method",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_helps_prevent_pregnancy_inthefuture@@uses_hormonal_contraception": {
+        "conceptId": "1237404009",
+        "preferred_term": "Uses hormonal contraception",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture@@uses_hormonal_contraception",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_includes_procedure_sterilization_procedure_inthefuture": {
+        "conceptId": "703145006",
+        "preferred_term": "Sterilization procedure",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sterilization_procedure"
+      },
+      "trial_includes_procedure_pregnancy_detection_examination_inthefuture": {
+        "conceptId": "74036000",
+        "preferred_term": "Pregnancy detection examination",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_detection_examination"
+      },
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_disease_of_liver_inthefuture": {
+        "conceptId": "235856003",
+        "preferred_term": "Disease of liver",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_liver"
+      },
+      "trial_helps_treat_acute_intermittent_porphyria_inthefuture": {
+        "conceptId": "234422006",
+        "preferred_term": "Acute intermittent porphyria",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_intermittent_porphyria"
+      },
+      "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture": {
+        "conceptId": "124134002",
+        "preferred_term": "Deficiency of glucose-6-phosphate dehydrogenase",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "deficiency_of_glucose_6_phosphate_dehydrogenase"
+      },
+      "trial_helps_treat_hemolytic_anemia_inthefuture": {
+        "conceptId": "61261009",
+        "preferred_term": "Hemolytic anemia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemolytic_anemia"
+      },
+      "trial_helps_treat_systemic_disease_inthefuture": {
+        "conceptId": "56019007",
+        "preferred_term": "Systemic disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "systemic_disease"
+      },
+      "trial_helps_treat_mood_disorder_of_manic_type_inthefuture": {
+        "conceptId": "21071000119101",
+        "preferred_term": "Mood disorder of manic type",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bipolar_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mood_disorder_of_manic_type"
+      },
+      "trial_helps_treat_mood_disorder_inthefuture": {
+        "conceptId": "46206005",
+        "preferred_term": "Mood disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bipolar_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mood_disorder"
+      },
+      "trial_helps_treat_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bipolar_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_helps_diagnose_diagnostic_psychology_inthefuture": {
+        "conceptId": "165170005",
+        "preferred_term": "Diagnostic psychology",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diagnostic_psychology"
+      },
+      "trial_helps_diagnose_psychiatric_interview_and_evaluation_inthefuture": {
+        "conceptId": "10197000",
+        "preferred_term": "Psychiatric interview and evaluation",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychiatric_interview_and_evaluation"
+      },
+      "trial_helps_diagnose_psychologic_and_or_psychiatric_procedure_and_or_service_inthefuture": {
+        "conceptId": "108310004",
+        "preferred_term": "Psychologic AND/OR psychiatric procedure AND/OR service",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychologic_and_or_psychiatric_procedure_and_or_service"
+      },
+      "trial_helps_diagnose_psychiatric_procedure_interview_and_or_consultation_inthefuture": {
+        "conceptId": "108311000",
+        "preferred_term": "Psychiatric procedure, interview AND/OR consultation",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychiatric_procedure_interview_and_or_consultation"
+      },
+      "trial_helps_diagnose_psychiatry_procedure_or_service_inthefuture": {
+        "conceptId": "24642003",
+        "preferred_term": "Psychiatry procedure or service",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychiatry_procedure_or_service"
+      },
+      "trial_helps_diagnose_provider_specific_procedure_inthefuture": {
+        "conceptId": "127777001",
+        "preferred_term": "Provider-specific procedure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_diagnostic_psychiatric_interview_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "provider_specific_procedure"
+      },
+      "trial_helps_prevent_uses_contraception_inthefuture@@uses_barrier_contraception_method": {
+        "conceptId": "13197004",
+        "preferred_term": "Uses contraception",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_pregnancy_inthefuture@@uses_barrier_contraception_method",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture@@uses_barrier_contraception_method",
+        "entity_canonical_form": "uses_contraception"
+      },
+      "trial_helps_prevent_uses_contraception_inthefuture@@uses_hormonal_contraception": {
+        "conceptId": "13197004",
+        "preferred_term": "Uses contraception",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_pregnancy_inthefuture@@uses_hormonal_contraception",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture@@uses_hormonal_contraception",
+        "entity_canonical_form": "uses_contraception"
+      },
+      "trial_includes_procedure_procedure_on_genitourinary_system_inthefuture": {
+        "conceptId": "118674002",
+        "preferred_term": "Procedure on genitourinary system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_sterilization_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_genitourinary_system"
+      },
+      "trial_includes_procedure_procedure_on_trunk_inthefuture": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_sterilization_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_includes_procedure_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_sterilization_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_includes_procedure_procedure_on_body_region_inthefuture": {
+        "conceptId": "771329004",
+        "preferred_term": "Procedure on body region",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_sterilization_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_region"
+      },
+      "trial_includes_procedure_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_sterilization_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_includes_procedure_procedure_related_to_reproduction_inthefuture": {
+        "conceptId": "773261007",
+        "preferred_term": "Procedure related to reproduction",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_pregnancy_detection_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_related_to_reproduction"
+      },
+      "trial_includes_procedure_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_pregnancy_detection_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_includes_procedure_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_pregnancy_detection_examination_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_treat_disorder_of_liver_and_or_biliary_tract_inthefuture": {
+        "conceptId": "1290917001",
+        "preferred_term": "Disorder of liver and/or biliary tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disease_of_liver_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_liver_and_or_biliary_tract"
+      },
+      "trial_helps_treat_disorder_of_abdomen_inthefuture": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disease_of_liver_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_helps_treat_disorder_of_digestive_organ_inthefuture": {
+        "conceptId": "76712006",
+        "preferred_term": "Disorder of digestive organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disease_of_liver_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_digestive_organ"
+      },
+      "trial_helps_treat_disorder_of_abdominopelvic_segment_of_trunk_inthefuture": {
+        "conceptId": "822988000",
+        "preferred_term": "Disorder of abdominopelvic segment of trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disease_of_liver_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdominopelvic_segment_of_trunk"
+      },
+      "trial_helps_treat_disorder_of_digestive_system_inthefuture": {
+        "conceptId": "53619000",
+        "preferred_term": "Disorder of digestive system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_disease_of_liver_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_digestive_system"
+      },
+      "trial_helps_treat_porphyria_inthefuture": {
+        "conceptId": "418470004",
+        "preferred_term": "Porphyria",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "porphyria"
+      },
+      "trial_helps_treat_porphobilinogen_deaminase_deficiency_inthefuture": {
+        "conceptId": "276263005",
+        "preferred_term": "Porphobilinogen deaminase deficiency",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "porphobilinogen_deaminase_deficiency"
+      },
+      "trial_helps_treat_autosomal_dominant_hereditary_disorder_inthefuture": {
+        "conceptId": "11164009",
+        "preferred_term": "Autosomal dominant hereditary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autosomal_dominant_hereditary_disorder"
+      },
+      "trial_helps_treat_disorder_of_porphyrin_metabolism_inthefuture": {
+        "conceptId": "29094004",
+        "preferred_term": "Disorder of porphyrin metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_porphyrin_metabolism"
+      },
+      "trial_helps_treat_autosomal_hereditary_disorder_inthefuture": {
+        "conceptId": "1899006",
+        "preferred_term": "Autosomal hereditary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autosomal_hereditary_disorder"
+      },
+      "trial_helps_treat_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_treat_hereditary_disease_inthefuture": {
+        "conceptId": "32895009",
+        "preferred_term": "Hereditary disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_intermittent_porphyria_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_disease"
+      },
+      "trial_helps_treat_erythrocyte_enzyme_deficiency_inthefuture": {
+        "conceptId": "234401000",
+        "preferred_term": "Erythrocyte enzyme deficiency",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "erythrocyte_enzyme_deficiency"
+      },
+      "trial_helps_treat_specific_enzyme_deficiency_inthefuture": {
+        "conceptId": "129456006",
+        "preferred_term": "Specific enzyme deficiency",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "specific_enzyme_deficiency"
+      },
+      "trial_helps_treat_red_blood_cell_disorder_inthefuture": {
+        "conceptId": "38292009",
+        "preferred_term": "Red blood cell disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "red_blood_cell_disorder"
+      },
+      "trial_helps_treat_enzymopathy_inthefuture": {
+        "conceptId": "78548001",
+        "preferred_term": "Enzymopathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "enzymopathy"
+      },
+      "trial_helps_treat_disorder_of_cellular_component_of_blood_inthefuture": {
+        "conceptId": "414022008",
+        "preferred_term": "Disorder of cellular component of blood",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cellular_component_of_blood"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_deficiency_of_glucose_6_phosphate_dehydrogenase_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_anemia_inthefuture": {
+        "conceptId": "271737000",
+        "preferred_term": "Anemia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hemolytic_anemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anemia"
+      },
+      "trial_helps_treat_hemolytic_disorder_inthefuture": {
+        "conceptId": "128086004",
+        "preferred_term": "Hemolytic disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hemolytic_anemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemolytic_disorder"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_body_mass_index_inthefuture": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_measures_change_in_weight_decreased_inthefuture": {
+        "conceptId": "262285001",
+        "preferred_term": "Weight decreased",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_decreased"
+      },
+      "trial_measures_change_in_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_nutritional_status_inthefuture": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_measures_change_in_nutritional_observable_inthefuture": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_weight_change_finding_inthefuture": {
+        "conceptId": "365921005",
+        "preferred_term": "Weight change finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_decreased_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change_finding"
+      },
+      "trial_measures_change_in_weight_trend_finding_inthefuture": {
+        "conceptId": "365910001",
+        "preferred_term": "Weight trend finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_decreased_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend_finding"
+      },
+      "trial_measures_change_in_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_decreased_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      }
+    },
+    "adverse_effect": {
+      "trial_has_side_effect_adverse_incident_outcome_unknown_inthefuture": {
+        "conceptId": "405533003",
+        "preferred_term": "Adverse incident outcome",
+        "is_original": true,
+        "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "adverse_incident_outcome"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_zonisamide_containing_product": {
+        "conceptId": "398762003",
+        "preferred_term": "Zonisamide-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "zonisamide_containing_product"
+      },
+      "trial_uses_benzisoxazole_derivative_containing_product": {
+        "conceptId": "764879009",
+        "preferred_term": "Benzisoxazole derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_zonisamide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzisoxazole_derivative_containing_product"
+      },
+      "trial_uses_sulfonamide_containing_product": {
+        "conceptId": "763875007",
+        "preferred_term": "Sulfonamide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_zonisamide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sulfonamide_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_zonisamide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_zonisamide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_sulfur_and_or_sulfur_compound_containing_product": {
+        "conceptId": "768610006",
+        "preferred_term": "Sulfur and/or sulfur compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_zonisamide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sulfur_and_or_sulfur_compound_containing_product"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_zonisamide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_test_control_inthefuture": {
+        "conceptId": "386095009",
+        "preferred_term": "Test control",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "test_control"
+      },
+      "trial_uses_control_diagnostic_substance_inthefuture": {
+        "conceptId": "373782009",
+        "preferred_term": "Diagnostic substance",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_test_control_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diagnostic_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "secondary_goal": {
+      "total_variables": 53,
+      "original_variables": 14,
+      "entailed_variables": 39
+    },
+    "endpoint": {
+      "total_variables": 10,
+      "original_variables": 2,
+      "entailed_variables": 8
+    },
+    "adverse_effect": {
+      "total_variables": 1,
+      "original_variables": 1,
+      "entailed_variables": 0
+    },
+    "active_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    },
+    "comparator_intervention": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    }
+  }
+}

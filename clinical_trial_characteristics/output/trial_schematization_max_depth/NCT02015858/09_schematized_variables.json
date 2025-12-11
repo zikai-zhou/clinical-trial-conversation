@@ -1,0 +1,56 @@
+{
+  "trial_id": "NCT02015858",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_rate_of_pain_inthefuture1hour": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1hour",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_rate_of_pain_sensation_finding_inthefuture1hour": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_pain_inthefuture1hour",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1hour",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_measures_rate_of_sensory_nervous_system_finding_inthefuture1hour": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_pain_inthefuture1hour",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1hour",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_measures_rate_of_neurological_finding_inthefuture1hour": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_pain_inthefuture1hour",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1hour",
+        "entity_canonical_form": "neurological_finding"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

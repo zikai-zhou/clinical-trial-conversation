@@ -1,0 +1,461 @@
+{
+  "trial_id": "NCT00683813",
+  "original_variables": [
+    "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture4months",
+    "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+    "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+    "trial_measures_incidence_of_hypertensive_disorder_inthefuture4months",
+    "trial_measures_incidence_of_obesity_inthefuture4months",
+    "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+    "trial_measures_patient_reported_healthy_diet_inthefuture4months",
+    "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+    "trial_uses_cardiac_rehabilitation"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_uses_cardiovascular_rehabilitation_procedure",
+      "base_name": "trial_uses_cardiovascular_rehabilitation_procedure",
+      "conceptId": "49763002",
+      "preferred_term": "Cardiovascular rehabilitation procedure",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_cardiovascular_care",
+      "base_name": "trial_uses_cardiovascular_care",
+      "conceptId": "718348005",
+      "preferred_term": "Cardiovascular care",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_cardiac_care",
+      "base_name": "trial_uses_cardiac_care",
+      "conceptId": "385715006",
+      "preferred_term": "Cardiac care",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_by_site",
+      "base_name": "trial_uses_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_therapy",
+      "base_name": "trial_uses_therapy",
+      "conceptId": "276239002",
+      "preferred_term": "Therapy",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_regimes_and_therapies",
+      "base_name": "trial_uses_regimes_and_therapies",
+      "conceptId": "243120004",
+      "preferred_term": "Regimes and therapies",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_care_regime",
+      "base_name": "trial_uses_care_regime",
+      "conceptId": "225365006",
+      "preferred_term": "Care regime",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_cardiovascular_system",
+      "base_name": "trial_uses_procedure_on_cardiovascular_system",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_body_system",
+      "base_name": "trial_uses_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_rehabilitation_therapy",
+      "base_name": "trial_uses_rehabilitation_therapy",
+      "conceptId": "52052004",
+      "preferred_term": "Rehabilitation therapy",
+      "source_variable": "trial_uses_cardiac_rehabilitation",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture4months",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart_4months",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture4months",
+      "base_name": "trial_helps_treat_injury_of_heart_4months",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture4months",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ_4months",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture4months",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_4months",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture4months",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_4months",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture4months",
+      "base_name": "trial_helps_treat_disorder_of_body_system_4months",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture4months",
+      "base_name": "trial_helps_treat_cardiovascular_injury_4months",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture4months",
+      "base_name": "trial_helps_treat_chest_injury_4months",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture4months",
+      "base_name": "trial_helps_treat_disorder_of_trunk_4months",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture4months",
+      "base_name": "trial_helps_treat_disorder_of_thorax_4months",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture4months",
+      "base_name": "trial_helps_treat_injury_of_internal_organ_4months",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture4months",
+      "base_name": "trial_helps_treat_disease_4months",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture4months",
+      "base_name": "trial_helps_treat_heart_disease_4months",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture4months",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system_4months",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture4months",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum_4months",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture4months",
+      "base_name": "trial_helps_treat_injury_of_trunk_4months",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_dietary_finding_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_dietary_finding_4months",
+      "conceptId": "41829006",
+      "preferred_term": "Dietary finding",
+      "source_variable": "trial_measures_patient_reported_healthy_diet_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_nutritional_finding_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_nutritional_finding_4months",
+      "conceptId": "300893006",
+      "preferred_term": "Nutritional finding",
+      "source_variable": "trial_measures_patient_reported_healthy_diet_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_tobacco_use_and_exposure_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_tobacco_use_and_exposure_4months",
+      "conceptId": "229819007",
+      "preferred_term": "Tobacco use and exposure",
+      "source_variable": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_behavior_observable_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_behavior_observable_4months",
+      "conceptId": "363896009",
+      "preferred_term": "Behavior observable",
+      "source_variable": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_mental_state_behavior_psychosocial_function_observable_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_mental_state_behavior_psychosocial_function_observable_4months",
+      "conceptId": "363870007",
+      "preferred_term": "Mental state, behavior / psychosocial function observable",
+      "source_variable": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_clinical_history_examination_observable_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_clinical_history_examination_observable_4months",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_patient_reported_health_related_behavior_inthefuture4months",
+      "base_name": "trial_measures_patient_reported_health_related_behavior_4months",
+      "conceptId": "228272008",
+      "preferred_term": "Health-related behavior",
+      "source_variable": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_hyperlipidemia_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_hyperlipidemia_4months",
+      "conceptId": "55822004",
+      "preferred_term": "Hyperlipidemia",
+      "source_variable": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_lipoprotein_storage_and_metabolism_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_lipoprotein_storage_and_metabolism_4months",
+      "conceptId": "238037008",
+      "preferred_term": "Disorder of lipoprotein storage and metabolism",
+      "source_variable": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_metabolic_disease_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_metabolic_disease_4months",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "source_variable": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disease_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disease_4months",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_lipoprotein_and_or_lipid_metabolism_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_lipoprotein_and_or_lipid_metabolism_4months",
+      "conceptId": "48286001",
+      "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+      "source_variable": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_4months",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_incidence_of_hypertensive_disorder_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_body_system_4months",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_incidence_of_hypertensive_disorder_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_diabetes_mellitus_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_diabetes_mellitus_4months",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_endocrine_system_4months",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_glucose_metabolism_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_glucose_metabolism_4months",
+      "conceptId": "126877002",
+      "preferred_term": "Disorder of glucose metabolism",
+      "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture4months",
+      "base_name": "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_4months",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 9,
+    "entailed_count": 44,
+    "total_count": 53
+  }
+}

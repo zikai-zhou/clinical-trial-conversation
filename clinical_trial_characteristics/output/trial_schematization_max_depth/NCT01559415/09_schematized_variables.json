@@ -1,0 +1,161 @@
+{
+  "trial_id": "NCT01559415",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_overweight_inthefuture": {
+        "conceptId": "238131007",
+        "preferred_term": "Overweight",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "overweight"
+      },
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_weight_loss_inthefuture": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_helps_treat_high_body_weight_inthefuture": {
+        "conceptId": "840358001",
+        "preferred_term": "High body weight",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "high_body_weight"
+      },
+      "trial_helps_treat_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      },
+      "trial_helps_treat_body_measurement_finding_inthefuture": {
+        "conceptId": "365605003",
+        "preferred_term": "Body measurement finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measurement_finding"
+      },
+      "trial_helps_treat_weight_loss_amount_inthefuture": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_helps_treat_weight_change_inthefuture": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_helps_treat_weight_trend_inthefuture": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_measures_change_in_weight_loss_inthefuture": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_measures_change_in_weight_loss_amount_inthefuture": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_measures_change_in_weight_change_inthefuture": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_measures_change_in_weight_trend_inthefuture": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 9,
+      "original_variables": 3,
+      "entailed_variables": 6
+    },
+    "endpoint": {
+      "total_variables": 5,
+      "original_variables": 2,
+      "entailed_variables": 3
+    }
+  }
+}

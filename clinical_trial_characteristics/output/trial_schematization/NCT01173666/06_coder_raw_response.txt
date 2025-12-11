@@ -1,0 +1,181 @@
+[
+  {
+    "variable_name": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "renal_artery_stenosis",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Renal artery stenosis",
+    "conceptId": "302233006",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_uses_insertion_of_renal_artery_stent",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "insertion_of_renal_artery_stent"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Insertion of renal artery stent",
+    "conceptId": "414512008",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_uses_medical_therapy",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "medical_therapy"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Medical therapy",
+    "conceptId": "243121000",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_uses_control_medical_therapy_inthefuture",
+    "template": "trial_uses_control_{control_type_entity}_{timeframe}",
+    "slot_values": {
+      "control_type_entity": "medical_therapy",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Medical therapy",
+    "conceptId": "243121000",
+    "context_role": "comparator_intervention"
+  },
+  {
+    "variable_name": "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years",
+    "template": "trial_measures_rate_of_{event_entity}_{timeframe}",
+    "slot_values": {
+      "event_entity": "cardiovascular_morbidity",
+      "timeframe": "inthefuture5years"
+    },
+    "timeframe": "inthefuture5years",
+    "likelihood": "",
+    "preferred_term": "Cardiovascular morbidity",
+    "conceptId": "397893009",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "ischemic_heart_disease",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Ischemic heart disease",
+    "conceptId": "414545008",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_single_functional_kidney_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "single_functional_kidney",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Single functional kidney",
+    "conceptId": "880055007",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "severe_aortic_valve_stenosis",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Severe aortic valve stenosis",
+    "conceptId": "836482000",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_aortic_aneurysm_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "aortic_aneurysm",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Aortic aneurysm",
+    "conceptId": "67362008",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_left_ventricular_hypertrophy_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "left_ventricular_hypertrophy",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Left ventricular hypertrophy",
+    "conceptId": "55827005",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+    "template": "trial_measures_change_in_{biomarker_entity}_{timeframe}",
+    "slot_values": {
+      "biomarker_entity": "left_ventricular_mass",
+      "timeframe": "inthefuture1year"
+    },
+    "timeframe": "inthefuture1year",
+    "likelihood": "",
+    "preferred_term": "Left ventricular mass",
+    "conceptId": "373941003",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_measures_change_in_renal_function_inthefuture5years",
+    "template": "trial_measures_change_in_{biomarker_entity}_{timeframe}",
+    "slot_values": {
+      "biomarker_entity": "renal_function",
+      "timeframe": "inthefuture5years"
+    },
+    "timeframe": "inthefuture5years",
+    "likelihood": "",
+    "preferred_term": "Renal function",
+    "conceptId": "11953005",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_uses_drug_therapy",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "drug_therapy"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Drug therapy",
+    "conceptId": "416608005",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_uses_control_drug_therapy_inthefuture",
+    "template": "trial_uses_control_{control_type_entity}_{timeframe}",
+    "slot_values": {
+      "control_type_entity": "drug_therapy",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Drug therapy",
+    "conceptId": "416608005",
+    "context_role": "comparator_intervention"
+  }
+]

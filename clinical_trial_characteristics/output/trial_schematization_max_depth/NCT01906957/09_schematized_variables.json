@@ -1,0 +1,673 @@
+{
+  "trial_id": "NCT01906957",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_improve_cognitive_function_finding_inthefuture": {
+        "conceptId": "373930000",
+        "preferred_term": "Cognitive function finding",
+        "is_original": true,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cognitive_function_finding"
+      },
+      "trial_helps_improve_quality_of_life_in_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_cognitive_function_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture": {
+        "conceptId": "718059008",
+        "preferred_term": "Cerebral oxygen saturation",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebral_oxygen_saturation"
+      },
+      "trial_helps_monitor_cardiac_output_inthefuture": {
+        "conceptId": "82799009",
+        "preferred_term": "Cardiac output",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_output"
+      },
+      "trial_helps_monitor_hemoglobin_saturation_with_oxygen_inthefuture": {
+        "conceptId": "103228002",
+        "preferred_term": "Hemoglobin saturation with oxygen",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemoglobin_saturation_with_oxygen"
+      },
+      "trial_helps_monitor_oxygenation_observable_inthefuture": {
+        "conceptId": "736015003",
+        "preferred_term": "Oxygenation observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "oxygenation_observable"
+      },
+      "trial_helps_monitor_procedure_related_observable_inthefuture": {
+        "conceptId": "416342005",
+        "preferred_term": "Procedure related observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_related_observable"
+      },
+      "trial_helps_monitor_anesthetic_observable_inthefuture": {
+        "conceptId": "364676005",
+        "preferred_term": "Anesthetic observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anesthetic_observable"
+      },
+      "trial_helps_monitor_respiratory_observable_inthefuture": {
+        "conceptId": "364048003",
+        "preferred_term": "Respiratory observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_observable"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_monitor_hematologic_function_inthefuture": {
+        "conceptId": "86084001",
+        "preferred_term": "Hematologic function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cerebral_oxygen_saturation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hematologic_function"
+      },
+      "trial_helps_monitor_left_ventricular_function_inthefuture": {
+        "conceptId": "250907009",
+        "preferred_term": "Left ventricular function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "left_ventricular_function"
+      },
+      "trial_helps_monitor_feature_of_entity_inthefuture": {
+        "conceptId": "414237002",
+        "preferred_term": "Feature of entity",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_entity"
+      },
+      "trial_helps_monitor_feature_of_anatomical_entity_inthefuture": {
+        "conceptId": "414236006",
+        "preferred_term": "Feature of anatomical entity",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_anatomical_entity"
+      },
+      "trial_helps_monitor_feature_of_left_ventricle_inthefuture": {
+        "conceptId": "364080001",
+        "preferred_term": "Feature of left ventricle",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "feature_of_left_ventricle"
+      },
+      "trial_helps_monitor_cardiac_feature_inthefuture": {
+        "conceptId": "364072008",
+        "preferred_term": "Cardiac feature",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_feature"
+      },
+      "trial_helps_monitor_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_helps_monitor_cardiac_function_inthefuture": {
+        "conceptId": "86185002",
+        "preferred_term": "Cardiac function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_function"
+      },
+      "trial_helps_monitor_cardiovascular_function_inthefuture": {
+        "conceptId": "70337006",
+        "preferred_term": "Cardiovascular function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cardiac_output_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_function"
+      }
+    },
+    "endpoint": {
+      "trial_measures_score_on_cognitive_function_finding_inthefuture3months": {
+        "conceptId": "373930000",
+        "preferred_term": "Cognitive function finding",
+        "is_original": true,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cognitive_function_finding"
+      },
+      "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months": {
+        "conceptId": "718059008",
+        "preferred_term": "Cerebral oxygen saturation",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cerebral_oxygen_saturation"
+      },
+      "trial_measures_change_in_cardiac_output_inthefuture3months": {
+        "conceptId": "82799009",
+        "preferred_term": "Cardiac output",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiac_output"
+      },
+      "trial_measures_incidence_of_metabolic_syndrome_x_inthefuture": {
+        "conceptId": "237602007",
+        "preferred_term": "Metabolic syndrome X",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_syndrome_x"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_heart_failure_inthefuture": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_measures_score_on_functional_finding_inthefuture3months": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_cognitive_function_finding_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_measures_change_in_hemoglobin_saturation_with_oxygen_inthefuture3months": {
+        "conceptId": "103228002",
+        "preferred_term": "Hemoglobin saturation with oxygen",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "hemoglobin_saturation_with_oxygen"
+      },
+      "trial_measures_change_in_oxygenation_observable_inthefuture3months": {
+        "conceptId": "736015003",
+        "preferred_term": "Oxygenation observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "oxygenation_observable"
+      },
+      "trial_measures_change_in_procedure_related_observable_inthefuture3months": {
+        "conceptId": "416342005",
+        "preferred_term": "Procedure related observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "procedure_related_observable"
+      },
+      "trial_measures_change_in_anesthetic_observable_inthefuture3months": {
+        "conceptId": "364676005",
+        "preferred_term": "Anesthetic observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "anesthetic_observable"
+      },
+      "trial_measures_change_in_respiratory_observable_inthefuture3months": {
+        "conceptId": "364048003",
+        "preferred_term": "Respiratory observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "respiratory_observable"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture3months": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_function_inthefuture3months": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_change_in_hematologic_function_inthefuture3months": {
+        "conceptId": "86084001",
+        "preferred_term": "Hematologic function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cerebral_oxygen_saturation_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "hematologic_function"
+      },
+      "trial_measures_change_in_left_ventricular_function_inthefuture3months": {
+        "conceptId": "250907009",
+        "preferred_term": "Left ventricular function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "left_ventricular_function"
+      },
+      "trial_measures_change_in_feature_of_entity_inthefuture3months": {
+        "conceptId": "414237002",
+        "preferred_term": "Feature of entity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "feature_of_entity"
+      },
+      "trial_measures_change_in_feature_of_anatomical_entity_inthefuture3months": {
+        "conceptId": "414236006",
+        "preferred_term": "Feature of anatomical entity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "feature_of_anatomical_entity"
+      },
+      "trial_measures_change_in_feature_of_left_ventricle_inthefuture3months": {
+        "conceptId": "364080001",
+        "preferred_term": "Feature of left ventricle",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "feature_of_left_ventricle"
+      },
+      "trial_measures_change_in_cardiac_feature_inthefuture3months": {
+        "conceptId": "364072008",
+        "preferred_term": "Cardiac feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiac_feature"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture3months": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_change_in_cardiac_function_inthefuture3months": {
+        "conceptId": "86185002",
+        "preferred_term": "Cardiac function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiac_function"
+      },
+      "trial_measures_change_in_cardiovascular_function_inthefuture3months": {
+        "conceptId": "70337006",
+        "preferred_term": "Cardiovascular function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cardiac_output_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "cardiovascular_function"
+      },
+      "trial_measures_incidence_of_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metabolic_syndrome_x_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_measures_incidence_of_disease_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metabolic_syndrome_x_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_incidence_of_chest_injury_inthefuture": {
+        "conceptId": "262525000",
+        "preferred_term": "Chest injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_trunk_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_injury_of_internal_organ_inthefuture": {
+        "conceptId": "105612003",
+        "preferred_term": "Injury of internal organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_internal_organ"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_incidence_of_injury_of_trunk_inthefuture": {
+        "conceptId": "48125009",
+        "preferred_term": "Injury of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    },
+    "secondary_goal": {
+      "total_variables": 18,
+      "original_variables": 2,
+      "entailed_variables": 16
+    },
+    "endpoint": {
+      "total_variables": 41,
+      "original_variables": 6,
+      "entailed_variables": 35
+    }
+  }
+}

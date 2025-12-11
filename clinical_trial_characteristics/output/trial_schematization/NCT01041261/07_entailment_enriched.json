@@ -1,0 +1,3145 @@
+{
+  "trial_id": "NCT01041261",
+  "original_count": 14,
+  "enriched_count": 120,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "conceptId": "430715008",
+      "preferred_term": "Bariatric operative procedure",
+      "fully_specified_name": "Bariatric operative procedure (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "bariatric_operative_procedure",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "107907001",
+          "preferred_term": "Operative procedure on digestive system",
+          "fully_specified_name": "Operative procedure on digestive system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "387713003",
+          "preferred_term": "Surgical procedure",
+          "fully_specified_name": "Surgical procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118673008",
+          "preferred_term": "Procedure on digestive system",
+          "fully_specified_name": "Procedure on digestive system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "107907001",
+          "preferred_term": "Operative procedure on digestive system",
+          "fully_specified_name": "Operative procedure on digestive system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_body_composition_inthefuture",
+      "conceptId": "68592003",
+      "preferred_term": "Body composition",
+      "fully_specified_name": "Body composition (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_composition",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "363810004",
+          "preferred_term": "Body composition measure",
+          "fully_specified_name": "Body composition measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363810004",
+          "preferred_term": "Body composition measure",
+          "fully_specified_name": "Body composition measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363789004",
+          "preferred_term": "General characteristic of patient",
+          "fully_specified_name": "General characteristic of patient (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "conceptId": "405152002",
+      "preferred_term": "Quality of life satisfaction",
+      "fully_specified_name": "Quality of life satisfaction (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "quality_of_life_satisfaction",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "363800008",
+          "preferred_term": "General wellbeing",
+          "fully_specified_name": "General wellbeing (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "406221003",
+          "preferred_term": "Health status",
+          "fully_specified_name": "Health status (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363910003",
+          "preferred_term": "Characteristic of psychosocial functioning",
+          "fully_specified_name": "Characteristic of psychosocial functioning (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363870007",
+          "preferred_term": "Mental state, behavior / psychosocial function observable",
+          "fully_specified_name": "Mental state, behavior / psychosocial function observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363800008",
+          "preferred_term": "General wellbeing",
+          "fully_specified_name": "General wellbeing (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "285231000",
+          "preferred_term": "Mental function",
+          "fully_specified_name": "Mental function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "278844005",
+          "preferred_term": "General clinical state",
+          "fully_specified_name": "General clinical state (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "246464006",
+          "preferred_term": "Function",
+          "fully_specified_name": "Function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "18373002",
+          "preferred_term": "Nervous system function",
+          "fully_specified_name": "Nervous system function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "3850002",
+          "preferred_term": "Psychological function",
+          "fully_specified_name": "Psychological function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "conceptId": "278040002",
+      "preferred_term": "Loss of hair",
+      "fully_specified_name": "Loss of hair (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "loss_of_hair",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "297999005",
+          "preferred_term": "Finding of hair growth",
+          "fully_specified_name": "Finding of hair growth (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "415531008",
+          "preferred_term": "Skin AND/OR mucosa finding",
+          "fully_specified_name": "Skin AND/OR mucosa finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "297999005",
+          "preferred_term": "Finding of hair growth",
+          "fully_specified_name": "Finding of hair growth (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248402002",
+          "preferred_term": "General finding of soft tissue",
+          "fully_specified_name": "General finding of soft tissue (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "247522004",
+          "preferred_term": "Hair finding",
+          "fully_specified_name": "Hair finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106077005",
+          "preferred_term": "Integumentary system finding",
+          "fully_specified_name": "Integumentary system finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106076001",
+          "preferred_term": "Skin finding",
+          "fully_specified_name": "Skin finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_resting_energy_expenditure_inthefuture",
+      "conceptId": "1285369003",
+      "preferred_term": "Resting energy expenditure",
+      "fully_specified_name": "Resting energy expenditure (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "resting_energy_expenditure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "251833007",
+          "preferred_term": "Energy expenditure",
+          "fully_specified_name": "Energy expenditure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "406202006",
+          "preferred_term": "Energy observable",
+          "fully_specified_name": "Energy observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "364392006",
+          "preferred_term": "Metabolic observable",
+          "fully_specified_name": "Metabolic observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "359755007",
+          "preferred_term": "Energy / stamina",
+          "fully_specified_name": "Energy / stamina (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "251833007",
+          "preferred_term": "Energy expenditure",
+          "fully_specified_name": "Energy expenditure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_morbid_obesity_inthefuture",
+      "conceptId": "238136002",
+      "preferred_term": "Morbid obesity",
+      "fully_specified_name": "Morbid obesity (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "morbid_obesity",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "414916001",
+          "preferred_term": "Obesity",
+          "fully_specified_name": "Obesity (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414916001",
+          "preferred_term": "Obesity",
+          "fully_specified_name": "Obesity (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365605003",
+          "preferred_term": "Body measurement finding",
+          "fully_specified_name": "Body measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "107647005",
+          "preferred_term": "Weight finding",
+          "fully_specified_name": "Weight finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "conceptId": "708983005",
+      "preferred_term": "Laparoscopic bypass of stomach",
+      "fully_specified_name": "Laparoscopic bypass of stomach (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "laparoscopic_bypass_of_stomach",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "442338001",
+          "preferred_term": "Bypass of stomach",
+          "fully_specified_name": "Bypass of stomach (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "73632009",
+          "preferred_term": "Laparoscopy",
+          "fully_specified_name": "Laparoscopy (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "771329004",
+          "preferred_term": "Procedure on body region",
+          "fully_specified_name": "Procedure on body region (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "442338001",
+          "preferred_term": "Bypass of stomach",
+          "fully_specified_name": "Bypass of stomach (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "423827005",
+          "preferred_term": "Endoscopy",
+          "fully_specified_name": "Endoscopy (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "410614008",
+          "preferred_term": "Construction",
+          "fully_specified_name": "Construction (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "387713003",
+          "preferred_term": "Surgical procedure",
+          "fully_specified_name": "Surgical procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "386621005",
+          "preferred_term": "Operation on gastrointestinal tract",
+          "fully_specified_name": "Operation on gastrointestinal tract (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "384719006",
+          "preferred_term": "Procedure on gastrointestinal tract",
+          "fully_specified_name": "Procedure on gastrointestinal tract (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "359722002",
+          "preferred_term": "Upper gastrointestinal operation",
+          "fully_specified_name": "Upper gastrointestinal operation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "359718007",
+          "preferred_term": "Upper digestive tract operation",
+          "fully_specified_name": "Upper digestive tract operation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "359715005",
+          "preferred_term": "Upper gastrointestinal procedure",
+          "fully_specified_name": "Upper gastrointestinal procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "315306007",
+          "preferred_term": "Examination by method",
+          "fully_specified_name": "Examination by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "280478004",
+          "preferred_term": "Gastrointestinal and digestive anastomosis",
+          "fully_specified_name": "Gastrointestinal and digestive anastomosis (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "274026006",
+          "preferred_term": "Gastrointestinal anastomosis procedure",
+          "fully_specified_name": "Gastrointestinal anastomosis procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "225162003",
+          "preferred_term": "Examination of abdomen",
+          "fully_specified_name": "Examination of abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "177853001",
+          "preferred_term": "Abdominal wall procedure",
+          "fully_specified_name": "Abdominal wall procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128400002",
+          "preferred_term": "Anastomosis of stomach",
+          "fully_specified_name": "Anastomosis of stomach (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "120173009",
+          "preferred_term": "Repair of abdomen",
+          "fully_specified_name": "Repair of abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "119593002",
+          "preferred_term": "Repair of trunk",
+          "fully_specified_name": "Repair of trunk (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "119580007",
+          "preferred_term": "Trunk incision",
+          "fully_specified_name": "Trunk incision (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118830002",
+          "preferred_term": "Procedure on stomach",
+          "fully_specified_name": "Procedure on stomach (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118826000",
+          "preferred_term": "Procedure on digestive tract",
+          "fully_specified_name": "Procedure on digestive tract (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118821005",
+          "preferred_term": "Procedure on digestive organ",
+          "fully_specified_name": "Procedure on digestive organ (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118717007",
+          "preferred_term": "Procedure on organ",
+          "fully_specified_name": "Procedure on organ (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118698009",
+          "preferred_term": "Procedure on abdomen",
+          "fully_specified_name": "Procedure on abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "118694006",
+          "preferred_term": "Procedure on trunk",
+          "fully_specified_name": "Procedure on trunk (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118673008",
+          "preferred_term": "Procedure on digestive system",
+          "fully_specified_name": "Procedure on digestive system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118153004",
+          "preferred_term": "Gastrointestinal tract repair",
+          "fully_specified_name": "Gastrointestinal tract repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "112978005",
+          "preferred_term": "Incision of abdominal wall",
+          "fully_specified_name": "Incision of abdominal wall (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "108217004",
+          "preferred_term": "Interview, history AND/OR physical examination",
+          "fully_specified_name": "Interview, history AND/OR physical examination (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "108191006",
+          "preferred_term": "Endoscopy of abdomen",
+          "fully_specified_name": "Endoscopy of abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "108188006",
+          "preferred_term": "Abdomen incision",
+          "fully_specified_name": "Abdomen incision (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "107957009",
+          "preferred_term": "Operative procedure on digestive organ",
+          "fully_specified_name": "Operative procedure on digestive organ (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "107907001",
+          "preferred_term": "Operative procedure on digestive system",
+          "fully_specified_name": "Operative procedure on digestive system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "78817002",
+          "preferred_term": "Construction of anastomosis",
+          "fully_specified_name": "Construction of anastomosis (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "74943008",
+          "preferred_term": "Operation on trunk",
+          "fully_specified_name": "Operation on trunk (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "73632009",
+          "preferred_term": "Laparoscopy",
+          "fully_specified_name": "Laparoscopy (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "48537004",
+          "preferred_term": "Bypass graft",
+          "fully_specified_name": "Bypass graft (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "37661000",
+          "preferred_term": "Operation on digestive tract",
+          "fully_specified_name": "Operation on digestive tract (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "34896006",
+          "preferred_term": "Incision",
+          "fully_specified_name": "Incision (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "32750006",
+          "preferred_term": "Inspection",
+          "fully_specified_name": "Inspection (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "21371007",
+          "preferred_term": "Operation on abdominal region",
+          "fully_specified_name": "Operation on abdominal region (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "16453004",
+          "preferred_term": "Operation on stomach",
+          "fully_specified_name": "Operation on stomach (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "5880005",
+          "preferred_term": "Physical examination",
+          "fully_specified_name": "Physical examination procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "4365001",
+          "preferred_term": "Surgical repair",
+          "fully_specified_name": "Surgical repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "3041000",
+          "preferred_term": "Repair of stomach",
+          "fully_specified_name": "Repair of stomach (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_metabolic_syndrome_x_inthefuture",
+      "conceptId": "237602007",
+      "preferred_term": "Metabolic syndrome X",
+      "fully_specified_name": "Metabolic syndrome X (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_syndrome_x",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diabetes_mellitus",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "conceptId": "440496005",
+      "preferred_term": "Dual energy X-ray absorptiometry of whole body",
+      "fully_specified_name": "Dual energy X-ray absorptiometry of whole body (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dual_energy_x_ray_absorptiometry_of_whole_body",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "367385006",
+          "preferred_term": "Total body scan",
+          "fully_specified_name": "Total body scan (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "241686001",
+          "preferred_term": "Dual energy X-ray absorptiometry",
+          "fully_specified_name": "Dual energy X-ray absorptiometry (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "367385006",
+          "preferred_term": "Total body scan",
+          "fully_specified_name": "Total body scan (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363680008",
+          "preferred_term": "Radiographic imaging procedure",
+          "fully_specified_name": "Radiographic imaging procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363679005",
+          "preferred_term": "Imaging",
+          "fully_specified_name": "Imaging (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "241686001",
+          "preferred_term": "Dual energy X-ray absorptiometry",
+          "fully_specified_name": "Dual energy X-ray absorptiometry (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_medical_photography_inthefuture",
+      "conceptId": "169283005",
+      "preferred_term": "Medical photography",
+      "fully_specified_name": "Medical photography (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medical_photography",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "363679005",
+          "preferred_term": "Imaging",
+          "fully_specified_name": "Imaging (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363679005",
+          "preferred_term": "Imaging",
+          "fully_specified_name": "Imaging (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "conceptId": "252478000",
+      "preferred_term": "6-minute walk test",
+      "fully_specified_name": "6-minute walk test (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "6_minute_walk_test",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "302761001",
+          "preferred_term": "Walking exercise test",
+          "fully_specified_name": "Walking exercise test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302761001",
+          "preferred_term": "Walking exercise test",
+          "fully_specified_name": "Walking exercise test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "276341003",
+          "preferred_term": "Cardiovascular investigation",
+          "fully_specified_name": "Cardiovascular investigation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118672003",
+          "preferred_term": "Procedure on cardiovascular system",
+          "fully_specified_name": "Procedure on cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "76746007",
+          "preferred_term": "Cardiovascular stress testing",
+          "fully_specified_name": "Cardiovascular stress testing (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "55574009",
+          "preferred_term": "Cardiac function testing",
+          "fully_specified_name": "Cardiac function testing (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "conceptId": "763325000",
+      "preferred_term": "Insulin resistance",
+      "fully_specified_name": "Insulin resistance (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "insulin_resistance",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "267426009",
+          "preferred_term": "Malabsorption of glucose",
+          "fully_specified_name": "Malabsorption of glucose (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "237597000",
+          "preferred_term": "Disorder of glucose regulation",
+          "fully_specified_name": "Disorder of glucose regulation (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "267426009",
+          "preferred_term": "Malabsorption of glucose",
+          "fully_specified_name": "Malabsorption of glucose (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "237972006",
+          "preferred_term": "Disorder of carbohydrate absorption",
+          "fully_specified_name": "Disorder of carbohydrate absorption (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "237597000",
+          "preferred_term": "Disorder of glucose regulation",
+          "fully_specified_name": "Disorder of glucose regulation (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "54905006",
+          "preferred_term": "Disorder of carbohydrate transport",
+          "fully_specified_name": "Disorder of carbohydrate transport (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_medical_food",
+      "conceptId": "439181000124105",
+      "preferred_term": "Medical food",
+      "fully_specified_name": "Medical food (substance)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medical_food",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "373453009",
+          "preferred_term": "Nutritional supplement",
+          "fully_specified_name": "Nutritional supplement (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "410942007",
+          "preferred_term": "Drug or medicament",
+          "fully_specified_name": "Drug or medicament (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373545003",
+          "preferred_term": "Replacement agent",
+          "fully_specified_name": "Replacement agent (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373453009",
+          "preferred_term": "Nutritional supplement",
+          "fully_specified_name": "Nutritional supplement (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "105590001",
+          "preferred_term": "Substance",
+          "fully_specified_name": "Substance (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operative_procedure_on_digestive_system_inthefuture",
+      "conceptId": "107907001",
+      "preferred_term": "Operative procedure on digestive system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operative_procedure_on_digestive_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "source_conceptId": "430715008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_surgical_procedure_inthefuture",
+      "conceptId": "387713003",
+      "preferred_term": "Surgical procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "surgical_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "source_conceptId": "430715008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_by_site_inthefuture",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "source_conceptId": "430715008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "source_conceptId": "430715008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_digestive_system_inthefuture",
+      "conceptId": "118673008",
+      "preferred_term": "Procedure on digestive system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_digestive_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "source_conceptId": "430715008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_body_system_inthefuture",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_bariatric_operative_procedure_inthefuture",
+      "source_conceptId": "430715008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_body_composition_measure_inthefuture",
+      "conceptId": "363810004",
+      "preferred_term": "Body composition measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_composition_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_composition_inthefuture",
+      "source_conceptId": "68592003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_general_characteristic_of_patient_inthefuture",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_characteristic_of_patient",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_composition_inthefuture",
+      "source_conceptId": "68592003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_clinical_history_examination_observable_inthefuture",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_composition_inthefuture",
+      "source_conceptId": "68592003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_body_measure_inthefuture",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_composition_inthefuture",
+      "source_conceptId": "68592003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_general_wellbeing_inthefuture",
+      "conceptId": "363800008",
+      "preferred_term": "General wellbeing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_wellbeing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_health_status_inthefuture",
+      "conceptId": "406221003",
+      "preferred_term": "Health status",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "health_status",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_characteristic_of_psychosocial_functioning_inthefuture",
+      "conceptId": "363910003",
+      "preferred_term": "Characteristic of psychosocial functioning",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "characteristic_of_psychosocial_functioning",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_mental_state_behavior_psychosocial_function_observable_inthefuture",
+      "conceptId": "363870007",
+      "preferred_term": "Mental state, behavior / psychosocial function observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_clinical_history_examination_observable_inthefuture",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_mental_function_inthefuture",
+      "conceptId": "285231000",
+      "preferred_term": "Mental function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "mental_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_general_clinical_state_inthefuture",
+      "conceptId": "278844005",
+      "preferred_term": "General clinical state",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_clinical_state",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_function_inthefuture",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_nervous_system_function_inthefuture",
+      "conceptId": "18373002",
+      "preferred_term": "Nervous system function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nervous_system_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_psychological_function_inthefuture",
+      "conceptId": "3850002",
+      "preferred_term": "Psychological function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "psychological_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture",
+      "source_conceptId": "405152002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_finding_of_hair_growth_inthefuture",
+      "conceptId": "297999005",
+      "preferred_term": "Finding of hair growth",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_hair_growth",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "source_conceptId": "278040002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_skin_and_or_mucosa_finding_inthefuture",
+      "conceptId": "415531008",
+      "preferred_term": "Skin AND/OR mucosa finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "skin_and_or_mucosa_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "source_conceptId": "278040002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_general_finding_of_soft_tissue_inthefuture",
+      "conceptId": "248402002",
+      "preferred_term": "General finding of soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_finding_of_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "source_conceptId": "278040002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_hair_finding_inthefuture",
+      "conceptId": "247522004",
+      "preferred_term": "Hair finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hair_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "source_conceptId": "278040002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_integumentary_system_finding_inthefuture",
+      "conceptId": "106077005",
+      "preferred_term": "Integumentary system finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "integumentary_system_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "source_conceptId": "278040002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_skin_finding_inthefuture",
+      "conceptId": "106076001",
+      "preferred_term": "Skin finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "skin_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_loss_of_hair_inthefuture",
+      "source_conceptId": "278040002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_energy_expenditure_inthefuture",
+      "conceptId": "251833007",
+      "preferred_term": "Energy expenditure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "energy_expenditure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_resting_energy_expenditure_inthefuture",
+      "source_conceptId": "1285369003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_energy_observable_inthefuture",
+      "conceptId": "406202006",
+      "preferred_term": "Energy observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "energy_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_resting_energy_expenditure_inthefuture",
+      "source_conceptId": "1285369003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_metabolic_observable_inthefuture",
+      "conceptId": "364392006",
+      "preferred_term": "Metabolic observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_resting_energy_expenditure_inthefuture",
+      "source_conceptId": "1285369003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_resting_energy_expenditure_inthefuture",
+      "source_conceptId": "1285369003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_energy_stamina_inthefuture",
+      "conceptId": "359755007",
+      "preferred_term": "Energy / stamina",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "energy_stamina",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_resting_energy_expenditure_inthefuture",
+      "source_conceptId": "1285369003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_obesity_inthefuture",
+      "conceptId": "414916001",
+      "preferred_term": "Obesity",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "obesity",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_morbid_obesity_inthefuture",
+      "source_conceptId": "238136002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_morbid_obesity_inthefuture",
+      "source_conceptId": "238136002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_bypass_of_stomach_inthefuture",
+      "conceptId": "442338001",
+      "preferred_term": "Bypass of stomach",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "bypass_of_stomach",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_laparoscopy_inthefuture",
+      "conceptId": "73632009",
+      "preferred_term": "Laparoscopy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "laparoscopy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_body_region_inthefuture",
+      "conceptId": "771329004",
+      "preferred_term": "Procedure on body region",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_region",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_endoscopy_inthefuture",
+      "conceptId": "423827005",
+      "preferred_term": "Endoscopy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "endoscopy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_construction_inthefuture",
+      "conceptId": "410614008",
+      "preferred_term": "Construction",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "construction",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_gastrointestinal_tract_inthefuture",
+      "conceptId": "386621005",
+      "preferred_term": "Operation on gastrointestinal tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_gastrointestinal_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_gastrointestinal_tract_inthefuture",
+      "conceptId": "384719006",
+      "preferred_term": "Procedure on gastrointestinal tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_gastrointestinal_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_upper_gastrointestinal_operation_inthefuture",
+      "conceptId": "359722002",
+      "preferred_term": "Upper gastrointestinal operation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "upper_gastrointestinal_operation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_upper_digestive_tract_operation_inthefuture",
+      "conceptId": "359718007",
+      "preferred_term": "Upper digestive tract operation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "upper_digestive_tract_operation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_upper_gastrointestinal_procedure_inthefuture",
+      "conceptId": "359715005",
+      "preferred_term": "Upper gastrointestinal procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "upper_gastrointestinal_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_examination_by_method_inthefuture",
+      "conceptId": "315306007",
+      "preferred_term": "Examination by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "examination_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_gastrointestinal_and_digestive_anastomosis_inthefuture",
+      "conceptId": "280478004",
+      "preferred_term": "Gastrointestinal and digestive anastomosis",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "gastrointestinal_and_digestive_anastomosis",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_gastrointestinal_anastomosis_procedure_inthefuture",
+      "conceptId": "274026006",
+      "preferred_term": "Gastrointestinal anastomosis procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "gastrointestinal_anastomosis_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_examination_of_abdomen_inthefuture",
+      "conceptId": "225162003",
+      "preferred_term": "Examination of abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "examination_of_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_abdominal_wall_procedure_inthefuture",
+      "conceptId": "177853001",
+      "preferred_term": "Abdominal wall procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "abdominal_wall_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_anastomosis_of_stomach_inthefuture",
+      "conceptId": "128400002",
+      "preferred_term": "Anastomosis of stomach",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "anastomosis_of_stomach",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_abdomen_inthefuture",
+      "conceptId": "120173009",
+      "preferred_term": "Repair of abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_trunk_inthefuture",
+      "conceptId": "119593002",
+      "preferred_term": "Repair of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_trunk_incision_inthefuture",
+      "conceptId": "119580007",
+      "preferred_term": "Trunk incision",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "trunk_incision",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_stomach_inthefuture",
+      "conceptId": "118830002",
+      "preferred_term": "Procedure on stomach",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_stomach",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_digestive_tract_inthefuture",
+      "conceptId": "118826000",
+      "preferred_term": "Procedure on digestive tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_digestive_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_digestive_organ_inthefuture",
+      "conceptId": "118821005",
+      "preferred_term": "Procedure on digestive organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_digestive_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_organ_inthefuture",
+      "conceptId": "118717007",
+      "preferred_term": "Procedure on organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_abdomen_inthefuture",
+      "conceptId": "118698009",
+      "preferred_term": "Procedure on abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_trunk_inthefuture",
+      "conceptId": "118694006",
+      "preferred_term": "Procedure on trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_gastrointestinal_tract_repair_inthefuture",
+      "conceptId": "118153004",
+      "preferred_term": "Gastrointestinal tract repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "gastrointestinal_tract_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_incision_of_abdominal_wall_inthefuture",
+      "conceptId": "112978005",
+      "preferred_term": "Incision of abdominal wall",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "incision_of_abdominal_wall",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_interview_history_and_or_physical_examination_inthefuture",
+      "conceptId": "108217004",
+      "preferred_term": "Interview, history AND/OR physical examination",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "interview_history_and_or_physical_examination",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_endoscopy_of_abdomen_inthefuture",
+      "conceptId": "108191006",
+      "preferred_term": "Endoscopy of abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "endoscopy_of_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_abdomen_incision_inthefuture",
+      "conceptId": "108188006",
+      "preferred_term": "Abdomen incision",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "abdomen_incision",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operative_procedure_on_digestive_organ_inthefuture",
+      "conceptId": "107957009",
+      "preferred_term": "Operative procedure on digestive organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operative_procedure_on_digestive_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_construction_of_anastomosis_inthefuture",
+      "conceptId": "78817002",
+      "preferred_term": "Construction of anastomosis",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "construction_of_anastomosis",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_trunk_inthefuture",
+      "conceptId": "74943008",
+      "preferred_term": "Operation on trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_bypass_graft_inthefuture",
+      "conceptId": "48537004",
+      "preferred_term": "Bypass graft",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "bypass_graft",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_digestive_tract_inthefuture",
+      "conceptId": "37661000",
+      "preferred_term": "Operation on digestive tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_digestive_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_incision_inthefuture",
+      "conceptId": "34896006",
+      "preferred_term": "Incision",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "incision",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_inspection_inthefuture",
+      "conceptId": "32750006",
+      "preferred_term": "Inspection",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "inspection",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_abdominal_region_inthefuture",
+      "conceptId": "21371007",
+      "preferred_term": "Operation on abdominal region",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_abdominal_region",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_stomach_inthefuture",
+      "conceptId": "16453004",
+      "preferred_term": "Operation on stomach",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_stomach",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_physical_examination_inthefuture",
+      "conceptId": "5880005",
+      "preferred_term": "Physical examination",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "physical_examination",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_surgical_repair_inthefuture",
+      "conceptId": "4365001",
+      "preferred_term": "Surgical repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "surgical_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_stomach_inthefuture",
+      "conceptId": "3041000",
+      "preferred_term": "Repair of stomach",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_stomach",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_laparoscopic_bypass_of_stomach_inthefuture",
+      "source_conceptId": "708983005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_metabolic_disease_inthefuture",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_metabolic_syndrome_x_inthefuture",
+      "source_conceptId": "237602007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_endocrine_system_inthefuture",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_endocrine_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "source_conceptId": "73211009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture",
+      "conceptId": "126877002",
+      "preferred_term": "Disorder of glucose metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "source_conceptId": "73211009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "source_conceptId": "73211009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "source_conceptId": "73211009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_total_body_scan_inthefuture",
+      "conceptId": "367385006",
+      "preferred_term": "Total body scan",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "total_body_scan",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_inthefuture",
+      "conceptId": "241686001",
+      "preferred_term": "Dual energy X-ray absorptiometry",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dual_energy_x_ray_absorptiometry",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_radiographic_imaging_procedure_inthefuture",
+      "conceptId": "363680008",
+      "preferred_term": "Radiographic imaging procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "radiographic_imaging_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_imaging_inthefuture",
+      "conceptId": "363679005",
+      "preferred_term": "Imaging",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "imaging",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_procedure_by_site_inthefuture",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_dual_energy_x_ray_absorptiometry_of_whole_body_inthefuture",
+      "source_conceptId": "440496005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_walking_exercise_test_inthefuture",
+      "conceptId": "302761001",
+      "preferred_term": "Walking exercise test",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "walking_exercise_test",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "source_conceptId": "252478000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_cardiovascular_investigation_inthefuture",
+      "conceptId": "276341003",
+      "preferred_term": "Cardiovascular investigation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_investigation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "source_conceptId": "252478000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_procedure_on_cardiovascular_system_inthefuture",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "source_conceptId": "252478000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_procedure_on_body_system_inthefuture",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "source_conceptId": "252478000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_cardiovascular_stress_testing_inthefuture",
+      "conceptId": "76746007",
+      "preferred_term": "Cardiovascular stress testing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_stress_testing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "source_conceptId": "252478000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_cardiac_function_testing_inthefuture",
+      "conceptId": "55574009",
+      "preferred_term": "Cardiac function testing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiac_function_testing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_procedure_6_minute_walk_test_inthefuture",
+      "source_conceptId": "252478000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_endocrine_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_malabsorption_of_glucose_inthefuture",
+      "conceptId": "267426009",
+      "preferred_term": "Malabsorption of glucose",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malabsorption_of_glucose",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_glucose_regulation_inthefuture",
+      "conceptId": "237597000",
+      "preferred_term": "Disorder of glucose regulation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_regulation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_carbohydrate_absorption_inthefuture",
+      "conceptId": "237972006",
+      "preferred_term": "Disorder of carbohydrate absorption",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_absorption",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_metabolic_disease_inthefuture",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_carbohydrate_transport_inthefuture",
+      "conceptId": "54905006",
+      "preferred_term": "Disorder of carbohydrate transport",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_transport",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_uses_nutritional_supplement",
+      "conceptId": "373453009",
+      "preferred_term": "Nutritional supplement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "nutritional_supplement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_medical_food",
+      "source_conceptId": "439181000124105",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "drug_or_medicament",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_medical_food",
+      "source_conceptId": "439181000124105",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_replacement_agent",
+      "conceptId": "373545003",
+      "preferred_term": "Replacement agent",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "replacement_agent",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_medical_food",
+      "source_conceptId": "439181000124105",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    }
+  ]
+}

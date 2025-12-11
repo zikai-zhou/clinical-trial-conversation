@@ -1,0 +1,299 @@
+{
+  "original_text": "{\"id\": \"NCT01173666\", \"title\": \"Stenting of Renal Artery Stenosis in Coronary Artery Disease Study\", \"summary\": \"The Stenting of Renal Artery Stenosis in Coronary Artery Disease (RASCAD) study is a randomized controlled trial designed to evaluate the effect of renal artery stenting+medical therapy versus medical therapy alone on left ventricular mass progression and cardiovascular morbidity and mortality in patients affected by coronary artery disease and renal artery stenosis.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* ischemic heart disease\\n* angiographic diagnosis of atherosclerotic RAS \\\\>50% and \\u226480%\\n\\nExclusion Criteria:\\n\\n* Atherosclerotic RAS\\\\>80%\\n* RAS secondary to fibromuscular dysplasia\\n* AMI\\n* single functioning kidney and/or sCr \\\\>4 mg/dl\\n* severe aortic valve stenosis\\n* aortic aneurism necessitating surgery\", \"conditions\": [\"Renal Artery Stenosis\", \"Left Ventricular Hypertrophy\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"TREATMENT\", \"status\": \"UNKNOWN\", \"sponsor_name\": \"Azienda Ospedaliera, Universitaria Policlinico Vittorio Emanuele\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Cardiology Division, University of Catania, Azienda Policlinico-Vittorio Emanuele\", \"status\": \"RECRUITING\", \"city\": \"Catania\", \"zip\": \"95100\", \"country\": \"Italy\", \"contacts\": [{\"name\": \"Carmelita Marcantoni, M.D.\", \"role\": \"CONTACT\", \"phone\": \"0039 095 726 3378\", \"email\": \"carmelita.marcantoni@gmail.com\"}, {\"name\": \"Corrado Tamburino, M.D.\", \"role\": \"CONTACT\", \"phone\": \"0039 095 743 6201\", \"email\": \"tambucor@unict.it\"}, {\"name\": \"Corrado Tamburino, M.D.\", \"role\": \"PRINCIPAL_INVESTIGATOR\"}], \"geoPoint\": {\"lat\": 37.49223, \"lon\": 15.07041}}], \"phases\": [\"PHASE3\"], \"enrollment\": 168, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Left Ventricular Mass (LVMI, g/m2) changes\", \"description\": \"Intervention in patients with RAS was hypothesized to produce a reduction in LVMI in a range between 5 to 10 g/m2. By using a 2-sided 2-sample t-test, it was calculated that a sample size of 168 patients (84 in the revascularization arm and 84 in the medical management arm) provides a 80% power to detect as significant (p\\\\<0.01) a difference of -4.0 g/m2 between patients in the revascularization arm (expected change in LVMI: -9.2 \\u00b1 7.9 g/m2) and those in the medical management arm (expected change in LVMI: -5.2 \\u00b1 5.9 g/m2).\", \"timeFrame\": \"1 year\"}], \"secondaryOutcomes\": [{\"measure\": \"Cardiovascular mortality and morbidity\", \"timeFrame\": \"5 years\"}, {\"measure\": \"Progression of renal function\", \"timeFrame\": \"5 years\"}]}, \"intervention_types\": [\"DRUG\", \"PROCEDURE\"], \"risk\": \"HIGH\", \"interventions\": [{\"type\": \"PROCEDURE\", \"name\": \"stenting angioplasty plus medical therapy\", \"description\": \"Patients will be treated by stenting angioplasty of renal artery plus medical therapy. Medical therapy is based on antihypertensive, statin or antiplatelet drugs according to clinical indications.\", \"armGroupLabels\": [\"Drug therapy + stenting angioplasty\"]}, {\"type\": \"DRUG\", \"name\": \"Medical therapy\", \"description\": \"Patients will be treated by standard medical therapy. Medical therapy is based on antihypertensive, statin or antiplatelet drugs according with clinical indications.\", \"armGroupLabels\": [\"Drug therapy\"]}]}",
+  "coded_variables": {
+    "trial_helps_treat_renal_artery_stenosis_inthefuture": {
+      "conceptId": "302233006",
+      "preferred_term": "Renal artery stenosis",
+      "fully_specified_name": "Renal artery stenosis (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Renal Artery Stenosis",
+      "entity_name": "Renal Artery Stenosis",
+      "type": "Clinical finding",
+      "offset": [
+        44,
+        65
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_artery_stenosis"
+      },
+      "entity_canonical_form": "renal_artery_stenosis",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_uses_insertion_of_renal_artery_stent": {
+      "conceptId": "414512008",
+      "preferred_term": "Insertion of renal artery stent",
+      "fully_specified_name": "Insertion of renal artery stent (procedure)",
+      "context_role": "active_intervention",
+      "extracted_span": "renal artery stenting",
+      "entity_name": "renal artery stenting",
+      "type": "Procedure",
+      "offset": [
+        261,
+        282
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "insertion_of_renal_artery_stent"
+      },
+      "entity_canonical_form": "insertion_of_renal_artery_stent",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_uses_medical_therapy": {
+      "conceptId": "243121000",
+      "preferred_term": "Medical therapy",
+      "fully_specified_name": "Medical therapy (procedure)",
+      "context_role": "active_intervention",
+      "extracted_span": "medical therapy",
+      "entity_name": "medical therapy",
+      "type": "Procedure",
+      "offset": [
+        283,
+        298
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "medical_therapy"
+      },
+      "entity_canonical_form": "medical_therapy",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_uses_control_medical_therapy_inthefuture": {
+      "conceptId": "243121000",
+      "preferred_term": "Medical therapy",
+      "fully_specified_name": "Medical therapy (procedure)",
+      "context_role": "comparator_intervention",
+      "extracted_span": "medical therapy",
+      "entity_name": "medical therapy",
+      "type": "Procedure",
+      "offset": [
+        306,
+        321
+      ],
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medical_therapy"
+      },
+      "entity_canonical_form": "medical_therapy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years": {
+      "conceptId": "397893009",
+      "preferred_term": "Cardiovascular morbidity",
+      "fully_specified_name": "Cardiovascular morbidity (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "cardiovascular morbidity",
+      "entity_name": "cardiovascular morbidity",
+      "type": "Clinical finding",
+      "offset": [
+        369,
+        393
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture5years",
+        "entity_canonical_form": "cardiovascular_morbidity"
+      },
+      "entity_canonical_form": "cardiovascular_morbidity",
+      "timeframe": "inthefuture5years",
+      "likelihood": ""
+    },
+    "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "fully_specified_name": "Ischemic heart disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "ischemic heart disease",
+      "entity_name": "ischemic heart disease",
+      "type": "Clinical finding",
+      "offset": [
+        535,
+        557
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "entity_canonical_form": "ischemic_heart_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_single_functional_kidney_inthefuture": {
+      "conceptId": "880055007",
+      "preferred_term": "Single functional kidney",
+      "fully_specified_name": "Single functional kidney (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "single functioning kidney",
+      "entity_name": "single functioning kidney",
+      "type": "Clinical finding",
+      "offset": [
+        736,
+        761
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "single_functional_kidney"
+      },
+      "entity_canonical_form": "single_functional_kidney",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture": {
+      "conceptId": "836482000",
+      "preferred_term": "Severe aortic valve stenosis",
+      "fully_specified_name": "Severe stenosis of aortic valve (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "severe aortic valve stenosis",
+      "entity_name": "severe aortic valve stenosis",
+      "type": "Clinical finding",
+      "offset": [
+        787,
+        815
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "severe_aortic_valve_stenosis"
+      },
+      "entity_canonical_form": "severe_aortic_valve_stenosis",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_aortic_aneurysm_inthefuture": {
+      "conceptId": "67362008",
+      "preferred_term": "Aortic aneurysm",
+      "fully_specified_name": "Aortic aneurysm (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "aortic aneurism",
+      "entity_name": "aortic aneurism",
+      "type": "Clinical finding",
+      "offset": [
+        819,
+        856
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "aortic_aneurysm"
+      },
+      "entity_canonical_form": "aortic_aneurysm",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_left_ventricular_hypertrophy_inthefuture": {
+      "conceptId": "55827005",
+      "preferred_term": "Left ventricular hypertrophy",
+      "fully_specified_name": "Left ventricular hypertrophy (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Left Ventricular Hypertrophy",
+      "entity_name": "Left Ventricular Hypertrophy",
+      "type": "Clinical finding",
+      "offset": [
+        900,
+        928
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "left_ventricular_hypertrophy"
+      },
+      "entity_canonical_form": "left_ventricular_hypertrophy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_left_ventricular_mass_inthefuture1year": {
+      "conceptId": "373941003",
+      "preferred_term": "Left ventricular mass",
+      "fully_specified_name": "Left ventricular mass (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "Left Ventricular Mass",
+      "entity_name": "Left Ventricular Mass",
+      "type": "Clinical finding",
+      "offset": [
+        1828,
+        1870
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "left_ventricular_mass"
+      },
+      "entity_canonical_form": "left_ventricular_mass",
+      "timeframe": "inthefuture1year",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_renal_function_inthefuture5years": {
+      "conceptId": "11953005",
+      "preferred_term": "Renal function",
+      "fully_specified_name": "Renal function (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "renal function",
+      "entity_name": "renal function",
+      "type": "Observable entity",
+      "offset": [
+        2571,
+        2600
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture5years",
+        "entity_canonical_form": "renal_function"
+      },
+      "entity_canonical_form": "renal_function",
+      "timeframe": "inthefuture5years",
+      "likelihood": ""
+    },
+    "trial_uses_drug_therapy": {
+      "conceptId": "416608005",
+      "preferred_term": "Drug therapy",
+      "fully_specified_name": "Drug therapy (procedure)",
+      "context_role": "active_intervention",
+      "extracted_span": "Drug therapy",
+      "entity_name": "Drug therapy",
+      "type": "Procedure",
+      "offset": [
+        3019,
+        3031
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "drug_therapy"
+      },
+      "entity_canonical_form": "drug_therapy",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_uses_control_drug_therapy_inthefuture": {
+      "conceptId": "416608005",
+      "preferred_term": "Drug therapy",
+      "fully_specified_name": "Drug therapy (procedure)",
+      "context_role": "comparator_intervention",
+      "extracted_span": "Drug therapy",
+      "entity_name": "Drug therapy",
+      "type": "Procedure",
+      "offset": [
+        3307,
+        3319
+      ],
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "entity_canonical_form": "drug_therapy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 14
+  }
+}

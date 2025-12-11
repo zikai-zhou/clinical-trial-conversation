@@ -1,0 +1,209 @@
+{
+  "user_type_id": "diagnostic_clarity_seeker",
+  "primary_goal": [
+    {
+      "goal_type": "diagnose",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "My top priority is to establish whether my chest pain is due to acute coronary syndrome. I need diagnostic certainty to understand the root cause and make informed decisions about further treatment."
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Once the diagnosis is clear, my next priority is to prevent a myocardial infarction. Prevention is important, but only after I know exactly what I'm dealing with."
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "cardiac troponin I",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Serial measurement of cardiac troponin I is essential to determine if there is myocardial injury, which is critical for diagnostic clarity in acute coronary syndrome."
+    },
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "electrocardiography",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Dynamic changes on electrocardiography help distinguish unstable angina from non-ST elevation myocardial infarction and clarify the diagnosis."
+    },
+    {
+      "endpoint_type": "incidence",
+      "clinical_entity": "major adverse cardiac events",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Tracking the incidence of major adverse cardiac events provides evidence about the risk and helps guide long-term planning after diagnosis."
+    },
+    {
+      "endpoint_type": "score_on_scale",
+      "clinical_entity": "Seattle Angina Questionnaire",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Using the Seattle Angina Questionnaire allows for objective assessment of symptom burden and functional status, which supports informed decision-making."
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "improve",
+      "clinical_entity": "diagnostic accuracy",
+      "likelihood": "common",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "Improved diagnostic accuracy is highly attractive because it directly addresses my need for clarity and understanding of my condition."
+    },
+    {
+      "effect_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "likelihood": "common",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Preventing myocardial infarction is important to me once the diagnosis is established, as it reduces future risk and uncertainty."
+    },
+    {
+      "effect_type": "reduce",
+      "clinical_entity": "chest pain",
+      "likelihood": "common",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Reducing chest pain is a meaningful benefit, but only if the underlying cause is clearly identified and addressed."
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "bleeding",
+      "likelihood": "common",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "Bleeding is a common side effect of antiplatelet and anticoagulant therapy, and I am moderately concerned about it, especially if the diagnosis is not confirmed."
+    },
+    {
+      "effect_type": "complication",
+      "clinical_entity": "contrast-induced nephropathy",
+      "likelihood": "uncommon",
+      "timeframe": "inthefuture48hours",
+      "preference_level": -1,
+      "description": "I am concerned about contrast-induced nephropathy from diagnostic procedures like coronary angiography, even if the risk is uncommon, because I want to avoid unnecessary complications before diagnosis is clear."
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "hypotension",
+      "likelihood": "common",
+      "timeframe": "foradurationof48hours",
+      "preference_level": -1,
+      "description": "Hypotension from medications or procedures is concerning to me, as it can complicate the acute diagnostic process and increase uncertainty."
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "cardiac troponin I measurement",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I actively want serial cardiac troponin I measurements to clarify whether there is myocardial injury and to support a definitive diagnosis."
+      },
+      {
+        "clinical_entity": "electrocardiography",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I strongly prefer repeat electrocardiography to detect dynamic changes and help distinguish between unstable angina and myocardial infarction."
+      },
+      {
+        "clinical_entity": "echocardiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 1,
+        "description": "I want echocardiography to assess cardiac function and rule out other causes of chest pain, supporting diagnostic clarity."
+      },
+      {
+        "clinical_entity": "chest X-ray",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I prefer a chest X-ray to rule out alternative diagnoses such as aortic dissection or pulmonary embolism, ensuring a comprehensive diagnostic approach."
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "aspirin",
+        "timeframe": "foradurationof48hours",
+        "preference_level": 0,
+        "description": "I am willing to accept aspirin as antiplatelet therapy if recommended, but I prefer to confirm the diagnosis before starting long-term treatment."
+      },
+      {
+        "clinical_entity": "nitroglycerin",
+        "timeframe": "foradurationof48hours",
+        "preference_level": 0,
+        "description": "I am willing to use nitroglycerin for chest pain relief if not contraindicated, but only as a temporary measure until the diagnosis is clear."
+      },
+      {
+        "clinical_entity": "beta-adrenergic blocking agent",
+        "timeframe": "foradurationof48hours",
+        "preference_level": 0,
+        "description": "I am willing to accept beta-blockers if recommended, but I want to understand the indication and mechanism before committing to ongoing therapy."
+      },
+      {
+        "clinical_entity": "statin",
+        "timeframe": "foradurationof3months",
+        "preference_level": 0,
+        "description": "I am willing to start statin therapy if evidence supports its use after diagnosis, but I prefer to wait until the underlying cause is confirmed."
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "coronary angiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 1,
+        "description": "I actively want coronary angiography if noninvasive tests are inconclusive and the diagnosis remains uncertain, as it provides definitive anatomical information."
+      },
+      {
+        "clinical_entity": "percutaneous coronary intervention",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 0,
+        "description": "I am willing to accept percutaneous coronary intervention if the diagnosis of ACS is confirmed and there is a clear indication for urgent revascularization."
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "dietary modification",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively want dietary modification for long-term risk reduction, but only after the acute diagnosis is clarified and immediate risks are addressed."
+      },
+      {
+        "clinical_entity": "cardiac rehabilitation",
+        "timeframe": "foradurationof3months",
+        "preference_level": 1,
+        "description": "I prefer cardiac rehabilitation as a structured approach to recovery and prevention, once the diagnosis and acute management are complete."
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "diagnostic_strategies",
+      "clinical_entity": "coronary angiography",
+      "timeframe": "foradurationof48hours",
+      "preference_level": 1,
+      "description": "I am highly interested in trials comparing different diagnostic strategies, such as coronary angiography versus noninvasive imaging, to determine which provides the most accurate and timely diagnosis."
+    },
+    {
+      "comparison_type": "aggressive_vs_conservative",
+      "clinical_entity": "early invasive strategy",
+      "timeframe": "foradurationof3months",
+      "preference_level": 1,
+      "description": "I want to see comparisons between early invasive and conservative management approaches, as this helps clarify which strategy is best once the diagnosis is established."
+    },
+    {
+      "comparison_type": "novel_vs_established",
+      "clinical_entity": "novel biomarker panel",
+      "timeframe": "foradurationof48hours",
+      "preference_level": 1,
+      "description": "I am interested in comparing novel biomarker panels to established diagnostic tests, as this could improve diagnostic accuracy and resolve uncertainty more quickly."
+    }
+  ],
+  "patient_id": "sigir_20141"
+}

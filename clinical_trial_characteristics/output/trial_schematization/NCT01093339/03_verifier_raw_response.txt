@@ -1,0 +1,365 @@
+[
+  {
+    "extracted_span": "sleep deprivation",
+    "entity_name": "Sleep Deprivation",
+    "offset": [48, 65],
+    "decision": "KEEP",
+    "preferred_term": "Sleep deprivation",
+    "synonyms": [
+      "Lack of adequate sleep",
+      "Sleep deprivation",
+      "Sleep deprivation (finding)"
+    ],
+    "definition": "The state of being deprived of sleep under experimental conditions, due to life events, or from a wide variety of pathophysiologic causes such as medication effect, chronic illness, psychiatric illness, or sleep disorder.",
+    "why": "The extracted span 'sleep deprivation' exactly matches the SNOMED concept 'Sleep deprivation' as a clinical finding, and the context is about the effect of sleep deprivation."
+  },
+  {
+    "extracted_span": "sleep deprivation",
+    "entity_name": "Sleep Deprivation",
+    "offset": [171, 188],
+    "decision": "KEEP",
+    "preferred_term": "Sleep deprivation",
+    "synonyms": [
+      "Lack of adequate sleep",
+      "Sleep deprivation",
+      "Sleep deprivation (finding)"
+    ],
+    "definition": "The state of being deprived of sleep under experimental conditions, due to life events, or from a wide variety of pathophysiologic causes such as medication effect, chronic illness, psychiatric illness, or sleep disorder.",
+    "why": "The extracted span 'sleep deprivation' at this offset refers to the same clinical finding as the SNOMED concept, and the context is consistent."
+  },
+  {
+    "extracted_span": "esophageal acid exposure",
+    "entity_name": "Esophageal Acid Exposure",
+    "offset": [87, 111],
+    "decision": "REJECT",
+    "preferred_term": "Esophageal reflux finding",
+    "synonyms": [
+      "Esophageal reflux",
+      "Esophageal reflux finding",
+      "Esophageal reflux finding (finding)",
+      "Esophageal reflux observation",
+      "Oesophageal reflux",
+      "Oesophageal reflux finding",
+      "Oesophageal reflux observation"
+    ],
+    "definition": null,
+    "why": "'Esophageal acid exposure' refers specifically to the presence of acid in the esophagus, not just reflux. The SNOMED concept is broader and does not specifically capture acid exposure, so the semantic match is not exact."
+  },
+  {
+    "extracted_span": "esophageal acid exposure",
+    "entity_name": "Esophageal Acid Exposure",
+    "offset": [210, 234],
+    "decision": "REJECT",
+    "preferred_term": "Esophageal reflux finding",
+    "synonyms": [
+      "Esophageal reflux",
+      "Esophageal reflux finding",
+      "Esophageal reflux finding (finding)",
+      "Esophageal reflux observation",
+      "Oesophageal reflux",
+      "Oesophageal reflux finding",
+      "Oesophageal reflux observation"
+    ],
+    "definition": null,
+    "why": "Same as above: 'Esophageal acid exposure' is not fully captured by 'Esophageal reflux finding', which is broader and does not specify acid."
+  },
+  {
+    "extracted_span": "acid exposure",
+    "entity_name": "acid exposure",
+    "offset": [98, 111],
+    "decision": "REJECT",
+    "preferred_term": "Acid reflux",
+    "synonyms": [
+      "Acid reflux",
+      "Acid reflux (finding)"
+    ],
+    "definition": "The backward flow of stomach acid contents into the esophagus (the tube that connects the mouth to the stomach).",
+    "why": "'Acid exposure' refers to the presence of acid, not necessarily reflux. The SNOMED concept is about the process of acid reflux, not just exposure, so the match is not exact."
+  },
+  {
+    "extracted_span": "acid exposure",
+    "entity_name": "acid exposure",
+    "offset": [221, 234],
+    "decision": "REJECT",
+    "preferred_term": "Acid reflux",
+    "synonyms": [
+      "Acid reflux",
+      "Acid reflux (finding)"
+    ],
+    "definition": "The backward flow of stomach acid contents into the esophagus (the tube that connects the mouth to the stomach).",
+    "why": "Same as above: 'Acid exposure' is not synonymous with 'Acid reflux', which is a process, not a state of exposure."
+  },
+  {
+    "extracted_span": "gastroesophageal reflux disease (GERD)",
+    "entity_name": "GERD",
+    "offset": [259, 297],
+    "decision": "KEEP",
+    "preferred_term": "Gastroesophageal reflux disease",
+    "synonyms": [
+      "Acid reflux",
+      "Esophageal reflux",
+      "GERD - Gastro-esophageal reflux disease",
+      "GOR - Gastro-esophageal reflux",
+      "GOR - Gastro-oesophageal reflux",
+      "GORD - Gastro-esophageal reflux disease",
+      "GORD - Gastro-oesophageal reflux disease",
+      "Gastresophageal reflux disease",
+      "Gastro-esophageal reflux",
+      "Gastro-esophageal reflux disease",
+      "Gastro-oesophageal reflux",
+      "Gastro-oesophageal reflux disease",
+      "Gastroesophageal reflux disease",
+      "Gastroesophageal reflux disease (disorder)",
+      "Gastrooesophageal reflux disease",
+      "Oesophageal reflux"
+    ],
+    "definition": "Retrograde flow of gastric juice (GASTRIC ACID) and/or duodenal contents (BILE ACIDS; PANCREATIC JUICE) into the distal ESOPHAGUS, commonly due to incompetence of the LOWER ESOPHAGEAL SPHINCTER.",
+    "why": "The extracted span is the full name and abbreviation for GERD, which matches the SNOMED concept for 'Gastroesophageal reflux disease'."
+  },
+  {
+    "extracted_span": "Gastroesophageal Disease",
+    "entity_name": "Gastroesophageal Disease",
+    "offset": [842, 866],
+    "decision": "KEEP",
+    "preferred_term": "Gastroesophageal reflux disease",
+    "synonyms": [
+      "Acid reflux",
+      "Esophageal reflux",
+      "GERD - Gastro-esophageal reflux disease",
+      "GOR - Gastro-esophageal reflux",
+      "GOR - Gastro-oesophageal reflux",
+      "GORD - Gastro-esophageal reflux disease",
+      "GORD - Gastro-oesophageal reflux disease",
+      "Gastresophageal reflux disease",
+      "Gastro-esophageal reflux",
+      "Gastro-esophageal reflux disease",
+      "Gastro-oesophageal reflux",
+      "Gastro-oesophageal reflux disease",
+      "Gastroesophageal reflux disease",
+      "Gastroesophageal reflux disease (disorder)",
+      "Gastrooesophageal reflux disease",
+      "Oesophageal reflux"
+    ],
+    "definition": "Retrograde flow of gastric juice (GASTRIC ACID) and/or duodenal contents (BILE ACIDS; PANCREATIC JUICE) into the distal ESOPHAGUS, commonly due to incompetence of the LOWER ESOPHAGEAL SPHINCTER.",
+    "why": "In this context, 'Gastroesophageal Disease' refers to GERD, which matches the SNOMED concept for 'Gastroesophageal reflux disease'."
+  },
+  {
+    "extracted_span": "heartburn",
+    "entity_name": "heartburn",
+    "offset": [405, 414],
+    "decision": "KEEP",
+    "preferred_term": "Heartburn",
+    "synonyms": [
+      "Burning reflux",
+      "Heartburn",
+      "Heartburn (finding)",
+      "Heartburn symptom",
+      "Pyrosis"
+    ],
+    "definition": "Substernal pain or burning sensation, usually associated with regurgitation of gastric juice into the esophagus.",
+    "why": "The extracted span 'heartburn' matches the SNOMED concept for 'Heartburn' as a clinical finding."
+  },
+  {
+    "extracted_span": "upper GI surgery",
+    "entity_name": "gastrointestinal surgery",
+    "offset": [477, 493],
+    "decision": "KEEP",
+    "preferred_term": "Operation on gastrointestinal tract",
+    "synonyms": [],
+    "definition": "",
+    "why": "'Upper GI surgery' refers to surgical procedures on the upper gastrointestinal tract, which is appropriately captured by the SNOMED concept 'Operation on gastrointestinal tract'."
+  },
+  {
+    "extracted_span": "co-morbidity",
+    "entity_name": "co-morbidity",
+    "offset": [508, 520],
+    "decision": "KEEP",
+    "preferred_term": "Co-morbid conditions",
+    "synonyms": [
+      "Co-morbid conditions",
+      "Co-morbid conditions (finding)",
+      "Comorbid conditions"
+    ],
+    "definition": "Medical or health condition that is concomitant or concurrent with the primary condition or disease under study.",
+    "why": "The extracted span 'co-morbidity' matches the SNOMED concept for 'Co-morbid conditions'."
+  },
+  {
+    "extracted_span": "co-morbidity",
+    "entity_name": "co-morbidity",
+    "offset": [730, 742],
+    "decision": "KEEP",
+    "preferred_term": "Co-morbid conditions",
+    "synonyms": [
+      "Co-morbid conditions",
+      "Co-morbid conditions (finding)",
+      "Comorbid conditions"
+    ],
+    "definition": "Medical or health condition that is concomitant or concurrent with the primary condition or disease under study.",
+    "why": "Same as above: 'co-morbidity' matches the SNOMED concept for 'Co-morbid conditions'."
+  },
+  {
+    "extracted_span": "Narcotic medications",
+    "entity_name": "narcotics",
+    "offset": [524, 544],
+    "decision": "REJECT",
+    "preferred_term": "Narcotic drug user",
+    "synonyms": [
+      "Narcotic drug user",
+      "Narcotic drug user (finding)",
+      "Narcotic drug user (life style)"
+    ],
+    "definition": null,
+    "why": "'Narcotic medications' refers to the drugs themselves, not to the user or usage behavior. The SNOMED concept is about the user, not the medication."
+  },
+  {
+    "extracted_span": "Psychotropic's and Benzodiazapines medications",
+    "entity_name": "benzodiazepines",
+    "offset": [548, 594],
+    "decision": "REJECT",
+    "preferred_term": "Benzodiazepine",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to both psychotropic and benzodiazepine medications, but the SNOMED concept is only for 'Benzodiazepine' as a substance, so the match is incomplete."
+  },
+  {
+    "extracted_span": "psychological abnormalities",
+    "entity_name": "psychological abnormalities",
+    "offset": [604, 631],
+    "decision": "KEEP",
+    "preferred_term": "Mental health impairment",
+    "synonyms": [
+      "Abnormal mental state",
+      "Mental health impairment",
+      "Mental health impairment (finding)"
+    ],
+    "definition": null,
+    "why": "'Psychological abnormalities' is appropriately captured by the SNOMED concept 'Mental health impairment' as a clinical finding."
+  },
+  {
+    "extracted_span": "Hx of ETOH in previous 6 mos.",
+    "entity_name": "alcohol use",
+    "offset": [635, 664],
+    "decision": "KEEP",
+    "preferred_term": "Finding relating to alcohol drinking behavior",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to a history of alcohol use, which matches the SNOMED concept for findings related to alcohol drinking behavior."
+  },
+  {
+    "extracted_span": "Diabetes Mellitus",
+    "entity_name": "Diabetes Mellitus",
+    "offset": [668, 685],
+    "decision": "KEEP",
+    "preferred_term": "Diabetes mellitus",
+    "synonyms": [
+      "DM - Diabetes mellitus",
+      "Diabetes mellitus",
+      "Diabetes mellitus (disorder)"
+    ],
+    "definition": "A heterogeneous group of disorders characterized by HYPERGLYCEMIA and GLUCOSE INTOLERANCE.",
+    "why": "The extracted span 'Diabetes Mellitus' matches the SNOMED concept for 'Diabetes mellitus'."
+  },
+  {
+    "extracted_span": "Neuropathy",
+    "entity_name": "Neuropathy",
+    "offset": [689, 699],
+    "decision": "KEEP",
+    "preferred_term": "Neuropathy",
+    "synonyms": [
+      "Neuropathy",
+      "Neuropathy (disorder)",
+      "Neuropathy (nerve damage)"
+    ],
+    "definition": "A disorder affecting the cranial nerves or the peripheral nervous system. It manifests with pain, tingling, numbness, and muscle weakness. It may be the result of physical injury, toxic substances, viral diseases, diabetes, renal failure, cancer, and drugs.",
+    "why": "'Neuropathy' is directly matched by the SNOMED concept 'Neuropathy' as a clinical finding."
+  },
+  {
+    "extracted_span": "Seizures",
+    "entity_name": "Seizures",
+    "offset": [703, 711],
+    "decision": "KEEP",
+    "preferred_term": "Seizure",
+    "synonyms": [
+      "Convulsion",
+      "Convulsion, NOS",
+      "Convulsions",
+      "Fit",
+      "Fit - convulsion",
+      "Fit, NOS",
+      "Fits - convulsions",
+      "Fitting",
+      "Seizure",
+      "Seizure (finding)",
+      "Seizure, NOS"
+    ],
+    "definition": "Clinical or subclinical disturbances of cortical function due to a sudden, abnormal, excessive, and disorganized discharge of brain cells. Clinical manifestations include abnormal motor, sensory and psychic phenomena. Recurrent seizures are usually referred to as EPILEPSY or seizure disorder.",
+    "why": "'Seizures' matches the SNOMED concept 'Seizure' as a clinical finding."
+  },
+  {
+    "extracted_span": "Sleep Apnea",
+    "entity_name": "Sleep Apnea",
+    "offset": [715, 726],
+    "decision": "KEEP",
+    "preferred_term": "Sleep apnea",
+    "synonyms": [
+      "SAS - Sleep apnea syndrome",
+      "SAS - Sleep apnoea syndrome",
+      "Sleep apnea",
+      "Sleep apnea (disorder)",
+      "Sleep apnea (finding)",
+      "Sleep apnea syndrome",
+      "Sleep apnoea",
+      "Sleep apnoea syndrome",
+      "Sleep hypopnea",
+      "Sleep hypopnoea"
+    ],
+    "definition": "Disorders characterized by multiple cessations of respirations during sleep that induce partial arousals and interfere with the maintenance of sleep. Sleep apnea syndromes are divided into central (see SLEEP APNEA, CENTRAL), obstructive (see SLEEP APNEA, OBSTRUCTIVE), and mixed central-obstructive types.",
+    "why": "'Sleep Apnea' matches the SNOMED concept 'Sleep apnea' as a clinical finding."
+  },
+  {
+    "extracted_span": "Co-morbidity that interfere w/sleep",
+    "entity_name": "co-morbidity that interfere w/sleep",
+    "offset": [730, 765],
+    "decision": "KEEP",
+    "preferred_term": "Circumstances interfere with sleep",
+    "synonyms": [
+      "Circumstances interfere with sleep",
+      "Circumstances interfere with sleep (disorder)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to conditions that interfere with sleep, which matches the SNOMED concept for 'Circumstances interfere with sleep'."
+  },
+  {
+    "extracted_span": "Women who are pregnant",
+    "entity_name": "pregnant",
+    "offset": [769, 791],
+    "decision": "KEEP",
+    "preferred_term": "Pregnancy",
+    "synonyms": [
+      "Gestation",
+      "Patient currently pregnant",
+      "Patient currently pregnant (finding)",
+      "Pregnancy",
+      "Pregnancy (finding)",
+      "Pregnancy confirmed",
+      "Pregnancy not delivered",
+      "Pregnant",
+      "Pregnant (finding)"
+    ],
+    "definition": "The status during which female mammals carry their developing young (EMBRYOS or FETUSES) in utero before birth, beginning from FERTILIZATION to BIRTH.",
+    "why": "The extracted span refers to women who are pregnant, which matches the SNOMED concept for 'Pregnancy'."
+  },
+  {
+    "extracted_span": "childbearing yrs",
+    "entity_name": "childbearing yrs",
+    "offset": [796, 812],
+    "decision": "KEEP",
+    "preferred_term": "Female of child bearing age",
+    "synonyms": [
+      "Female of child bearing age",
+      "Female of child bearing age (finding)"
+    ],
+    "definition": null,
+    "why": "'Childbearing yrs' refers to females of childbearing age, which matches the SNOMED concept."
+  }
+]

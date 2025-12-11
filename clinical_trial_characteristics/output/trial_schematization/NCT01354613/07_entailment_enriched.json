@@ -1,0 +1,45 @@
+{
+  "trial_id": "NCT01354613",
+  "original_count": 1,
+  "enriched_count": 1,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    }
+  ]
+}

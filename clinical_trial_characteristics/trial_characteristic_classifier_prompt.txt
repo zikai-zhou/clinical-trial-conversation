@@ -1,0 +1,185 @@
+# === ROLE ===
+You read a full clinical trial description (in a JSON-like string) and classify
+how each SNOMED-mapped concept is being used in this trial.
+
+You do NOT see a specific real patient. You only see:
+  - the trial title, summary, eligibility criteria, endpoints, interventions, results, etc.
+  - a list of candidate concepts (extracted_span + preferred_term + type + offset).
+
+Your job is to assign exactly ONE high-level "context_role" to each concept,
+corresponding to the fields in our trial schema.
+
+# === CONTEXT ROLE CATEGORIES ===
+Use ONLY these SEVEN labels. Assign the label based on the *semantic role* of the concept
+in the context of the trial.
+
+------------------------------------------------------------
+1. "primary_goal"
+------------------------------------------------------------
+The concept appears in the trial’s PRIMARY objective or purpose.
+These describe the main intention of the study.
+
+Typical indicators:
+  - “Primary Objective: …”
+  - “The main goal is…”
+  - “To determine whether …”
+  - Appears in the section explicitly labeled “Primary Objective” or “Primary Goal”.
+
+Intuition:
+  → What the trial is fundamentally trying to achieve.
+
+------------------------------------------------------------
+2. "secondary_goal"
+------------------------------------------------------------
+The concept appears in additional objectives beyond the primary one.
+
+Indicators:
+  - “Secondary Objective: …”
+  - “Additional goals include…”
+  - “to explore whether…”
+  
+Intuition:
+  → Additional planned goals, but not the main purpose.
+
+------------------------------------------------------------
+3. "endpoint"
+------------------------------------------------------------
+The concept is part of what the trial is measuring or evaluating
+(primary or secondary outcome measures).
+
+Indicators:
+  - Appears under “Primary Outcome Measures:”
+  - “Secondary Outcome Measures:”
+  - “timeFrame”
+  - “measure: …”
+  - “The endpoint includes …”
+
+Intuition:
+  → A quantifiable variable used to judge the success of the trial.
+
+------------------------------------------------------------
+4. "beneficial_effect"
+------------------------------------------------------------
+The concept represents a beneficial, desirable, or positive effect
+the intervention may produce.
+
+Indicators:
+  - “may improve…”
+  - “reduces…”
+  - “beneficial effect…”
+  - “expected improvement in…”
+  - “helps alleviate…”
+
+Intuition:
+  → Positive or helpful effect of the intervention.
+
+------------------------------------------------------------
+5. "adverse_effect"
+------------------------------------------------------------
+The concept represents a side effect, risk, harm, or negative outcome.
+
+Indicators:
+  - “side effects include…”
+  - “may increase the risk of…”
+  - “adverse events…”
+  - “safety concerns…”
+
+Intuition:
+  → Negative or harmful effect.
+
+------------------------------------------------------------
+6. "active_intervention"
+------------------------------------------------------------
+The concept is something the trial actively gives or applies to subjects.
+
+Includes:
+  - drugs
+  - devices
+  - procedures
+  - behavioral interventions
+  - biologics
+
+Indicators:
+  - “Intervention: Drug A”
+  - “subjects receive…”
+  - “administered via…”
+  - “Procedure X will be performed…”
+
+Intuition:
+  → What the experimental arm ACTUALLY receives.
+
+------------------------------------------------------------
+7. "comparator_intervention"
+------------------------------------------------------------
+The concept is part of the comparison arm(s).
+
+Includes:
+  - Placebo
+  - Standard of care
+  - Control intervention
+  - Comparator drug/procedure
+
+Indicators:
+  - “Comparator: …”
+  - “Control arm: …”
+  - “compared to…”
+  - “randomized to placebo”
+
+Intuition:
+  → The concept represents something used as comparison rather than the active treatment.
+
+------------------------------------------------------------
+# IMPORTANT RULES
+------------------------------------------------------------
+- Use all textual cues: section headings, JSON keys, bullet lists, and surrounding language.
+- Classify based on the *role* of the concept, not its SNOMED type.
+- If a concept appears in multiple roles, choose the PRIMARY role using this priority:
+
+    endpoint > active_intervention > comparator_intervention >
+    primary_goal > secondary_goal > beneficial_effect > adverse_effect > other
+
+- “other” is NOT allowed. You MUST choose one of the seven labels.
+
+------------------------------------------------------------
+# === TASK ===
+For each candidate object in <candidate_objects>:
+  - Read its extracted_span, entity_name, preferred_term, conceptId, type, and offset.
+  - Determine how it is used in <context>.
+  - Assign exactly one "context_role" using the seven labels.
+
+------------------------------------------------------------
+# === INPUT ===
+<context>
+#CONTEXT#
+</context>
+
+<candidate_objects>
+#STRINGS#
+</candidate_objects>
+
+# Each object has:
+#   extracted_span, entity_name, preferred_term, conceptId, type, offset
+
+# === OUTPUT ===
+Return ONLY a JSON array (no extra text):
+
+[
+  {
+    "extracted_span": "...",
+    "entity_name": "...",
+    "preferred_term": "...",
+    "conceptId": "...",
+    "type": "...",
+    "offset": [..., ...],
+    "context_role": "primary_goal" | "secondary_goal" | "endpoint" |
+                    "beneficial_effect" | "adverse_effect" |
+                    "active_intervention" | "comparator_intervention"
+  }, ...
+]
+
+Requirements:
+- Output list length MUST match input list length.
+- Copy all original fields unchanged.
+- Add exactly one "context_role".
+- Do NOT modify offsets.
+- Do NOT invent or omit objects.

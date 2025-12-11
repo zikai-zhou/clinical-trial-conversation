@@ -1,0 +1,698 @@
+{
+  "trial_id": "NCT01414322",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_helps_treat_wheezing_inthefuture": {
+        "conceptId": "56018004",
+        "preferred_term": "Wheezing",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "wheezing"
+      },
+      "trial_helps_treat_cough_inthefuture": {
+        "conceptId": "49727002",
+        "preferred_term": "Cough",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cough"
+      },
+      "trial_helps_treat_asthma_inthefuture": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_helps_treat_bronchiolitis_inthefuture": {
+        "conceptId": "4120002",
+        "preferred_term": "Bronchiolitis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bronchiolitis"
+      },
+      "trial_helps_treat_cystic_fibrosis_inthefuture": {
+        "conceptId": "190905008",
+        "preferred_term": "Cystic fibrosis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cystic_fibrosis"
+      },
+      "trial_helps_treat_hemodynamic_instability_inthefuture": {
+        "conceptId": "422773005",
+        "preferred_term": "Hemodynamic instability",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hemodynamic_instability"
+      },
+      "trial_helps_treat_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_helps_treat_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_helps_treat_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_helps_treat_finding_of_sound_of_breathing_inthefuture": {
+        "conceptId": "301285005",
+        "preferred_term": "Finding of sound of breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_wheezing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_sound_of_breathing"
+      },
+      "trial_helps_treat_finding_related_to_respiratory_sounds_inthefuture": {
+        "conceptId": "106051002",
+        "preferred_term": "Finding related to respiratory sounds",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_wheezing_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_respiratory_sounds"
+      },
+      "trial_helps_treat_finding_of_respiratory_function_inthefuture": {
+        "conceptId": "365852007",
+        "preferred_term": "Finding of respiratory function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiratory_function"
+      },
+      "trial_helps_treat_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_helps_treat_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cough_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_bronchiolar_disease_inthefuture": {
+        "conceptId": "68917000",
+        "preferred_term": "Bronchiolar disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bronchiolar_disease"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_helps_treat_tracheobronchial_disorder_inthefuture": {
+        "conceptId": "233776003",
+        "preferred_term": "Tracheobronchial disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tracheobronchial_disorder"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_system_inthefuture": {
+        "conceptId": "373405005",
+        "preferred_term": "Inflammatory disorder of the respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_inflammatory_disorder_inthefuture": {
+        "conceptId": "128139000",
+        "preferred_term": "Inflammatory disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_bronchiolitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder"
+      },
+      "trial_helps_treat_inherited_mucociliary_clearance_defect_inthefuture": {
+        "conceptId": "233661002",
+        "preferred_term": "Inherited mucociliary clearance defect",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inherited_mucociliary_clearance_defect"
+      },
+      "trial_helps_treat_autosomal_recessive_hereditary_disorder_inthefuture": {
+        "conceptId": "85995004",
+        "preferred_term": "Autosomal recessive hereditary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autosomal_recessive_hereditary_disorder"
+      },
+      "trial_helps_treat_autosomal_hereditary_disorder_inthefuture": {
+        "conceptId": "1899006",
+        "preferred_term": "Autosomal hereditary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autosomal_hereditary_disorder"
+      },
+      "trial_helps_treat_hereditary_disorder_by_system_inthefuture": {
+        "conceptId": "363137000",
+        "preferred_term": "Hereditary disorder by system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_disorder_by_system"
+      },
+      "trial_helps_treat_mucociliary_clearance_defect_inthefuture": {
+        "conceptId": "233660001",
+        "preferred_term": "Mucociliary clearance defect",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mucociliary_clearance_defect"
+      },
+      "trial_helps_treat_hereditary_disease_inthefuture": {
+        "conceptId": "32895009",
+        "preferred_term": "Hereditary disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_disease"
+      },
+      "trial_helps_treat_cardiovascular_finding_inthefuture": {
+        "conceptId": "106063007",
+        "preferred_term": "Cardiovascular finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hemodynamic_instability_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_wheezing_foradurationof3hours": {
+        "conceptId": "56018004",
+        "preferred_term": "Wheezing",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "wheezing"
+      },
+      "trial_measures_rate_of_cough_foradurationof3hours": {
+        "conceptId": "49727002",
+        "preferred_term": "Cough",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "cough"
+      },
+      "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours": {
+        "conceptId": "271620003",
+        "preferred_term": "Accessory respiratory muscles used",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "accessory_respiratory_muscles_used"
+      },
+      "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours": {
+        "conceptId": "103228002",
+        "preferred_term": "Hemoglobin saturation with oxygen",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "hemoglobin_saturation_with_oxygen"
+      },
+      "trial_measures_inspiration_expiration_time_ratio_foradurationof3hours": {
+        "conceptId": "250822000",
+        "preferred_term": "Inspiration/expiration time ratio",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "inspiration_expiration_time_ratio"
+      },
+      "trial_measures_emergency_department_patient_visit_foradurationof3hours": {
+        "conceptId": "4525004",
+        "preferred_term": "Emergency department patient visit",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "emergency_department_patient_visit"
+      },
+      "trial_measures_rate_of_finding_of_sound_of_breathing_foradurationof3hours": {
+        "conceptId": "301285005",
+        "preferred_term": "Finding of sound of breathing",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_wheezing_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "finding_of_sound_of_breathing"
+      },
+      "trial_measures_rate_of_finding_related_to_respiratory_sounds_foradurationof3hours": {
+        "conceptId": "106051002",
+        "preferred_term": "Finding related to respiratory sounds",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_wheezing_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "finding_related_to_respiratory_sounds"
+      },
+      "trial_measures_rate_of_finding_of_respiration_foradurationof3hours": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_wheezing_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_rate_of_finding_of_respiratory_function_foradurationof3hours": {
+        "conceptId": "365852007",
+        "preferred_term": "Finding of respiratory function",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_cough_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "finding_of_respiratory_function"
+      },
+      "trial_measures_rate_of_functional_finding_foradurationof3hours": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_cough_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "functional_finding"
+      },
+      "trial_measures_rate_of_respiratory_finding_foradurationof3hours": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_cough_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_measures_method_of_breathing_finding_foradurationof3hours": {
+        "conceptId": "366140006",
+        "preferred_term": "Method of breathing - finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "method_of_breathing_finding"
+      },
+      "trial_measures_finding_of_respiratory_effort_foradurationof3hours": {
+        "conceptId": "301820005",
+        "preferred_term": "Finding of respiratory effort",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "finding_of_respiratory_effort"
+      },
+      "trial_measures_lower_respiratory_tract_finding_foradurationof3hours": {
+        "conceptId": "301226008",
+        "preferred_term": "Lower respiratory tract finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "lower_respiratory_tract_finding"
+      },
+      "trial_measures_finding_of_respiration_foradurationof3hours": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_respiratory_finding_foradurationof3hours": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_measures_respiratory_movement_finding_foradurationof3hours": {
+        "conceptId": "106050001",
+        "preferred_term": "Respiratory movement finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_accessory_respiratory_muscles_used_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "respiratory_movement_finding"
+      },
+      "trial_measures_change_in_oxygenation_observable_foradurationof3hours": {
+        "conceptId": "736015003",
+        "preferred_term": "Oxygenation observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "oxygenation_observable"
+      },
+      "trial_measures_change_in_hematologic_function_foradurationof3hours": {
+        "conceptId": "86084001",
+        "preferred_term": "Hematologic function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "hematologic_function"
+      },
+      "trial_measures_change_in_anesthetic_observable_foradurationof3hours": {
+        "conceptId": "364676005",
+        "preferred_term": "Anesthetic observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "anesthetic_observable"
+      },
+      "trial_measures_change_in_respiratory_observable_foradurationof3hours": {
+        "conceptId": "364048003",
+        "preferred_term": "Respiratory observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "respiratory_observable"
+      },
+      "trial_measures_change_in_function_foradurationof3hours": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_foradurationof3hours": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_procedure_related_observable_foradurationof3hours": {
+        "conceptId": "416342005",
+        "preferred_term": "Procedure related observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_hemoglobin_saturation_with_oxygen_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "procedure_related_observable"
+      },
+      "trial_measures_change_in_respiration_observable_foradurationof3hours": {
+        "conceptId": "364062005",
+        "preferred_term": "Respiration observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_inspiration_expiration_time_ratio_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "respiration_observable"
+      },
+      "trial_measures_patient_evaluation_and_management_foradurationof3hours": {
+        "conceptId": "14736009",
+        "preferred_term": "Patient evaluation and management",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_emergency_department_patient_visit_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "patient_evaluation_and_management"
+      },
+      "trial_measures_evaluation_procedure_foradurationof3hours": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_emergency_department_patient_visit_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_patient_encounter_procedure_foradurationof3hours": {
+        "conceptId": "308335008",
+        "preferred_term": "Patient encounter procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_emergency_department_patient_visit_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "patient_encounter_procedure"
+      },
+      "trial_measures_procedure_by_method_foradurationof3hours": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_emergency_department_patient_visit_foradurationof3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "foradurationof3hours",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 35,
+      "original_variables": 7,
+      "entailed_variables": 28
+    },
+    "endpoint": {
+      "total_variables": 30,
+      "original_variables": 6,
+      "entailed_variables": 24
+    }
+  }
+}

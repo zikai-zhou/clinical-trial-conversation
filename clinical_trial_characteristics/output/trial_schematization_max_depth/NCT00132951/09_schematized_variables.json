@@ -1,0 +1,499 @@
+{
+  "trial_id": "NCT00132951",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_lower_respiratory_tract_infection_inthefuture": {
+        "conceptId": "50417007",
+        "preferred_term": "Lower respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_infection"
+      },
+      "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture": {
+        "conceptId": "425748003",
+        "preferred_term": "Acute exacerbation of chronic bronchitis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_exacerbation_of_chronic_bronchitis"
+      },
+      "trial_helps_treat_community_acquired_pneumonia_inthefuture": {
+        "conceptId": "385093006",
+        "preferred_term": "Community acquired pneumonia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "community_acquired_pneumonia"
+      },
+      "trial_helps_treat_chronic_bronchitis_inthefuture": {
+        "conceptId": "63480004",
+        "preferred_term": "Chronic bronchitis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_bronchitis"
+      },
+      "trial_helps_treat_respiratory_tract_infection_inthefuture": {
+        "conceptId": "275498002",
+        "preferred_term": "Respiratory tract infection",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_tract_infection"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_infectious_disease_inthefuture": {
+        "conceptId": "40733004",
+        "preferred_term": "Infectious disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_lower_respiratory_tract_infection_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_acute_inflammatory_disease_inthefuture": {
+        "conceptId": "128482007",
+        "preferred_term": "Acute inflammatory disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_inflammatory_disease"
+      },
+      "trial_helps_treat_acute_respiratory_disease_inthefuture": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_helps_treat_inflammatory_disorder_inthefuture": {
+        "conceptId": "128139000",
+        "preferred_term": "Inflammatory disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder"
+      },
+      "trial_helps_treat_acute_disease_inthefuture": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_helps_treat_chronic_inflammatory_disorder_inthefuture": {
+        "conceptId": "128294001",
+        "preferred_term": "Chronic inflammatory disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_inflammatory_disorder"
+      },
+      "trial_helps_treat_bronchitis_inthefuture": {
+        "conceptId": "32398004",
+        "preferred_term": "Bronchitis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bronchitis"
+      },
+      "trial_helps_treat_chronic_disease_of_respiratory_system_inthefuture": {
+        "conceptId": "17097001",
+        "preferred_term": "Chronic disease of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease_of_respiratory_system"
+      },
+      "trial_helps_treat_chronic_disease_inthefuture": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_organs_inthefuture": {
+        "conceptId": "363169009",
+        "preferred_term": "Inflammation of specific body organs",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_organs"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_lower_respiratory_tract_inthefuture": {
+        "conceptId": "128997002",
+        "preferred_term": "Inflammatory disorder of lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract"
+      },
+      "trial_helps_treat_disorder_of_bronchus_inthefuture": {
+        "conceptId": "41427001",
+        "preferred_term": "Disorder of bronchus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_bronchus"
+      },
+      "trial_helps_treat_pneumonia_inthefuture": {
+        "conceptId": "233604007",
+        "preferred_term": "Pneumonia",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "trial_helps_treat_lung_consolidation_inthefuture": {
+        "conceptId": "95436008",
+        "preferred_term": "Lung consolidation",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lung_consolidation"
+      },
+      "trial_helps_treat_pneumonitis_inthefuture": {
+        "conceptId": "205237003",
+        "preferred_term": "Pneumonitis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonitis"
+      },
+      "trial_helps_treat_infectious_disease_of_lung_inthefuture": {
+        "conceptId": "128601007",
+        "preferred_term": "Infectious disease of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease_of_lung"
+      },
+      "trial_helps_treat_disorder_of_lung_inthefuture": {
+        "conceptId": "19829001",
+        "preferred_term": "Disorder of lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "trial_helps_treat_disorder_of_thorax_inthefuture": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_community_acquired_pneumonia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_helps_treat_inflammatory_disorder_of_the_respiratory_tract_inthefuture": {
+        "conceptId": "363180009",
+        "preferred_term": "Inflammatory disorder of the respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract"
+      },
+      "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue_inthefuture": {
+        "conceptId": "363170005",
+        "preferred_term": "Inflammation of specific body structures or tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue"
+      },
+      "trial_helps_treat_tracheobronchial_disorder_inthefuture": {
+        "conceptId": "233776003",
+        "preferred_term": "Tracheobronchial disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_bronchitis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tracheobronchial_disorder"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_telithromycin": {
+        "conceptId": "410908003",
+        "preferred_term": "Telithromycin",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "telithromycin"
+      },
+      "trial_uses_ketolide": {
+        "conceptId": "410909006",
+        "preferred_term": "Ketolide",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "ketolide"
+      },
+      "trial_uses_macrolide_antibacterial": {
+        "conceptId": "372480009",
+        "preferred_term": "Macrolide antibacterial",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "macrolide_antibacterial"
+      },
+      "trial_uses_macrolide": {
+        "conceptId": "428787002",
+        "preferred_term": "Macrolide",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "macrolide"
+      },
+      "trial_uses_antibacterial": {
+        "conceptId": "419241000",
+        "preferred_term": "Antibacterial",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "antibacterial"
+      },
+      "trial_uses_lactone": {
+        "conceptId": "419190006",
+        "preferred_term": "Lactone",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "lactone"
+      },
+      "trial_uses_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_uses_anti_infective_agent": {
+        "conceptId": "373249005",
+        "preferred_term": "Anti-infective agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_telithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anti_infective_agent"
+      }
+    },
+    "comparator_intervention": {
+      "trial_compares_telithromycin_to_azithromycin": {
+        "conceptId": "387531004",
+        "preferred_term": "Azithromycin",
+        "is_original": true,
+        "template": "trial_compares_{entity_canonical_form}",
+        "entity_canonical_form": "telithromycin_to_azithromycin"
+      },
+      "trial_compares_macrolide_antibacterial": {
+        "conceptId": "372480009",
+        "preferred_term": "Macrolide antibacterial",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_telithromycin_to_azithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "macrolide_antibacterial"
+      },
+      "trial_compares_macrolide": {
+        "conceptId": "428787002",
+        "preferred_term": "Macrolide",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_telithromycin_to_azithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "macrolide"
+      },
+      "trial_compares_antibacterial": {
+        "conceptId": "419241000",
+        "preferred_term": "Antibacterial",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_telithromycin_to_azithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "antibacterial"
+      },
+      "trial_compares_lactone": {
+        "conceptId": "419190006",
+        "preferred_term": "Lactone",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_telithromycin_to_azithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "lactone"
+      },
+      "trial_compares_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_telithromycin_to_azithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_compares_anti_infective_agent": {
+        "conceptId": "373249005",
+        "preferred_term": "Anti-infective agent",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_telithromycin_to_azithromycin",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anti_infective_agent"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 29,
+      "original_variables": 2,
+      "entailed_variables": 27
+    },
+    "active_intervention": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    },
+    "comparator_intervention": {
+      "total_variables": 7,
+      "original_variables": 1,
+      "entailed_variables": 6
+    }
+  }
+}

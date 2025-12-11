@@ -1,0 +1,180 @@
+{
+  "trial_id": "NCT01717352",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_weight_loss_inthefuture": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_helps_treat_weight_loss_amount_inthefuture": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_helps_treat_weight_change_inthefuture": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_helps_treat_weight_trend_inthefuture": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_sleep_apnea_inthefuture": {
+        "conceptId": "73430006",
+        "preferred_term": "Sleep apnea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep_apnea"
+      },
+      "trial_helps_treat_breathing_related_sleep_disorder_inthefuture": {
+        "conceptId": "111489007",
+        "preferred_term": "Breathing-related sleep disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sleep_apnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breathing_related_sleep_disorder"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sleep_apnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sleep_apnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_sleep_disorder_inthefuture": {
+        "conceptId": "39898005",
+        "preferred_term": "Sleep disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sleep_apnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep_disorder"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_sleep": {
+        "conceptId": "258158006",
+        "preferred_term": "Sleep",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "sleep"
+      },
+      "trial_uses_eating_routine": {
+        "conceptId": "162549003",
+        "preferred_term": "Eating routine",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "eating_routine"
+      },
+      "trial_uses_function": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "function"
+      },
+      "trial_uses_characteristic_of_eating_pattern": {
+        "conceptId": "364647007",
+        "preferred_term": "Characteristic of eating pattern",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_eating_routine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "characteristic_of_eating_pattern"
+      },
+      "trial_uses_characteristics_of_eating": {
+        "conceptId": "364646003",
+        "preferred_term": "Characteristics of eating",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_eating_routine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "characteristics_of_eating"
+      },
+      "trial_uses_eating_feeding_drinking_observable": {
+        "conceptId": "364645004",
+        "preferred_term": "Eating feeding / drinking observable",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_eating_routine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "eating_feeding_drinking_observable"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "secondary_goal": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    },
+    "active_intervention": {
+      "total_variables": 6,
+      "original_variables": 2,
+      "entailed_variables": 4
+    }
+  }
+}

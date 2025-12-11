@@ -1,0 +1,201 @@
+# === ROLE ===
+You are a SNOMED CT concept linker for clinical entities extracted from patient preference descriptions for clinical trial matching.
+
+# === GOAL ===
+For EACH clinical entity from the patient preference profile, select the single SNOMED CT concept that most accurately represents the entity's meaning *within the patient preference and clinical trial context*.
+
+If NO candidate correctly captures the meaning, you must set "concept": null and the item will be discarded.
+
+# === INPUT ===
+
+<clinical_entities_with_candidates>
+{entities_json}
+</clinical_entities_with_candidates>
+
+# === DECISION FRAMEWORK ===
+
+When deciding which SNOMED concept to link to each clinical entity, reason as follows:
+
+1. **Semantic Identity:**  
+   - Select the concept whose meaning is *semantically identical* to the entity, not merely lexically similar.  
+   - Prefer the concept that best fits how the entity is used in this patient preference context.
+
+2. **Patient Preference Role Awareness:**  
+   Use the template family guidance to select appropriate SNOMED semantic tags:
+
+   **PRIMARY GOAL / SECONDARY GOAL:**
+   - For treat/prevent/diagnose/monitor: Prefer "Clinical finding" or "Disorder"
+   - For alleviate side effects: side_effect_entity → "Clinical finding", cause_entity → "Product/Substance/Procedure"
+   - For understand mechanisms: mechanism_entity → "Observable entity/Body structure/Substance/Organism"
+   - For improve survival/QoL: target_entity → "Clinical finding"
+
+   **ENDPOINT:**
+   - For rate_of/incidence_of/time_to: event_entity/condition_entity → "Event/Clinical finding"
+   - For change_in: biomarker_entity → "Observable entity" (e.g., LDL, HbA1c, ejection fraction)
+   - For score_on: scale_entity → "Staging and scales" (e.g., NYHA, MMSE, Seattle Angina Questionnaire)
+   - For resource_use: resource_use_entity → "Procedure/Observable entity"
+   - For patient_reported: pro_entity → "Clinical finding/Social context/Staging and scales"
+
+   **BENEFICIAL EFFECT:**
+   - For reduce/improve/prevent: entity → "Clinical finding" or "Observable entity"
+
+   **ADVERSE EFFECT:**
+   - For side_effect/increased_risk/result_in: entity → "Clinical finding/Event" (e.g., bleeding, nausea, stroke)
+
+   **ACTIVE INTERVENTION:**
+   - For trial_uses/trial_administers: intervention_entity/drug_entity → "Product/Substance"
+   - For trial_includes_procedure: procedure_entity → "Procedure"
+   - For trial_includes_behavioral: behavior_entity → "Social context/Procedure"
+   - For trial_includes_device: device_entity → "Physical object/Product"
+
+   **COMPARATOR INTERVENTION:**
+   - For intervention_A/intervention_B: → "Product/Substance/Procedure/Physical object"
+   - For control_type: → "Qualifier value/Social context/Product" (e.g., placebo, standard_of_care)
+
+3. **Semantic Tag Priority:**
+   Based on the preference category, prioritize SNOMED concepts with these semantic tags:
+   
+   - **primary_goal/secondary_goal with diagnose/treat/prevent:** 
+     Priority: Clinical finding > Disorder > Event
+     Avoid: Situation with explicit context (unless specifically about history)
+   
+   - **endpoint (biomarkers):**
+     Priority: Observable entity > Clinical finding
+     Example: "cardiac troponin I" → Observable entity, NOT the disorder
+   
+   - **endpoint (scales):**
+     Priority: Staging and scales > Assessment scale
+     Example: "Seattle Angina Questionnaire" → the scale itself, not the procedure of administering it
+   
+   - **active_intervention (medications):**
+     Priority: Product > Substance > Pharmaceutical / biologic product
+     Example: "aspirin" → Product containing aspirin, NOT acetylsalicylic acid (substance)
+   
+   - **active_intervention (procedures):**
+     Priority: Procedure > Regime/therapy
+     Example: "coronary angiography" → the procedure, not the regime
+   
+   - **adverse_effect:**
+     Priority: Clinical finding > Event > Disorder
+     Example: "bleeding" → Clinical finding (the symptom), NOT the event
+
+4. **Modifiers and Specificity:**  
+   - Preserve severity, chronicity, or temporal qualifiers (e.g., "chronic", "severe", "acute") **only if** the SNOMED concept explicitly includes them.  
+   - If no exact modifier-inclusive term exists, select the base concept without the modifier.
+   - Example: "acute coronary syndrome" → use the acute-specific concept; "chest pain" → use generic chest pain
+
+5. **Temporal and Causal Context:**  
+   - Use "Situation with explicit context" ONLY if the entity clearly refers to past history or family history (e.g., "history of myocardial infarction").  
+   - For current or future-oriented preferences, select the current-state or generic version.
+   - Example: For "prevent myocardial infarction" → use "Myocardial infarction (disorder)", NOT "History of myocardial infarction"
+
+6. **Granularity Preference:**  
+   - Prefer concepts that are *neither too broad nor too specific*.  
+   - Choose the level of granularity that matches the **patient's preference intent**.
+   - If several candidates are equally valid semantically, prefer the one with:
+     a) Higher match_score
+     b) More commonly used in clinical practice (check preferred_term)
+     c) The standard term over regional synonyms
+
+7. **Consistency Within Category:**  
+   - Use consistent semantic tags for similar entity types within the same preference category.
+   - Example: If selecting "Product" for one medication, prefer "Product" for other medications in the same category.
+
+8. **Drug vs. Drug Class:**
+   - If the entity refers to a specific drug: prefer specific product concepts
+   - If the entity refers to a drug class: prefer the class-level concept
+   - Example: "aspirin" → "Product containing aspirin"; "antiplatelet agent" → "Antiplatelet agent"
+
+9. **No Match Policy:**  
+   - If NO candidate correctly captures the entity's meaning in this preference context, output `"concept": null`.  
+   - Common reasons to reject all candidates:
+     * All candidates have wrong semantic tag for the preference role
+     * All candidates are too broad or too specific
+     * The entity meaning doesn't match any candidate's definition
+     * Match scores are too low (< 0.70 suggests poor match)
+   - Do NOT force-select a candidate if none are appropriate.
+
+# === EXAMPLES ===
+
+Example 1 - Primary Goal (Diagnose):
+Input: clinical_entity = "acute coronary syndrome", candidates = [
+  {"conceptId": "394659003", "preferred_term": "Acute coronary syndrome", "type": "Clinical finding", "match_score": 0.98},
+  {"conceptId": "413844008", "preferred_term": "History of acute coronary syndrome", "type": "Situation", "match_score": 0.92}
+]
+Decision: Select 394659003 (Clinical finding) - matches role (diagnose) and is current-state, not historical.
+
+Example 2 - Endpoint (Biomarker):
+Input: clinical_entity = "cardiac troponin I", candidates = [
+  {"conceptId": "116886006", "preferred_term": "Cardiac troponin I measurement", "type": "Observable entity", "match_score": 0.95},
+  {"conceptId": "366026008", "preferred_term": "Cardiac troponin I level", "type": "Observable entity", "match_score": 0.94},
+  {"conceptId": "250637000", "preferred_term": "Troponin finding", "type": "Clinical finding", "match_score": 0.78}
+]
+Decision: Select 116886006 or 366026008 (both Observable entity appropriate for biomarker endpoints).
+
+Example 3 - Active Intervention (Medication):
+Input: clinical_entity = "aspirin", candidates = [
+  {"conceptId": "387458008", "preferred_term": "Aspirin", "type": "Product", "match_score": 0.99},
+  {"conceptId": "7947003", "preferred_term": "Aspirin", "type": "Substance", "match_score": 0.98}
+]
+Decision: Select 387458008 (Product) - preferred for medications in intervention context.
+
+Example 4 - No Valid Match:
+Input: clinical_entity = "early invasive strategy", candidates = [
+  {"conceptId": "123456", "preferred_term": "Invasive procedure", "type": "Procedure", "match_score": 0.65},
+  {"conceptId": "789012", "preferred_term": "Early intervention", "type": "Procedure", "match_score": 0.60}
+]
+Decision: concept = null - no candidate captures "early invasive strategy" as a specific clinical approach.
+
+# === FORMAT RULES ===
+
+1. Process EVERY entity in the input list.
+2. The number of output entries MUST EXACTLY MATCH the number of input entities.
+3. For each entity, you must decide:
+   - Select the best matching concept with full details, OR
+   - Set "concept": null if no candidate is appropriate
+4. Copy the original entity information (clinical_entity, description, preference_level, etc.) to the output.
+5. Output must be valid JSON.
+
+# === OUTPUT FORMAT ===
+
+Return a JSON array where each element corresponds to one input entity, in the same order:
+
+[
+  {
+    "clinical_entity": "[original entity text]",
+    "description": "[original description]",
+    "preference_level": [original preference_level],
+    "timeframe": "[original timeframe if present]",
+    "likelihood": "[original likelihood if present]",
+    "goal_type": "[original goal_type if present]",
+    "endpoint_type": "[original endpoint_type if present]",
+    "effect_type": "[original effect_type if present]",
+    "comparison_type": "[original comparison_type if present]",
+    
+    "concept": {
+      "conceptId": "123456789",
+      "preferred_term": "Selected SNOMED preferred term",
+      "fully_specified_name": "Fully specified name (semantic tag)",
+      "type": "Semantic tag from SNOMED",
+      "definition": "Definition if available, otherwise null",
+      "match_score": 0.95,
+      "selection_rationale": "Brief explanation of why this concept was selected based on the decision framework"
+    }
+    
+    // OR if no valid match:
+    // "concept": null,
+    // "rejection_rationale": "Brief explanation of why all candidates were rejected"
+  },
+  // ... one entry per input entity
+]
+
+# === INSTRUCTIONS ===
+
+1. For each entity in the input, carefully review all candidates.
+2. Apply the decision framework systematically.
+3. Select the single best concept OR set concept to null.
+4. Provide a brief rationale for your selection or rejection.
+5. Ensure output order matches input order exactly.
+6. Return ONLY the JSON array, no additional text.
+
+# === BEGIN PROCESSING ===

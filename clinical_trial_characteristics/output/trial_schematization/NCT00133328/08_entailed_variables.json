@@ -1,0 +1,1146 @@
+{
+  "trial_id": "NCT00133328",
+  "original_variables": [
+    "trial_helps_treat_congestive_heart_failure_inthefuture",
+    "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+    "trial_helps_treat_hypertensive_disorder_inthefuture",
+    "trial_helps_treat_ischemic_heart_disease_inthefuture",
+    "trial_helps_treat_pregnancy_inthefuture",
+    "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+    "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+    "trial_measures_rate_of_edema_inthefuture",
+    "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+    "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+    "trial_measures_rate_of_proteinuria_inthefuture",
+    "trial_measures_rate_of_respiratory_crackles_inthefuture",
+    "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+    "trial_uses_valsartan_containing_product"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_uses_azole_containing_product",
+      "base_name": "trial_uses_azole_containing_product",
+      "conceptId": "764881006",
+      "preferred_term": "Azole-containing product",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "base_name": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "conceptId": "96308008",
+      "preferred_term": "Angiotensin II receptor antagonist-containing product",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "base_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "base_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product",
+      "base_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "base_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_hormone_receptor_antagonist_containing_product",
+      "base_name": "trial_uses_hormone_receptor_antagonist_containing_product",
+      "conceptId": "327298003",
+      "preferred_term": "Hormone receptor antagonist-containing product",
+      "source_variable": "trial_uses_valsartan_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture",
+      "base_name": "trial_helps_treat_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "base_name": "trial_helps_treat_heart_failure",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiac_function_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiac_function",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_related_to_pregnancy_inthefuture",
+      "base_name": "trial_helps_treat_finding_related_to_pregnancy",
+      "conceptId": "118185001",
+      "preferred_term": "Finding related to pregnancy",
+      "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_pregnancy_childbirth_and_puerperium_finding_inthefuture",
+      "base_name": "trial_helps_treat_pregnancy_childbirth_and_puerperium_finding",
+      "conceptId": "248982007",
+      "preferred_term": "Pregnancy, childbirth and puerperium finding",
+      "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_lesion_of_brain_inthefuture",
+      "base_name": "trial_measures_rate_of_lesion_of_brain",
+      "conceptId": "301766008",
+      "preferred_term": "Lesion of brain",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_cardiovascular_injury_inthefuture",
+      "base_name": "trial_measures_rate_of_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_traumatic_or_nontraumatic_brain_injury_inthefuture",
+      "base_name": "trial_measures_rate_of_traumatic_or_nontraumatic_brain_injury",
+      "conceptId": "127294003",
+      "preferred_term": "Traumatic or nontraumatic brain injury",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_cerebrovascular_disease_inthefuture",
+      "base_name": "trial_measures_rate_of_cerebrovascular_disease",
+      "conceptId": "62914000",
+      "preferred_term": "Cerebrovascular disease",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_head_and_or_neck_inthefuture",
+      "base_name": "trial_measures_rate_of_injury_of_head_and_or_neck",
+      "conceptId": "897601009",
+      "preferred_term": "Injury of head and/or neck",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_measures_rate_of_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_body_system_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_nervous_system_inthefuture",
+      "base_name": "trial_measures_rate_of_injury_of_nervous_system",
+      "conceptId": "128239009",
+      "preferred_term": "Injury of nervous system",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_central_nervous_system_inthefuture",
+      "base_name": "trial_measures_rate_of_injury_of_central_nervous_system",
+      "conceptId": "128126004",
+      "preferred_term": "Injury of central nervous system",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_intracranial_injury_inthefuture",
+      "base_name": "trial_measures_rate_of_intracranial_injury",
+      "conceptId": "127296001",
+      "preferred_term": "Intracranial injury",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_nervous_system_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_nervous_system",
+      "conceptId": "118940003",
+      "preferred_term": "Disorder of nervous system",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_head_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_head",
+      "conceptId": "118934005",
+      "preferred_term": "Disorder of head",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_head_inthefuture",
+      "base_name": "trial_measures_rate_of_injury_of_head",
+      "conceptId": "82271004",
+      "preferred_term": "Injury of head",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_brain_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_brain",
+      "conceptId": "81308009",
+      "preferred_term": "Disorder of brain",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disease_inthefuture",
+      "base_name": "trial_measures_rate_of_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_the_central_nervous_system_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_the_central_nervous_system",
+      "conceptId": "23853001",
+      "preferred_term": "Disorder of the central nervous system",
+      "source_variable": "trial_measures_rate_of_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_peripheral_arterial_occlusive_disease_inthefuture",
+      "base_name": "trial_measures_rate_of_peripheral_arterial_occlusive_disease",
+      "conceptId": "399957001",
+      "preferred_term": "Peripheral arterial occlusive disease",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_vascular_disorder_of_lower_extremity_inthefuture",
+      "base_name": "trial_measures_rate_of_vascular_disorder_of_lower_extremity",
+      "conceptId": "373408007",
+      "preferred_term": "Vascular disorder of lower extremity",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_occlusion_of_artery_inthefuture",
+      "base_name": "trial_measures_rate_of_occlusion_of_artery",
+      "conceptId": "2929001",
+      "preferred_term": "Occlusion of artery",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_peripheral_arterial_disease_inthefuture",
+      "base_name": "trial_measures_rate_of_peripheral_arterial_disease",
+      "conceptId": "840580004",
+      "preferred_term": "Peripheral arterial disease",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disease_of_non_coronary_systemic_artery_inthefuture",
+      "base_name": "trial_measures_rate_of_disease_of_non_coronary_systemic_artery",
+      "conceptId": "473449006",
+      "preferred_term": "Disease of non-coronary systemic artery",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_peripheral_vascular_disease_inthefuture",
+      "base_name": "trial_measures_rate_of_peripheral_vascular_disease",
+      "conceptId": "400047006",
+      "preferred_term": "Peripheral vascular disease",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_vascular_disorder_of_extremity_inthefuture",
+      "base_name": "trial_measures_rate_of_vascular_disorder_of_extremity",
+      "conceptId": "363340006",
+      "preferred_term": "Vascular disorder of extremity",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_artery_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_artery",
+      "conceptId": "359557001",
+      "preferred_term": "Disorder of artery",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_soft_tissue_of_lower_limb_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_soft_tissue_of_lower_limb",
+      "conceptId": "280136002",
+      "preferred_term": "Disorder of soft tissue of lower limb",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_soft_tissue_of_limb_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_soft_tissue_of_limb",
+      "conceptId": "280134004",
+      "preferred_term": "Disorder of soft tissue of limb",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_lesion_of_soft_tissue_inthefuture",
+      "base_name": "trial_measures_rate_of_lesion_of_soft_tissue",
+      "conceptId": "239953001",
+      "preferred_term": "Lesion of soft tissue",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_limb_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_limb",
+      "conceptId": "128605003",
+      "preferred_term": "Disorder of limb",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_lower_limb_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_lower_limb",
+      "conceptId": "118937003",
+      "preferred_term": "Disorder of lower limb",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_vascular_disorder_inthefuture",
+      "base_name": "trial_measures_rate_of_vascular_disorder",
+      "conceptId": "27550009",
+      "preferred_term": "Vascular disorder",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_soft_tissue_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_soft_tissue",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_ventricular_hypertrophy_inthefuture",
+      "base_name": "trial_measures_rate_of_ventricular_hypertrophy",
+      "conceptId": "266249003",
+      "preferred_term": "Ventricular hypertrophy",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_left_ventricular_abnormality_inthefuture",
+      "base_name": "trial_measures_rate_of_left_ventricular_abnormality",
+      "conceptId": "253535002",
+      "preferred_term": "Left ventricular abnormality",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_left_cardiac_ventricle_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_left_cardiac_ventricle",
+      "conceptId": "415993000",
+      "preferred_term": "Disorder of left cardiac ventricle",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_measures_rate_of_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_trunk_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_thorax_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_heart_disease_inthefuture",
+      "base_name": "trial_measures_rate_of_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_measures_rate_of_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_urine_substance_level_above_reference_range_inthefuture",
+      "base_name": "trial_measures_rate_of_urine_substance_level_above_reference_range",
+      "conceptId": "1217345006",
+      "preferred_term": "Urine substance level above reference range",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_urine_protein_outside_reference_range_inthefuture",
+      "base_name": "trial_measures_rate_of_urine_protein_outside_reference_range",
+      "conceptId": "167451006",
+      "preferred_term": "Urine protein outside reference range",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_urine_substance_level_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_urine_substance_level",
+      "conceptId": "785672002",
+      "preferred_term": "Finding of urine substance level",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_substance_level_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_substance_level",
+      "conceptId": "785671009",
+      "preferred_term": "Finding of substance level",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_measurement_finding_above_reference_range_inthefuture",
+      "base_name": "trial_measures_rate_of_measurement_finding_above_reference_range",
+      "conceptId": "442756004",
+      "preferred_term": "Measurement finding above reference range",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_measurement_finding_outside_reference_range_inthefuture",
+      "base_name": "trial_measures_rate_of_measurement_finding_outside_reference_range",
+      "conceptId": "442096005",
+      "preferred_term": "Measurement finding outside reference range",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_evaluation_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_evaluation_finding",
+      "conceptId": "441742003",
+      "preferred_term": "Evaluation finding",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_protein_level_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_protein_level_finding",
+      "conceptId": "365799007",
+      "preferred_term": "Protein level - finding",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_urine_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_urine_finding",
+      "conceptId": "301830001",
+      "preferred_term": "Urine finding",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_procedure_related_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_procedure_related_finding",
+      "conceptId": "127325009",
+      "preferred_term": "Procedure related finding",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_measurement_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_measurement_finding",
+      "conceptId": "118245000",
+      "preferred_term": "Measurement finding",
+      "source_variable": "trial_measures_rate_of_proteinuria_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_natriuretic_factor_inthefuture",
+      "base_name": "trial_measures_change_in_natriuretic_factor",
+      "conceptId": "407058004",
+      "preferred_term": "Natriuretic factor",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_molecular_messenger_inthefuture",
+      "base_name": "trial_measures_change_in_molecular_messenger",
+      "conceptId": "771388005",
+      "preferred_term": "Molecular messenger",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_peptide_hormone_inthefuture",
+      "base_name": "trial_measures_change_in_peptide_hormone",
+      "conceptId": "768009002",
+      "preferred_term": "Peptide hormone",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nitrogen_and_or_nitrogen_compound_inthefuture",
+      "base_name": "trial_measures_change_in_nitrogen_and_or_nitrogen_compound",
+      "conceptId": "767307008",
+      "preferred_term": "Nitrogen and/or nitrogen compound",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substance_categorized_by_disposition_inthefuture",
+      "base_name": "trial_measures_change_in_substance_categorized_by_disposition",
+      "conceptId": "766739005",
+      "preferred_term": "Substance categorized by disposition",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chemical_inthefuture",
+      "base_name": "trial_measures_change_in_chemical",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substituted_amide_inthefuture",
+      "base_name": "trial_measures_change_in_substituted_amide",
+      "conceptId": "415664003",
+      "preferred_term": "Substituted amide",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_drug_or_medicament_inthefuture",
+      "base_name": "trial_measures_change_in_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chemical_categorized_by_structure_inthefuture",
+      "base_name": "trial_measures_change_in_chemical_categorized_by_structure",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substance_categorized_by_structure_inthefuture",
+      "base_name": "trial_measures_change_in_substance_categorized_by_structure",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_amide_and_or_amide_derivative_inthefuture",
+      "base_name": "trial_measures_change_in_amide_and_or_amide_derivative",
+      "conceptId": "299987008",
+      "preferred_term": "Amide and/or amide derivative",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_nitrogen_compound_inthefuture",
+      "base_name": "trial_measures_change_in_organic_nitrogen_compound",
+      "conceptId": "299979007",
+      "preferred_term": "Organic nitrogen compound",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_hormone_inthefuture",
+      "base_name": "trial_measures_change_in_hormone",
+      "conceptId": "87568004",
+      "preferred_term": "Hormone",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_peptide_inthefuture",
+      "base_name": "trial_measures_change_in_peptide",
+      "conceptId": "52642002",
+      "preferred_term": "Peptide",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_compound_inthefuture",
+      "base_name": "trial_measures_change_in_organic_compound",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nitrogen_compound_inthefuture",
+      "base_name": "trial_measures_change_in_nitrogen_compound",
+      "conceptId": "11257001",
+      "preferred_term": "Nitrogen compound",
+      "source_variable": "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_added_respiratory_sounds_inthefuture",
+      "base_name": "trial_measures_rate_of_added_respiratory_sounds",
+      "conceptId": "53972003",
+      "preferred_term": "Added respiratory sounds",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_upper_trunk_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_upper_trunk",
+      "conceptId": "609623002",
+      "preferred_term": "Finding of upper trunk",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_breath_sounds_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_breath_sounds",
+      "conceptId": "366135003",
+      "preferred_term": "Finding of breath sounds",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_trunk_structure_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_trunk_structure",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_respiration_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_respiration",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_chest_auscultation_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_chest_auscultation_finding",
+      "conceptId": "301272007",
+      "preferred_term": "Chest auscultation finding",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_respiratory_finding_of_chest_inthefuture",
+      "base_name": "trial_measures_rate_of_respiratory_finding_of_chest",
+      "conceptId": "301257008",
+      "preferred_term": "Respiratory finding of chest",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_lower_respiratory_tract_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_lower_respiratory_tract_finding",
+      "conceptId": "301226008",
+      "preferred_term": "Lower respiratory tract finding",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_of_region_of_thorax_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_of_region_of_thorax",
+      "conceptId": "298705000",
+      "preferred_term": "Finding of region of thorax",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_respiratory_auscultation_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_respiratory_auscultation_finding",
+      "conceptId": "128254003",
+      "preferred_term": "Respiratory auscultation finding",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_by_auscultation_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_by_auscultation",
+      "conceptId": "118241009",
+      "preferred_term": "Finding by auscultation",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_by_method_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_by_method",
+      "conceptId": "118240005",
+      "preferred_term": "Finding by method",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_finding_related_to_respiratory_sounds_inthefuture",
+      "base_name": "trial_measures_rate_of_finding_related_to_respiratory_sounds",
+      "conceptId": "106051002",
+      "preferred_term": "Finding related to respiratory sounds",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_respiratory_finding_inthefuture",
+      "base_name": "trial_measures_rate_of_respiratory_finding",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "source_variable": "trial_measures_rate_of_respiratory_crackles_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 14,
+    "entailed_count": 112,
+    "total_count": 126
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "trial_id": "NCT00141583",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_essential_hypertension_inthefuture": {
+        "conceptId": "59621000",
+        "preferred_term": "Essential hypertension",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_benign_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "essential_hypertension"
+      },
+      "trial_helps_treat_benign_essential_hypertension_inthefuture": {
+        "conceptId": "1201005",
+        "preferred_term": "Benign essential hypertension",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "benign_essential_hypertension"
+      },
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_benign_hypertension_inthefuture": {
+        "conceptId": "10725009",
+        "preferred_term": "Benign hypertension",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_benign_essential_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "benign_hypertension"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_blood_pressure_inthefuture": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_aldosterone_inthefuture": {
+        "conceptId": "42605004",
+        "preferred_term": "Aldosterone",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "aldosterone"
+      },
+      "trial_measures_change_in_systolic_blood_pressure_inthefuture": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_measures_change_in_diastolic_blood_pressure_inthefuture": {
+        "conceptId": "271650006",
+        "preferred_term": "Diastolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diastolic_blood_pressure"
+      },
+      "trial_measures_change_in_blood_pressure_alteration_inthefuture": {
+        "conceptId": "129899009",
+        "preferred_term": "Blood pressure alteration",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure_alteration"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_adrenal_mineralocorticoid_hormone_inthefuture": {
+        "conceptId": "1345280002",
+        "preferred_term": "Adrenal mineralocorticoid hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "adrenal_mineralocorticoid_hormone"
+      },
+      "trial_measures_change_in_11_oxycorticosteroid_inthefuture": {
+        "conceptId": "103036003",
+        "preferred_term": "11-oxycorticosteroid",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "11_oxycorticosteroid"
+      },
+      "trial_measures_change_in_corticosteroid_and_or_corticosteroid_derivative_inthefuture": {
+        "conceptId": "304275008",
+        "preferred_term": "Corticosteroid and/or corticosteroid derivative",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "corticosteroid_and_or_corticosteroid_derivative"
+      },
+      "trial_measures_change_in_mineralocorticoid_inthefuture": {
+        "conceptId": "419478000",
+        "preferred_term": "Mineralocorticoid",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mineralocorticoid"
+      },
+      "trial_measures_change_in_adrenal_cortex_hormone_inthefuture": {
+        "conceptId": "21568003",
+        "preferred_term": "Adrenal cortex hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "adrenal_cortex_hormone"
+      },
+      "trial_measures_change_in_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_measures_change_in_steroid_inthefuture": {
+        "conceptId": "116566001",
+        "preferred_term": "Steroid",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "steroid"
+      },
+      "trial_measures_change_in_steroid_hormone_inthefuture": {
+        "conceptId": "112113009",
+        "preferred_term": "Steroid hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "steroid_hormone"
+      },
+      "trial_measures_change_in_adrenal_hormone_inthefuture": {
+        "conceptId": "79580006",
+        "preferred_term": "Adrenal hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_aldosterone_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "adrenal_hormone"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_blood_pressure_finding_inthefuture": {
+        "conceptId": "392570002",
+        "preferred_term": "Blood pressure finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_alteration_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure_finding"
+      },
+      "trial_measures_change_in_vital_signs_finding_inthefuture": {
+        "conceptId": "118227000",
+        "preferred_term": "Vital signs finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_alteration_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vital_signs_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product": {
+        "conceptId": "41549009",
+        "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_enalapril_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist_containing_product": {
+        "conceptId": "96308008",
+        "preferred_term": "Angiotensin II receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_candesartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_enalapril_containing_product": {
+        "conceptId": "15222008",
+        "preferred_term": "Enalapril-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "enalapril_containing_product"
+      },
+      "trial_uses_candesartan_containing_product": {
+        "conceptId": "108587008",
+        "preferred_term": "Candesartan-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "candesartan_containing_product"
+      },
+      "trial_administers_enalapril_maleate_20_mg_oral_tablet": {
+        "conceptId": "318855006",
+        "preferred_term": "Enalapril maleate 20 mg oral tablet",
+        "is_original": true
+      },
+      "trial_administers_candesartan_cilexetil_8_mg_oral_tablet": {
+        "conceptId": "318979007",
+        "preferred_term": "Candesartan cilexetil 8 mg oral tablet",
+        "is_original": true
+      },
+      "trial_uses_peptide_hydrolase_inhibitor_containing_product": {
+        "conceptId": "422745008",
+        "preferred_term": "Peptide hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_hydrolase_inhibitor_containing_product": {
+        "conceptId": "427395002",
+        "preferred_term": "Hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_enzyme_inhibitor_containing_product": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_hormone_receptor_antagonist_containing_product": {
+        "conceptId": "327298003",
+        "preferred_term": "Hormone receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone_receptor_antagonist_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypotensive_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hypotensive_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_peptide_containing_product": {
+        "conceptId": "768599000",
+        "preferred_term": "Peptide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_enalapril_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_enalapril_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_enalapril_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_carboxylic_acid_and_or_carboxylic_acid_derivative_containing_product": {
+        "conceptId": "768626007",
+        "preferred_term": "Carboxylic acid and/or carboxylic acid derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_candesartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "carboxylic_acid_and_or_carboxylic_acid_derivative_containing_product"
+      },
+      "trial_uses_benzimidazole_containing_product": {
+        "conceptId": "764889008",
+        "preferred_term": "Benzimidazole-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_candesartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzimidazole_containing_product"
+      },
+      "trial_uses_organic_acid_and_or_organic_acid_derivative_containing_product": {
+        "conceptId": "771260001",
+        "preferred_term": "Organic acid and/or organic acid derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_candesartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "organic_acid_and_or_organic_acid_derivative_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    },
+    "endpoint": {
+      "total_variables": 21,
+      "original_variables": 4,
+      "entailed_variables": 17
+    },
+    "active_intervention": {
+      "total_variables": 21,
+      "original_variables": 5,
+      "entailed_variables": 16
+    }
+  }
+}

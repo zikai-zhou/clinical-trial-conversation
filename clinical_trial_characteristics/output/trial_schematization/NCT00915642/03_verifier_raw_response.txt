@@ -1,0 +1,232 @@
+[
+  {
+    "extracted_span": "overnight weight loss",
+    "entity_name": "weight loss",
+    "offset": [32, 53],
+    "decision": "KEEP",
+    "preferred_term": "Weight loss",
+    "synonyms": ["Measured weight loss", "Measured weight loss (observable entity)", "Weight loss"],
+    "definition": "The measured decrease in body weight over a specified period of time.",
+    "why": "The extracted span refers to a decrease in body weight occurring overnight, which matches the concept of 'Weight loss' as an observable entity. The context is about measuring weight loss, so the concept is appropriate."
+  },
+  {
+    "extracted_span": "overnight weight loss",
+    "entity_name": "weight loss",
+    "offset": [150, 171],
+    "decision": "KEEP",
+    "preferred_term": "Weight loss",
+    "synonyms": ["Measured weight loss", "Measured weight loss (observable entity)", "Weight loss"],
+    "definition": "The measured decrease in body weight over a specified period of time.",
+    "why": "The span again refers to a decrease in body weight overnight, which matches the SNOMED concept for 'Weight loss'. The observable entity type is appropriate for this context."
+  },
+  {
+    "extracted_span": "sleep structure",
+    "entity_name": "sleep structure",
+    "offset": [58, 73],
+    "decision": "REJECT",
+    "preferred_term": "Sleep related observable",
+    "synonyms": ["Sleep related observable", "Sleep related observable (observable entity)"],
+    "definition": null,
+    "why": "'Sleep structure' refers specifically to the organization and stages of sleep, not just any sleep-related observable. The SNOMED concept is too broad and does not specifically capture 'sleep structure'."
+  },
+  {
+    "extracted_span": "sleep structure",
+    "entity_name": "sleep structure",
+    "offset": [188, 203],
+    "decision": "REJECT",
+    "preferred_term": "Sleep related observable",
+    "synonyms": ["Sleep related observable", "Sleep related observable (observable entity)"],
+    "definition": null,
+    "why": "The concept is too general for 'sleep structure', which refers to the architecture or pattern of sleep stages. The SNOMED concept does not specifically represent this meaning."
+  },
+  {
+    "extracted_span": "polysomnography",
+    "entity_name": "polysomnography",
+    "offset": [216, 231],
+    "decision": "KEEP",
+    "preferred_term": "Polysomnography",
+    "synonyms": ["Full sleep study", "Polysomnogram", "Polysomnography", "Polysomnography (procedure)"],
+    "definition": "Simultaneous and continuous monitoring of several parameters during sleep to study normal and abnormal sleep. The study includes monitoring of brain waves, to assess sleep stages, and other physiological variables such as breathing, eye movements, and blood oxygen levels which exhibit a disrupted pattern with sleep disturbances.",
+    "why": "The extracted span refers to the sleep study procedure, which matches the SNOMED concept for 'Polysomnography'. The procedure type is appropriate."
+  },
+  {
+    "extracted_span": "polysomnography",
+    "entity_name": "polysomnography",
+    "offset": [1512, 1527],
+    "decision": "KEEP",
+    "preferred_term": "Polysomnography",
+    "synonyms": ["Full sleep study", "Polysomnogram", "Polysomnography", "Polysomnography (procedure)"],
+    "definition": "Simultaneous and continuous monitoring of several parameters during sleep to study normal and abnormal sleep. The study includes monitoring of brain waves, to assess sleep stages, and other physiological variables such as breathing, eye movements, and blood oxygen levels which exhibit a disrupted pattern with sleep disturbances.",
+    "why": "The span refers to the sleep study procedure, which is accurately represented by the SNOMED concept 'Polysomnography'."
+  },
+  {
+    "extracted_span": "polysomnography",
+    "entity_name": "polysomnography",
+    "offset": [1567, 1582],
+    "decision": "KEEP",
+    "preferred_term": "Polysomnography",
+    "synonyms": ["Full sleep study", "Polysomnogram", "Polysomnography", "Polysomnography (procedure)"],
+    "definition": "Simultaneous and continuous monitoring of several parameters during sleep to study normal and abnormal sleep. The study includes monitoring of brain waves, to assess sleep stages, and other physiological variables such as breathing, eye movements, and blood oxygen levels which exhibit a disrupted pattern with sleep disturbances.",
+    "why": "The extracted span refers to the sleep study procedure, which matches the SNOMED concept for 'Polysomnography'."
+  },
+  {
+    "extracted_span": "weight loss rate",
+    "entity_name": "weight loss rate",
+    "offset": [248, 264],
+    "decision": "REJECT",
+    "preferred_term": "Weight loss (amount)",
+    "synonyms": ["Weight loss (amount)", "Weight loss (amount) (observable entity)"],
+    "definition": null,
+    "why": "'Weight loss rate' refers to the speed or rate at which weight is lost, not just the amount. The SNOMED concept only covers the amount, not the rate, so it does not match."
+  },
+  {
+    "extracted_span": "sleep",
+    "entity_name": "sleep",
+    "offset": [58, 63],
+    "decision": "KEEP",
+    "preferred_term": "Sleep",
+    "synonyms": ["Sleep", "Sleep (qualifier value)", "Sleep, function", "Sleep, function (observable entity)", "Sleeping"],
+    "definition": "A readily reversible suspension of sensorimotor interaction with the environment, usually associated with recumbency and immobility.",
+    "why": "The extracted span 'sleep' matches the SNOMED concept for 'Sleep' as an observable entity. The context is about sleep as a physiological state."
+  },
+  {
+    "extracted_span": "sleep",
+    "entity_name": "sleep",
+    "offset": [188, 193],
+    "decision": "KEEP",
+    "preferred_term": "Sleep",
+    "synonyms": ["Sleep", "Sleep (qualifier value)", "Sleep, function", "Sleep, function (observable entity)", "Sleeping"],
+    "definition": "A readily reversible suspension of sensorimotor interaction with the environment, usually associated with recumbency and immobility.",
+    "why": "The span refers to sleep as a physiological state, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "sleep",
+    "entity_name": "sleep",
+    "offset": [272, 277],
+    "decision": "KEEP",
+    "preferred_term": "Sleep",
+    "synonyms": ["Sleep", "Sleep (qualifier value)", "Sleep, function", "Sleep, function (observable entity)", "Sleeping"],
+    "definition": "A readily reversible suspension of sensorimotor interaction with the environment, usually associated with recumbency and immobility.",
+    "why": "The extracted span refers to sleep as a physiological state, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "awake rest",
+    "entity_name": "awake rest",
+    "offset": [282, 292],
+    "decision": "REJECT",
+    "preferred_term": "Rest pattern",
+    "synonyms": ["Rest behavior", "Rest behaviour", "Rest pattern", "Rest pattern (observable entity)"],
+    "definition": null,
+    "why": "'Awake rest' specifically refers to a period of rest while awake, not just any rest pattern. The SNOMED concept is too broad and does not specifically capture the awake aspect."
+  },
+  {
+    "extracted_span": "obese volunteers",
+    "entity_name": "obese",
+    "offset": [349, 365],
+    "decision": "KEEP",
+    "preferred_term": "Obese",
+    "synonyms": ["Obese", "Obese (finding)"],
+    "definition": "A status with BODY WEIGHT that is grossly above the recommended standards, usually due to accumulation of excess FATS in the body. The standards may vary with age, sex, genetic or cultural background. In the BODY MASS INDEX, a BMI greater than 30.0 kg/m2 is considered obese, and a BMI greater than 40.0 kg/m2 is considered morbidly obese (MORBID OBESITY).",
+    "why": "The span refers to volunteers who are obese, which matches the SNOMED concept for 'Obese' as a clinical finding."
+  },
+  {
+    "extracted_span": "obese volunteers",
+    "entity_name": "obese",
+    "offset": [430, 446],
+    "decision": "KEEP",
+    "preferred_term": "Obese",
+    "synonyms": ["Obese", "Obese (finding)"],
+    "definition": "A status with BODY WEIGHT that is grossly above the recommended standards, usually due to accumulation of excess FATS in the body. The standards may vary with age, sex, genetic or cultural background. In the BODY MASS INDEX, a BMI greater than 30.0 kg/m2 is considered obese, and a BMI greater than 40.0 kg/m2 is considered morbidly obese (MORBID OBESITY).",
+    "why": "The span refers to volunteers who are obese, which matches the SNOMED concept for 'Obese'."
+  },
+  {
+    "extracted_span": "Obesity",
+    "entity_name": "Obesity",
+    "offset": [535, 542],
+    "decision": "KEEP",
+    "preferred_term": "Obesity",
+    "synonyms": ["Adiposis", "Adiposity", "Obesity", "Obesity (disorder)"],
+    "definition": "The amount of fat or lipid deposit at a site or an organ in the body, an indicator of body fat status.",
+    "why": "The extracted span 'Obesity' matches the SNOMED concept for 'Obesity' as a clinical finding."
+  },
+  {
+    "extracted_span": "Healthy",
+    "entity_name": "Healthy",
+    "offset": [546, 553],
+    "decision": "KEEP",
+    "preferred_term": "Fit and well",
+    "synonyms": ["Fit", "Fit and well", "Fit and well (finding)", "Looks well", "State of being healthy"],
+    "definition": null,
+    "why": "The span 'Healthy' refers to a state of being fit and well, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "serious medical or neurological condition",
+    "entity_name": "neurological condition",
+    "offset": [475, 516],
+    "decision": "KEEP",
+    "preferred_term": "Disorder of nervous system",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span includes 'neurological condition', which matches the SNOMED concept for 'Disorder of nervous system'."
+  },
+  {
+    "extracted_span": "Adaptation polysomnography (first night)",
+    "entity_name": "Adaptation polysomnography",
+    "offset": [1501, 1541],
+    "decision": "KEEP",
+    "preferred_term": "Polysomnography",
+    "synonyms": ["Full sleep study", "Polysomnogram", "Polysomnography", "Polysomnography (procedure)"],
+    "definition": "Simultaneous and continuous monitoring of several parameters during sleep to study normal and abnormal sleep. The study includes monitoring of brain waves, to assess sleep stages, and other physiological variables such as breathing, eye movements, and blood oxygen levels which exhibit a disrupted pattern with sleep disturbances.",
+    "why": "The span refers to a specific type of polysomnography (adaptation night), but the procedure is still polysomnography, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "experimental polysomnography",
+    "entity_name": "experimental polysomnography",
+    "offset": [1554, 1582],
+    "decision": "KEEP",
+    "preferred_term": "Polysomnography",
+    "synonyms": ["Full sleep study", "Polysomnogram", "Polysomnography", "Polysomnography (procedure)"],
+    "definition": "Simultaneous and continuous monitoring of several parameters during sleep to study normal and abnormal sleep. The study includes monitoring of brain waves, to assess sleep stages, and other physiological variables such as breathing, eye movements, and blood oxygen levels which exhibit a disrupted pattern with sleep disturbances.",
+    "why": "The span refers to a specific type of polysomnography (experimental), but the procedure is still polysomnography, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "continuous body weight register",
+    "entity_name": "body weight",
+    "offset": [1588, 1619],
+    "decision": "KEEP",
+    "preferred_term": "Body weight",
+    "synonyms": ["Body weight", "Body weight (observable entity)"],
+    "definition": "The mass or quantity of heaviness of an individual. It is expressed by units of pounds or kilograms.",
+    "why": "The extracted span refers to the measurement of body weight, which matches the SNOMED concept for 'Body weight'."
+  },
+  {
+    "extracted_span": "Actigraphy (nighttime, daytime)",
+    "entity_name": "Actigraphy",
+    "offset": [1865, 1896],
+    "decision": "KEEP",
+    "preferred_term": "Evaluation of sleep pattern using actigraphy",
+    "synonyms": ["Actigraphic evaluation of sleep pattern", "Evaluation of sleep pattern using actigraphy", "Evaluation of sleep pattern using actigraphy (procedure)", "Monitor sleep pattern using actigraphy"],
+    "definition": null,
+    "why": "The extracted span refers to the use of actigraphy to evaluate sleep patterns, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Skin temperature plot",
+    "entity_name": "skin temperature",
+    "offset": [1985, 2006],
+    "decision": "KEEP",
+    "preferred_term": "Temperature of skin",
+    "synonyms": ["Skin temperature", "Temperature of skin", "Temperature of skin (observable entity)"],
+    "definition": "The TEMPERATURE at the outer surface of the body.",
+    "why": "The extracted span refers to the measurement of skin temperature, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Daytime continuous weight register",
+    "entity_name": "Daytime continuous weight register",
+    "offset": [2104, 2138],
+    "decision": "KEEP",
+    "preferred_term": "Weight monitoring",
+    "synonyms": ["Weight monitoring", "Weight monitoring (procedure)", "Weight monitoring (regime/therapy)"],
+    "definition": null,
+    "why": "The extracted span refers to monitoring weight continuously during the daytime, which matches the SNOMED concept for 'Weight monitoring'."
+  }
+]

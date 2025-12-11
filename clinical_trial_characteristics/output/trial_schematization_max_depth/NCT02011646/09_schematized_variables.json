@@ -1,0 +1,392 @@
+{
+  "trial_id": "NCT02011646",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_energy_intake_inthefuture": {
+        "conceptId": "787787004",
+        "preferred_term": "Energy intake",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_intake"
+      },
+      "trial_helps_monitor_body_mass_index_inthefuture": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_helps_monitor_body_fat_observable_inthefuture": {
+        "conceptId": "248300009",
+        "preferred_term": "Body fat observable",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_fat_observable"
+      },
+      "trial_helps_monitor_dissatisfaction_with_body_image_inthefuture": {
+        "conceptId": "443732006",
+        "preferred_term": "Dissatisfaction with body image",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dissatisfaction_with_body_image"
+      },
+      "trial_helps_monitor_nutritional_observable_inthefuture": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_energy_intake_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_energy_intake_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_helps_monitor_nutritional_status_inthefuture": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_helps_monitor_general_characteristic_of_patient_inthefuture": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_mass_index_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_helps_monitor_body_form_inthefuture": {
+        "conceptId": "271600004",
+        "preferred_term": "Body form",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_fat_observable_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_form"
+      },
+      "trial_helps_monitor_general_characteristic_of_appearance_inthefuture": {
+        "conceptId": "363790008",
+        "preferred_term": "General characteristic of appearance",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_body_fat_observable_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristic_of_appearance"
+      },
+      "trial_helps_monitor_body_image_finding_inthefuture": {
+        "conceptId": "277813003",
+        "preferred_term": "Body image finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dissatisfaction_with_body_image_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_image_finding"
+      },
+      "trial_helps_monitor_finding_related_to_awareness_of_self_inthefuture": {
+        "conceptId": "365934006",
+        "preferred_term": "Finding related to awareness of self",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dissatisfaction_with_body_image_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_awareness_of_self"
+      },
+      "trial_helps_monitor_finding_relating_to_self_concept_inthefuture": {
+        "conceptId": "118192006",
+        "preferred_term": "Finding relating to self-concept",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dissatisfaction_with_body_image_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_relating_to_self_concept"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_symptoms_of_depression_inthefuture": {
+        "conceptId": "394924000",
+        "preferred_term": "Symptoms of depression",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "symptoms_of_depression"
+      },
+      "trial_helps_monitor_psychological_symptom_inthefuture": {
+        "conceptId": "25618008",
+        "preferred_term": "Psychological symptom",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_symptoms_of_depression_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychological_symptom"
+      },
+      "trial_helps_monitor_psychological_sign_or_symptom_inthefuture": {
+        "conceptId": "81659004",
+        "preferred_term": "Psychological sign or symptom",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_symptoms_of_depression_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychological_sign_or_symptom"
+      },
+      "trial_helps_monitor_psychological_finding_inthefuture": {
+        "conceptId": "116367006",
+        "preferred_term": "Psychological finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_symptoms_of_depression_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychological_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_body_mass_index_now": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_measures_change_in_body_fat_observable_now": {
+        "conceptId": "248300009",
+        "preferred_term": "Body fat observable",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "body_fat_observable"
+      },
+      "trial_measures_patient_reported_dissatisfaction_with_body_image_now": {
+        "conceptId": "443732006",
+        "preferred_term": "Dissatisfaction with body image",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "dissatisfaction_with_body_image"
+      },
+      "trial_measures_patient_reported_symptoms_of_depression_now": {
+        "conceptId": "394924000",
+        "preferred_term": "Symptoms of depression",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "symptoms_of_depression"
+      },
+      "trial_measures_body_composition_now": {
+        "conceptId": "68592003",
+        "preferred_term": "Body composition",
+        "is_original": true
+      },
+      "trial_measures_change_in_body_measure_now": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_nutritional_status_now": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_measures_change_in_nutritional_observable_now": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_now": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_now": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_body_form_now": {
+        "conceptId": "271600004",
+        "preferred_term": "Body form",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_fat_observable_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "body_form"
+      },
+      "trial_measures_change_in_general_characteristic_of_appearance_now": {
+        "conceptId": "363790008",
+        "preferred_term": "General characteristic of appearance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_fat_observable_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "general_characteristic_of_appearance"
+      },
+      "trial_measures_patient_reported_body_image_finding_now": {
+        "conceptId": "277813003",
+        "preferred_term": "Body image finding",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_dissatisfaction_with_body_image_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "body_image_finding"
+      },
+      "trial_measures_patient_reported_finding_related_to_awareness_of_self_now": {
+        "conceptId": "365934006",
+        "preferred_term": "Finding related to awareness of self",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_dissatisfaction_with_body_image_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_related_to_awareness_of_self"
+      },
+      "trial_measures_patient_reported_finding_relating_to_self_concept_now": {
+        "conceptId": "118192006",
+        "preferred_term": "Finding relating to self-concept",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_dissatisfaction_with_body_image_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_relating_to_self_concept"
+      },
+      "trial_measures_patient_reported_psychological_symptom_now": {
+        "conceptId": "25618008",
+        "preferred_term": "Psychological symptom",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_symptoms_of_depression_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "psychological_symptom"
+      },
+      "trial_measures_patient_reported_psychological_sign_or_symptom_now": {
+        "conceptId": "81659004",
+        "preferred_term": "Psychological sign or symptom",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_symptoms_of_depression_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "psychological_sign_or_symptom"
+      },
+      "trial_measures_patient_reported_psychological_finding_now": {
+        "conceptId": "116367006",
+        "preferred_term": "Psychological finding",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_symptoms_of_depression_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "psychological_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 14,
+      "original_variables": 4,
+      "entailed_variables": 10
+    },
+    "secondary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 18,
+      "original_variables": 5,
+      "entailed_variables": 13
+    }
+  }
+}

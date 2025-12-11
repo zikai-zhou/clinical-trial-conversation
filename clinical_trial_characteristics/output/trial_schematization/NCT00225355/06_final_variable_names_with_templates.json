@@ -1,0 +1,385 @@
+{
+  "original_text": "{\"id\": \"NCT00225355\", \"title\": \"Rosiglitazone Versus Placebo in Chronic Stable Angina\", \"summary\": \"We wish to see if the drug rosiglitazone, currently used in the treatment of type 2 diabetes, could be used as a new treatment for angina when compared with placebo in overweight subjects who do not have overt diabetes. The drug will be given for 3 months and the subjects will be have their angina tested, by way of exercise testing, angina quality of life questionnaire and 24-hour ECG monitoring before and after using the drug.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Chronic stable angina - to see if this improves\\n* Previous positive exercise tolerance test - to ensure that repeating it yields a result\\n* Disease not suitable for coronary intervention (Coronary artery bypass grafting or angioplasty) - so that best routine care is not withheld\\n* Do not have overt diabetes - work on this is being undertaken elsewhere\\n* Body mass index (BMI) greater than 25\\n\\nExclusion Criteria:\\n\\n* Diabetes mellitus - see above\\n* Liver failure (ALT\\\\>70U/l, AST\\\\>80U/l)\\n* Renal failure (creatinine \\\\> 130mmol/l)\\n* Cardiac failure - rosiglitazone is contraindicated in those with NYHA 3 and 4 cardiac failure\\n* Physical disability - if it precludes treadmill testing\\n* Women of child bearing capacity\\n* Breast feeding mothers\", \"conditions\": [\"Angina Pectoris\", \"Metabolic Syndrome X\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"TREATMENT\", \"status\": \"TERMINATED\", \"sponsor_name\": \"University of Glasgow\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Cardiology Department, Glasgow Royal Infirmary\", \"city\": \"Glasgow\", \"zip\": \"G4 0SF\", \"country\": \"United Kingdom\", \"geoPoint\": {\"lat\": 55.86515, \"lon\": -4.25763}}], \"phases\": [\"PHASE4\"], \"enrollment\": 80, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Change in angina status at three months\"}], \"secondaryOutcomes\": [{\"measure\": \"Change in pulse wave velocity at three months\"}, {\"measure\": \"Change in small vessel function at three months\"}, {\"measure\": \"Change in markers of haemostasis at three months\"}, {\"measure\": \"Change in biochemical markers of insulin resistance/metabolic syndrome at three months\"}, {\"measure\": \"Change in blood pressure at three months\"}, {\"measure\": \"Change in anthropometric status at three months\"}]}, \"intervention_types\": [\"DRUG\"], \"risk\": \"MEDIUM\", \"interventions\": [{\"type\": \"DRUG\", \"name\": \"Rosiglitazone\"}]}",
+  "coded_variables": {
+    "trial_uses_rosiglitazone_containing_product": {
+      "conceptId": "326053005",
+      "preferred_term": "Rosiglitazone-containing product",
+      "fully_specified_name": "Product containing rosiglitazone (medicinal product)",
+      "context_role": "active_intervention",
+      "extracted_span": "rosiglitazone",
+      "entity_name": "Rosiglitazone",
+      "type": "Medicinal Product",
+      "offset": [
+        32,
+        45
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "rosiglitazone_containing_product"
+      },
+      "entity_canonical_form": "rosiglitazone_containing_product",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_helps_treat_stable_angina_inthefuture3months": {
+      "conceptId": "233819005",
+      "preferred_term": "Stable angina",
+      "fully_specified_name": "Stable angina (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "chronic stable angina",
+      "entity_name": "chronic stable angina",
+      "type": "Clinical finding",
+      "offset": [
+        64,
+        85
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "stable_angina"
+      },
+      "entity_canonical_form": "stable_angina",
+      "timeframe": "inthefuture3months",
+      "likelihood": ""
+    },
+    "trial_helps_treat_type_2_diabetes_mellitus_inthefuture": {
+      "conceptId": "44054006",
+      "preferred_term": "Type 2 diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus type 2 (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "type 2 diabetes",
+      "entity_name": "type 2 diabetes",
+      "type": "Clinical finding",
+      "offset": [
+        177,
+        192
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "entity_canonical_form": "type_2_diabetes_mellitus",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_diabetes_mellitus_inthefuture": {
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "diabetes",
+      "entity_name": "diabetes",
+      "type": "Clinical finding",
+      "offset": [
+        310,
+        318
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "entity_canonical_form": "diabetes_mellitus",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_overweight_inthefuture": {
+      "conceptId": "238131007",
+      "preferred_term": "Overweight",
+      "fully_specified_name": "Overweight (finding)",
+      "context_role": "secondary_goal",
+      "extracted_span": "overweight",
+      "entity_name": "overweight",
+      "type": "Clinical finding",
+      "offset": [
+        268,
+        278
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "overweight"
+      },
+      "entity_canonical_form": "overweight",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_score_on_exercise_tolerance_test_now": {
+      "conceptId": "165079009",
+      "preferred_term": "Exercise tolerance test",
+      "fully_specified_name": "Exercise tolerance test (procedure)",
+      "context_role": "endpoint",
+      "extracted_span": "exercise testing",
+      "entity_name": "exercise testing",
+      "type": "Procedure",
+      "offset": [
+        417,
+        433
+      ],
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "exercise_tolerance_test"
+      },
+      "entity_canonical_form": "exercise_tolerance_test",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_helps_treat_coronary_artery_bypass_graft_inthefuture": {
+      "conceptId": "232717009",
+      "preferred_term": "Coronary artery bypass graft",
+      "fully_specified_name": "Coronary artery bypass grafting (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Coronary artery bypass grafting",
+      "entity_name": "Coronary artery bypass grafting",
+      "type": "Procedure",
+      "offset": [
+        774,
+        805
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "coronary_artery_bypass_graft"
+      },
+      "entity_canonical_form": "coronary_artery_bypass_graft",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture": {
+      "conceptId": "418285008",
+      "preferred_term": "Angioplasty of blood vessel",
+      "fully_specified_name": "Percutaneous transluminal angioplasty of blood vessel using imaging guidance with contrast (procedure)",
+      "context_role": "secondary_goal",
+      "extracted_span": "angioplasty",
+      "entity_name": "angioplasty",
+      "type": "Procedure",
+      "offset": [
+        809,
+        820
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angioplasty_of_blood_vessel"
+      },
+      "entity_canonical_form": "angioplasty_of_blood_vessel",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_body_mass_index_inthefuture3months": {
+      "conceptId": "60621009",
+      "preferred_term": "Body mass index",
+      "fully_specified_name": "Body mass index (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "Body mass index (BMI)",
+      "entity_name": "BMI",
+      "type": "Observable entity",
+      "offset": [
+        944,
+        965
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "entity_canonical_form": "body_mass_index",
+      "timeframe": "inthefuture3months",
+      "likelihood": ""
+    },
+    "trial_helps_treat_heart_failure_inthefuture": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Cardiac failure",
+      "entity_name": "Cardiac failure",
+      "type": "Clinical finding",
+      "offset": [
+        1131,
+        1146
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "entity_canonical_form": "heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_score_on_cardiovascular_stress_test_using_treadmill_now": {
+      "conceptId": "80635001",
+      "preferred_term": "Cardiovascular stress test using treadmill",
+      "fully_specified_name": "Cardiovascular stress test using treadmill (procedure)",
+      "context_role": "endpoint",
+      "extracted_span": "treadmill testing",
+      "entity_name": "treadmill testing",
+      "type": "Procedure",
+      "offset": [
+        1266,
+        1283
+      ],
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_stress_test_using_treadmill"
+      },
+      "entity_canonical_form": "cardiovascular_stress_test_using_treadmill",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_helps_treat_female_of_child_bearing_age_inthefuture": {
+      "conceptId": "427504007",
+      "preferred_term": "Female of child bearing age",
+      "fully_specified_name": "Female of child bearing age (finding)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Women of child bearing capacity",
+      "entity_name": "Women of child bearing capacity",
+      "type": "Clinical finding",
+      "offset": [
+        1287,
+        1318
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "female_of_child_bearing_age"
+      },
+      "entity_canonical_form": "female_of_child_bearing_age",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_breastfeeding_mother_inthefuture": {
+      "conceptId": "413712001",
+      "preferred_term": "Breastfeeding (mother)",
+      "fully_specified_name": "Breastfeeding (mother) (observable entity)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Breast feeding mothers",
+      "entity_name": "Breast feeding mothers",
+      "type": "Observable entity",
+      "offset": [
+        1322,
+        1344
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "breastfeeding_mother"
+      },
+      "entity_canonical_form": "breastfeeding_mother",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_angina_pectoris_inthefuture3months": {
+      "conceptId": "194828000",
+      "preferred_term": "Angina pectoris",
+      "fully_specified_name": "Angina (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Angina Pectoris",
+      "entity_name": "Angina Pectoris",
+      "type": "Clinical finding",
+      "offset": [
+        1363,
+        1378
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "angina_pectoris"
+      },
+      "entity_canonical_form": "angina_pectoris",
+      "timeframe": "inthefuture3months",
+      "likelihood": ""
+    },
+    "trial_helps_treat_metabolic_syndrome_x_inthefuture": {
+      "conceptId": "237602007",
+      "preferred_term": "Metabolic syndrome X",
+      "fully_specified_name": "Metabolic syndrome X (disorder)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Metabolic Syndrome X",
+      "entity_name": "Metabolic Syndrome X",
+      "type": "Clinical finding",
+      "offset": [
+        1382,
+        1402
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_syndrome_x"
+      },
+      "entity_canonical_form": "metabolic_syndrome_x",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_vascular_function_inthefuture3months": {
+      "conceptId": "106075002",
+      "preferred_term": "Vascular function",
+      "fully_specified_name": "Vascular function (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "Change in small vessel function at three months",
+      "entity_name": "small vessel function",
+      "type": "Observable entity",
+      "offset": [
+        2020,
+        2067
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "vascular_function"
+      },
+      "entity_canonical_form": "vascular_function",
+      "timeframe": "inthefuture3months",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_hemostatic_function_inthefuture3months": {
+      "conceptId": "74848003",
+      "preferred_term": "Hemostatic function",
+      "fully_specified_name": "Hemostatic function (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "Change in markers of haemostasis at three months",
+      "entity_name": "haemostasis",
+      "type": "Observable entity",
+      "offset": [
+        2084,
+        2132
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "hemostatic_function"
+      },
+      "entity_canonical_form": "hemostatic_function",
+      "timeframe": "inthefuture3months",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_blood_pressure_inthefuture3months": {
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "fully_specified_name": "Blood pressure (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "Change in blood pressure at three months",
+      "entity_name": "blood pressure",
+      "type": "Observable entity",
+      "offset": [
+        2252,
+        2292
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "entity_canonical_form": "blood_pressure",
+      "timeframe": "inthefuture3months",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 18
+  }
+}

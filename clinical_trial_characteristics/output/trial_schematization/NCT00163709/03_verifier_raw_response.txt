@@ -1,0 +1,698 @@
+[
+  {
+    "extracted_span": "BNP test",
+    "entity_name": "BNP test",
+    "offset": [32, 40],
+    "decision": "KEEP",
+    "preferred_term": "Brain natriuretic peptide measurement",
+    "synonyms": [
+      "Brain natriuretic peptide level",
+      "Brain natriuretic peptide level (procedure)",
+      "Brain natriuretic peptide measurement",
+      "Brain natriuretic peptide measurement (procedure)"
+    ],
+    "definition": "The determination of the amount of brain natriuretic peptide present in a sample.",
+    "why": "The extracted span 'BNP test' refers to the measurement of brain natriuretic peptide, which matches the SNOMED concept in both meaning and type (Procedure)."
+  },
+  {
+    "extracted_span": "BNP test",
+    "entity_name": "BNP test",
+    "offset": [285, 293],
+    "decision": "KEEP",
+    "preferred_term": "Brain natriuretic peptide measurement",
+    "synonyms": [
+      "Brain natriuretic peptide level",
+      "Brain natriuretic peptide level (procedure)",
+      "Brain natriuretic peptide measurement",
+      "Brain natriuretic peptide measurement (procedure)"
+    ],
+    "definition": "The determination of the amount of brain natriuretic peptide present in a sample.",
+    "why": "The context again refers to the BNP test as a procedure, which matches the SNOMED concept for brain natriuretic peptide measurement."
+  },
+  {
+    "extracted_span": "BNP test",
+    "entity_name": "BNP test",
+    "offset": [2878, 2886],
+    "decision": "KEEP",
+    "preferred_term": "Brain natriuretic peptide measurement",
+    "synonyms": [
+      "Brain natriuretic peptide level",
+      "Brain natriuretic peptide level (procedure)",
+      "Brain natriuretic peptide measurement",
+      "Brain natriuretic peptide measurement (procedure)"
+    ],
+    "definition": "The determination of the amount of brain natriuretic peptide present in a sample.",
+    "why": "The extracted span 'BNP test' at this offset refers to the same procedure as the SNOMED concept."
+  },
+  {
+    "extracted_span": "heart failure blood test",
+    "entity_name": "heart failure blood test",
+    "offset": [134, 158],
+    "decision": "REJECT",
+    "preferred_term": "Heart failure screen",
+    "synonyms": [
+      "Heart failure screen",
+      "Heart failure screen (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a specific blood test for heart failure (BNP), not a general screening procedure. The SNOMED concept is broader and does not specifically denote a blood test."
+  },
+  {
+    "extracted_span": "Emergency Department",
+    "entity_name": "Emergency Department",
+    "offset": [213, 233],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span refers to the physical location (Emergency Department), not the act of visiting it. The SNOMED concept is a procedure (visit), which does not match the type or meaning."
+  },
+  {
+    "extracted_span": "Emergency Department",
+    "entity_name": "Emergency Department",
+    "offset": [347, 367],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span refers to the department itself, not the act of visiting. The SNOMED concept is a procedure, so the types do not match."
+  },
+  {
+    "extracted_span": "Emergency Department",
+    "entity_name": "Emergency Department",
+    "offset": [714, 734],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the name of the department, not the act of visiting it. The SNOMED concept is a procedure, so this is not a semantic or type match."
+  },
+  {
+    "extracted_span": "shortness of breath",
+    "entity_name": "shortness of breath",
+    "offset": [239, 258],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": [
+      "Breathless",
+      "Breathlessness",
+      "Dyspnea",
+      "Dyspnea (finding)",
+      "Dyspnoea",
+      "SOB - Shortness of breath",
+      "Shortness of breath"
+    ],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span 'shortness of breath' is synonymous with dyspnea, which is the SNOMED concept provided and is a clinical finding."
+  },
+  {
+    "extracted_span": "shortness of breath",
+    "entity_name": "shortness of breath",
+    "offset": [373, 392],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": [
+      "Breathless",
+      "Breathlessness",
+      "Dyspnea",
+      "Dyspnea (finding)",
+      "Dyspnoea",
+      "SOB - Shortness of breath",
+      "Shortness of breath"
+    ],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span matches the SNOMED concept for dyspnea in both meaning and type."
+  },
+  {
+    "extracted_span": "shortness of breath",
+    "entity_name": "shortness of breath",
+    "offset": [647, 666],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": [
+      "Breathless",
+      "Breathlessness",
+      "Dyspnea",
+      "Dyspnea (finding)",
+      "Dyspnoea",
+      "SOB - Shortness of breath",
+      "Shortness of breath"
+    ],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span is a direct synonym for dyspnea, which is the SNOMED concept."
+  },
+  {
+    "extracted_span": "CHF",
+    "entity_name": "CHF",
+    "offset": [437, 440],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "CHF is a standard abbreviation for congestive heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [84, 86],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span 'ED' refers to the location (Emergency Department), not the act of visiting. The SNOMED concept is a procedure, so the types do not match."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [301, 303],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span refers to the department, not the act of visiting. The SNOMED concept is a procedure, so this is not a semantic or type match."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [639, 641],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the abbreviation for the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [1061, 1063],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span refers to the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [1263, 1265],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [1333, 1335],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [1585, 1587],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [1705, 1707],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [1715, 1717],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [2804, 2806],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "ED",
+    "entity_name": "ED",
+    "offset": [2861, 2863],
+    "decision": "REJECT",
+    "preferred_term": "Emergency department patient visit",
+    "synonyms": [
+      "Emergency department patient visit",
+      "Emergency department patient visit (procedure)",
+      "Seen by Accident and Emergency service",
+      "Seen by accident and emergency - service",
+      "Seen by casualty - service"
+    ],
+    "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment.",
+    "why": "The extracted span is the department, not the act of visiting. The SNOMED concept is a procedure."
+  },
+  {
+    "extracted_span": "dyspnea",
+    "entity_name": "dyspnea",
+    "offset": [839, 846],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": [
+      "Breathless",
+      "Breathlessness",
+      "Dyspnea",
+      "Dyspnea (finding)",
+      "Dyspnoea",
+      "SOB - Shortness of breath",
+      "Shortness of breath"
+    ],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span 'dyspnea' is a direct match for the SNOMED concept."
+  },
+  {
+    "extracted_span": "severe renal disease",
+    "entity_name": "severe renal disease",
+    "offset": [862, 882],
+    "decision": "REJECT",
+    "preferred_term": "End-stage renal disease",
+    "synonyms": [
+      "ESCRF - End stage chronic renal failure",
+      "ESRD - End stage renal disease",
+      "ESRF - End stage renal failure",
+      "End stage chronc renal failure",
+      "End stage chronic renal failure",
+      "End stage kidney disease",
+      "End stage renal disease",
+      "End stage renal disease (disorder)",
+      "End-stage renal disease",
+      "End-stage renal disease (disorder)"
+    ],
+    "definition": "The end-stage of CHRONIC RENAL INSUFFICIENCY. It is characterized by the severe irreversible kidney damage (as measured by the level of PROTEINURIA) and the reduction in GLOMERULAR FILTRATION RATE to less than 15 ml per min (Kidney Foundation: Kidney Disease Outcome Quality Initiative, 2002). These patients generally require HEMODIALYSIS or KIDNEY TRANSPLANTATION.",
+    "why": "The extracted span refers to severe renal disease, which is broader than end-stage renal disease. The SNOMED concept is too specific."
+  },
+  {
+    "extracted_span": "serum creatinine level",
+    "entity_name": "creatinine",
+    "offset": [884, 906],
+    "decision": "REJECT",
+    "preferred_term": "Creatinine",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to a laboratory measurement (serum creatinine level), while the SNOMED concept is the substance creatinine. The types do not match."
+  },
+  {
+    "extracted_span": "cardiogenic shock",
+    "entity_name": "cardiogenic shock",
+    "offset": [952, 969],
+    "decision": "KEEP",
+    "preferred_term": "Cardiogenic shock",
+    "synonyms": [
+      "Cardiogenic shock",
+      "Cardiogenic shock (disorder)"
+    ],
+    "definition": "Shock resulting from diminution of cardiac output in heart disease.",
+    "why": "The extracted span and SNOMED concept both refer to the same clinical finding."
+  },
+  {
+    "extracted_span": "hospital",
+    "entity_name": "hospital",
+    "offset": [1022, 1030],
+    "decision": "REJECT",
+    "preferred_term": "Hospital care",
+    "synonyms": [
+      "Hospital care",
+      "Hospital care (regime/therapy)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the physical institution, while the SNOMED concept refers to the care regime. The types do not match."
+  },
+  {
+    "extracted_span": "hospital",
+    "entity_name": "hospital",
+    "offset": [1336, 1344],
+    "decision": "REJECT",
+    "preferred_term": "Hospital care",
+    "synonyms": [
+      "Hospital care",
+      "Hospital care (regime/therapy)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the institution, not the care regime. The SNOMED concept is not a match."
+  },
+  {
+    "extracted_span": "hospital",
+    "entity_name": "hospital",
+    "offset": [2435, 2443],
+    "decision": "REJECT",
+    "preferred_term": "Hospital care",
+    "synonyms": [
+      "Hospital care",
+      "Hospital care (regime/therapy)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the institution, not the care regime. The SNOMED concept is not a match."
+  },
+  {
+    "extracted_span": "hospital",
+    "entity_name": "hospital",
+    "offset": [2475, 2483],
+    "decision": "REJECT",
+    "preferred_term": "Hospital care",
+    "synonyms": [
+      "Hospital care",
+      "Hospital care (regime/therapy)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the institution, not the care regime. The SNOMED concept is not a match."
+  },
+  {
+    "extracted_span": "Heart Failure, Congestive",
+    "entity_name": "Heart Failure, Congestive",
+    "offset": [1083, 1108],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The extracted span is a direct match for the SNOMED concept for congestive heart failure."
+  },
+  {
+    "extracted_span": "heart failure",
+    "entity_name": "heart failure",
+    "offset": [134, 147],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span matches the SNOMED concept for heart failure."
+  },
+  {
+    "extracted_span": "heart failure",
+    "entity_name": "heart failure",
+    "offset": [1083, 1096],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span matches the SNOMED concept for heart failure."
+  },
+  {
+    "extracted_span": "heart failure",
+    "entity_name": "heart failure",
+    "offset": [2115, 2128],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span matches the SNOMED concept for heart failure."
+  },
+  {
+    "extracted_span": "Continuous Positive Airway Pressure (CPAP) ventilation",
+    "entity_name": "CPAP",
+    "offset": [2309, 2363],
+    "decision": "KEEP",
+    "preferred_term": "Continuous positive airway pressure ventilation treatment",
+    "synonyms": [
+      "CPAP (continuous positive airway pressure) therapy",
+      "CPAP (continuous positive airway pressure) treatment",
+      "CPAP - Continuous positive airways pressure",
+      "CPAP - Continuous positive airways pressure therapy",
+      "CPAP treatment",
+      "Continuous positive airway pressure ventilation treatment",
+      "Continuous positive airway pressure ventilation treatment (procedure)",
+      "Continuous positive airway pressure ventilation treatment (regime/therapy)",
+      "Continuous positive airways pressure therapy"
+    ],
+    "definition": "A technique of respiratory therapy, in either spontaneously breathing or mechanically ventilated patients, in which airway pressure is maintained above atmospheric pressure throughout the respiratory cycle by pressurization of the ventilatory circuit. (On-Line Medical Dictionary [Internet]. Newcastle upon Tyne(UK): The University Dept. of Medical Oncology: The CancerWEB Project; c1997-2003 [cited 2003 Apr 17]. Available from: http://cancerweb.ncl.ac.uk/omd/)",
+    "why": "The extracted span refers to CPAP ventilation, which matches the SNOMED concept for CPAP treatment."
+  },
+  {
+    "extracted_span": "nitrates",
+    "entity_name": "nitrates",
+    "offset": [2365, 2373],
+    "decision": "KEEP",
+    "preferred_term": "Nitrate-based vasodilating agent",
+    "synonyms": [
+      "Nitrate-based vasodilating agent",
+      "Nitrate-based vasodilating agent (substance)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to nitrate drugs, which matches the SNOMED concept for nitrate-based vasodilating agents."
+  },
+  {
+    "extracted_span": "loop diuretics",
+    "entity_name": "loop diuretics",
+    "offset": [2375, 2389],
+    "decision": "KEEP",
+    "preferred_term": "Loop diuretic",
+    "synonyms": [
+      "Loop diuretic",
+      "Loop diuretic (substance)"
+    ],
+    "definition": "Any agent belonging to the class of loop diuretics. Loop diuretics block and inhibit the function of the sodium-potassium-chloride (Na+, K+, Cl-) cotransporter system in the thick ascending limb of the loop of Henle, thereby inhibiting the reabsorption of sodium, potassium, and chloride ions. This leads to an increase in the excretion of sodium, potassium, chloride, calcium, magnesium, ammonium and water.",
+    "why": "The extracted span refers to loop diuretic drugs, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ACE inhibitors",
+    "entity_name": "ACE inhibitors",
+    "offset": [2394, 2408],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+    "synonyms": [
+      "ACE inhibitor",
+      "ACE inhibitor product",
+      "Angiotensin-converting enzyme inhibitor",
+      "Angiotensin-converting enzyme inhibitor agent",
+      "Angiotensin-converting enzyme inhibitor agent (product)",
+      "Angiotensin-converting enzyme inhibitor agent (substance)",
+      "Angiotensin-converting enzyme inhibitor product",
+      "Angiotensin-converting enzyme inhibitor-containing product",
+      "Product containing angiotensin-converting enzyme inhibitor",
+      "Product containing angiotensin-converting enzyme inhibitor (product)"
+    ],
+    "definition": "A class of drugs whose main indications are the treatment of hypertension and heart failure. They exert their hemodynamic effect mainly by inhibiting the renin-angiotensin system. They also modulate sympathetic nervous system activity and increase prostaglandin synthesis. They cause mainly vasodilation and mild natriuresis without affecting heart rate and contractility.",
+    "why": "The extracted span refers to ACE inhibitor drugs, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "hospital stay",
+    "entity_name": "hospital stay",
+    "offset": [2435, 2448],
+    "decision": "KEEP",
+    "preferred_term": "Inpatient stay",
+    "synonyms": [
+      "Inpatient stay",
+      "Inpatient stay (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the period of inpatient stay in a hospital, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "hospital admission rate",
+    "entity_name": "hospital admission rate",
+    "offset": [2475, 2498],
+    "decision": "KEEP",
+    "preferred_term": "Number of admissions",
+    "synonyms": [
+      "Number of admissions",
+      "Number of admissions (observable entity)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the rate or number of hospital admissions, which matches the SNOMED concept for number of admissions."
+  },
+  {
+    "extracted_span": "endotracheal intubations",
+    "entity_name": "intubations",
+    "offset": [2539, 2563],
+    "decision": "KEEP",
+    "preferred_term": "Intubation",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to the procedure of intubation, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "30-day mortality",
+    "entity_name": "30-day mortality",
+    "offset": [2590, 2606],
+    "decision": "KEEP",
+    "preferred_term": "Mortality rate",
+    "synonyms": [
+      "Death rate",
+      "Mortality rate",
+      "Mortality rate (observable entity)"
+    ],
+    "definition": "All deaths reported in a given population.",
+    "why": "The extracted span refers to the mortality rate over 30 days, which matches the SNOMED concept for mortality rate."
+  },
+  {
+    "extracted_span": "long term outcomes",
+    "entity_name": "long term outcomes",
+    "offset": [2655, 2673],
+    "decision": "REJECT",
+    "preferred_term": "Longevity",
+    "synonyms": [
+      "Longevity",
+      "Longevity (function)",
+      "Longevity (observable entity)",
+      "Longevity, function (observable entity)"
+    ],
+    "definition": "The normal length of time of an organism's life.",
+    "why": "The extracted span refers to outcomes over a long term, which may include many aspects beyond just longevity. The SNOMED concept is too narrow."
+  },
+  {
+    "extracted_span": "PROCEDURE",
+    "entity_name": "PROCEDURE",
+    "offset": [2800, 2809],
+    "decision": "KEEP",
+    "preferred_term": "Procedure",
+    "synonyms": [
+      "Procedure",
+      "Procedure (procedure)"
+    ],
+    "definition": "An activity that produces an effect, or that is intended to alter the course of a disease in a patient or population. This is a general term that encompasses the medical, social, behavioral, and environmental acts that can have preventive, therapeutic, or palliative effects.",
+    "why": "The extracted span is the general term 'PROCEDURE', which matches the SNOMED concept for procedure."
+  },
+  {
+    "extracted_span": "PROCEDURE",
+    "entity_name": "PROCEDURE",
+    "offset": [2857, 2866],
+    "decision": "KEEP",
+    "preferred_term": "Procedure",
+    "synonyms": [
+      "Procedure",
+      "Procedure (procedure)"
+    ],
+    "definition": "An activity that produces an effect, or that is intended to alter the course of a disease in a patient or population. This is a general term that encompasses the medical, social, behavioral, and environmental acts that can have preventive, therapeutic, or palliative effects.",
+    "why": "The extracted span is the general term 'PROCEDURE', which matches the SNOMED concept for procedure."
+  }
+]

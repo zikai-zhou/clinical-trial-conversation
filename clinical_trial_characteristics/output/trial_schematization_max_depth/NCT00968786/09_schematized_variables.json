@@ -1,0 +1,875 @@
+{
+  "trial_id": "NCT00968786",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_monitoring_procedure_inthefuture": {
+        "conceptId": "239516002",
+        "preferred_term": "Monitoring procedure",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "monitoring_procedure"
+      },
+      "trial_helps_monitor_type_2_diabetes_mellitus_inthefuture": {
+        "conceptId": "44054006",
+        "preferred_term": "Type 2 diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "trial_helps_monitor_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_monitor_chronic_disease_inthefuture": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease"
+      },
+      "trial_helps_monitor_regimes_and_therapies_inthefuture": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_monitoring_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "regimes_and_therapies"
+      },
+      "trial_helps_monitor_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_monitor_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_monitor_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_monitor_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_type_2_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_monitor_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_antihypertensive_therapy_inthefuture": {
+        "conceptId": "308116003",
+        "preferred_term": "Antihypertensive therapy",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "antihypertensive_therapy"
+      },
+      "trial_helps_monitor_administration_of_insulin_inthefuture": {
+        "conceptId": "39543009",
+        "preferred_term": "Administration of insulin",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_insulin"
+      },
+      "trial_helps_monitor_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_monitor_hyperthyroidism_inthefuture": {
+        "conceptId": "34486009",
+        "preferred_term": "Hyperthyroidism",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hyperthyroidism"
+      },
+      "trial_helps_monitor_hypothyroidism_inthefuture": {
+        "conceptId": "40930008",
+        "preferred_term": "Hypothyroidism",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypothyroidism"
+      },
+      "trial_helps_monitor_myocardial_infarction_inthefuture": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_helps_monitor_dementia_inthefuture": {
+        "conceptId": "52448006",
+        "preferred_term": "Dementia",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dementia"
+      },
+      "trial_helps_monitor_severe_cognitive_impairment_inthefuture": {
+        "conceptId": "702956004",
+        "preferred_term": "Severe cognitive impairment",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "severe_cognitive_impairment"
+      },
+      "trial_helps_monitor_drug_therapy_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_helps_monitor_cardiovascular_therapy_inthefuture": {
+        "conceptId": "309513005",
+        "preferred_term": "Cardiovascular therapy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_therapy"
+      },
+      "trial_helps_monitor_medical_therapy_inthefuture": {
+        "conceptId": "243121000",
+        "preferred_term": "Medical therapy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medical_therapy"
+      },
+      "trial_helps_monitor_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_monitor_administration_of_medication_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_helps_monitor_introduction_procedure_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_helps_monitor_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_antihypertensive_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_monitor_administration_of_hormone_inthefuture": {
+        "conceptId": "65541007",
+        "preferred_term": "Administration of hormone",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_administration_of_insulin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_hormone"
+      },
+      "trial_helps_monitor_disorder_of_thyroid_gland_inthefuture": {
+        "conceptId": "14304000",
+        "preferred_term": "Disorder of thyroid gland",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_hyperthyroidism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_thyroid_gland"
+      },
+      "trial_helps_monitor_disorder_of_neck_inthefuture": {
+        "conceptId": "118939000",
+        "preferred_term": "Disorder of neck",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_hyperthyroidism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_neck"
+      },
+      "trial_helps_monitor_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_monitor_myocardial_necrosis_inthefuture": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_helps_monitor_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_monitor_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_monitor_necrosis_of_anatomical_site_inthefuture": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_helps_monitor_myocardial_lesion_inthefuture": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_helps_monitor_myocardial_disease_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_helps_monitor_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_monitor_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_monitor_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_monitor_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_monitor_organic_mental_disorder_inthefuture": {
+        "conceptId": "111479008",
+        "preferred_term": "Organic mental disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_mental_disorder"
+      },
+      "trial_helps_monitor_disorder_of_brain_inthefuture": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_helps_monitor_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_helps_monitor_disorder_of_head_inthefuture": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_helps_monitor_disorder_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_helps_monitor_impaired_cognition_inthefuture": {
+        "conceptId": "386806002",
+        "preferred_term": "Impaired cognition",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_severe_cognitive_impairment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "impaired_cognition"
+      },
+      "trial_helps_monitor_cognitive_function_finding_inthefuture": {
+        "conceptId": "373930000",
+        "preferred_term": "Cognitive function finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_severe_cognitive_impairment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cognitive_function_finding"
+      },
+      "trial_helps_monitor_functional_finding_inthefuture": {
+        "conceptId": "118228005",
+        "preferred_term": "Functional finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_severe_cognitive_impairment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "functional_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_systolic_blood_pressure_inthefuture6months": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_measures_change_in_diastolic_blood_pressure_inthefuture6months": {
+        "conceptId": "271650006",
+        "preferred_term": "Diastolic blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "diastolic_blood_pressure"
+      },
+      "trial_measures_change_in_post_prandial_blood_glucose_measurement_inthefuture6months": {
+        "conceptId": "302788006",
+        "preferred_term": "Post-prandial blood glucose measurement",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "post_prandial_blood_glucose_measurement"
+      },
+      "trial_measures_change_in_blood_pressure_inthefuture6months": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_blood_glucose_concentration_inthefuture6months": {
+        "conceptId": "434912009",
+        "preferred_term": "Blood glucose concentration",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "blood_glucose_concentration"
+      },
+      "trial_measures_change_in_body_weight_inthefuture6months": {
+        "conceptId": "27113001",
+        "preferred_term": "Body weight",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "body_weight"
+      },
+      "trial_measures_change_in_albuminuria_inthefuture6months": {
+        "conceptId": "274769005",
+        "preferred_term": "Albuminuria",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "albuminuria"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture6months": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture6months": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture6months": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture6months": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_change_in_glucose_measurement_blood_inthefuture6months": {
+        "conceptId": "33747003",
+        "preferred_term": "Glucose measurement, blood",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_post_prandial_blood_glucose_measurement_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "glucose_measurement_blood"
+      },
+      "trial_measures_change_in_measurement_of_level_of_substance_in_blood_inthefuture6months": {
+        "conceptId": "785673007",
+        "preferred_term": "Measurement of level of substance in blood",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_post_prandial_blood_glucose_measurement_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "measurement_of_level_of_substance_in_blood"
+      },
+      "trial_measures_change_in_glucose_measurement_inthefuture6months": {
+        "conceptId": "36048009",
+        "preferred_term": "Glucose measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_post_prandial_blood_glucose_measurement_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "glucose_measurement"
+      },
+      "trial_measures_change_in_measurement_of_substance_in_specimen_inthefuture6months": {
+        "conceptId": "433441002",
+        "preferred_term": "Measurement of substance in specimen",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_post_prandial_blood_glucose_measurement_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "measurement_of_substance_in_specimen"
+      },
+      "trial_measures_change_in_carbohydrate_measurement_inthefuture6months": {
+        "conceptId": "5638008",
+        "preferred_term": "Carbohydrate measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_post_prandial_blood_glucose_measurement_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "carbohydrate_measurement"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture6months": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_specimen_observable_inthefuture6months": {
+        "conceptId": "364708003",
+        "preferred_term": "Specimen observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_glucose_concentration_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "specimen_observable"
+      },
+      "trial_measures_change_in_body_weight_characteristic_inthefuture6months": {
+        "conceptId": "363804004",
+        "preferred_term": "Body weight characteristic",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "body_weight_characteristic"
+      },
+      "trial_measures_change_in_body_measure_inthefuture6months": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture6months": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_albumin_above_reference_range_inthefuture6months": {
+        "conceptId": "127354003",
+        "preferred_term": "Albumin above reference range",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "albumin_above_reference_range"
+      },
+      "trial_measures_change_in_proteinuria_inthefuture6months": {
+        "conceptId": "29738008",
+        "preferred_term": "Proteinuria",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "proteinuria"
+      },
+      "trial_measures_change_in_measurement_finding_above_reference_range_inthefuture6months": {
+        "conceptId": "442756004",
+        "preferred_term": "Measurement finding above reference range",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "measurement_finding_above_reference_range"
+      },
+      "trial_measures_change_in_albumin_level_finding_inthefuture6months": {
+        "conceptId": "365801005",
+        "preferred_term": "Albumin level - finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "albumin_level_finding"
+      },
+      "trial_measures_change_in_urine_substance_level_above_reference_range_inthefuture6months": {
+        "conceptId": "1217345006",
+        "preferred_term": "Urine substance level above reference range",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "urine_substance_level_above_reference_range"
+      },
+      "trial_measures_change_in_urine_protein_outside_reference_range_inthefuture6months": {
+        "conceptId": "167451006",
+        "preferred_term": "Urine protein outside reference range",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "urine_protein_outside_reference_range"
+      },
+      "trial_measures_change_in_finding_of_urine_substance_level_inthefuture6months": {
+        "conceptId": "785672002",
+        "preferred_term": "Finding of urine substance level",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "finding_of_urine_substance_level"
+      },
+      "trial_measures_change_in_measurement_finding_outside_reference_range_inthefuture6months": {
+        "conceptId": "442096005",
+        "preferred_term": "Measurement finding outside reference range",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "measurement_finding_outside_reference_range"
+      },
+      "trial_measures_change_in_protein_level_finding_inthefuture6months": {
+        "conceptId": "365799007",
+        "preferred_term": "Protein level - finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_albuminuria_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "protein_level_finding"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_monitoring_procedure": {
+        "conceptId": "239516002",
+        "preferred_term": "Monitoring procedure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "monitoring_procedure"
+      },
+      "trial_uses_regimes_and_therapies": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_monitoring_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "regimes_and_therapies"
+      }
+    },
+    "comparator_intervention": {
+      "trial_compares_monitoring_procedure_to_control": {
+        "conceptId": "239516002",
+        "preferred_term": "Monitoring procedure",
+        "is_original": true,
+        "template": "trial_compares_{entity_canonical_form}",
+        "entity_canonical_form": "monitoring_procedure_to_control"
+      },
+      "trial_compares_regimes_and_therapies": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_monitoring_procedure_to_control",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "regimes_and_therapies"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 10,
+      "original_variables": 3,
+      "entailed_variables": 7
+    },
+    "secondary_goal": {
+      "total_variables": 37,
+      "original_variables": 8,
+      "entailed_variables": 29
+    },
+    "endpoint": {
+      "total_variables": 30,
+      "original_variables": 6,
+      "entailed_variables": 24
+    },
+    "active_intervention": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    },
+    "comparator_intervention": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    }
+  }
+}

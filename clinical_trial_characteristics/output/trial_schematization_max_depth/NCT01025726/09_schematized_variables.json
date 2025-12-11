@@ -1,0 +1,112 @@
+{
+  "trial_id": "NCT01025726",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_obesity_inthefuture24months": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_alleviate_absence_of_motivation_from_physical_activity_inthefuture24months": {
+        "conceptId": "89598003",
+        "preferred_term": "Absence of motivation",
+        "is_original": true,
+        "template": "trial_helps_alleviate_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "absence_of_motivation_from_physical_activity"
+      },
+      "trial_helps_alleviate_motivation_finding_inthefuture24months": {
+        "conceptId": "106121005",
+        "preferred_term": "Motivation finding",
+        "is_original": false,
+        "template": "trial_helps_alleviate_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_alleviate_absence_of_motivation_from_physical_activity_inthefuture24months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "motivation_finding"
+      },
+      "trial_helps_alleviate_drive_finding_inthefuture24months": {
+        "conceptId": "365441007",
+        "preferred_term": "Drive - finding",
+        "is_original": false,
+        "template": "trial_helps_alleviate_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_alleviate_absence_of_motivation_from_physical_activity_inthefuture24months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "drive_finding"
+      },
+      "trial_helps_alleviate_mental_state_finding_inthefuture24months": {
+        "conceptId": "36456004",
+        "preferred_term": "Mental state finding",
+        "is_original": false,
+        "template": "trial_helps_alleviate_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_alleviate_absence_of_motivation_from_physical_activity_inthefuture24months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "mental_state_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_physical_activity_inthefuture24months": {
+        "conceptId": "68130003",
+        "preferred_term": "Physical activity",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "physical_activity"
+      },
+      "trial_measures_change_in_motor_behavior_inthefuture24months": {
+        "conceptId": "48761009",
+        "preferred_term": "Motor behavior",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture24months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "motor_behavior"
+      },
+      "trial_measures_change_in_activity_inthefuture24months": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture24months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "activity"
+      },
+      "trial_measures_change_in_process_inthefuture24months": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture24months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24months",
+        "entity_canonical_form": "process"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 5,
+      "original_variables": 2,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

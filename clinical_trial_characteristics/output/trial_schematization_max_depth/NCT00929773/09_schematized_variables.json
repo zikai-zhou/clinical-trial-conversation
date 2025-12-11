@@ -1,0 +1,537 @@
+{
+  "trial_id": "NCT00929773",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_chronic_pain_inthefuture": {
+        "conceptId": "82423001",
+        "preferred_term": "Chronic pain",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_pain"
+      },
+      "trial_helps_treat_musculoskeletal_pain_inthefuture": {
+        "conceptId": "279069000",
+        "preferred_term": "Musculoskeletal pain",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "musculoskeletal_pain"
+      },
+      "trial_helps_treat_muscle_strain_inthefuture": {
+        "conceptId": "48532005",
+        "preferred_term": "Muscle strain",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "muscle_strain"
+      },
+      "trial_helps_treat_pain_inthefuture": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain"
+      },
+      "trial_helps_treat_pain_sensation_finding_inthefuture": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_helps_treat_sensory_nervous_system_finding_inthefuture": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_helps_treat_pain_finding_at_anatomical_site_inthefuture": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_musculoskeletal_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_helps_treat_musculoskeletal_finding_inthefuture": {
+        "conceptId": "106028002",
+        "preferred_term": "Musculoskeletal finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_musculoskeletal_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "musculoskeletal_finding"
+      },
+      "trial_helps_treat_finding_of_sensation_by_site_inthefuture": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_musculoskeletal_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_helps_treat_traumatic_injury_of_skeletal_muscle_inthefuture": {
+        "conceptId": "429340002",
+        "preferred_term": "Traumatic injury of skeletal muscle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_injury_of_skeletal_muscle"
+      },
+      "trial_helps_treat_traumatic_injury_inthefuture": {
+        "conceptId": "417746004",
+        "preferred_term": "Traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_injury"
+      },
+      "trial_helps_treat_lesion_of_skeletal_muscle_inthefuture": {
+        "conceptId": "298277008",
+        "preferred_term": "Lesion of skeletal muscle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_skeletal_muscle"
+      },
+      "trial_helps_treat_injury_of_soft_tissue_inthefuture": {
+        "conceptId": "282026002",
+        "preferred_term": "Injury of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_soft_tissue"
+      },
+      "trial_helps_treat_injury_of_musculoskeletal_system_inthefuture": {
+        "conceptId": "105606008",
+        "preferred_term": "Injury of musculoskeletal system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_musculoskeletal_system"
+      },
+      "trial_helps_treat_injury_of_muscle_inthefuture": {
+        "conceptId": "95847005",
+        "preferred_term": "Injury of muscle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_muscle"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_disorder_of_musculoskeletal_system_inthefuture": {
+        "conceptId": "928000",
+        "preferred_term": "Disorder of musculoskeletal system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_musculoskeletal_system"
+      },
+      "trial_helps_treat_disorder_of_muscle_inthefuture": {
+        "conceptId": "129565002",
+        "preferred_term": "Disorder of muscle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_muscle"
+      },
+      "trial_helps_treat_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      },
+      "trial_helps_treat_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_helps_treat_disorder_of_skeletal_muscle_inthefuture": {
+        "conceptId": "75047002",
+        "preferred_term": "Disorder of skeletal muscle",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_muscle_strain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_skeletal_muscle"
+      }
+    },
+    "endpoint": {
+      "trial_measures_score_on_visual_analog_scale_pain_score_now": {
+        "conceptId": "443394008",
+        "preferred_term": "Visual analog scale pain score",
+        "is_original": true,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "visual_analog_scale_pain_score"
+      },
+      "trial_measures_score_on_visual_analog_scale_score_now": {
+        "conceptId": "446661009",
+        "preferred_term": "Visual analog scale score",
+        "is_original": true,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "visual_analog_scale_score"
+      },
+      "trial_measures_change_in_pain_now": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now": {
+        "conceptId": "366397003",
+        "preferred_term": "Range of cervical spine left rotation - finding",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "range_of_cervical_spine_left_rotation_finding"
+      },
+      "trial_measures_change_in_range_of_joint_movement_now": {
+        "conceptId": "364564000",
+        "preferred_term": "Range of joint movement",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "range_of_joint_movement"
+      },
+      "trial_measures_change_in_range_of_cervical_spine_right_rotation_finding_now": {
+        "conceptId": "366394005",
+        "preferred_term": "Range of cervical spine right rotation - finding",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "now",
+        "entity_canonical_form": "range_of_cervical_spine_right_rotation_finding"
+      },
+      "trial_measures_score_on_pain_score_now": {
+        "conceptId": "225908003",
+        "preferred_term": "Pain score",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_visual_analog_scale_pain_score_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pain_score"
+      },
+      "trial_measures_score_on_assessment_score_now": {
+        "conceptId": "782487009",
+        "preferred_term": "Assessment score",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_visual_analog_scale_pain_score_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "assessment_score"
+      },
+      "trial_measures_score_on_pain_intensity_now": {
+        "conceptId": "406127006",
+        "preferred_term": "Pain intensity",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_visual_analog_scale_pain_score_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pain_intensity"
+      },
+      "trial_measures_score_on_characteristic_of_pain_now": {
+        "conceptId": "364625007",
+        "preferred_term": "Characteristic of pain",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_visual_analog_scale_pain_score_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "characteristic_of_pain"
+      },
+      "trial_measures_score_on_clinical_history_examination_observable_now": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_visual_analog_scale_score_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_pain_sensation_finding_now": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_measures_change_in_sensory_nervous_system_finding_now": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_measures_change_in_neurological_finding_now": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_pain_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "neurological_finding"
+      },
+      "trial_measures_change_in_cervical_spine_range_of_movement_finding_now": {
+        "conceptId": "366380009",
+        "preferred_term": "Cervical spine - range of movement - finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cervical_spine_range_of_movement_finding"
+      },
+      "trial_measures_change_in_finding_of_movement_of_neck_now": {
+        "conceptId": "298402001",
+        "preferred_term": "Finding of movement of neck",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_movement_of_neck"
+      },
+      "trial_measures_change_in_finding_of_range_of_joint_movement_now": {
+        "conceptId": "298180004",
+        "preferred_term": "Finding of range of joint movement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_range_of_joint_movement"
+      },
+      "trial_measures_change_in_finding_of_movement_now": {
+        "conceptId": "298325004",
+        "preferred_term": "Finding of movement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_movement"
+      },
+      "trial_measures_change_in_vertebral_column_finding_now": {
+        "conceptId": "119414006",
+        "preferred_term": "Vertebral column finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "vertebral_column_finding"
+      },
+      "trial_measures_change_in_finding_of_cervical_spine_now": {
+        "conceptId": "116275003",
+        "preferred_term": "Finding of cervical spine",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_cervical_spine"
+      },
+      "trial_measures_change_in_finding_of_joint_movement_now": {
+        "conceptId": "298179002",
+        "preferred_term": "Finding of joint movement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_cervical_spine_left_rotation_finding_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_of_joint_movement"
+      },
+      "trial_measures_change_in_joint_movement_now": {
+        "conceptId": "364563006",
+        "preferred_term": "Joint movement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_joint_movement_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "joint_movement"
+      },
+      "trial_measures_change_in_joint_observable_now": {
+        "conceptId": "364562001",
+        "preferred_term": "Joint observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_joint_movement_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "joint_observable"
+      },
+      "trial_measures_change_in_movement_observable_now": {
+        "conceptId": "363847004",
+        "preferred_term": "Movement observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_joint_movement_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "movement_observable"
+      },
+      "trial_measures_change_in_musculoskeletal_observable_now": {
+        "conceptId": "364561008",
+        "preferred_term": "Musculoskeletal observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_range_of_joint_movement_now",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "musculoskeletal_observable"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_low_power_laser_therapy": {
+        "conceptId": "229565001",
+        "preferred_term": "Low power laser therapy",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "low_power_laser_therapy"
+      },
+      "trial_uses_light_therapy": {
+        "conceptId": "31394004",
+        "preferred_term": "Light therapy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_power_laser_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "light_therapy"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_low_power_laser_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 21,
+      "original_variables": 3,
+      "entailed_variables": 18
+    },
+    "endpoint": {
+      "total_variables": 25,
+      "original_variables": 6,
+      "entailed_variables": 19
+    },
+    "active_intervention": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    }
+  }
+}

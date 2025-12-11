@@ -1,0 +1,280 @@
+{
+  "trial_id": "NCT01662843",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_dyspnea_inthefuture": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_helps_treat_difficulty_breathing_inthefuture": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_helps_treat_ease_of_respiration_finding_inthefuture": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_helps_treat_finding_of_respiration_inthefuture": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_dyspnea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_respiration"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_asthma_inthefuture": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_helps_monitor_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_monitor_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_differential_diagnosis_inthefuture3hours": {
+        "conceptId": "1363018003",
+        "preferred_term": "Differential diagnosis",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3hours",
+        "entity_canonical_form": "differential_diagnosis"
+      },
+      "trial_measures_medical_records_review_inthefuture30days": {
+        "conceptId": "312853008",
+        "preferred_term": "Medical records review",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "medical_records_review"
+      },
+      "trial_measures_change_in_diagnosis_inthefuture3hours": {
+        "conceptId": "439401001",
+        "preferred_term": "Diagnosis",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_differential_diagnosis_inthefuture3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3hours",
+        "entity_canonical_form": "diagnosis"
+      },
+      "trial_measures_change_in_interpretation_of_findings_inthefuture3hours": {
+        "conceptId": "243814003",
+        "preferred_term": "Interpretation of findings",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_differential_diagnosis_inthefuture3hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3hours",
+        "entity_canonical_form": "interpretation_of_findings"
+      },
+      "trial_measures_chart_related_administrative_procedure_inthefuture30days": {
+        "conceptId": "107727007",
+        "preferred_term": "Chart related administrative procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_medical_records_review_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "chart_related_administrative_procedure"
+      },
+      "trial_measures_administrative_procedure_inthefuture30days": {
+        "conceptId": "14734007",
+        "preferred_term": "Administrative procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_medical_records_review_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "administrative_procedure"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_pericardial_effusion": {
+        "conceptId": "373945007",
+        "preferred_term": "Pericardial effusion",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "pericardial_effusion"
+      },
+      "trial_uses_pneumothorax": {
+        "conceptId": "36118008",
+        "preferred_term": "Pneumothorax",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "pneumothorax"
+      },
+      "trial_uses_disorder_of_pericardium": {
+        "conceptId": "55855009",
+        "preferred_term": "Disorder of pericardium",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pericardial_effusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_pericardium"
+      },
+      "trial_uses_disorder_of_cardiovascular_system": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pericardial_effusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_uses_disorder_of_mediastinum": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pericardial_effusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_uses_disorder_of_body_system": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pericardial_effusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_uses_disorder_of_thorax": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pericardial_effusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_uses_disorder_of_pleura_and_pleural_cavity": {
+        "conceptId": "233635001",
+        "preferred_term": "Disorder of pleura and pleural cavity",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pneumothorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_pleura_and_pleural_cavity"
+      },
+      "trial_uses_disorder_of_lower_respiratory_system": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pneumothorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_uses_disorder_of_thoracic_segment_of_trunk": {
+        "conceptId": "609622007",
+        "preferred_term": "Disorder of thoracic segment of trunk",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pneumothorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk"
+      },
+      "trial_uses_disorder_of_respiratory_system": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_pneumothorax",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "secondary_goal": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "endpoint": {
+      "total_variables": 6,
+      "original_variables": 2,
+      "entailed_variables": 4
+    },
+    "active_intervention": {
+      "total_variables": 11,
+      "original_variables": 2,
+      "entailed_variables": 9
+    }
+  }
+}

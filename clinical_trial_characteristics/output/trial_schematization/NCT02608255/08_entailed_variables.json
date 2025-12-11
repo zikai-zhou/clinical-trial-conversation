@@ -1,0 +1,1407 @@
+{
+  "trial_id": "NCT02608255",
+  "original_variables": [
+    "trial_helps_diagnose_acute_coronary_syndrome_inthefuture",
+    "trial_helps_diagnose_chest_pain_inthefuture",
+    "trial_helps_diagnose_discomfort_inthefuture",
+    "trial_helps_diagnose_dizziness_inthefuture",
+    "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+    "trial_helps_diagnose_nausea_inthefuture",
+    "trial_helps_diagnose_pain_radiating_to_left_arm_inthefuture",
+    "trial_helps_diagnose_troponin_inthefuture",
+    "trial_helps_diagnose_vomiting_inthefuture",
+    "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+    "trial_helps_monitor_heparin_inthefuture",
+    "trial_helps_monitor_low_molecular_weight_heparin_inthefuture",
+    "trial_helps_monitor_myocardial_infarction_inthefuture",
+    "trial_measures_change_in_adenosine_inthefuture12months",
+    "trial_measures_change_in_troponin_inthefuture12months"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_diagnose_structural_protein_inthefuture",
+      "base_name": "trial_helps_diagnose_structural_protein",
+      "conceptId": "304381003",
+      "preferred_term": "Structural protein",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_nitrogen_and_or_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_nitrogen_and_or_nitrogen_compound",
+      "conceptId": "767307008",
+      "preferred_term": "Nitrogen and/or nitrogen compound",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_protein_and_or_protein_derivative_inthefuture",
+      "base_name": "trial_helps_diagnose_protein_and_or_protein_derivative",
+      "conceptId": "735252001",
+      "preferred_term": "Protein and/or protein derivative",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chemical_inthefuture",
+      "base_name": "trial_helps_diagnose_chemical",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_substituted_amide_inthefuture",
+      "base_name": "trial_helps_diagnose_substituted_amide",
+      "conceptId": "415664003",
+      "preferred_term": "Substituted amide",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chemical_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_diagnose_chemical_categorized_by_structure",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_substance_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_diagnose_substance_categorized_by_structure",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_amide_and_or_amide_derivative_inthefuture",
+      "base_name": "trial_helps_diagnose_amide_and_or_amide_derivative",
+      "conceptId": "299987008",
+      "preferred_term": "Amide and/or amide derivative",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_organic_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_organic_nitrogen_compound",
+      "conceptId": "299979007",
+      "preferred_term": "Organic nitrogen compound",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_biological_substance_inthefuture",
+      "base_name": "trial_helps_diagnose_biological_substance",
+      "conceptId": "115668003",
+      "preferred_term": "Biological substance",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_protein_inthefuture",
+      "base_name": "trial_helps_diagnose_protein",
+      "conceptId": "88878007",
+      "preferred_term": "Protein",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_polypeptide_inthefuture",
+      "base_name": "trial_helps_diagnose_polypeptide",
+      "conceptId": "70354003",
+      "preferred_term": "Polypeptide",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_organic_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_organic_compound",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_diagnose_nitrogen_compound",
+      "conceptId": "11257001",
+      "preferred_term": "Nitrogen compound",
+      "source_variable": "trial_helps_diagnose_troponin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_structural_protein_inthefuture12months",
+      "base_name": "trial_measures_change_in_structural_protein_12months",
+      "conceptId": "304381003",
+      "preferred_term": "Structural protein",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nitrogen_and_or_nitrogen_compound_inthefuture12months",
+      "base_name": "trial_measures_change_in_nitrogen_and_or_nitrogen_compound_12months",
+      "conceptId": "767307008",
+      "preferred_term": "Nitrogen and/or nitrogen compound",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_protein_and_or_protein_derivative_inthefuture12months",
+      "base_name": "trial_measures_change_in_protein_and_or_protein_derivative_12months",
+      "conceptId": "735252001",
+      "preferred_term": "Protein and/or protein derivative",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chemical_inthefuture12months",
+      "base_name": "trial_measures_change_in_chemical_12months",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substituted_amide_inthefuture12months",
+      "base_name": "trial_measures_change_in_substituted_amide_12months",
+      "conceptId": "415664003",
+      "preferred_term": "Substituted amide",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chemical_categorized_by_structure_inthefuture12months",
+      "base_name": "trial_measures_change_in_chemical_categorized_by_structure_12months",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_substance_categorized_by_structure_inthefuture12months",
+      "base_name": "trial_measures_change_in_substance_categorized_by_structure_12months",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_amide_and_or_amide_derivative_inthefuture12months",
+      "base_name": "trial_measures_change_in_amide_and_or_amide_derivative_12months",
+      "conceptId": "299987008",
+      "preferred_term": "Amide and/or amide derivative",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_nitrogen_compound_inthefuture12months",
+      "base_name": "trial_measures_change_in_organic_nitrogen_compound_12months",
+      "conceptId": "299979007",
+      "preferred_term": "Organic nitrogen compound",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_biological_substance_inthefuture12months",
+      "base_name": "trial_measures_change_in_biological_substance_12months",
+      "conceptId": "115668003",
+      "preferred_term": "Biological substance",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_protein_inthefuture12months",
+      "base_name": "trial_measures_change_in_protein_12months",
+      "conceptId": "88878007",
+      "preferred_term": "Protein",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_polypeptide_inthefuture12months",
+      "base_name": "trial_measures_change_in_polypeptide_12months",
+      "conceptId": "70354003",
+      "preferred_term": "Polypeptide",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_compound_inthefuture12months",
+      "base_name": "trial_measures_change_in_organic_compound_12months",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nitrogen_compound_inthefuture12months",
+      "base_name": "trial_measures_change_in_nitrogen_compound_12months",
+      "conceptId": "11257001",
+      "preferred_term": "Nitrogen compound",
+      "source_variable": "trial_measures_change_in_troponin_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_myocardial_lesion_inthefuture",
+      "base_name": "trial_helps_diagnose_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_diagnose_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_diagnose_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_diagnose_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_chest_injury_inthefuture",
+      "base_name": "trial_helps_diagnose_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_diagnose_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_diagnose_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_diagnose_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_myocardial_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_diagnose_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pain_of_truncal_structure_inthefuture",
+      "base_name": "trial_helps_diagnose_pain_of_truncal_structure",
+      "conceptId": "301366005",
+      "preferred_term": "Pain of truncal structure",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_region_of_thorax_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_region_of_thorax",
+      "conceptId": "298705000",
+      "preferred_term": "Finding of region of thorax",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_sensation_by_site_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_sensation_by_site",
+      "conceptId": "699697007",
+      "preferred_term": "Finding of sensation by site",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_upper_trunk_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_upper_trunk",
+      "conceptId": "609623002",
+      "preferred_term": "Finding of upper trunk",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_finding_of_trunk_structure_inthefuture",
+      "base_name": "trial_helps_diagnose_finding_of_trunk_structure",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pain_finding_at_anatomical_site_inthefuture",
+      "base_name": "trial_helps_diagnose_pain_finding_at_anatomical_site",
+      "conceptId": "279001004",
+      "preferred_term": "Pain finding at anatomical site",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pain_sensation_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_pain_sensation_finding",
+      "conceptId": "276435006",
+      "preferred_term": "Pain / sensation finding",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_sensory_nervous_system_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_sensory_nervous_system_finding",
+      "conceptId": "106147001",
+      "preferred_term": "Sensory nervous system finding",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_neurological_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_neurological_finding",
+      "conceptId": "102957003",
+      "preferred_term": "Neurological finding",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_pain_inthefuture",
+      "base_name": "trial_helps_diagnose_pain",
+      "conceptId": "22253000",
+      "preferred_term": "Pain",
+      "source_variable": "trial_helps_diagnose_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_ischemic_heart_disease",
+      "conceptId": "413439005",
+      "preferred_term": "Acute ischemic heart disease",
+      "source_variable": "trial_helps_diagnose_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_disease_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_disease_of_cardiovascular_system",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_helps_diagnose_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_heart_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_heart_disease",
+      "conceptId": "127337006",
+      "preferred_term": "Acute heart disease",
+      "source_variable": "trial_helps_diagnose_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_acute_disease_inthefuture",
+      "base_name": "trial_helps_diagnose_acute_disease",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_helps_diagnose_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_comfort_alteration_inthefuture",
+      "base_name": "trial_helps_diagnose_comfort_alteration",
+      "conceptId": "130979001",
+      "preferred_term": "Comfort alteration",
+      "source_variable": "trial_helps_diagnose_discomfort_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_radiating_pain_inthefuture",
+      "base_name": "trial_helps_diagnose_radiating_pain",
+      "conceptId": "9972008",
+      "preferred_term": "Radiating pain",
+      "source_variable": "trial_helps_diagnose_pain_radiating_to_left_arm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_gastrointestinal_tract_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_gastrointestinal_tract_finding",
+      "conceptId": "386618008",
+      "preferred_term": "Gastrointestinal tract finding",
+      "source_variable": "trial_helps_diagnose_nausea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_digestive_system_finding_inthefuture",
+      "base_name": "trial_helps_diagnose_digestive_system_finding",
+      "conceptId": "386617003",
+      "preferred_term": "Digestive system finding",
+      "source_variable": "trial_helps_diagnose_nausea_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_gastrointestinal_tract_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_gastrointestinal_tract",
+      "conceptId": "119292006",
+      "preferred_term": "Disorder of gastrointestinal tract",
+      "source_variable": "trial_helps_diagnose_vomiting_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_digestive_tract_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_digestive_tract",
+      "conceptId": "84410009",
+      "preferred_term": "Disorder of digestive tract",
+      "source_variable": "trial_helps_diagnose_vomiting_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_diagnose_disorder_of_digestive_system_inthefuture",
+      "base_name": "trial_helps_diagnose_disorder_of_digestive_system",
+      "conceptId": "53619000",
+      "preferred_term": "Disorder of digestive system",
+      "source_variable": "trial_helps_diagnose_vomiting_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_direct_acting_anticoagulant_inthefuture",
+      "base_name": "trial_helps_monitor_direct_acting_anticoagulant",
+      "conceptId": "372636002",
+      "preferred_term": "Direct acting anticoagulant",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_mucopolysaccharide_inthefuture",
+      "base_name": "trial_helps_monitor_mucopolysaccharide",
+      "conceptId": "82565009",
+      "preferred_term": "Mucopolysaccharide",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_nitrogen_and_or_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_monitor_nitrogen_and_or_nitrogen_compound",
+      "conceptId": "767307008",
+      "preferred_term": "Nitrogen and/or nitrogen compound",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_protein_and_or_protein_derivative_inthefuture",
+      "base_name": "trial_helps_monitor_protein_and_or_protein_derivative",
+      "conceptId": "735252001",
+      "preferred_term": "Protein and/or protein derivative",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_coagulation_related_substance_inthefuture",
+      "base_name": "trial_helps_monitor_coagulation_related_substance",
+      "conceptId": "443017007",
+      "preferred_term": "Coagulation related substance",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chemical_inthefuture",
+      "base_name": "trial_helps_monitor_chemical",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_blood_derivative_inthefuture",
+      "base_name": "trial_helps_monitor_blood_derivative",
+      "conceptId": "420220000",
+      "preferred_term": "Blood derivative",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_substituted_amide_inthefuture",
+      "base_name": "trial_helps_monitor_substituted_amide",
+      "conceptId": "415664003",
+      "preferred_term": "Substituted amide",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_drug_or_medicament_inthefuture",
+      "base_name": "trial_helps_monitor_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_hematologic_agent_inthefuture",
+      "base_name": "trial_helps_monitor_hematologic_agent",
+      "conceptId": "373708006",
+      "preferred_term": "Hematologic agent",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_anticoagulant_inthefuture",
+      "base_name": "trial_helps_monitor_anticoagulant",
+      "conceptId": "372862008",
+      "preferred_term": "Anticoagulant",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chemical_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_monitor_chemical_categorized_by_structure",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_substance_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_monitor_substance_categorized_by_structure",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_amide_and_or_amide_derivative_inthefuture",
+      "base_name": "trial_helps_monitor_amide_and_or_amide_derivative",
+      "conceptId": "299987008",
+      "preferred_term": "Amide and/or amide derivative",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_organic_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_monitor_organic_nitrogen_compound",
+      "conceptId": "299979007",
+      "preferred_term": "Organic nitrogen compound",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_lysosomal_storage_disease_marker_inthefuture",
+      "base_name": "trial_helps_monitor_lysosomal_storage_disease_marker",
+      "conceptId": "259428003",
+      "preferred_term": "Lysosomal storage disease marker",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_inborn_errors_of_metabolism_marker_inthefuture",
+      "base_name": "trial_helps_monitor_inborn_errors_of_metabolism_marker",
+      "conceptId": "259357003",
+      "preferred_term": "Inborn errors of metabolism marker",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_biological_substance_inthefuture",
+      "base_name": "trial_helps_monitor_biological_substance",
+      "conceptId": "115668003",
+      "preferred_term": "Biological substance",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_hemostasis_related_substance_inthefuture",
+      "base_name": "trial_helps_monitor_hemostasis_related_substance",
+      "conceptId": "106205006",
+      "preferred_term": "Hemostasis related substance",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_body_substance_inthefuture",
+      "base_name": "trial_helps_monitor_body_substance",
+      "conceptId": "91720002",
+      "preferred_term": "Body substance",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_protein_inthefuture",
+      "base_name": "trial_helps_monitor_protein",
+      "conceptId": "88878007",
+      "preferred_term": "Protein",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_polypeptide_inthefuture",
+      "base_name": "trial_helps_monitor_polypeptide",
+      "conceptId": "70354003",
+      "preferred_term": "Polypeptide",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_organic_compound_inthefuture",
+      "base_name": "trial_helps_monitor_organic_compound",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_nitrogen_compound_inthefuture",
+      "base_name": "trial_helps_monitor_nitrogen_compound",
+      "conceptId": "11257001",
+      "preferred_term": "Nitrogen compound",
+      "source_variable": "trial_helps_monitor_heparin_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_end_stage_renal_disease_inthefuture",
+      "base_name": "trial_helps_monitor_end_stage_renal_disease",
+      "conceptId": "46177005",
+      "preferred_term": "End-stage renal disease",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_end_stage_organ_failure_inthefuture",
+      "base_name": "trial_helps_monitor_end_stage_organ_failure",
+      "conceptId": "153611000112104",
+      "preferred_term": "End stage organ failure",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_abdominopelvic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_abdominopelvic_segment_of_trunk",
+      "conceptId": "822988000",
+      "preferred_term": "Disorder of abdominopelvic segment of trunk",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_retroperitoneum_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_retroperitoneum",
+      "conceptId": "734045002",
+      "preferred_term": "Disorder of retroperitoneum",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_kidney_disease_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_kidney_disease",
+      "conceptId": "709044004",
+      "preferred_term": "Chronic kidney disease",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_kidney_and_or_ureter_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_kidney_and_or_ureter",
+      "conceptId": "443820000",
+      "preferred_term": "Disorder of kidney and/or ureter",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_organ_dysfunction_syndrome_inthefuture",
+      "base_name": "trial_helps_monitor_organ_dysfunction_syndrome",
+      "conceptId": "238147009",
+      "preferred_term": "Organ dysfunction syndrome",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_renal_impairment_inthefuture",
+      "base_name": "trial_helps_monitor_renal_impairment",
+      "conceptId": "236423003",
+      "preferred_term": "Renal impairment",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_urinary_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_urinary_system",
+      "conceptId": "128606002",
+      "preferred_term": "Disorder of urinary system",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_disease_of_genitourinary_system_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_disease_of_genitourinary_system",
+      "conceptId": "128290005",
+      "preferred_term": "Chronic disease of genitourinary system",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_abdomen_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_abdomen",
+      "conceptId": "118948005",
+      "preferred_term": "Disorder of abdomen",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_kidney_disease_inthefuture",
+      "base_name": "trial_helps_monitor_kidney_disease",
+      "conceptId": "90708001",
+      "preferred_term": "Kidney disease",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_renal_failure_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_renal_failure",
+      "conceptId": "90688005",
+      "preferred_term": "Chronic renal failure",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disease_inthefuture",
+      "base_name": "trial_helps_monitor_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_renal_failure_syndrome_inthefuture",
+      "base_name": "trial_helps_monitor_renal_failure_syndrome",
+      "conceptId": "42399005",
+      "preferred_term": "Renal failure syndrome",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_the_genitourinary_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_the_genitourinary_system",
+      "conceptId": "42030000",
+      "preferred_term": "Disorder of the genitourinary system",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chronic_disease_inthefuture",
+      "base_name": "trial_helps_monitor_chronic_disease",
+      "conceptId": "27624003",
+      "preferred_term": "Chronic disease",
+      "source_variable": "trial_helps_monitor_end_stage_renal_failure_on_dialysis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_monitor_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_myocardial_necrosis_inthefuture",
+      "base_name": "trial_helps_monitor_myocardial_necrosis",
+      "conceptId": "251061000",
+      "preferred_term": "Myocardial necrosis",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_necrosis_of_anatomical_site_inthefuture",
+      "base_name": "trial_helps_monitor_necrosis_of_anatomical_site",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_monitor_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_myocardial_lesion_inthefuture",
+      "base_name": "trial_helps_monitor_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_monitor_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_chest_injury_inthefuture",
+      "base_name": "trial_helps_monitor_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_monitor_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_myocardial_disease_inthefuture",
+      "base_name": "trial_helps_monitor_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_heart_disease_inthefuture",
+      "base_name": "trial_helps_monitor_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_monitor_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_monitor_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_monitor_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_antiarrhythmic_agent_inthefuture12months",
+      "base_name": "trial_measures_change_in_antiarrhythmic_agent_12months",
+      "conceptId": "372813008",
+      "preferred_term": "Antiarrhythmic agent",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_purine_nucleoside_inthefuture12months",
+      "base_name": "trial_measures_change_in_purine_nucleoside_12months",
+      "conceptId": "304080007",
+      "preferred_term": "Purine nucleoside",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_neurotransmitter_inthefuture12months",
+      "base_name": "trial_measures_change_in_neurotransmitter_12months",
+      "conceptId": "35069000",
+      "preferred_term": "Neurotransmitter",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_purine_and_or_purine_derivative_inthefuture12months",
+      "base_name": "trial_measures_change_in_purine_and_or_purine_derivative_12months",
+      "conceptId": "768844001",
+      "preferred_term": "Purine and/or purine derivative",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_organic_cyclic_compound_inthefuture12months",
+      "base_name": "trial_measures_change_in_organic_cyclic_compound_12months",
+      "conceptId": "767844004",
+      "preferred_term": "Organic cyclic compound",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_drug_or_medicament_inthefuture12months",
+      "base_name": "trial_measures_change_in_drug_or_medicament_12months",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiovascular_agent_inthefuture12months",
+      "base_name": "trial_measures_change_in_cardiovascular_agent_12months",
+      "conceptId": "373247007",
+      "preferred_term": "Cardiovascular agent",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_heterocyclic_compound_inthefuture12months",
+      "base_name": "trial_measures_change_in_heterocyclic_compound_12months",
+      "conceptId": "116280007",
+      "preferred_term": "Heterocyclic compound",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_nucleoside_inthefuture12months",
+      "base_name": "trial_measures_change_in_nucleoside_12months",
+      "conceptId": "47368004",
+      "preferred_term": "Nucleoside",
+      "source_variable": "trial_measures_change_in_adenosine_inthefuture12months",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 15,
+    "entailed_count": 138,
+    "total_count": 153
+  }
+}

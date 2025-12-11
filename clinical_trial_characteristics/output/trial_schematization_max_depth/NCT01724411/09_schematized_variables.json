@@ -1,0 +1,145 @@
+{
+  "trial_id": "NCT01724411",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_food_appetite_inthefuture": {
+        "conceptId": "33911006",
+        "preferred_term": "Food appetite",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "food_appetite"
+      },
+      "trial_helps_monitor_satiety_inthefuture": {
+        "conceptId": "75121008",
+        "preferred_term": "Satiety",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "satiety"
+      },
+      "trial_helps_monitor_eating_drinking_and_or_feeding_function_inthefuture": {
+        "conceptId": "288844004",
+        "preferred_term": "Eating, drinking and/or feeding function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_function"
+      },
+      "trial_helps_monitor_nervous_system_function_inthefuture": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_helps_monitor_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_monitor_digestive_system_function_inthefuture": {
+        "conceptId": "106079008",
+        "preferred_term": "Digestive system function",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_food_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digestive_system_function"
+      },
+      "trial_helps_monitor_appetite_control_inthefuture": {
+        "conceptId": "78005000",
+        "preferred_term": "Appetite control",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_satiety_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "appetite_control"
+      }
+    },
+    "endpoint": {
+      "trial_measures_patient_reported_food_appetite_inthefuture52days": {
+        "conceptId": "33911006",
+        "preferred_term": "Food appetite",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52days",
+        "entity_canonical_form": "food_appetite"
+      },
+      "trial_measures_patient_reported_eating_drinking_and_or_feeding_function_inthefuture52days": {
+        "conceptId": "288844004",
+        "preferred_term": "Eating, drinking and/or feeding function",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_food_appetite_inthefuture52days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52days",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_function"
+      },
+      "trial_measures_patient_reported_nervous_system_function_inthefuture52days": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_food_appetite_inthefuture52days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52days",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_measures_patient_reported_function_inthefuture52days": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_food_appetite_inthefuture52days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52days",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_patient_reported_digestive_system_function_inthefuture52days": {
+        "conceptId": "106079008",
+        "preferred_term": "Digestive system function",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_food_appetite_inthefuture52days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52days",
+        "entity_canonical_form": "digestive_system_function"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "endpoint": {
+      "total_variables": 5,
+      "original_variables": 1,
+      "entailed_variables": 4
+    }
+  }
+}

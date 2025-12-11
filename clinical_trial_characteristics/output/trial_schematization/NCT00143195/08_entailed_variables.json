@@ -1,0 +1,379 @@
+{
+  "trial_id": "NCT00143195",
+  "original_variables": [
+    "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+    "trial_helps_treat_angina_pectoris_inthefuture",
+    "trial_helps_treat_antianginal_therapy_inthefuture",
+    "trial_helps_treat_congestive_heart_failure_inthefuture",
+    "trial_helps_treat_myocardial_ischemia_inthefuture",
+    "trial_includes_procedure_blood_test_inthefuture",
+    "trial_uses_amlodipine_containing_product"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "base_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "source_variable": "trial_uses_amlodipine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_calcium_channel_blocker_containing_product",
+      "base_name": "trial_uses_calcium_channel_blocker_containing_product",
+      "conceptId": "48698004",
+      "preferred_term": "Calcium channel blocker-containing product",
+      "source_variable": "trial_uses_amlodipine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "base_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "source_variable": "trial_uses_amlodipine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "base_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "source_variable": "trial_uses_amlodipine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_medicinal_product",
+      "base_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_uses_amlodipine_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_nitrogen_and_or_nitrogen_compound_containing_product",
+      "base_name": "trial_compares_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "source_variable": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_medicinal_product_categorized_by_structure",
+      "base_name": "trial_compares_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "source_variable": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_medicinal_product",
+      "base_name": "trial_compares_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "source_variable": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_includes_procedure_laboratory_test_inthefuture",
+      "base_name": "trial_includes_procedure_laboratory_test",
+      "conceptId": "15220000",
+      "preferred_term": "Laboratory test",
+      "source_variable": "trial_includes_procedure_blood_test_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_includes_procedure_evaluation_procedure_inthefuture",
+      "base_name": "trial_includes_procedure_evaluation_procedure",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "source_variable": "trial_includes_procedure_blood_test_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_includes_procedure_procedure_by_method_inthefuture",
+      "base_name": "trial_includes_procedure_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_includes_procedure_blood_test_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_includes_procedure_laboratory_procedure_inthefuture",
+      "base_name": "trial_includes_procedure_laboratory_procedure",
+      "conceptId": "108252007",
+      "preferred_term": "Laboratory procedure",
+      "source_variable": "trial_includes_procedure_blood_test_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_myocardial_lesion_inthefuture",
+      "base_name": "trial_helps_treat_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture",
+      "base_name": "trial_helps_treat_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_myocardial_disease_inthefuture",
+      "base_name": "trial_helps_treat_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "base_name": "trial_helps_treat_heart_failure",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiac_function_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiac_function",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "source_variable": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_therapy_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_therapy",
+      "conceptId": "309513005",
+      "preferred_term": "Cardiovascular therapy",
+      "source_variable": "trial_helps_treat_antianginal_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_medical_therapy_inthefuture",
+      "base_name": "trial_helps_treat_medical_therapy",
+      "conceptId": "243121000",
+      "preferred_term": "Medical therapy",
+      "source_variable": "trial_helps_treat_antianginal_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 7,
+    "entailed_count": 36,
+    "total_count": 43
+  }
+}

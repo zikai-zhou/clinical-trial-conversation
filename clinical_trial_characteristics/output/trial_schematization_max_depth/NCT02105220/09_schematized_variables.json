@@ -1,0 +1,233 @@
+{
+  "trial_id": "NCT02105220",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_respiratory_mechanisms_inthefuture": {
+        "conceptId": "278908004",
+        "preferred_term": "Respiratory mechanisms",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_mechanisms"
+      },
+      "trial_helps_understand_intraabdominal_pressure_inthefuture": {
+        "conceptId": "51497000",
+        "preferred_term": "Intraabdominal pressure",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intraabdominal_pressure"
+      },
+      "trial_helps_understand_respiratory_finding_inthefuture": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_respiratory_mechanisms_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_helps_understand_abdominal_pressure_inthefuture": {
+        "conceptId": "251377007",
+        "preferred_term": "Abdominal pressure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_intraabdominal_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abdominal_pressure"
+      },
+      "trial_helps_understand_measure_of_abdomen_inthefuture": {
+        "conceptId": "364459001",
+        "preferred_term": "Measure of abdomen",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_intraabdominal_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "measure_of_abdomen"
+      },
+      "trial_helps_understand_general_characteristics_of_abdomen_inthefuture": {
+        "conceptId": "364446009",
+        "preferred_term": "General characteristics of abdomen",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_intraabdominal_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "general_characteristics_of_abdomen"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_lung_volume_inthefuture": {
+        "conceptId": "17785005",
+        "preferred_term": "Lung volume",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lung_volume"
+      },
+      "trial_measures_change_in_respiratory_gas_exchange_status_inthefuture": {
+        "conceptId": "404988002",
+        "preferred_term": "Respiratory gas exchange status",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_gas_exchange_status"
+      },
+      "trial_measures_change_in_lung_volume_and_or_capacity_inthefuture": {
+        "conceptId": "106054005",
+        "preferred_term": "Lung volume AND/OR capacity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_lung_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lung_volume_and_or_capacity"
+      },
+      "trial_measures_change_in_lung_observable_inthefuture": {
+        "conceptId": "364052003",
+        "preferred_term": "Lung observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_lung_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lung_observable"
+      },
+      "trial_measures_change_in_pulmonary_function_inthefuture": {
+        "conceptId": "106053004",
+        "preferred_term": "Pulmonary function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_lung_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_function"
+      },
+      "trial_measures_change_in_respiratory_function_inthefuture": {
+        "conceptId": "78064003",
+        "preferred_term": "Respiratory function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_lung_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_function"
+      },
+      "trial_measures_change_in_lower_respiratory_tract_observable_inthefuture": {
+        "conceptId": "364049006",
+        "preferred_term": "Lower respiratory tract observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_lung_volume_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lower_respiratory_tract_observable"
+      },
+      "trial_measures_change_in_respiratory_measure_inthefuture": {
+        "conceptId": "251880004",
+        "preferred_term": "Respiratory measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_respiratory_gas_exchange_status_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_measure"
+      },
+      "trial_measures_change_in_respiration_observable_inthefuture": {
+        "conceptId": "364062005",
+        "preferred_term": "Respiration observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_respiratory_gas_exchange_status_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiration_observable"
+      },
+      "trial_measures_change_in_respiratory_observable_inthefuture": {
+        "conceptId": "364048003",
+        "preferred_term": "Respiratory observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_respiratory_gas_exchange_status_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_observable"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_positive_end_expiratory_pressure": {
+        "conceptId": "250854009",
+        "preferred_term": "Positive end expiratory pressure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "positive_end_expiratory_pressure"
+      },
+      "trial_uses_end_expiratory_pressure": {
+        "conceptId": "250853003",
+        "preferred_term": "End-expiratory pressure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_positive_end_expiratory_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "end_expiratory_pressure"
+      },
+      "trial_uses_airway_pressure": {
+        "conceptId": "250852008",
+        "preferred_term": "Airway pressure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_positive_end_expiratory_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "airway_pressure"
+      },
+      "trial_uses_gas_pressure": {
+        "conceptId": "250850000",
+        "preferred_term": "Gas pressure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_positive_end_expiratory_pressure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gas_pressure"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 6,
+      "original_variables": 2,
+      "entailed_variables": 4
+    },
+    "endpoint": {
+      "total_variables": 10,
+      "original_variables": 2,
+      "entailed_variables": 8
+    },
+    "active_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

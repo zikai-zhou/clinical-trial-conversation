@@ -1,0 +1,365 @@
+{
+  "original_text": "{\"id\": \"NCT02003781\", \"title\": \"Individualized Prevention Strategy for High Risk Patients in Cardiovascular Disease: Prospective Cohort Study (Cardiovascular and Metabolic Disease Etiology Research Center - HIgh Risk Cohort) CMERC-HI\", \"summary\": \"Set the prospective cohort (CMERC-HI) to study the known and novel etiologies and related factors for predicting clinical outcomes in Korean patients with high risk cardiovascular disease.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* high risk hypertension patients a. eGFR \\\\> 60 with one of target organ damages b. eGFR \\\\<= 60\\n* diabetes mellitus with microalbumin ration (AC ratio \\\\>= 30mg/g)\\n* anuric ESRD patients on dialysis\\n* the relatives of acute myocardial infarction patients under 55 years old (men)/ 65 years old (women)\\n* atherosclerotic cardiovascular disease (abdominal aorta diameter \\u22653 cm or ankle-brachial index \\\\<0.9, or carotid plaque or carotid intima-media thickness \\u22650.9 mm, or asymptomatic old cerebrovascular accident, or \\\\>30% stenosis in at least one major coronary artery)\\n* rheumatoid arthritis patients aged \\\\> 40 years on MTX and steroid therapy\\n* atrial fibrillation patients with CHADS-VASc Score \\u2265 1\\n* kidney transplant recipient at \\\\> 3 months after transplantation\\n\\nExclusion Criteria:\\n\\n* acute myocardial infarction, acute coronary syndrome patients, symptomatic coronary artery disease or history of these diseases\\n* symptomatic peripheral artery disease, heart failure and history of these diseases\\n* desired life time under 6 months due to non-cardiovascular disease (e.g. cancer, sepsis)\\n* women with pregnancy or on nursing\\n* history of contrast allergy and related side effects\\n* within the first three months after transplantation\\n* acute renal allograft rejection\", \"conditions\": [\"High Risk Cardiovascular Disease Patients\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"UNKNOWN\", \"sponsor_name\": \"Yonsei University\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Division of Cardiology, Severance Cardiovascular Hospital, Yonsei University College of Medicine\", \"status\": \"RECRUITING\", \"city\": \"Seoul\", \"zip\": \"120-752\", \"country\": \"South Korea\", \"contacts\": [{\"name\": \"Sungha Park, MD\", \"role\": \"CONTACT\", \"phone\": \"82-2-2228-8455\", \"email\": \"shpark0530@yuhs.ac\"}], \"geoPoint\": {\"lat\": 37.566, \"lon\": 126.9784}}], \"phases\": [], \"enrollment\": 4000, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Prognosis of high risk cardiovascular disease\", \"description\": \"all-cause mortality, cardiovascular mortality, non-cardiovascular mortality\\n\\nnew onset of acute myocardial infarction, acute coronary syndrome, heart failure, stroke, peripheral artery disease, hospitalization for revascularization and these disease\", \"timeFrame\": \"10 year after recruting\"}]}, \"intervention_types\": [], \"risk\": null, \"interventions\": []}",
+  "coded_variables": {
+    "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Cardiovascular Disease",
+      "entity_name": "Cardiovascular disease",
+      "type": "Clinical finding",
+      "offset": [
+        93,
+        115
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_metabolic_disease_inthefuture": {
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "fully_specified_name": "Metabolic disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Metabolic Disease",
+      "entity_name": "Metabolic disease",
+      "type": "Clinical finding",
+      "offset": [
+        162,
+        179
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "entity_canonical_form": "metabolic_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_at_increased_risk_of_cardiovascular_disease_inthefuture": {
+      "conceptId": "16434071000119108",
+      "preferred_term": "At increased risk of cardiovascular disease",
+      "fully_specified_name": "At increased risk of cardiovascular disease (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "high risk cardiovascular disease",
+      "entity_name": "high risk cardiovascular disease",
+      "type": "Clinical finding",
+      "offset": [
+        403,
+        435
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "at_increased_risk_of_cardiovascular_disease"
+      },
+      "entity_canonical_form": "at_increased_risk_of_cardiovascular_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_diabetes_mellitus_inthefuture": {
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "diabetes mellitus",
+      "entity_name": "diabetes mellitus",
+      "type": "Clinical finding",
+      "offset": [
+        588,
+        605
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "entity_canonical_form": "diabetes_mellitus",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_myocardial_infarction_inthefuture": {
+      "conceptId": "22298006",
+      "preferred_term": "Myocardial infarction",
+      "fully_specified_name": "Myocardial infarction (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "acute myocardial infarction",
+      "entity_name": "myocardial infarction",
+      "type": "Clinical finding",
+      "offset": [
+        710,
+        737
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "entity_canonical_form": "myocardial_infarction",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_myocardial_infarction_inthefuture10years": {
+      "conceptId": "22298006",
+      "preferred_term": "Myocardial infarction",
+      "fully_specified_name": "Myocardial infarction (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "acute myocardial infarction",
+      "entity_name": "myocardial infarction",
+      "type": "Clinical finding",
+      "offset": [
+        1313,
+        1340
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture10years",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "entity_canonical_form": "myocardial_infarction",
+      "timeframe": "inthefuture10years",
+      "likelihood": ""
+    },
+    "trial_helps_treat_rheumatoid_arthritis_inthefuture": {
+      "conceptId": "69896004",
+      "preferred_term": "Rheumatoid arthritis",
+      "fully_specified_name": "Rheumatoid arthritis (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "rheumatoid arthritis",
+      "entity_name": "rheumatoid arthritis",
+      "type": "Clinical finding",
+      "offset": [
+        1078,
+        1098
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "rheumatoid_arthritis"
+      },
+      "entity_canonical_form": "rheumatoid_arthritis",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_methotrexate_inthefuture": {
+      "conceptId": "387381009",
+      "preferred_term": "Methotrexate",
+      "fully_specified_name": "Methotrexate (substance)",
+      "context_role": "primary_goal",
+      "extracted_span": "MTX",
+      "entity_name": "MTX",
+      "type": "Substance",
+      "offset": [
+        1129,
+        1132
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "methotrexate"
+      },
+      "entity_canonical_form": "methotrexate",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_administration_of_steroid_inthefuture": {
+      "conceptId": "297279009",
+      "preferred_term": "Administration of steroid",
+      "fully_specified_name": "Steroid therapy (procedure)",
+      "context_role": "primary_goal",
+      "extracted_span": "steroid therapy",
+      "entity_name": "steroid therapy",
+      "type": "Procedure",
+      "offset": [
+        1137,
+        1152
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_steroid"
+      },
+      "entity_canonical_form": "administration_of_steroid",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_atrial_fibrillation_inthefuture": {
+      "conceptId": "49436004",
+      "preferred_term": "Atrial fibrillation",
+      "fully_specified_name": "Atrial fibrillation (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "atrial fibrillation",
+      "entity_name": "atrial fibrillation",
+      "type": "Clinical finding",
+      "offset": [
+        1156,
+        1175
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "entity_canonical_form": "atrial_fibrillation",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_acute_coronary_syndrome_inthefuture10years": {
+      "conceptId": "394659003",
+      "preferred_term": "Acute coronary syndrome",
+      "fully_specified_name": "Acute coronary syndrome (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "acute coronary syndrome",
+      "entity_name": "acute coronary syndrome",
+      "type": "Clinical finding",
+      "offset": [
+        1342,
+        1365
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture10years",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "timeframe": "inthefuture10years",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_heart_failure_inthefuture10years": {
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "heart failure",
+      "entity_name": "heart failure",
+      "type": "Clinical finding",
+      "offset": [
+        1483,
+        1496
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture10years",
+        "entity_canonical_form": "heart_failure"
+      },
+      "entity_canonical_form": "heart_failure",
+      "timeframe": "inthefuture10years",
+      "likelihood": ""
+    },
+    "trial_helps_treat_malignant_neoplastic_disease_inthefuture": {
+      "conceptId": "363346000",
+      "preferred_term": "Malignant neoplastic disease",
+      "fully_specified_name": "Malignant neoplastic disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "cancer",
+      "entity_name": "cancer",
+      "type": "Clinical finding",
+      "offset": [
+        1603,
+        1609
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplastic_disease"
+      },
+      "entity_canonical_form": "malignant_neoplastic_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_sepsis_inthefuture": {
+      "conceptId": "91302008",
+      "preferred_term": "Sepsis",
+      "fully_specified_name": "Sepsis (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "sepsis",
+      "entity_name": "sepsis",
+      "type": "Clinical finding",
+      "offset": [
+        1611,
+        1617
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sepsis"
+      },
+      "entity_canonical_form": "sepsis",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_pregnancy_inthefuture": {
+      "conceptId": "77386006",
+      "preferred_term": "Pregnancy",
+      "fully_specified_name": "Pregnancy (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "pregnancy",
+      "entity_name": "pregnancy",
+      "type": "Clinical finding",
+      "offset": [
+        1633,
+        1642
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "entity_canonical_form": "pregnancy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_allergy_to_contrast_media_inthefuture": {
+      "conceptId": "293637006",
+      "preferred_term": "Allergy to contrast media",
+      "fully_specified_name": "Allergy to contrast media (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "contrast allergy",
+      "entity_name": "contrast allergy",
+      "type": "Clinical finding",
+      "offset": [
+        1671,
+        1687
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "allergy_to_contrast_media"
+      },
+      "entity_canonical_form": "allergy_to_contrast_media",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_cerebrovascular_accident_inthefuture10years": {
+      "conceptId": "230690007",
+      "preferred_term": "Cerebrovascular accident",
+      "fully_specified_name": "Cerebrovascular accident (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "stroke",
+      "entity_name": "stroke",
+      "type": "Clinical finding",
+      "offset": [
+        2731,
+        2737
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture10years",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "entity_canonical_form": "cerebrovascular_accident",
+      "timeframe": "inthefuture10years",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 17
+  }
+}

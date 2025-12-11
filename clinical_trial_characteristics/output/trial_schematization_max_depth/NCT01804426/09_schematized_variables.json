@@ -1,0 +1,350 @@
+{
+  "trial_id": "NCT01804426",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_cortisol_measurement_inthefuture": {
+        "conceptId": "62037009",
+        "preferred_term": "Cortisol measurement",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cortisol_measurement"
+      },
+      "trial_helps_monitor_posttraumatic_stress_disorder_inthefuture": {
+        "conceptId": "47505003",
+        "preferred_term": "Posttraumatic stress disorder",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "posttraumatic_stress_disorder"
+      },
+      "trial_helps_monitor_abnormal_cortisol_inthefuture": {
+        "conceptId": "386779003",
+        "preferred_term": "Abnormal cortisol",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abnormal_cortisol"
+      },
+      "trial_helps_monitor_17_hydroxycorticosteroid_measurement_inthefuture": {
+        "conceptId": "104739009",
+        "preferred_term": "17-hydroxycorticosteroid measurement",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cortisol_measurement_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "17_hydroxycorticosteroid_measurement"
+      },
+      "trial_helps_monitor_hormone_measurement_inthefuture": {
+        "conceptId": "122445005",
+        "preferred_term": "Hormone measurement",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cortisol_measurement_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hormone_measurement"
+      },
+      "trial_helps_monitor_steroid_measurement_inthefuture": {
+        "conceptId": "121277008",
+        "preferred_term": "Steroid measurement",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cortisol_measurement_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "steroid_measurement"
+      },
+      "trial_helps_monitor_measurement_of_substance_inthefuture": {
+        "conceptId": "430925007",
+        "preferred_term": "Measurement of substance",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_cortisol_measurement_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "measurement_of_substance"
+      },
+      "trial_helps_monitor_anxiety_disorder_inthefuture": {
+        "conceptId": "197480006",
+        "preferred_term": "Anxiety disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_posttraumatic_stress_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anxiety_disorder"
+      },
+      "trial_helps_monitor_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_posttraumatic_stress_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_helps_monitor_hormone_abnormality_inthefuture": {
+        "conceptId": "84452004",
+        "preferred_term": "Hormone abnormality",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_abnormal_cortisol_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hormone_abnormality"
+      },
+      "trial_helps_monitor_endocrine_finding_inthefuture": {
+        "conceptId": "106176003",
+        "preferred_term": "Endocrine finding",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_abnormal_cortisol_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "endocrine_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_posttraumatic_stress_disorder_inthefuture3_6_12months": {
+        "conceptId": "47505003",
+        "preferred_term": "Posttraumatic stress disorder",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "posttraumatic_stress_disorder"
+      },
+      "trial_measures_psychiatric_interview_and_evaluation_inthefuture3_6_12months": {
+        "conceptId": "10197000",
+        "preferred_term": "Psychiatric interview and evaluation",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "psychiatric_interview_and_evaluation"
+      },
+      "trial_measures_score_on_pss_perceived_stress_scale_score_inthefuture3_6_12months": {
+        "conceptId": "720476003",
+        "preferred_term": "PSS (Perceived Stress Scale) score",
+        "is_original": true,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "pss_perceived_stress_scale_score"
+      },
+      "trial_measures_incidence_of_acute_stress_disorder_inthefuture1month": {
+        "conceptId": "67195008",
+        "preferred_term": "Acute stress disorder",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1month",
+        "entity_canonical_form": "acute_stress_disorder"
+      },
+      "trial_measures_change_in_cortisol_measurement_inthefuture1_3_6_12months": {
+        "conceptId": "62037009",
+        "preferred_term": "Cortisol measurement",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1_3_6_12months",
+        "entity_canonical_form": "cortisol_measurement"
+      },
+      "trial_measures_change_in_anxiety_disorder_inthefuture3_6_12months": {
+        "conceptId": "197480006",
+        "preferred_term": "Anxiety disorder",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_posttraumatic_stress_disorder_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "anxiety_disorder"
+      },
+      "trial_measures_change_in_mental_disorder_inthefuture3_6_12months": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_posttraumatic_stress_disorder_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_measures_psychiatric_procedure_interview_and_or_consultation_inthefuture3_6_12months": {
+        "conceptId": "108311000",
+        "preferred_term": "Psychiatric procedure, interview AND/OR consultation",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_psychiatric_interview_and_evaluation_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "psychiatric_procedure_interview_and_or_consultation"
+      },
+      "trial_measures_psychiatry_procedure_or_service_inthefuture3_6_12months": {
+        "conceptId": "24642003",
+        "preferred_term": "Psychiatry procedure or service",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_psychiatric_interview_and_evaluation_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "psychiatry_procedure_or_service"
+      },
+      "trial_measures_psychologic_and_or_psychiatric_procedure_and_or_service_inthefuture3_6_12months": {
+        "conceptId": "108310004",
+        "preferred_term": "Psychologic AND/OR psychiatric procedure AND/OR service",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_psychiatric_interview_and_evaluation_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "psychologic_and_or_psychiatric_procedure_and_or_service"
+      },
+      "trial_measures_score_on_assessment_score_inthefuture3_6_12months": {
+        "conceptId": "782487009",
+        "preferred_term": "Assessment score",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pss_perceived_stress_scale_score_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "assessment_score"
+      },
+      "trial_measures_score_on_cognitive_functions_inthefuture3_6_12months": {
+        "conceptId": "311465003",
+        "preferred_term": "Cognitive functions",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pss_perceived_stress_scale_score_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "cognitive_functions"
+      },
+      "trial_measures_score_on_mental_function_inthefuture3_6_12months": {
+        "conceptId": "285231000",
+        "preferred_term": "Mental function",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pss_perceived_stress_scale_score_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "mental_function"
+      },
+      "trial_measures_score_on_nervous_system_function_inthefuture3_6_12months": {
+        "conceptId": "18373002",
+        "preferred_term": "Nervous system function",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pss_perceived_stress_scale_score_inthefuture3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3_6_12months",
+        "entity_canonical_form": "nervous_system_function"
+      },
+      "trial_measures_incidence_of_anxiety_disorder_inthefuture1month": {
+        "conceptId": "197480006",
+        "preferred_term": "Anxiety disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_stress_disorder_inthefuture1month",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1month",
+        "entity_canonical_form": "anxiety_disorder"
+      },
+      "trial_measures_incidence_of_acute_disease_inthefuture1month": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_stress_disorder_inthefuture1month",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1month",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_measures_incidence_of_mental_disorder_inthefuture1month": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_stress_disorder_inthefuture1month",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1month",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_measures_change_in_17_hydroxycorticosteroid_measurement_inthefuture1_3_6_12months": {
+        "conceptId": "104739009",
+        "preferred_term": "17-hydroxycorticosteroid measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cortisol_measurement_inthefuture1_3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1_3_6_12months",
+        "entity_canonical_form": "17_hydroxycorticosteroid_measurement"
+      },
+      "trial_measures_change_in_hormone_measurement_inthefuture1_3_6_12months": {
+        "conceptId": "122445005",
+        "preferred_term": "Hormone measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cortisol_measurement_inthefuture1_3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1_3_6_12months",
+        "entity_canonical_form": "hormone_measurement"
+      },
+      "trial_measures_change_in_steroid_measurement_inthefuture1_3_6_12months": {
+        "conceptId": "121277008",
+        "preferred_term": "Steroid measurement",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cortisol_measurement_inthefuture1_3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1_3_6_12months",
+        "entity_canonical_form": "steroid_measurement"
+      },
+      "trial_measures_change_in_measurement_of_substance_inthefuture1_3_6_12months": {
+        "conceptId": "430925007",
+        "preferred_term": "Measurement of substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_cortisol_measurement_inthefuture1_3_6_12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1_3_6_12months",
+        "entity_canonical_form": "measurement_of_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 11,
+      "original_variables": 3,
+      "entailed_variables": 8
+    },
+    "endpoint": {
+      "total_variables": 21,
+      "original_variables": 5,
+      "entailed_variables": 16
+    }
+  }
+}

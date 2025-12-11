@@ -1,0 +1,27 @@
+[
+  {
+    "variable_name": "trial_uses_bivalirudin_containing_product",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "bivalirudin_containing_product"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Bivalirudin-containing product",
+    "conceptId": "400610005",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_uses_control_heparin_containing_product",
+    "template": "trial_uses_control_{control_type_entity}_{timeframe}",
+    "slot_values": {
+      "control_type_entity": "heparin_containing_product",
+      "timeframe": ""
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Heparin-containing product",
+    "conceptId": "84812008",
+    "context_role": "comparator_intervention"
+  }
+]

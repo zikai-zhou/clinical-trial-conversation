@@ -1,0 +1,203 @@
+[
+  {
+    "extracted_span": "Heart failure with preserved ejection fraction (HFpEF)",
+    "entity_name": "heart failure",
+    "offset": [153, 207],
+    "decision": "REJECT",
+    "preferred_term": "Heart failure",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers specifically to heart failure with preserved ejection fraction (HFpEF), not general heart failure. The SNOMED concept is for general heart failure, which is broader and does not capture the preserved ejection fraction aspect."
+  },
+  {
+    "extracted_span": "cardiovascular physiology",
+    "entity_name": "cardiovascular physiology",
+    "offset": [468, 493],
+    "decision": "KEEP",
+    "preferred_term": "Cardiovascular function",
+    "synonyms": [
+      "Cardiovascular function",
+      "Cardiovascular function (function)",
+      "Cardiovascular function (observable entity)"
+    ],
+    "definition": "Processes and properties of the CARDIOVASCULAR SYSTEM as a whole or of any of its parts.",
+    "why": "The extracted span refers to the function/physiology of the cardiovascular system, which matches the SNOMED concept for cardiovascular function."
+  },
+  {
+    "extracted_span": "therapeutic targets",
+    "entity_name": "therapeutic targets",
+    "offset": [550, 569],
+    "decision": "REJECT",
+    "preferred_term": "Target parameter",
+    "synonyms": [
+      "Goal observable",
+      "Goal parameter",
+      "Target observable",
+      "Target observable (observable entity)",
+      "Target parameter",
+      "Target parameter (observable entity)"
+    ],
+    "definition": "A target or goal is a parameter whose value is to be achieved, typically through some intervention.",
+    "why": "The extracted span refers to biological or disease mechanisms that could be targeted therapeutically, not a measurable parameter or goal as in the SNOMED concept. The SNOMED concept is not appropriate for 'therapeutic targets' in this context."
+  },
+  {
+    "extracted_span": "treatment",
+    "entity_name": "treatment",
+    "offset": [320, 329],
+    "decision": "KEEP",
+    "preferred_term": "Therapeutic procedure",
+    "synonyms": [
+      "Procedure - therapeutic",
+      "Therapeutic procedure",
+      "Therapeutic procedure (procedure)",
+      "Therapy"
+    ],
+    "definition": "Procedures concerned with the remedial treatment or prevention of diseases.",
+    "why": "The extracted span refers to treatment in the context of disease, which matches the SNOMED concept for therapeutic procedure."
+  },
+  {
+    "extracted_span": "treatment",
+    "entity_name": "treatment",
+    "offset": [596, 605],
+    "decision": "KEEP",
+    "preferred_term": "Therapeutic procedure",
+    "synonyms": [
+      "Procedure - therapeutic",
+      "Therapeutic procedure",
+      "Therapeutic procedure (procedure)",
+      "Therapy"
+    ],
+    "definition": "Procedures concerned with the remedial treatment or prevention of diseases.",
+    "why": "The extracted span refers to treatment in the context of disease, which matches the SNOMED concept for therapeutic procedure."
+  },
+  {
+    "extracted_span": "treatment",
+    "entity_name": "treatment",
+    "offset": [3598, 3607],
+    "decision": "KEEP",
+    "preferred_term": "Therapeutic procedure",
+    "synonyms": [
+      "Procedure - therapeutic",
+      "Therapeutic procedure",
+      "Therapeutic procedure (procedure)",
+      "Therapy"
+    ],
+    "definition": "Procedures concerned with the remedial treatment or prevention of diseases.",
+    "why": "The extracted span refers to treatment in the context of disease, which matches the SNOMED concept for therapeutic procedure."
+  },
+  {
+    "extracted_span": "treatment",
+    "entity_name": "treatment",
+    "offset": [5122, 5131],
+    "decision": "KEEP",
+    "preferred_term": "Therapeutic procedure",
+    "synonyms": [
+      "Procedure - therapeutic",
+      "Therapeutic procedure",
+      "Therapeutic procedure (procedure)",
+      "Therapy"
+    ],
+    "definition": "Procedures concerned with the remedial treatment or prevention of diseases.",
+    "why": "The extracted span refers to treatment in the context of disease, which matches the SNOMED concept for therapeutic procedure."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [626, 633],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": [
+      "Clinical disease AND/OR syndrome",
+      "Clinical disease AND/OR syndrome present",
+      "Disease",
+      "Disease (disorder)",
+      "Disease AND/OR syndrome present",
+      "Diseases",
+      "Disorder",
+      "Disorders",
+      "Syndrome"
+    ],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span is 'disease', which matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [1098, 1105],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": [
+      "Clinical disease AND/OR syndrome",
+      "Clinical disease AND/OR syndrome present",
+      "Disease",
+      "Disease (disorder)",
+      "Disease AND/OR syndrome present",
+      "Diseases",
+      "Disorder",
+      "Disorders",
+      "Syndrome"
+    ],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span is 'disease', which matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [1770, 1777],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": [
+      "Clinical disease AND/OR syndrome",
+      "Clinical disease AND/OR syndrome present",
+      "Disease",
+      "Disease (disorder)",
+      "Disease AND/OR syndrome present",
+      "Diseases",
+      "Disorder",
+      "Disorders",
+      "Syndrome"
+    ],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span is 'disease', which matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [1838, 1845],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": [
+      "Clinical disease AND/OR syndrome",
+      "Clinical disease AND/OR syndrome present",
+      "Disease",
+      "Disease (disorder)",
+      "Disease AND/OR syndrome present",
+      "Diseases",
+      "Disorder",
+      "Disorders",
+      "Syndrome"
+    ],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span is 'disease', which matches the SNOMED concept for disease."
+  },
+  {
+    "extracted_span": "disease",
+    "entity_name": "disease",
+    "offset": [1931, 1938],
+    "decision": "KEEP",
+    "preferred_term": "Disease",
+    "synonyms": [
+      "Clinical disease AND/OR syndrome",
+      "Clinical disease AND/OR syndrome present",
+      "Disease",
+      "Disease (disorder)",
+      "Disease AND/OR syndrome present",
+      "Diseases",
+      "Disorder",
+      "Disorders",
+      "Syndrome"
+    ],
+    "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown.",
+    "why": "The extracted span is 'disease', which matches the SNOMED concept for disease."
+  }
+]

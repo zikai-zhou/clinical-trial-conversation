@@ -1,0 +1,945 @@
+{
+  "original_text": "{\"id\": \"NCT00707811\", \"title\": \"Evaluation of ST2 and IL-33 in Patients Presenting to the Emergency Department With Trouble Breathing\", \"summary\": \"Trouble breathing (dyspnea) is a nonspecific symptom associated with many diseases such as chronic obstructive pulmonary disease (lung disorder in which the flow of air to the lungs is blocked), asthma, pneumonia, pulmonary hypertension (high blood pressure in the lungs), congestive heart failure (fluid build-up in the lungs because the heart is not pumping normally) and pulmonary embolism (blood clot in the lungs). The purpose of this study is to test two blood markers called ST2 and IL-33. Blood markers are proteins or other compounds in your blood that physicians use to diagnose different diseases and to determine what the course of an illness will be. In preliminary research studies, ST2 and IL-33 have been elevated in patients with a wide variety of diseases where the lungs are the primary organs involved. This research study will further investigate the ability of ST2 and IL-33 to predict the severity of disease and the possible use of ST2 and IL-33 in the diagnosis of various lung diseases.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Presenting to the Emergency Department with signs and symptoms of dyspnea (short of breath, tachypnea, hyperventilation, etc) within the last 24 hours\\n* Normal cardiac output as measured by noninvasive bioimpedance\\n* Greater than or equal to 18 years of age\\n* Patient or legal representative willing and able to provide informed consent and comply with study procedures\\n\\nExclusion Criteria:\\n\\n* ECG changes diagnostic of acute myocardial ischemia/infarction\\n* Ischemic chest pain within the prior 24 hours by history\\n* Obvious chest trauma\\n\\nExclusion Criteria for Blood Draw:\\n\\n* A history of congestive heart failure and a BNP \\\\> 500pg/mL (or NTproBNP \\\\> 900pg/mL) if obtained by the treating physician\\n* Treating physician suspects patient has new onset congestive heart failure\", \"conditions\": [\"Chronic Obstructive Pulmonary Disease\", \"Asthma\", \"Pulmonary Embolism\", \"Pneumonia\", \"Congestive Heart Failure\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"The Cleveland Clinic\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"The Cleveland Clinic\", \"city\": \"Cleveland\", \"state\": \"Ohio\", \"zip\": \"44195\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 41.4995, \"lon\": -81.69541}}], \"phases\": [], \"enrollment\": 82, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Any cause of mortality\", \"timeFrame\": \"180 days\"}], \"secondaryOutcomes\": [{\"measure\": \"Rehospitalization of a pulmonary etiology and/or significant lung morbidity (transplant, intubation, ARDS, pneumonia, pulmonary hypertension, etc)\", \"timeFrame\": \"180 days\"}, {\"measure\": \"Mortality with a pulmonary specific etiology\", \"timeFrame\": \"180 days\"}, {\"measure\": \"Any cause morbidity\", \"timeFrame\": \"180 days\"}]}, \"intervention_types\": [], \"risk\": null, \"interventions\": []}",
+  "concept_map": {
+    "blood markers|609|622": {
+      "conceptId": "396716004",
+      "preferred_term": "Serum marker status",
+      "fully_specified_name": "Serum marker status (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "blood markers",
+      "synonyms": [
+        "Serum marker status",
+        "Serum marker status (observable entity)"
+      ],
+      "definition": null
+    },
+    "blood markers|645|658": {
+      "conceptId": "396716004",
+      "preferred_term": "Serum marker status",
+      "fully_specified_name": "Serum marker status (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "blood markers",
+      "synonyms": [
+        "Serum marker status",
+        "Serum marker status (observable entity)"
+      ],
+      "definition": null
+    },
+    "dyspnea|167|174": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing."
+    },
+    "dyspnea|1279|1286": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing."
+    },
+    "Trouble breathing|116|133": {
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "fully_specified_name": "Difficulty breathing (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Trouble breathing",
+      "synonyms": [
+        "DIB - Difficulty in breathing",
+        "Difficulty breathing",
+        "Difficulty breathing (finding)",
+        "Respiration difficult"
+      ],
+      "definition": "Difficult or labored breathing."
+    },
+    "Trouble breathing|148|165": {
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "fully_specified_name": "Difficulty breathing (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "Trouble breathing",
+      "synonyms": [
+        "DIB - Difficulty in breathing",
+        "Difficulty breathing",
+        "Difficulty breathing (finding)",
+        "Respiration difficult"
+      ],
+      "definition": "Difficult or labored breathing."
+    },
+    "chronic obstructive pulmonary disease|239|276": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "chronic obstructive pulmonary disease",
+      "synonyms": [
+        "CAFL - Chronic airflow limitation",
+        "CAL - Chronic airflow limitation",
+        "CAO - Chronic airflow obstruction",
+        "COAD - Chronic obstructive airways disease",
+        "COLD",
+        "COLD - Chronic obstructive lung disease",
+        "COPD",
+        "COPD - Chronic obstructive pulmonary disease",
+        "Chronic airflow limitation",
+        "Chronic airflow obstruction",
+        "Chronic airway disease",
+        "Chronic airway obstruction",
+        "Chronic irreversible airway obstruction",
+        "Chronic obstructive airway disease",
+        "Chronic obstructive lung disease",
+        "Chronic obstructive lung disease (disorder)",
+        "Chronic obstructive pulmonary disease",
+        "Chronic obstructive pulmonary disease (disorder)"
+      ],
+      "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA."
+    },
+    "chronic obstructive pulmonary disease|2026|2063": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "chronic obstructive pulmonary disease",
+      "synonyms": [
+        "CAFL - Chronic airflow limitation",
+        "CAL - Chronic airflow limitation",
+        "CAO - Chronic airflow obstruction",
+        "COAD - Chronic obstructive airways disease",
+        "COLD",
+        "COLD - Chronic obstructive lung disease",
+        "COPD",
+        "COPD - Chronic obstructive pulmonary disease",
+        "Chronic airflow limitation",
+        "Chronic airflow obstruction",
+        "Chronic airway disease",
+        "Chronic airway obstruction",
+        "Chronic irreversible airway obstruction",
+        "Chronic obstructive airway disease",
+        "Chronic obstructive lung disease",
+        "Chronic obstructive lung disease (disorder)",
+        "Chronic obstructive pulmonary disease",
+        "Chronic obstructive pulmonary disease (disorder)"
+      ],
+      "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA."
+    },
+    "lung disorder|278|291": {
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "fully_specified_name": "Disorder of lung (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "lung disorder",
+      "synonyms": [
+        "Disease of lung",
+        "Disease of lung (disorder)",
+        "Disorder of lung",
+        "Disorder of lung (disorder)",
+        "Lung disorder",
+        "Pulmonary disease"
+      ],
+      "definition": "Pathological processes involving any part of the LUNG."
+    },
+    "asthma|343|349": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "asthma",
+      "synonyms": [
+        "Airway hyperreactivity",
+        "Asthma",
+        "Asthma (disorder)",
+        "Asthmatic",
+        "BHR - Bronchial hyperreactivity",
+        "Bronchial asthma",
+        "Bronchial hyperreactivity",
+        "Bronchial hyperresponsiveness",
+        "Bronchial hypersensitivity",
+        "Hyperreactive airway disease"
+      ],
+      "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory."
+    },
+    "asthma|2067|2073": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "asthma",
+      "synonyms": [
+        "Airway hyperreactivity",
+        "Asthma",
+        "Asthma (disorder)",
+        "Asthmatic",
+        "BHR - Bronchial hyperreactivity",
+        "Bronchial asthma",
+        "Bronchial hyperreactivity",
+        "Bronchial hyperresponsiveness",
+        "Bronchial hypersensitivity",
+        "Hyperreactive airway disease"
+      ],
+      "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory."
+    },
+    "pneumonia|351|360": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pneumonia",
+      "synonyms": [
+        "Pneumonia",
+        "Pneumonia (disorder)"
+      ],
+      "definition": "Infection of the lung often accompanied by inflammation."
+    },
+    "pneumonia|2099|2108": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pneumonia",
+      "synonyms": [
+        "Pneumonia",
+        "Pneumonia (disorder)"
+      ],
+      "definition": "Infection of the lung often accompanied by inflammation."
+    },
+    "pneumonia|2780|2789": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pneumonia",
+      "synonyms": [
+        "Pneumonia",
+        "Pneumonia (disorder)"
+      ],
+      "definition": "Infection of the lung often accompanied by inflammation."
+    },
+    "pulmonary hypertension|362|384": {
+      "conceptId": "70995007",
+      "preferred_term": "Pulmonary hypertension",
+      "fully_specified_name": "Pulmonary hypertension (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pulmonary hypertension",
+      "synonyms": [
+        "PHT - Pulmonary hypertension",
+        "Pulmonary hypertension",
+        "Pulmonary hypertension (disorder)"
+      ],
+      "definition": "Increased VASCULAR RESISTANCE in the PULMONARY CIRCULATION, usually secondary to HEART DISEASES or LUNG DISEASES."
+    },
+    "pulmonary hypertension|2791|2813": {
+      "conceptId": "70995007",
+      "preferred_term": "Pulmonary hypertension",
+      "fully_specified_name": "Pulmonary hypertension (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pulmonary hypertension",
+      "synonyms": [
+        "PHT - Pulmonary hypertension",
+        "Pulmonary hypertension",
+        "Pulmonary hypertension (disorder)"
+      ],
+      "definition": "Increased VASCULAR RESISTANCE in the PULMONARY CIRCULATION, usually secondary to HEART DISEASES or LUNG DISEASES."
+    },
+    "high blood pressure in the lungs|386|418": {
+      "conceptId": "70995007",
+      "preferred_term": "Pulmonary hypertension",
+      "fully_specified_name": "Pulmonary hypertension (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "high blood pressure in the lungs",
+      "synonyms": [
+        "PHT - Pulmonary hypertension",
+        "Pulmonary hypertension",
+        "Pulmonary hypertension (disorder)"
+      ],
+      "definition": "Increased VASCULAR RESISTANCE in the PULMONARY CIRCULATION, usually secondary to HEART DISEASES or LUNG DISEASES."
+    },
+    "congestive heart failure|421|445": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "congestive heart failure",
+      "synonyms": [
+        "CCF - Congestive cardiac failure",
+        "CHF - Congestive heart failure",
+        "Congestive cardiac failure",
+        "Congestive heart disease",
+        "Congestive heart failure",
+        "Congestive heart failure (disorder)"
+      ],
+      "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs."
+    },
+    "congestive heart failure|1817|1841": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "congestive heart failure",
+      "synonyms": [
+        "CCF - Congestive cardiac failure",
+        "CHF - Congestive heart failure",
+        "Congestive cardiac failure",
+        "Congestive heart disease",
+        "Congestive heart failure",
+        "Congestive heart failure (disorder)"
+      ],
+      "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs."
+    },
+    "congestive heart failure|1983|2007": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "congestive heart failure",
+      "synonyms": [
+        "CCF - Congestive cardiac failure",
+        "CHF - Congestive heart failure",
+        "Congestive cardiac failure",
+        "Congestive heart disease",
+        "Congestive heart failure",
+        "Congestive heart failure (disorder)"
+      ],
+      "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs."
+    },
+    "congestive heart failure|2112|2136": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "congestive heart failure",
+      "synonyms": [
+        "CCF - Congestive cardiac failure",
+        "CHF - Congestive heart failure",
+        "Congestive cardiac failure",
+        "Congestive heart disease",
+        "Congestive heart failure",
+        "Congestive heart failure (disorder)"
+      ],
+      "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs."
+    },
+    "fluid build-up in the lungs|447|474": {
+      "conceptId": "19242006",
+      "preferred_term": "Pulmonary edema",
+      "fully_specified_name": "Pulmonary edema (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "fluid build-up in the lungs",
+      "synonyms": [
+        "Pulmonary edema",
+        "Pulmonary edema (disorder)",
+        "Pulmonary oedema"
+      ],
+      "definition": "Excessive accumulation of extravascular fluid in the lung, an indication of a serious underlying disease or disorder. Pulmonary edema prevents efficient PULMONARY GAS EXCHANGE in the PULMONARY ALVEOLI, and can be life-threatening."
+    },
+    "pulmonary embolism|522|540": {
+      "conceptId": "59282003",
+      "preferred_term": "Pulmonary embolism",
+      "fully_specified_name": "Pulmonary embolism (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pulmonary embolism",
+      "synonyms": [
+        "PE - Pulmonary embolism",
+        "Pulmonary embolism",
+        "Pulmonary embolism (disorder)"
+      ],
+      "definition": "Blocking of the PULMONARY ARTERY or one of its branches by an EMBOLUS."
+    },
+    "pulmonary embolism|2077|2095": {
+      "conceptId": "59282003",
+      "preferred_term": "Pulmonary embolism",
+      "fully_specified_name": "Pulmonary embolism (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "pulmonary embolism",
+      "synonyms": [
+        "PE - Pulmonary embolism",
+        "Pulmonary embolism",
+        "Pulmonary embolism (disorder)"
+      ],
+      "definition": "Blocking of the PULMONARY ARTERY or one of its branches by an EMBOLUS."
+    },
+    "blood clot in the lungs|542|565": {
+      "conceptId": "233935004",
+      "preferred_term": "Pulmonary thromboembolism",
+      "fully_specified_name": "Pulmonary thromboembolism (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "blood clot in the lungs",
+      "synonyms": [
+        "PE - Pulmonary thromboembolism",
+        "PTE - Pulmonary thromboembolism",
+        "Pulmonary thromboembolism",
+        "Pulmonary thromboembolism (disorder)"
+      ],
+      "definition": "Pulmonary embolism is caused by emboli, which have originated from venous thrombi, traveling to and occluding the arteries of the lung. [PMID:29770793]"
+    },
+    "diseases|222|230": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "diseases",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "diseases|747|755": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "diseases",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "diseases|913|921": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "diseases",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "diseases|1151|1159": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "diseases",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "proteins|663|671": {
+      "conceptId": "88878007",
+      "preferred_term": "Protein",
+      "fully_specified_name": "Protein (substance)",
+      "top_type": "Substance",
+      "entity_name": "proteins",
+      "synonyms": [
+        "Protein",
+        "Protein (substance)",
+        "Proteins"
+      ],
+      "definition": "Linear POLYPEPTIDES that are synthesized on RIBOSOMES and may be further modified, crosslinked, cleaved, or assembled into complex proteins with several subunits. The specific sequence of AMINO ACIDS determines the shape the polypeptide will take, during PROTEIN FOLDING, and the function of the protein."
+    },
+    "compounds|681|690": {
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "fully_specified_name": "Organic compound (substance)",
+      "top_type": "Substance",
+      "entity_name": "compounds",
+      "synonyms": [
+        "Organic chemical",
+        "Organic compound",
+        "Organic compound (substance)"
+      ],
+      "definition": "A broad class of substances containing carbon and its derivatives. Many of these chemicals will frequently contain hydrogen with or without oxygen, nitrogen, sulfur, phosphorus, and other elements. They exist in either carbon chain or carbon ring form."
+    },
+    "illness|795|802": {
+      "conceptId": "39104002",
+      "preferred_term": "Illness",
+      "fully_specified_name": "Illness (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "illness",
+      "synonyms": [
+        "Illness",
+        "Illness (finding)",
+        "Sickness"
+      ],
+      "definition": "A state of ill health, bodily malfunction, or discomfort."
+    },
+    "disease|222|229": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "disease|269|276": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "disease|747|754": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "disease|913|920": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "disease|1072|1079": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "disease|1151|1158": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "disease|2056|2063": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "disease",
+      "synonyms": [
+        "Clinical disease AND/OR syndrome",
+        "Clinical disease AND/OR syndrome present",
+        "Disease",
+        "Disease (disorder)",
+        "Disease AND/OR syndrome present",
+        "Diseases",
+        "Disorder",
+        "Disorders",
+        "Syndrome"
+      ],
+      "definition": "A definite pathologic process with a characteristic set of signs and symptoms. It may affect the whole body or any of its parts, and its etiology, pathology, and prognosis may be known or unknown."
+    },
+    "lung diseases|1146|1159": {
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "fully_specified_name": "Disorder of lung (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "lung diseases",
+      "synonyms": [
+        "Disease of lung",
+        "Disease of lung (disorder)",
+        "Disorder of lung",
+        "Disorder of lung (disorder)",
+        "Lung disorder",
+        "Pulmonary disease"
+      ],
+      "definition": "Pathological processes involving any part of the LUNG."
+    },
+    "Emergency Department|90|110": {
+      "conceptId": "4525004",
+      "preferred_term": "Emergency department patient visit",
+      "fully_specified_name": "Emergency department patient visit (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "Emergency Department",
+      "synonyms": [
+        "Emergency department patient visit",
+        "Emergency department patient visit (procedure)",
+        "Seen by Accident and Emergency service",
+        "Seen by accident and emergency - service",
+        "Seen by casualty - service"
+      ],
+      "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment."
+    },
+    "Emergency Department|1231|1251": {
+      "conceptId": "4525004",
+      "preferred_term": "Emergency department patient visit",
+      "fully_specified_name": "Emergency department patient visit (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "Emergency Department",
+      "synonyms": [
+        "Emergency department patient visit",
+        "Emergency department patient visit (procedure)",
+        "Seen by Accident and Emergency service",
+        "Seen by accident and emergency - service",
+        "Seen by casualty - service"
+      ],
+      "definition": "Visits made by patients to hospital emergency rooms for diagnosis and treatment."
+    },
+    "signs and symptoms of dyspnea (short of breath, tachypnea, hyperventilation, etc)|1257|1338": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "signs and symptoms of dyspnea",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing."
+    },
+    "short of breath|1288|1303": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "short of breath",
+      "synonyms": [
+        "Breathless",
+        "Breathlessness",
+        "Dyspnea",
+        "Dyspnea (finding)",
+        "Dyspnoea",
+        "SOB - Shortness of breath",
+        "Shortness of breath"
+      ],
+      "definition": "Difficult or labored breathing."
+    },
+    "tachypnea|1305|1314": {
+      "conceptId": "271823003",
+      "preferred_term": "Tachypnea",
+      "fully_specified_name": "Tachypnea (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "tachypnea",
+      "synonyms": [
+        "Rapid breathing",
+        "Rapid respiration",
+        "Tachypnea",
+        "Tachypnea (finding)",
+        "Tachypneic",
+        "Tachypnoea",
+        "Tachypnoeic"
+      ],
+      "definition": "Increased RESPIRATORY RATE."
+    },
+    "hyperventilation|1316|1332": {
+      "conceptId": "68978004",
+      "preferred_term": "Hyperventilation",
+      "fully_specified_name": "Hyperventilation (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "hyperventilation",
+      "synonyms": [
+        "HV - Hyperventilation",
+        "Hyperventilating",
+        "Hyperventilation",
+        "Hyperventilation (finding)",
+        "Overbreathing"
+      ],
+      "definition": "A pulmonary ventilation rate faster than is metabolically necessary for the exchange of gases. It is the result of an increased frequency of breathing, an increased tidal volume, or a combination of both. It causes an excess intake of oxygen and the blowing off of carbon dioxide."
+    },
+    "cardiac output|1374|1388": {
+      "conceptId": "82799009",
+      "preferred_term": "Cardiac output",
+      "fully_specified_name": "Cardiac output (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "cardiac output",
+      "synonyms": [
+        "CO - Cardiac output",
+        "Cardiac output",
+        "Cardiac output (observable entity)"
+      ],
+      "definition": "The volume of BLOOD passing through the HEART per unit of time. It is usually expressed as liters (volume) per minute so as not to be confused with STROKE VOLUME (volume per beat)."
+    },
+    "noninvasive bioimpedance|1404|1428": {
+      "conceptId": "252456007",
+      "preferred_term": "Impedance plethysmography",
+      "fully_specified_name": "Impedance plethysmography (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "noninvasive bioimpedance",
+      "synonyms": [
+        "Impedance plethysmography",
+        "Impedance plethysmography (procedure)"
+      ],
+      "definition": "Recording changes in electrical impedance between electrodes placed on opposite sides of a part of the body, as a measure of volume changes in the path of the current. (Stedman, 25th ed)"
+    },
+    "ECG changes|1614|1625": {
+      "conceptId": "102594003",
+      "preferred_term": "Electrocardiogram abnormal",
+      "fully_specified_name": "Electrocardiogram abnormal (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "ECG changes",
+      "synonyms": [
+        "Abnormal ECG",
+        "Abnormal ECG (finding)",
+        "Abnormal EKG finding",
+        "Electrocardiogram abnormal",
+        "Electrocardiogram abnormal (finding)"
+      ],
+      "definition": "A history of having had an abnormal electrocardiogram (ECG)."
+    },
+    "acute myocardial ischemia/infarction|1640|1676": {
+      "conceptId": "22298006",
+      "preferred_term": "Myocardial infarction",
+      "fully_specified_name": "Myocardial infarction (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "infarction",
+      "synonyms": [],
+      "definition": ""
+    },
+    "Ischemic chest pain|1680|1699": {
+      "conceptId": "29857009",
+      "preferred_term": "Chest pain",
+      "fully_specified_name": "Chest pain (finding)",
+      "top_type": "Clinical finding",
+      "entity_name": "chest pain",
+      "synonyms": [],
+      "definition": ""
+    },
+    "chest trauma|1748|1760": {
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "fully_specified_name": "Chest injury (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "chest trauma",
+      "synonyms": [
+        "Chest injury",
+        "Chest injury (disorder)"
+      ],
+      "definition": "General or unspecified injuries to the chest area."
+    },
+    "Blood Draw|1787|1797": {
+      "conceptId": "396540005",
+      "preferred_term": "Phlebotomy",
+      "fully_specified_name": "Phlebotomy (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "blood draw",
+      "synonyms": [
+        "Blood draw",
+        "Phlebotomy",
+        "Phlebotomy (procedure)",
+        "Venous blood draw"
+      ],
+      "definition": "The techniques used to draw blood from a vein for diagnostic purposes or for treatment of certain blood disorders such as erythrocytosis, hemochromatosis, polycythemia vera, and porphyria cutanea tarda."
+    },
+    "new onset congestive heart failure|1973|2007": {
+      "conceptId": "10633002",
+      "preferred_term": "Acute congestive heart failure",
+      "fully_specified_name": "Acute congestive heart failure (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "new onset congestive heart failure",
+      "synonyms": [
+        "Acute congestive heart failure",
+        "Acute congestive heart failure (disorder)"
+      ],
+      "definition": null
+    },
+    "Any cause of mortality|2586|2608": {
+      "conceptId": "409651001",
+      "preferred_term": "Mortality rate",
+      "fully_specified_name": "Mortality rate (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "mortality",
+      "synonyms": [
+        "Death rate",
+        "Mortality rate",
+        "Mortality rate (observable entity)"
+      ],
+      "definition": "All deaths reported in a given population."
+    },
+    "significant lung morbidity (transplant, intubation, ARDS, pneumonia, pulmonary hypertension, etc)|2722|2819": {
+      "conceptId": "397972007",
+      "preferred_term": "Respiratory morbidity",
+      "fully_specified_name": "Respiratory morbidity (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "lung morbidity",
+      "synonyms": [
+        "Respiratory morbidity",
+        "Respiratory morbidity (disorder)"
+      ],
+      "definition": null
+    },
+    "transplant|2750|2760": {
+      "conceptId": "77465005",
+      "preferred_term": "Transplantation to recipient",
+      "fully_specified_name": "Transplantation to recipient (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "transplant",
+      "synonyms": [
+        "Transplant procedure",
+        "Transplantation",
+        "Transplantation (procedure)",
+        "Transplantation to recipient",
+        "Transplantation to recipient (procedure)"
+      ],
+      "definition": "To move body tissue or cells from donor site to recipient site"
+    },
+    "intubation|2762|2772": {
+      "conceptId": "52765003",
+      "preferred_term": "Intubation",
+      "fully_specified_name": "Intubation (procedure)",
+      "top_type": "Procedure",
+      "entity_name": "intubation",
+      "synonyms": [
+        "Intubation",
+        "Intubation (procedure)"
+      ],
+      "definition": "Introduction of a tube into a hollow organ to restore or maintain patency if obstructed. It is differentiated from CATHETERIZATION in that the insertion of a catheter is usually performed for the introducing or withdrawing of fluids from the body."
+    },
+    "ARDS|2774|2778": {
+      "conceptId": "67782005",
+      "preferred_term": "Acute respiratory distress syndrome",
+      "fully_specified_name": "Acute respiratory distress syndrome (disorder)",
+      "top_type": "Clinical finding",
+      "entity_name": "ARDS",
+      "synonyms": [
+        "ARDS",
+        "ARDS - Adult respiratory distress syndrome",
+        "Acquired respiratory distress syndrome",
+        "Acute respiratory distress syndrome",
+        "Acute respiratory distress syndrome (disorder)",
+        "Adult hyaline membrane disease",
+        "Adult respiratory distress syndrome",
+        "Adult respiratory distress syndrome (disorder)",
+        "Congestive atelectasis",
+        "DaNang lung",
+        "Non-cardiogenic pulmonary edema",
+        "Non-cardiogenic pulmonary oedema",
+        "Post-traumatic pulmonary insufficiency",
+        "Pulmonary capillary leak syndrome",
+        "Pulmonary insufficiency following shock",
+        "Pulmonary insufficiency following surgery",
+        "Pulmonary insufficiency following trauma",
+        "Shock lung",
+        "Traumatic wet lung",
+        "Vietnam lung"
+      ],
+      "definition": "Progressive and life-threatening pulmonary distress in the absence of an underlying pulmonary condition, usually following major trauma or surgery. Cases of neonatal respiratory distress syndrome are not included in this definition."
+    },
+    "Any cause morbidity|2947|2966": {
+      "conceptId": "161168008",
+      "preferred_term": "Morbidity index",
+      "fully_specified_name": "Morbidity index (observable entity)",
+      "top_type": "Observable entity",
+      "entity_name": "morbidity",
+      "synonyms": [
+        "Morbidity index",
+        "Morbidity index (observable entity)"
+      ],
+      "definition": null
+    }
+  }
+}

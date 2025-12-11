@@ -1,0 +1,1325 @@
+{
+  "trial_id": "NCT00990262",
+  "original_variables": [
+    "trial_compares_angiography_of_coronary_artery_to_mdct",
+    "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+    "trial_helps_treat_acute_chest_pain_inthefuture",
+    "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+    "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+    "trial_helps_treat_chest_pain_inthefuture",
+    "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+    "trial_helps_treat_myocardial_infarction_inthefuture",
+    "trial_helps_treat_myocardial_ischemia_inthefuture",
+    "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+    "trial_helps_treat_vasospasm_inthefuture",
+    "trial_measures_rate_of_acute_coronary_syndrome_inthefuture2years",
+    "trial_measures_rate_of_myocardial_infarction_inthefuture2years"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_ischemic_heart_disease",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_myocardial_necrosis_inthefuture",
+      "base_name": "trial_helps_treat_myocardial_necrosis",
+      "conceptId": "251061000",
+      "preferred_term": "Myocardial necrosis",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_necrosis_of_anatomical_site_inthefuture",
+      "base_name": "trial_helps_treat_necrosis_of_anatomical_site",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_myocardial_lesion_inthefuture",
+      "base_name": "trial_helps_treat_myocardial_lesion",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture",
+      "base_name": "trial_helps_treat_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_myocardial_disease_inthefuture",
+      "base_name": "trial_helps_treat_myocardial_disease",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_ischemic_heart_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_ischemic_heart_disease_2years",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_myocardial_necrosis_inthefuture2years",
+      "base_name": "trial_measures_rate_of_myocardial_necrosis_2years",
+      "conceptId": "251061000",
+      "preferred_term": "Myocardial necrosis",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_intrathoracic_organ_inthefuture2years",
+      "base_name": "trial_measures_rate_of_injury_of_intrathoracic_organ_2years",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_thoracic_segment_of_trunk_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disorder_of_thoracic_segment_of_trunk_2years",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_necrosis_of_anatomical_site_inthefuture2years",
+      "base_name": "trial_measures_rate_of_necrosis_of_anatomical_site_2years",
+      "conceptId": "609410002",
+      "preferred_term": "Necrosis of anatomical site",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_traumatic_or_non_traumatic_injury_inthefuture2years",
+      "base_name": "trial_measures_rate_of_traumatic_or_non_traumatic_injury_2years",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_body_system_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disorder_of_body_system_2years",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_myocardial_lesion_inthefuture2years",
+      "base_name": "trial_measures_rate_of_myocardial_lesion_2years",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_cardiovascular_injury_inthefuture2years",
+      "base_name": "trial_measures_rate_of_cardiovascular_injury_2years",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_chest_injury_inthefuture2years",
+      "base_name": "trial_measures_rate_of_chest_injury_2years",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_structural_disorder_of_heart_inthefuture2years",
+      "base_name": "trial_measures_rate_of_structural_disorder_of_heart_2years",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_trunk_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disorder_of_trunk_2years",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_thorax_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disorder_of_thorax_2years",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_internal_organ_inthefuture2years",
+      "base_name": "trial_measures_rate_of_injury_of_internal_organ_2years",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_heart_inthefuture2years",
+      "base_name": "trial_measures_rate_of_injury_of_heart_2years",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disease_2years",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_myocardial_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_myocardial_disease_2years",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_heart_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_heart_disease_2years",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_cardiovascular_system_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disorder_of_cardiovascular_system_2years",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_mediastinum_inthefuture2years",
+      "base_name": "trial_measures_rate_of_disorder_of_mediastinum_2years",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_injury_of_trunk_inthefuture2years",
+      "base_name": "trial_measures_rate_of_injury_of_trunk_2years",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_measures_rate_of_myocardial_infarction_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_ischemic_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_acute_ischemic_heart_disease",
+      "conceptId": "413439005",
+      "preferred_term": "Acute ischemic heart disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_disease_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_acute_disease_of_cardiovascular_system",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_acute_heart_disease",
+      "conceptId": "127337006",
+      "preferred_term": "Acute heart disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_disease_inthefuture",
+      "base_name": "trial_helps_treat_acute_disease",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_acute_ischemic_heart_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_acute_ischemic_heart_disease_2years",
+      "conceptId": "413439005",
+      "preferred_term": "Acute ischemic heart disease",
+      "source_variable": "trial_measures_rate_of_acute_coronary_syndrome_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_acute_disease_of_cardiovascular_system_inthefuture2years",
+      "base_name": "trial_measures_rate_of_acute_disease_of_cardiovascular_system_2years",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_measures_rate_of_acute_coronary_syndrome_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_acute_heart_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_acute_heart_disease_2years",
+      "conceptId": "127337006",
+      "preferred_term": "Acute heart disease",
+      "source_variable": "trial_measures_rate_of_acute_coronary_syndrome_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_acute_disease_inthefuture2years",
+      "base_name": "trial_measures_rate_of_acute_disease_2years",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_measures_rate_of_acute_coronary_syndrome_inthefuture2years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_stenosis_of_artery_inthefuture",
+      "base_name": "trial_helps_treat_stenosis_of_artery",
+      "conceptId": "726490008",
+      "preferred_term": "Stenosis of artery",
+      "source_variable": "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_coronary_artery_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_coronary_artery",
+      "conceptId": "414024009",
+      "preferred_term": "Disorder of coronary artery",
+      "source_variable": "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_artery_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_artery",
+      "conceptId": "359557001",
+      "preferred_term": "Disorder of artery",
+      "source_variable": "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_lesion_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_treat_lesion_of_soft_tissue",
+      "conceptId": "239953001",
+      "preferred_term": "Lesion of soft tissue",
+      "source_variable": "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_vascular_disorder_inthefuture",
+      "base_name": "trial_helps_treat_vascular_disorder",
+      "conceptId": "27550009",
+      "preferred_term": "Vascular disorder",
+      "source_variable": "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_soft_tissue",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_helps_treat_coronary_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_pain_inthefuture",
+      "base_name": "trial_helps_treat_acute_pain",
+      "conceptId": "274663001",
+      "preferred_term": "Acute pain",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_pain_inthefuture",
+      "base_name": "trial_helps_treat_chest_pain",
+      "conceptId": "29857009",
+      "preferred_term": "Chest pain",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_sensation_by_site_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_sensation_by_site",
+      "conceptId": "699697007",
+      "preferred_term": "Finding of sensation by site",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_upper_trunk_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_upper_trunk",
+      "conceptId": "609623002",
+      "preferred_term": "Finding of upper trunk",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_trunk_structure_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_trunk_structure",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_pain_of_truncal_structure_inthefuture",
+      "base_name": "trial_helps_treat_pain_of_truncal_structure",
+      "conceptId": "301366005",
+      "preferred_term": "Pain of truncal structure",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_region_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_region_of_thorax",
+      "conceptId": "298705000",
+      "preferred_term": "Finding of region of thorax",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_pain_finding_at_anatomical_site_inthefuture",
+      "base_name": "trial_helps_treat_pain_finding_at_anatomical_site",
+      "conceptId": "279001004",
+      "preferred_term": "Pain finding at anatomical site",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_pain_sensation_finding_inthefuture",
+      "base_name": "trial_helps_treat_pain_sensation_finding",
+      "conceptId": "276435006",
+      "preferred_term": "Pain / sensation finding",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_sensory_nervous_system_finding_inthefuture",
+      "base_name": "trial_helps_treat_sensory_nervous_system_finding",
+      "conceptId": "106147001",
+      "preferred_term": "Sensory nervous system finding",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_neurological_finding_inthefuture",
+      "base_name": "trial_helps_treat_neurological_finding",
+      "conceptId": "102957003",
+      "preferred_term": "Neurological finding",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_pain_inthefuture",
+      "base_name": "trial_helps_treat_pain",
+      "conceptId": "22253000",
+      "preferred_term": "Pain",
+      "source_variable": "trial_helps_treat_acute_chest_pain_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_ischemic_heart_disease_inthefuture@@acs",
+      "base_name": "trial_helps_treat_acute_ischemic_heart_disease_@@acs",
+      "conceptId": "413439005",
+      "preferred_term": "Acute ischemic heart disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture@@acs",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ_@@acs",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_@@acs",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture@@acs",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_@@acs",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture@@acs",
+      "base_name": "trial_helps_treat_ischemic_heart_disease_@@acs",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disorder_of_body_system_@@acs",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture@@acs",
+      "base_name": "trial_helps_treat_cardiovascular_injury_@@acs",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture@@acs",
+      "base_name": "trial_helps_treat_chest_injury_@@acs",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture@@acs",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart_@@acs",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_disease_of_cardiovascular_system_inthefuture@@acs",
+      "base_name": "trial_helps_treat_acute_disease_of_cardiovascular_system_@@acs",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disorder_of_trunk_@@acs",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_heart_disease_inthefuture@@acs",
+      "base_name": "trial_helps_treat_acute_heart_disease_@@acs",
+      "conceptId": "127337006",
+      "preferred_term": "Acute heart disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disorder_of_thorax_@@acs",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture@@acs",
+      "base_name": "trial_helps_treat_injury_of_internal_organ_@@acs",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture@@acs",
+      "base_name": "trial_helps_treat_injury_of_heart_@@acs",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disease_@@acs",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture@@acs",
+      "base_name": "trial_helps_treat_heart_disease_@@acs",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system_@@acs",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture@@acs",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum_@@acs",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture@@acs",
+      "base_name": "trial_helps_treat_injury_of_trunk_@@acs",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_acute_disease_inthefuture@@acs",
+      "base_name": "trial_helps_treat_acute_disease_@@acs",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "source_variable": "trial_helps_treat_acute_coronary_syndrome_inthefuture@@acs",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_coronary_atherosclerosis_inthefuture",
+      "base_name": "trial_helps_treat_coronary_atherosclerosis",
+      "conceptId": "443502000",
+      "preferred_term": "Coronary atherosclerosis",
+      "source_variable": "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_atherosclerosis_of_artery_inthefuture",
+      "base_name": "trial_helps_treat_atherosclerosis_of_artery",
+      "conceptId": "441574008",
+      "preferred_term": "Atherosclerosis of artery",
+      "source_variable": "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_degenerative_disorder_inthefuture",
+      "base_name": "trial_helps_treat_degenerative_disorder",
+      "conceptId": "362975008",
+      "preferred_term": "Degenerative disorder",
+      "source_variable": "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_vascular_degeneration_inthefuture",
+      "base_name": "trial_helps_treat_vascular_degeneration",
+      "conceptId": "280871000",
+      "preferred_term": "Vascular degeneration",
+      "source_variable": "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_arteriosclerotic_vascular_disease_inthefuture",
+      "base_name": "trial_helps_treat_arteriosclerotic_vascular_disease",
+      "conceptId": "72092001",
+      "preferred_term": "Arteriosclerotic vascular disease",
+      "source_variable": "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_coronary_arteriosclerosis_inthefuture",
+      "base_name": "trial_helps_treat_coronary_arteriosclerosis",
+      "conceptId": "53741008",
+      "preferred_term": "Coronary arteriosclerosis",
+      "source_variable": "trial_helps_treat_non_obstructive_atherosclerosis_of_coronary_artery_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_smooth_muscle_spasm_inthefuture",
+      "base_name": "trial_helps_treat_smooth_muscle_spasm",
+      "conceptId": "128526009",
+      "preferred_term": "Smooth muscle spasm",
+      "source_variable": "trial_helps_treat_vasospasm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_muscle_finding_inthefuture",
+      "base_name": "trial_helps_treat_muscle_finding",
+      "conceptId": "106030000",
+      "preferred_term": "Muscle finding",
+      "source_variable": "trial_helps_treat_vasospasm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_spasm_inthefuture",
+      "base_name": "trial_helps_treat_spasm",
+      "conceptId": "45352006",
+      "preferred_term": "Spasm",
+      "source_variable": "trial_helps_treat_vasospasm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_compares_imaging_of_heart",
+      "base_name": "trial_compares_imaging_of_heart",
+      "conceptId": "441985002",
+      "preferred_term": "Imaging of heart",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_angiography_of_blood_vessel_of_trunk",
+      "base_name": "trial_compares_angiography_of_blood_vessel_of_trunk",
+      "conceptId": "303827001",
+      "preferred_term": "Angiography of blood vessel of trunk",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_angiography_of_artery",
+      "base_name": "trial_compares_angiography_of_artery",
+      "conceptId": "129118002",
+      "preferred_term": "Angiography of artery",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_coronary_arteries",
+      "base_name": "trial_compares_procedure_on_coronary_arteries",
+      "conceptId": "118806004",
+      "preferred_term": "Procedure on coronary arteries",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_imaging_of_cardiovascular_system",
+      "base_name": "trial_compares_imaging_of_cardiovascular_system",
+      "conceptId": "1337998006",
+      "preferred_term": "Imaging of cardiovascular system",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_body_region",
+      "base_name": "trial_compares_procedure_on_body_region",
+      "conceptId": "771329004",
+      "preferred_term": "Procedure on body region",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_imaging_of_soft_tissue",
+      "base_name": "trial_compares_imaging_of_soft_tissue",
+      "conceptId": "414457001",
+      "preferred_term": "Imaging of soft tissue",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_chest_imaging",
+      "base_name": "trial_compares_chest_imaging",
+      "conceptId": "413815006",
+      "preferred_term": "Chest imaging",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_evaluation_procedure",
+      "base_name": "trial_compares_evaluation_procedure",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_imaging",
+      "base_name": "trial_compares_imaging",
+      "conceptId": "363679005",
+      "preferred_term": "Imaging",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_by_site",
+      "base_name": "trial_compares_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_cardiovascular_investigation",
+      "base_name": "trial_compares_cardiovascular_investigation",
+      "conceptId": "276341003",
+      "preferred_term": "Cardiovascular investigation",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_by_method",
+      "base_name": "trial_compares_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_artery_of_thorax",
+      "base_name": "trial_compares_procedure_on_artery_of_thorax",
+      "conceptId": "118810001",
+      "preferred_term": "Procedure on artery of thorax",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_artery_of_thorax_and_abdomen",
+      "base_name": "trial_compares_procedure_on_artery_of_thorax_and_abdomen",
+      "conceptId": "118808003",
+      "preferred_term": "Procedure on artery of thorax and abdomen",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_artery",
+      "base_name": "trial_compares_procedure_on_artery",
+      "conceptId": "118805000",
+      "preferred_term": "Procedure on artery",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_blood_vessel",
+      "base_name": "trial_compares_procedure_on_blood_vessel",
+      "conceptId": "118804001",
+      "preferred_term": "Procedure on blood vessel",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_heart",
+      "base_name": "trial_compares_procedure_on_heart",
+      "conceptId": "118797008",
+      "preferred_term": "Procedure on heart",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_soft_tissue",
+      "base_name": "trial_compares_procedure_on_soft_tissue",
+      "conceptId": "118738001",
+      "preferred_term": "Procedure on soft tissue",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_organ",
+      "base_name": "trial_compares_procedure_on_organ",
+      "conceptId": "118717007",
+      "preferred_term": "Procedure on organ",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_mediastinum",
+      "base_name": "trial_compares_procedure_on_mediastinum",
+      "conceptId": "118696008",
+      "preferred_term": "Procedure on mediastinum",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_thorax",
+      "base_name": "trial_compares_procedure_on_thorax",
+      "conceptId": "118695007",
+      "preferred_term": "Procedure on thorax",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_trunk",
+      "base_name": "trial_compares_procedure_on_trunk",
+      "conceptId": "118694006",
+      "preferred_term": "Procedure on trunk",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_cardiovascular_system",
+      "base_name": "trial_compares_procedure_on_cardiovascular_system",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_procedure_on_body_system",
+      "base_name": "trial_compares_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_angiography",
+      "base_name": "trial_compares_angiography",
+      "conceptId": "77343006",
+      "preferred_term": "Angiography",
+      "source_variable": "trial_compares_angiography_of_coronary_artery_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_ultrasound_angiography",
+      "base_name": "trial_compares_ultrasound_angiography",
+      "conceptId": "419698000",
+      "preferred_term": "Ultrasound angiography",
+      "source_variable": "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_ultrasonography_of_soft_tissue",
+      "base_name": "trial_compares_ultrasonography_of_soft_tissue",
+      "conceptId": "438527007",
+      "preferred_term": "Ultrasonography of soft tissue",
+      "source_variable": "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_ultrasound_studies_by_site",
+      "base_name": "trial_compares_ultrasound_studies_by_site",
+      "conceptId": "363335003",
+      "preferred_term": "Ultrasound studies by site",
+      "source_variable": "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_ultrasound_studies_of_systems",
+      "base_name": "trial_compares_ultrasound_studies_of_systems",
+      "conceptId": "303911009",
+      "preferred_term": "Ultrasound studies of systems",
+      "source_variable": "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_ultrasound_procedure_on_cardiovascular_system",
+      "base_name": "trial_compares_ultrasound_procedure_on_cardiovascular_system",
+      "conceptId": "108283006",
+      "preferred_term": "Ultrasound procedure on cardiovascular system",
+      "source_variable": "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_compares_ultrasonography",
+      "base_name": "trial_compares_ultrasonography",
+      "conceptId": "16310003",
+      "preferred_term": "Ultrasonography",
+      "source_variable": "trial_compares_intravascular_ultrasound_angiography_of_blood_vessel_to_mdct",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    }
+  ],
+  "stats": {
+    "original_count": 13,
+    "entailed_count": 130,
+    "total_count": 143
+  }
+}

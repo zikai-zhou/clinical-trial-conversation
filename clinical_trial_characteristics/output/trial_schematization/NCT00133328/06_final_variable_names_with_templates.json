@@ -1,0 +1,300 @@
+{
+  "original_text": "{\"id\": \"NCT00133328\", \"title\": \"A Morbidity-Mortality and Remodeling Study With Valsartan\", \"summary\": \"The JIKEI HEART Study has been designed to investigate whether concomitant treatment with valsartan, an angiotensin II receptor blocker (ARB), in addition to conventional treatment, will improve the prognosis of 3000 Japanese patients with cardiovascular diseases.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Clinical diagnosis of hypertension, ischemic heart disease and congestive heart failure\\n\\nExclusion Criteria:\\n\\n* Pregnancy\\n* Severe renal damage\\n* Severe liver damage\\n* Acute myocardial infarction\", \"conditions\": [\"Hypertension\", \"Ischemic Heart Disease\", \"Congestive Heart Failure\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"TREATMENT\", \"status\": \"UNKNOWN\", \"sponsor_name\": \"Jikei University School of Medicine\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"The Jikei University School of Medicine\", \"city\": \"Tokyo\", \"zip\": \"105-8461\", \"country\": \"Japan\", \"geoPoint\": {\"lat\": 35.6895, \"lon\": 139.69171}}], \"phases\": [\"PHASE4\"], \"enrollment\": 3000, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"stroke\"}, {\"measure\": \"new or recurrent transient ischemic attack\"}, {\"measure\": \"new or recurrent acute myocardial infarction\"}, {\"measure\": \"new occurrence or exacerbation of heart failure\"}, {\"measure\": \"new occurrence or exacerbation angina pectoris\"}, {\"measure\": \"dissecting aneurysm of the aorta\"}, {\"measure\": \"lower limb arterial obstruction\"}, {\"measure\": \"transition to dialysis\"}, {\"measure\": \"doubling of plasma creatinine (Cr) levels\"}], \"secondaryOutcomes\": [{\"measure\": \"death from any cause\"}, {\"measure\": \"left ventricular hypertrophy\"}, {\"measure\": \"changes in ECG\"}, {\"measure\": \"proteinuria\"}, {\"measure\": \"B-type natriuretic peptide (BNP)\"}, {\"measure\": \"heart failure symptoms\"}, {\"measure\": \"heart failure syndrome (edema, rales on auscultation)\"}, {\"measure\": \"blood pressure and heart rate\"}]}, \"intervention_types\": [\"DRUG\"], \"risk\": \"MEDIUM\", \"interventions\": [{\"type\": \"DRUG\", \"name\": \"valsartan\"}]}",
+  "coded_variables": {
+    "trial_uses_valsartan_containing_product": {
+      "conceptId": "108581009",
+      "preferred_term": "Valsartan-containing product",
+      "fully_specified_name": "Product containing valsartan (medicinal product)",
+      "context_role": "active_intervention",
+      "extracted_span": "valsartan",
+      "entity_name": "valsartan",
+      "type": "Medicinal Product",
+      "offset": [
+        80,
+        89
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "valsartan_containing_product"
+      },
+      "entity_canonical_form": "valsartan_containing_product",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_uses_angiotensin_ii_receptor_antagonist_containing_product": {
+      "conceptId": "96308008",
+      "preferred_term": "Angiotensin II receptor antagonist-containing product",
+      "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+      "context_role": "active_intervention",
+      "extracted_span": "angiotensin II receptor blocker (ARB)",
+      "entity_name": "Angiotensin II receptor blocker",
+      "type": "Product",
+      "offset": [
+        208,
+        245
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product"
+      },
+      "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "cardiovascular diseases",
+      "entity_name": "cardiovascular diseases",
+      "type": "Clinical finding",
+      "offset": [
+        344,
+        367
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_hypertensive_disorder_inthefuture": {
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "hypertension",
+      "entity_name": "hypertension",
+      "type": "Clinical finding",
+      "offset": [
+        443,
+        455
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "entity_canonical_form": "hypertensive_disorder",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "fully_specified_name": "Ischemic heart disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "ischemic heart disease",
+      "entity_name": "ischemic heart disease",
+      "type": "Clinical finding",
+      "offset": [
+        457,
+        479
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "entity_canonical_form": "ischemic_heart_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_congestive_heart_failure_inthefuture": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "congestive heart failure",
+      "entity_name": "congestive heart failure",
+      "type": "Clinical finding",
+      "offset": [
+        484,
+        508
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congestive_heart_failure"
+      },
+      "entity_canonical_form": "congestive_heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_pregnancy_inthefuture": {
+      "conceptId": "77386006",
+      "preferred_term": "Pregnancy",
+      "fully_specified_name": "Pregnancy (finding)",
+      "context_role": "secondary_goal",
+      "extracted_span": "Pregnancy",
+      "entity_name": "Pregnancy",
+      "type": "Clinical finding",
+      "offset": [
+        537,
+        546
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "entity_canonical_form": "pregnancy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_cerebrovascular_accident_inthefuture": {
+      "conceptId": "230690007",
+      "preferred_term": "Cerebrovascular accident",
+      "fully_specified_name": "Cerebrovascular accident (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "stroke",
+      "entity_name": "stroke",
+      "type": "Clinical finding",
+      "offset": [
+        1182,
+        1188
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "entity_canonical_form": "cerebrovascular_accident",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_occlusion_of_lower_limb_artery_inthefuture": {
+      "conceptId": "405557003",
+      "preferred_term": "Occlusion of lower limb artery",
+      "fully_specified_name": "Occlusion of lower limb artery (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "lower limb arterial obstruction",
+      "entity_name": "lower limb arterial obstruction",
+      "type": "Clinical finding",
+      "offset": [
+        1501,
+        1532
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "occlusion_of_lower_limb_artery"
+      },
+      "entity_canonical_form": "occlusion_of_lower_limb_artery",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_left_ventricular_hypertrophy_inthefuture": {
+      "conceptId": "55827005",
+      "preferred_term": "Left ventricular hypertrophy",
+      "fully_specified_name": "Left ventricular hypertrophy (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "left ventricular hypertrophy",
+      "entity_name": "left ventricular hypertrophy",
+      "type": "Clinical finding",
+      "offset": [
+        1706,
+        1734
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "left_ventricular_hypertrophy"
+      },
+      "entity_canonical_form": "left_ventricular_hypertrophy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_proteinuria_inthefuture": {
+      "conceptId": "29738008",
+      "preferred_term": "Proteinuria",
+      "fully_specified_name": "Proteinuria (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "proteinuria",
+      "entity_name": "proteinuria",
+      "type": "Clinical finding",
+      "offset": [
+        1782,
+        1793
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "proteinuria"
+      },
+      "entity_canonical_form": "proteinuria",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_b_type_natriuretic_peptide_inthefuture": {
+      "conceptId": "407059007",
+      "preferred_term": "B-type natriuretic peptide",
+      "fully_specified_name": "Brain natriuretic peptide (substance)",
+      "context_role": "endpoint",
+      "extracted_span": "B-type natriuretic peptide (BNP)",
+      "entity_name": "BNP",
+      "type": "Substance",
+      "offset": [
+        1810,
+        1842
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "b_type_natriuretic_peptide"
+      },
+      "entity_canonical_form": "b_type_natriuretic_peptide",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_edema_inthefuture": {
+      "conceptId": "267038008",
+      "preferred_term": "Edema",
+      "fully_specified_name": "Edema (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "edema",
+      "entity_name": "edema",
+      "type": "Clinical finding",
+      "offset": [
+        1922,
+        1927
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "edema"
+      },
+      "entity_canonical_form": "edema",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_rate_of_respiratory_crackles_inthefuture": {
+      "conceptId": "48409008",
+      "preferred_term": "Respiratory crackles",
+      "fully_specified_name": "Respiratory crackles (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "rales on auscultation",
+      "entity_name": "rales on auscultation",
+      "type": "Clinical finding",
+      "offset": [
+        1929,
+        1950
+      ],
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_crackles"
+      },
+      "entity_canonical_form": "respiratory_crackles",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 14
+  }
+}

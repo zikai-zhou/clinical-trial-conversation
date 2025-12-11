@@ -1,0 +1,303 @@
+{
+  "trial_id": "NCT01921842",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_improve_nutrition_inthefuture": {
+        "conceptId": "384759009",
+        "preferred_term": "Nutrition",
+        "is_original": true,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutrition"
+      },
+      "trial_helps_improve_physical_activity_inthefuture": {
+        "conceptId": "68130003",
+        "preferred_term": "Physical activity",
+        "is_original": true,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "physical_activity"
+      },
+      "trial_helps_prevent_overweight_inthefuture": {
+        "conceptId": "238131007",
+        "preferred_term": "Overweight",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "overweight"
+      },
+      "trial_helps_prevent_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_improve_quality_of_life_in_function_inthefuture": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_nutrition_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "function"
+      },
+      "trial_helps_improve_quality_of_life_in_motor_behavior_inthefuture": {
+        "conceptId": "48761009",
+        "preferred_term": "Motor behavior",
+        "is_original": false,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_physical_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "motor_behavior"
+      },
+      "trial_helps_improve_quality_of_life_in_activity_inthefuture": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_physical_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "activity"
+      },
+      "trial_helps_improve_quality_of_life_in_process_inthefuture": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_helps_improve_quality_of_life_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_physical_activity_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "process"
+      },
+      "trial_helps_prevent_high_body_weight_inthefuture": {
+        "conceptId": "840358001",
+        "preferred_term": "High body weight",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "high_body_weight"
+      },
+      "trial_helps_prevent_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      },
+      "trial_helps_prevent_body_measurement_finding_inthefuture": {
+        "conceptId": "365605003",
+        "preferred_term": "Body measurement finding",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measurement_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_nutrition_inthefuture2years": {
+        "conceptId": "384759009",
+        "preferred_term": "Nutrition",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "nutrition"
+      },
+      "trial_measures_change_in_physical_activity_inthefuture2years": {
+        "conceptId": "68130003",
+        "preferred_term": "Physical activity",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "physical_activity"
+      },
+      "trial_measures_change_in_healthy_diet_inthefuture2years": {
+        "conceptId": "226234005",
+        "preferred_term": "Healthy diet",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "healthy_diet"
+      },
+      "trial_measures_change_in_regular_exercise_inthefuture2years": {
+        "conceptId": "225925001",
+        "preferred_term": "Regular exercise",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "regular_exercise"
+      },
+      "trial_measures_change_in_body_mass_index_inthefuture2years": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_measures_change_in_function_inthefuture2years": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_nutrition_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "function"
+      },
+      "trial_measures_change_in_motor_behavior_inthefuture2years": {
+        "conceptId": "48761009",
+        "preferred_term": "Motor behavior",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "motor_behavior"
+      },
+      "trial_measures_change_in_activity_inthefuture2years": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "activity"
+      },
+      "trial_measures_change_in_process_inthefuture2years": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "process"
+      },
+      "trial_measures_change_in_dietary_finding_inthefuture2years": {
+        "conceptId": "41829006",
+        "preferred_term": "Dietary finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_healthy_diet_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "dietary_finding"
+      },
+      "trial_measures_change_in_nutritional_finding_inthefuture2years": {
+        "conceptId": "300893006",
+        "preferred_term": "Nutritional finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_healthy_diet_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "nutritional_finding"
+      },
+      "trial_measures_change_in_exercise_inthefuture2years": {
+        "conceptId": "256235009",
+        "preferred_term": "Exercise",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_regular_exercise_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "exercise"
+      },
+      "trial_measures_change_in_body_measure_inthefuture2years": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_nutritional_status_inthefuture2years": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_measures_change_in_nutritional_observable_inthefuture2years": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture2years": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture2years": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 11,
+      "original_variables": 4,
+      "entailed_variables": 7
+    },
+    "endpoint": {
+      "total_variables": 17,
+      "original_variables": 5,
+      "entailed_variables": 12
+    }
+  }
+}

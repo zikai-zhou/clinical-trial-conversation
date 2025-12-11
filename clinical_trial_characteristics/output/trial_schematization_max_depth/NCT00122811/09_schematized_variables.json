@@ -1,0 +1,863 @@
+{
+  "trial_id": "NCT00122811",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_systolic_blood_pressure_inthefuture": {
+        "conceptId": "271649006",
+        "preferred_term": "Systolic blood pressure",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "systolic_blood_pressure"
+      },
+      "trial_helps_monitor_diastolic_blood_pressure_inthefuture": {
+        "conceptId": "271650006",
+        "preferred_term": "Diastolic blood pressure",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diastolic_blood_pressure"
+      },
+      "trial_helps_monitor_vascular_measure_inthefuture": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_helps_monitor_blood_pressure_inthefuture": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_helps_monitor_blood_vessel_feature_inthefuture": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_helps_monitor_cardiovascular_measure_inthefuture": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_helps_monitor_cardiovascular_observable_inthefuture": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_systolic_blood_pressure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_observable"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_monitor_retinal_hemorrhage_inthefuture": {
+        "conceptId": "28998008",
+        "preferred_term": "Retinal hemorrhage",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "retinal_hemorrhage"
+      },
+      "trial_helps_monitor_exudate_observable_inthefuture": {
+        "conceptId": "439743007",
+        "preferred_term": "Exudate observable",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "exudate_observable"
+      },
+      "trial_helps_monitor_diuretic_inthefuture": {
+        "conceptId": "372695000",
+        "preferred_term": "Diuretic",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diuretic"
+      },
+      "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture": {
+        "conceptId": "372733002",
+        "preferred_term": "Angiotensin-converting enzyme inhibitor",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor"
+      },
+      "trial_helps_monitor_digoxin_inthefuture": {
+        "conceptId": "387461009",
+        "preferred_term": "Digoxin",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digoxin"
+      },
+      "trial_helps_monitor_terminal_illness_inthefuture": {
+        "conceptId": "300936002",
+        "preferred_term": "Terminal illness",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "terminal_illness"
+      },
+      "trial_helps_monitor_secondary_hypertension_inthefuture": {
+        "conceptId": "31992008",
+        "preferred_term": "Secondary hypertension",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "secondary_hypertension"
+      },
+      "trial_helps_monitor_renal_artery_stenosis_inthefuture": {
+        "conceptId": "302233006",
+        "preferred_term": "Renal artery stenosis",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_artery_stenosis"
+      },
+      "trial_helps_monitor_chronic_renal_insufficiency_inthefuture": {
+        "conceptId": "723190009",
+        "preferred_term": "Chronic renal insufficiency",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_renal_insufficiency"
+      },
+      "trial_helps_monitor_gout_inthefuture": {
+        "conceptId": "90560007",
+        "preferred_term": "Gout",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "gout"
+      },
+      "trial_helps_monitor_dementia_inthefuture": {
+        "conceptId": "52448006",
+        "preferred_term": "Dementia",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dementia"
+      },
+      "trial_helps_monitor_intraocular_hemorrhage_inthefuture": {
+        "conceptId": "93478000",
+        "preferred_term": "Intraocular hemorrhage",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_retinal_hemorrhage_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "intraocular_hemorrhage"
+      },
+      "trial_helps_monitor_retinal_disorder_inthefuture": {
+        "conceptId": "29555009",
+        "preferred_term": "Retinal disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_retinal_hemorrhage_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "retinal_disorder"
+      },
+      "trial_helps_monitor_anomaly_of_eye_inthefuture": {
+        "conceptId": "11131000119108",
+        "preferred_term": "Anomaly of eye",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_retinal_hemorrhage_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anomaly_of_eye"
+      },
+      "trial_helps_monitor_disorder_of_vitreous_body_and_or_retina_inthefuture": {
+        "conceptId": "312771007",
+        "preferred_term": "Disorder of vitreous body and/or retina",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_retinal_hemorrhage_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_vitreous_body_and_or_retina"
+      },
+      "trial_helps_monitor_disorder_of_posterior_segment_of_eye_inthefuture": {
+        "conceptId": "128536001",
+        "preferred_term": "Disorder of posterior segment of eye",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_retinal_hemorrhage_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_posterior_segment_of_eye"
+      },
+      "trial_helps_monitor_disorder_of_eye_inthefuture": {
+        "conceptId": "371405004",
+        "preferred_term": "Disorder of eye",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_retinal_hemorrhage_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_eye"
+      },
+      "trial_helps_monitor_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_exudate_observable_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_monitor_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_diuretic_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_helps_monitor_renin_angiotensin_system_inhibitor_inthefuture": {
+        "conceptId": "866173006",
+        "preferred_term": "Renin-angiotensin system inhibitor",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renin_angiotensin_system_inhibitor"
+      },
+      "trial_helps_monitor_peptide_hydrolase_inhibitor_inthefuture": {
+        "conceptId": "412127001",
+        "preferred_term": "Peptide hydrolase inhibitor",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peptide_hydrolase_inhibitor"
+      },
+      "trial_helps_monitor_enzyme_inhibitor_inthefuture": {
+        "conceptId": "407312007",
+        "preferred_term": "Enzyme inhibitor",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "enzyme_inhibitor"
+      },
+      "trial_helps_monitor_hypotensive_agent_inthefuture": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_helps_monitor_hydrolase_inhibitor_inthefuture": {
+        "conceptId": "427117001",
+        "preferred_term": "Hydrolase inhibitor",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hydrolase_inhibitor"
+      },
+      "trial_helps_monitor_cardiovascular_agent_inthefuture": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_helps_monitor_effector_inthefuture": {
+        "conceptId": "771387000",
+        "preferred_term": "Effector",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_angiotensin_converting_enzyme_inhibitor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "effector"
+      },
+      "trial_helps_monitor_na_k_exchanging_atpase_inhibitor_inthefuture": {
+        "conceptId": "774298000",
+        "preferred_term": "Na+/K+-exchanging ATPase inhibitor",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "na_k_exchanging_atpase_inhibitor"
+      },
+      "trial_helps_monitor_digitalis_glycoside_inthefuture": {
+        "conceptId": "406759007",
+        "preferred_term": "Digitalis glycoside",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digitalis_glycoside"
+      },
+      "trial_helps_monitor_antiarrhythmic_agent_inthefuture": {
+        "conceptId": "372813008",
+        "preferred_term": "Antiarrhythmic agent",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "antiarrhythmic_agent"
+      },
+      "trial_helps_monitor_plant_cardiac_glycoside_inthefuture": {
+        "conceptId": "86922003",
+        "preferred_term": "Plant cardiac glycoside",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plant_cardiac_glycoside"
+      },
+      "trial_helps_monitor_plant_glycoside_inthefuture": {
+        "conceptId": "70620006",
+        "preferred_term": "Plant glycoside",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plant_glycoside"
+      },
+      "trial_helps_monitor_inotropic_agent_inthefuture": {
+        "conceptId": "373213009",
+        "preferred_term": "Inotropic agent",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inotropic_agent"
+      },
+      "trial_helps_monitor_glycoside_inthefuture": {
+        "conceptId": "372707005",
+        "preferred_term": "Glycoside",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "glycoside"
+      },
+      "trial_helps_monitor_organic_compound_inthefuture": {
+        "conceptId": "41175001",
+        "preferred_term": "Organic compound",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_compound"
+      },
+      "trial_helps_monitor_plant_extract_inthefuture": {
+        "conceptId": "289941004",
+        "preferred_term": "Plant extract",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plant_extract"
+      },
+      "trial_helps_monitor_plant_product_inthefuture": {
+        "conceptId": "62873003",
+        "preferred_term": "Plant product",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_digoxin_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plant_product"
+      },
+      "trial_helps_monitor_illness_inthefuture": {
+        "conceptId": "39104002",
+        "preferred_term": "Illness",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_terminal_illness_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "illness"
+      },
+      "trial_helps_monitor_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_secondary_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_monitor_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_secondary_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_monitor_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_secondary_hypertension_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_monitor_stenosis_of_artery_inthefuture": {
+        "conceptId": "726490008",
+        "preferred_term": "Stenosis of artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stenosis_of_artery"
+      },
+      "trial_helps_monitor_peripheral_arterial_occlusive_disease_inthefuture": {
+        "conceptId": "399957001",
+        "preferred_term": "Peripheral arterial occlusive disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_occlusive_disease"
+      },
+      "trial_helps_monitor_renal_vascular_disorder_inthefuture": {
+        "conceptId": "16934004",
+        "preferred_term": "Renal vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_vascular_disorder"
+      },
+      "trial_helps_monitor_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_monitor_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_helps_monitor_peripheral_arterial_disease_inthefuture": {
+        "conceptId": "840580004",
+        "preferred_term": "Peripheral arterial disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_disease"
+      },
+      "trial_helps_monitor_disorder_of_soft_tissue_of_abdominal_cavity_inthefuture": {
+        "conceptId": "280130008",
+        "preferred_term": "Disorder of soft tissue of abdominal cavity",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_abdominal_cavity"
+      },
+      "trial_helps_monitor_disorder_of_retroperitoneal_region_excluding_major_organs_inthefuture": {
+        "conceptId": "128071005",
+        "preferred_term": "Disorder of retroperitoneal region, excluding major organs",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneal_region_excluding_major_organs"
+      },
+      "trial_helps_monitor_vascular_disease_of_abdomen_inthefuture": {
+        "conceptId": "128052008",
+        "preferred_term": "Vascular disease of abdomen",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disease_of_abdomen"
+      },
+      "trial_helps_monitor_disease_of_non_coronary_systemic_artery_inthefuture": {
+        "conceptId": "473449006",
+        "preferred_term": "Disease of non-coronary systemic artery",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_non_coronary_systemic_artery"
+      },
+      "trial_helps_monitor_peripheral_vascular_disease_inthefuture": {
+        "conceptId": "400047006",
+        "preferred_term": "Peripheral vascular disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_vascular_disease"
+      },
+      "trial_helps_monitor_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      },
+      "trial_helps_monitor_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_monitor_disorder_of_soft_tissue_of_trunk_inthefuture": {
+        "conceptId": "280133005",
+        "preferred_term": "Disorder of soft tissue of trunk",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_trunk"
+      },
+      "trial_helps_monitor_disorder_of_soft_tissue_of_body_cavity_inthefuture": {
+        "conceptId": "280128006",
+        "preferred_term": "Disorder of soft tissue of body cavity",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_body_cavity"
+      },
+      "trial_helps_monitor_disorder_of_abdomen_inthefuture": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_helps_monitor_disorder_of_retroperitoneum_inthefuture": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_helps_monitor_renal_insufficiency_inthefuture": {
+        "conceptId": "723188008",
+        "preferred_term": "Renal insufficiency",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_insufficiency"
+      },
+      "trial_helps_monitor_chronic_kidney_disease_inthefuture": {
+        "conceptId": "709044004",
+        "preferred_term": "Chronic kidney disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_kidney_disease"
+      },
+      "trial_helps_monitor_renal_impairment_inthefuture": {
+        "conceptId": "236423003",
+        "preferred_term": "Renal impairment",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_impairment"
+      },
+      "trial_helps_monitor_chronic_disease_of_genitourinary_system_inthefuture": {
+        "conceptId": "128290005",
+        "preferred_term": "Chronic disease of genitourinary system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease_of_genitourinary_system"
+      },
+      "trial_helps_monitor_kidney_disease_inthefuture": {
+        "conceptId": "90708001",
+        "preferred_term": "Kidney disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "kidney_disease"
+      },
+      "trial_helps_monitor_disorder_of_the_genitourinary_system_inthefuture": {
+        "conceptId": "42030000",
+        "preferred_term": "Disorder of the genitourinary system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_genitourinary_system"
+      },
+      "trial_helps_monitor_chronic_disease_inthefuture": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_chronic_renal_insufficiency_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease"
+      },
+      "trial_helps_monitor_inflammatory_disorder_inthefuture": {
+        "conceptId": "128139000",
+        "preferred_term": "Inflammatory disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_gout_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inflammatory_disorder"
+      },
+      "trial_helps_monitor_disorder_of_purine_metabolism_inthefuture": {
+        "conceptId": "32612005",
+        "preferred_term": "Disorder of purine metabolism",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_gout_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_purine_metabolism"
+      },
+      "trial_helps_monitor_disorder_of_purine_and_pyrimidine_metabolism_inthefuture": {
+        "conceptId": "238006008",
+        "preferred_term": "Disorder of purine and pyrimidine metabolism",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_gout_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_purine_and_pyrimidine_metabolism"
+      },
+      "trial_helps_monitor_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_gout_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_monitor_organic_mental_disorder_inthefuture": {
+        "conceptId": "111479008",
+        "preferred_term": "Organic mental disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_mental_disorder"
+      },
+      "trial_helps_monitor_disorder_of_brain_inthefuture": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_helps_monitor_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      },
+      "trial_helps_monitor_disorder_of_head_inthefuture": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_helps_monitor_disorder_of_the_central_nervous_system_inthefuture": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_dementia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "secondary_goal": {
+      "total_variables": 73,
+      "original_variables": 11,
+      "entailed_variables": 62
+    }
+  }
+}

@@ -1,0 +1,1535 @@
+{
+  "trial_id": "NCT00143195",
+  "original_count": 7,
+  "enriched_count": 43,
+  "variables": [
+    {
+      "entity_variable_name": "trial_uses_amlodipine_containing_product",
+      "conceptId": "108537001",
+      "preferred_term": "Amlodipine-containing product",
+      "fully_specified_name": "Product containing amlodipine (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "amlodipine_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48698004",
+          "preferred_term": "Calcium channel blocker-containing product",
+          "fully_specified_name": "Product containing calcium channel blocker (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "48698004",
+          "preferred_term": "Calcium channel blocker-containing product",
+          "fully_specified_name": "Product containing calcium channel blocker (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "conceptId": "108484003",
+      "preferred_term": "Isosorbide mononitrate-containing product",
+      "fully_specified_name": "Product containing isosorbide mononitrate (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_compares_{entity_canonical_form}",
+      "entity_canonical_form": "amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "context_role": "comparator_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_blood_test_inthefuture",
+      "conceptId": "396550006",
+      "preferred_term": "Blood test",
+      "fully_specified_name": "Blood test (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_test",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "15220000",
+          "preferred_term": "Laboratory test",
+          "fully_specified_name": "Laboratory test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "108252007",
+          "preferred_term": "Laboratory procedure",
+          "fully_specified_name": "Laboratory procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "15220000",
+          "preferred_term": "Laboratory test",
+          "fully_specified_name": "Laboratory test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "conceptId": "414795007",
+      "preferred_term": "Myocardial ischemia",
+      "fully_specified_name": "Myocardial ischemia (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "myocardial_ischemia",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301122000",
+          "preferred_term": "Myocardial lesion",
+          "fully_specified_name": "Myocardial lesion (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "733217006",
+          "preferred_term": "Injury of intrathoracic organ",
+          "fully_specified_name": "Injury of intrathoracic organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "417163006",
+          "preferred_term": "Traumatic or non-traumatic injury",
+          "fully_specified_name": "Traumatic or non-traumatic injury (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301122000",
+          "preferred_term": "Myocardial lesion",
+          "fully_specified_name": "Myocardial lesion (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "282728007",
+          "preferred_term": "Cardiovascular injury",
+          "fully_specified_name": "Cardiovascular injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "262525000",
+          "preferred_term": "Chest injury",
+          "fully_specified_name": "Chest injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "251052000",
+          "preferred_term": "Myocardial finding",
+          "fully_specified_name": "Myocardial finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128599005",
+          "preferred_term": "Structural disorder of heart",
+          "fully_specified_name": "Structural disorder of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105612003",
+          "preferred_term": "Injury of internal organ",
+          "fully_specified_name": "Injury of internal organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "86175003",
+          "preferred_term": "Injury of heart",
+          "fully_specified_name": "Injury of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "57809008",
+          "preferred_term": "Myocardial disease",
+          "fully_specified_name": "Myocardial disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48125009",
+          "preferred_term": "Injury of trunk",
+          "fully_specified_name": "Injury of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_angina_pectoris_inthefuture",
+      "conceptId": "194828000",
+      "preferred_term": "Angina pectoris",
+      "fully_specified_name": "Angina (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "angina_pectoris",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301358001",
+          "preferred_term": "Pain of cardiovascular structure",
+          "fully_specified_name": "Pain of cardiovascular structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "733217006",
+          "preferred_term": "Injury of intrathoracic organ",
+          "fully_specified_name": "Injury of intrathoracic organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "699697007",
+          "preferred_term": "Finding of sensation by site",
+          "fully_specified_name": "Finding of sensation by site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "417163006",
+          "preferred_term": "Traumatic or non-traumatic injury",
+          "fully_specified_name": "Traumatic or non-traumatic injury (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301366005",
+          "preferred_term": "Pain of truncal structure",
+          "fully_specified_name": "Pain of truncal structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301358001",
+          "preferred_term": "Pain of cardiovascular structure",
+          "fully_specified_name": "Pain of cardiovascular structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "282728007",
+          "preferred_term": "Cardiovascular injury",
+          "fully_specified_name": "Cardiovascular injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "279001004",
+          "preferred_term": "Pain finding at anatomical site",
+          "fully_specified_name": "Pain finding at anatomical site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276435006",
+          "preferred_term": "Pain / sensation finding",
+          "fully_specified_name": "Pain / sensation finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "262525000",
+          "preferred_term": "Chest injury",
+          "fully_specified_name": "Chest injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128599005",
+          "preferred_term": "Structural disorder of heart",
+          "fully_specified_name": "Structural disorder of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106147001",
+          "preferred_term": "Sensory nervous system finding",
+          "fully_specified_name": "Sensory nervous system finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105612003",
+          "preferred_term": "Injury of internal organ",
+          "fully_specified_name": "Injury of internal organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "102957003",
+          "preferred_term": "Neurological finding",
+          "fully_specified_name": "Neurological finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "86175003",
+          "preferred_term": "Injury of heart",
+          "fully_specified_name": "Injury of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48125009",
+          "preferred_term": "Injury of trunk",
+          "fully_specified_name": "Injury of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "22253000",
+          "preferred_term": "Pain",
+          "fully_specified_name": "Pain (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "congestive_heart_failure",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_antianginal_therapy_inthefuture",
+      "conceptId": "308117007",
+      "preferred_term": "Antianginal therapy",
+      "fully_specified_name": "Antianginal therapy (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "antianginal_therapy",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "309513005",
+          "preferred_term": "Cardiovascular therapy",
+          "fully_specified_name": "Cardiovascular therapy (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "309513005",
+          "preferred_term": "Cardiovascular therapy",
+          "fully_specified_name": "Cardiovascular therapy (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "243121000",
+          "preferred_term": "Medical therapy",
+          "fully_specified_name": "Medical therapy (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_amlodipine_containing_product",
+      "source_conceptId": "108537001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_calcium_channel_blocker_containing_product",
+      "conceptId": "48698004",
+      "preferred_term": "Calcium channel blocker-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "calcium_channel_blocker_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_amlodipine_containing_product",
+      "source_conceptId": "108537001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_amlodipine_containing_product",
+      "source_conceptId": "108537001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_amlodipine_containing_product",
+      "source_conceptId": "108537001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_amlodipine_containing_product",
+      "source_conceptId": "108537001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_compares_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_compares_{entity_canonical_form}",
+      "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "source_conceptId": "108484003",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_compares_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_compares_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "source_conceptId": "108484003",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_compares_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_compares_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+      "source_conceptId": "108484003",
+      "derivation_rule": "isa",
+      "context_role": "comparator_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_laboratory_test_inthefuture",
+      "conceptId": "15220000",
+      "preferred_term": "Laboratory test",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "laboratory_test",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_blood_test_inthefuture",
+      "source_conceptId": "396550006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_blood_test_inthefuture",
+      "source_conceptId": "396550006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_blood_test_inthefuture",
+      "source_conceptId": "396550006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_laboratory_procedure_inthefuture",
+      "conceptId": "108252007",
+      "preferred_term": "Laboratory procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "laboratory_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_blood_test_inthefuture",
+      "source_conceptId": "396550006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ischemic_heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_myocardial_lesion_inthefuture",
+      "conceptId": "301122000",
+      "preferred_term": "Myocardial lesion",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "myocardial_lesion",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_intrathoracic_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "traumatic_or_non_traumatic_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chest_injury_inthefuture",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chest_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "structural_disorder_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_internal_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_heart_inthefuture",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_myocardial_disease_inthefuture",
+      "conceptId": "57809008",
+      "preferred_term": "Myocardial disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "myocardial_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_trunk_inthefuture",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+      "source_conceptId": "414795007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiac_ventricle_inthefuture",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_ventricle",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiac_function_inthefuture",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_therapy_inthefuture",
+      "conceptId": "309513005",
+      "preferred_term": "Cardiovascular therapy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_therapy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_antianginal_therapy_inthefuture",
+      "source_conceptId": "308117007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_medical_therapy_inthefuture",
+      "conceptId": "243121000",
+      "preferred_term": "Medical therapy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medical_therapy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_antianginal_therapy_inthefuture",
+      "source_conceptId": "308117007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    }
+  ]
+}

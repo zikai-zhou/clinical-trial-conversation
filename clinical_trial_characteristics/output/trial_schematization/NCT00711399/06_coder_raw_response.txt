@@ -1,0 +1,69 @@
+[
+  {
+    "variable_name": "trial_helps_monitor_cough_inthefuture",
+    "template": "trial_helps_monitor_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "cough",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Cough",
+    "conceptId": "49727002",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_monitor_wheezing_inthefuture",
+    "template": "trial_helps_monitor_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "wheezing",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Wheezing",
+    "conceptId": "56018004",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_measures_change_in_respiratory_sounds_foradurationof1hour",
+    "template": "trial_measures_change_in_{biomarker_entity}_{timeframe}",
+    "slot_values": {
+      "biomarker_entity": "respiratory_sounds",
+      "timeframe": "foradurationof1hour"
+    },
+    "timeframe": "foradurationof1hour",
+    "likelihood": "",
+    "preferred_term": "Respiratory sounds",
+    "conceptId": "52653008",
+    "context_role": "endpoint"
+  },
+  {
+    "variable_name": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+    "template": "trial_has_side_effect_{entity}_{likelihood}_{timeframe}",
+    "slot_values": {
+      "entity": "skin_lesion",
+      "likelihood": "unknown",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "unknown",
+    "preferred_term": "Skin lesion",
+    "conceptId": "95324001",
+    "context_role": "adverse_effect"
+  },
+  {
+    "variable_name": "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+    "template": "trial_has_side_effect_{entity}_{likelihood}_{timeframe}",
+    "slot_values": {
+      "entity": "respiratory_distress",
+      "likelihood": "unknown",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "unknown",
+    "preferred_term": "Respiratory distress",
+    "conceptId": "271825005",
+    "context_role": "adverse_effect"
+  }
+]

@@ -1,0 +1,215 @@
+{
+  "user_type_id": "prevention_maximizer",
+  "primary_goal": [
+    {
+      "goal_type": "prevent",
+      "clinical_entity": "major adverse cardiac events",
+      "timeframe": "inthefuture5years",
+      "preference_level": 1,
+      "description": "My top priority is to prevent major adverse cardiac events such as myocardial infarction, heart failure, or cardiovascular death. As a prevention maximizer, I want to take proactive steps now to minimize my long-term risk, even if it means accepting aggressive interventions or trade-offs."
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "monitor",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "foradurationof6months",
+      "preference_level": 1,
+      "description": "My second priority is to closely monitor for signs of acute coronary syndrome recurrence or progression. Ongoing surveillance helps ensure that any new or worsening issues are detected early, supporting my long-term prevention strategy."
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "incidence",
+      "clinical_entity": "myocardial infarction",
+      "timeframe": "inthefuture1year",
+      "preference_level": 1,
+      "description": "Tracking the incidence of myocardial infarction over the next year is crucial to evaluate whether interventions are truly reducing my risk of future heart attacks."
+    },
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "low-density lipoprotein cholesterol",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "I want to see changes in LDL cholesterol as a marker of cardiovascular risk reduction, since lowering LDL is strongly linked to prevention of future cardiac events."
+    },
+    {
+      "endpoint_type": "time_to_event",
+      "clinical_entity": "major adverse cardiac events",
+      "timeframe": "inthefuture5years",
+      "preference_level": 1,
+      "description": "Measuring time to first major adverse cardiac event over five years helps me understand how long I can remain event-free with aggressive prevention."
+    },
+    {
+      "endpoint_type": "rate_of_event",
+      "clinical_entity": "hospital readmission",
+      "timeframe": "inthefuture1year",
+      "preference_level": 1,
+      "description": "I want to know the rate of hospital readmission for cardiac causes, as frequent readmissions signal poor long-term control and higher risk."
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "likelihood": "common",
+      "timeframe": "inthefuture5years",
+      "preference_level": 1,
+      "description": "Preventing myocardial infarction is a major motivator for me to join a trial, even if the benefit is only common and not very common, because the long-term impact is so significant."
+    },
+    {
+      "effect_type": "reduce",
+      "clinical_entity": "low-density lipoprotein cholesterol",
+      "likelihood": "very_common",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "A very common reduction in LDL cholesterol is attractive because it is a proven surrogate for lowering future cardiac risk."
+    },
+    {
+      "effect_type": "improve",
+      "clinical_entity": "health-related quality of life",
+      "likelihood": "common",
+      "timeframe": "inthefuture6months",
+      "preference_level": 1,
+      "description": "Improving my health-related quality of life is important, as it means that prevention efforts are not just reducing risk but also helping me feel and function better."
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "bleeding",
+      "likelihood": "common",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "While I accept some risk, common bleeding as a side effect of antiplatelet or anticoagulant therapy is concerning because it can lead to serious complications and may offset the preventive benefits."
+    },
+    {
+      "effect_type": "complication",
+      "clinical_entity": "hepatotoxicity",
+      "likelihood": "uncommon",
+      "timeframe": "foradurationof1year",
+      "preference_level": -1,
+      "description": "Uncommon hepatotoxicity from statins or other medications is a concern, but I am willing to accept this risk if the preventive benefit is substantial and monitoring is in place."
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "myalgia",
+      "likelihood": "common",
+      "timeframe": "foradurationof6months",
+      "preference_level": -1,
+      "description": "Common muscle pain from statins or other drugs is bothersome, but I would tolerate it if the long-term risk reduction is clear and manageable."
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "cardiac troponin I measurement",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I strongly prefer serial cardiac troponin I measurements to detect myocardial injury early and guide aggressive prevention."
+      },
+      {
+        "clinical_entity": "electrocardiography",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I want repeat EKGs to monitor for dynamic ischemic changes, supporting rapid risk stratification and proactive management."
+      },
+      {
+        "clinical_entity": "echocardiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 1,
+        "description": "Early echocardiography helps assess cardiac function and identify structural issues that may influence long-term risk."
+      },
+      {
+        "clinical_entity": "chest X-ray",
+        "timeframe": "now",
+        "preference_level": 0,
+        "description": "I am willing to have a chest X-ray to rule out other causes of chest pain, though my main focus is on cardiac prevention."
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "aspirin",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I actively want aspirin as antiplatelet therapy, given its strong evidence for reducing future cardiac events."
+      },
+      {
+        "clinical_entity": "atorvastatin",
+        "timeframe": "foradurationof5years",
+        "preference_level": 1,
+        "description": "I strongly prefer statin therapy for long-term LDL reduction and prevention of major adverse cardiac events."
+      },
+      {
+        "clinical_entity": "beta-adrenergic blocking agent",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I want beta-blockers if not contraindicated, as they reduce cardiac workload and lower risk of future events."
+      },
+      {
+        "clinical_entity": "anticoagulant agent",
+        "timeframe": "foradurationof6months",
+        "preference_level": 0,
+        "description": "I am willing to accept anticoagulation if ACS is confirmed, understanding the bleeding risk but prioritizing prevention."
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "coronary angiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 1,
+        "description": "I actively want coronary angiography if risk stratification suggests benefit, as it enables targeted intervention to prevent future events."
+      },
+      {
+        "clinical_entity": "percutaneous coronary intervention",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 1,
+        "description": "I prefer PCI if indicated, as it can restore blood flow and reduce risk of recurrent ischemia or infarction."
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "dietary modification",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I strongly prefer evidence-based dietary modification, such as a Mediterranean diet, to address obesity and hypertension for long-term prevention."
+      },
+      {
+        "clinical_entity": "aerobic exercise",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I actively want a structured aerobic exercise program to improve cardiovascular fitness and reduce future risk."
+      },
+      {
+        "clinical_entity": "weight loss program",
+        "timeframe": "foradurationof1year",
+        "preference_level": 1,
+        "description": "I prefer a comprehensive weight loss program to address obesity, a key modifiable risk factor for future cardiac events."
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "novel_vs_established",
+      "clinical_entity": "novel anticoagulant therapy",
+      "timeframe": "foradurationof6months",
+      "preference_level": 1,
+      "description": "I am interested in comparing novel anticoagulant therapies to established agents, as new options may offer better long-term prevention even if risks are not fully known."
+    },
+    {
+      "comparison_type": "aggressive_vs_conservative",
+      "clinical_entity": "early invasive strategy",
+      "timeframe": "foradurationof1year",
+      "preference_level": 1,
+      "description": "I prefer trials comparing aggressive early invasive strategies to conservative management, as I am willing to act aggressively to maximize long-term benefit."
+    },
+    {
+      "comparison_type": "diagnostic_strategies",
+      "clinical_entity": "coronary angiography",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "I am interested in comparing different diagnostic strategies, such as coronary angiography versus non-invasive imaging, to ensure the most effective risk stratification and prevention."
+    }
+  ],
+  "patient_id": "sigir_20141"
+}

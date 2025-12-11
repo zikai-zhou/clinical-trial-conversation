@@ -1,0 +1,121 @@
+{
+  "trial_id": "NCT01334203",
+  "schematization_version": "1.1",
+  "families": {
+    "active_intervention": {
+      "trial_uses_ranolazine": {
+        "conceptId": "420365007",
+        "preferred_term": "Ranolazine",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "ranolazine"
+      },
+      "trial_uses_sodium_channel_blocker": {
+        "conceptId": "782436006",
+        "preferred_term": "Sodium channel blocker",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sodium_channel_blocker"
+      },
+      "trial_uses_vasodilator": {
+        "conceptId": "372787008",
+        "preferred_term": "Vasodilator",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "vasodilator"
+      },
+      "trial_uses_piperazine_derivative": {
+        "conceptId": "111038004",
+        "preferred_term": "Piperazine derivative",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "piperazine_derivative"
+      },
+      "trial_uses_cellular_transport_inhibitor": {
+        "conceptId": "771357006",
+        "preferred_term": "Cellular transport inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cellular_transport_inhibitor"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_piperazine_and_or_piperazine_derivative": {
+        "conceptId": "771456001",
+        "preferred_term": "Piperazine and/or piperazine derivative",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "piperazine_and_or_piperazine_derivative"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_heterocyclic_compound": {
+        "conceptId": "116280007",
+        "preferred_term": "Heterocyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "heterocyclic_compound"
+      },
+      "trial_uses_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_ranolazine",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      }
+    }
+  },
+  "stats": {
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 1,
+      "entailed_variables": 9
+    }
+  }
+}

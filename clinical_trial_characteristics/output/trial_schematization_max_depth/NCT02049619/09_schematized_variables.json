@@ -1,0 +1,711 @@
+{
+  "trial_id": "NCT02049619",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_nausea_inthefuture": {
+        "conceptId": "422587007",
+        "preferred_term": "Nausea",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nausea"
+      },
+      "trial_helps_treat_vomiting_inthefuture": {
+        "conceptId": "422400008",
+        "preferred_term": "Vomiting",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vomiting"
+      },
+      "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture": {
+        "conceptId": "1488000",
+        "preferred_term": "Postoperative nausea and vomiting",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "postoperative_nausea_and_vomiting"
+      },
+      "trial_helps_treat_gastrointestinal_tract_finding_inthefuture": {
+        "conceptId": "386618008",
+        "preferred_term": "Gastrointestinal tract finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_nausea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "gastrointestinal_tract_finding"
+      },
+      "trial_helps_treat_digestive_system_finding_inthefuture": {
+        "conceptId": "386617003",
+        "preferred_term": "Digestive system finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_nausea_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digestive_system_finding"
+      },
+      "trial_helps_treat_disorder_of_gastrointestinal_tract_inthefuture": {
+        "conceptId": "119292006",
+        "preferred_term": "Disorder of gastrointestinal tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_gastrointestinal_tract"
+      },
+      "trial_helps_treat_disorder_of_digestive_tract_inthefuture": {
+        "conceptId": "84410009",
+        "preferred_term": "Disorder of digestive tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_digestive_tract"
+      },
+      "trial_helps_treat_disorder_of_digestive_system_inthefuture": {
+        "conceptId": "53619000",
+        "preferred_term": "Disorder of digestive system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_digestive_system"
+      },
+      "trial_helps_treat_postoperative_vomiting_inthefuture": {
+        "conceptId": "72245005",
+        "preferred_term": "Postoperative vomiting",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "postoperative_vomiting"
+      },
+      "trial_helps_treat_postoperative_nausea_inthefuture": {
+        "conceptId": "64581007",
+        "preferred_term": "Postoperative nausea",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "postoperative_nausea"
+      },
+      "trial_helps_treat_nausea_and_vomiting_inthefuture": {
+        "conceptId": "16932000",
+        "preferred_term": "Nausea and vomiting",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nausea_and_vomiting"
+      },
+      "trial_helps_treat_disorder_of_upper_gastrointestinal_tract_inthefuture": {
+        "conceptId": "119291004",
+        "preferred_term": "Disorder of upper gastrointestinal tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_upper_gastrointestinal_tract"
+      },
+      "trial_helps_treat_postoperative_complication_inthefuture": {
+        "conceptId": "385486001",
+        "preferred_term": "Postoperative complication",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "postoperative_complication"
+      },
+      "trial_helps_treat_perioperative_complication_inthefuture": {
+        "conceptId": "738668004",
+        "preferred_term": "Perioperative complication",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "perioperative_complication"
+      },
+      "trial_helps_treat_disorder_following_clinical_procedure_inthefuture": {
+        "conceptId": "312087002",
+        "preferred_term": "Disorder following clinical procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_following_clinical_procedure"
+      },
+      "trial_helps_treat_disorder_of_upper_digestive_tract_inthefuture": {
+        "conceptId": "50410009",
+        "preferred_term": "Disorder of upper digestive tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_postoperative_nausea_and_vomiting_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_upper_digestive_tract"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_nausea_inthefuture24hours": {
+        "conceptId": "422587007",
+        "preferred_term": "Nausea",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "nausea"
+      },
+      "trial_measures_incidence_of_vomiting_inthefuture24hours": {
+        "conceptId": "422400008",
+        "preferred_term": "Vomiting",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "vomiting"
+      },
+      "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours": {
+        "conceptId": "1488000",
+        "preferred_term": "Postoperative nausea and vomiting",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "postoperative_nausea_and_vomiting"
+      },
+      "trial_measures_incidence_of_pain_in_throat_inthefuture24hours": {
+        "conceptId": "162397003",
+        "preferred_term": "Pain in throat",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "pain_in_throat"
+      },
+      "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours": {
+        "conceptId": "65759007",
+        "preferred_term": "Injury of mouth",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "injury_of_mouth"
+      },
+      "trial_measures_incidence_of_gastrointestinal_tract_finding_inthefuture24hours": {
+        "conceptId": "386618008",
+        "preferred_term": "Gastrointestinal tract finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_nausea_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "gastrointestinal_tract_finding"
+      },
+      "trial_measures_incidence_of_digestive_system_finding_inthefuture24hours": {
+        "conceptId": "386617003",
+        "preferred_term": "Digestive system finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_nausea_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "digestive_system_finding"
+      },
+      "trial_measures_incidence_of_disorder_of_gastrointestinal_tract_inthefuture24hours": {
+        "conceptId": "119292006",
+        "preferred_term": "Disorder of gastrointestinal tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_gastrointestinal_tract"
+      },
+      "trial_measures_incidence_of_disorder_of_digestive_tract_inthefuture24hours": {
+        "conceptId": "84410009",
+        "preferred_term": "Disorder of digestive tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_digestive_tract"
+      },
+      "trial_measures_incidence_of_disorder_of_digestive_system_inthefuture24hours": {
+        "conceptId": "53619000",
+        "preferred_term": "Disorder of digestive system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_digestive_system"
+      },
+      "trial_measures_incidence_of_postoperative_vomiting_inthefuture24hours": {
+        "conceptId": "72245005",
+        "preferred_term": "Postoperative vomiting",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "postoperative_vomiting"
+      },
+      "trial_measures_incidence_of_postoperative_nausea_inthefuture24hours": {
+        "conceptId": "64581007",
+        "preferred_term": "Postoperative nausea",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "postoperative_nausea"
+      },
+      "trial_measures_incidence_of_nausea_and_vomiting_inthefuture24hours": {
+        "conceptId": "16932000",
+        "preferred_term": "Nausea and vomiting",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "nausea_and_vomiting"
+      },
+      "trial_measures_incidence_of_disorder_of_upper_gastrointestinal_tract_inthefuture24hours": {
+        "conceptId": "119291004",
+        "preferred_term": "Disorder of upper gastrointestinal tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_upper_gastrointestinal_tract"
+      },
+      "trial_measures_incidence_of_postoperative_complication_inthefuture24hours": {
+        "conceptId": "385486001",
+        "preferred_term": "Postoperative complication",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "postoperative_complication"
+      },
+      "trial_measures_incidence_of_perioperative_complication_inthefuture24hours": {
+        "conceptId": "738668004",
+        "preferred_term": "Perioperative complication",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "perioperative_complication"
+      },
+      "trial_measures_incidence_of_disorder_following_clinical_procedure_inthefuture24hours": {
+        "conceptId": "312087002",
+        "preferred_term": "Disorder following clinical procedure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_following_clinical_procedure"
+      },
+      "trial_measures_incidence_of_disorder_of_upper_digestive_tract_inthefuture24hours": {
+        "conceptId": "50410009",
+        "preferred_term": "Disorder of upper digestive tract",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_postoperative_nausea_and_vomiting_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_upper_digestive_tract"
+      },
+      "trial_measures_incidence_of_pain_of_respiratory_structure_inthefuture24hours": {
+        "conceptId": "301355003",
+        "preferred_term": "Pain of respiratory structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "pain_of_respiratory_structure"
+      },
+      "trial_measures_incidence_of_upper_respiratory_tract_finding_inthefuture24hours": {
+        "conceptId": "301186004",
+        "preferred_term": "Upper respiratory tract finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "upper_respiratory_tract_finding"
+      },
+      "trial_measures_incidence_of_pain_finding_at_anatomical_site_inthefuture24hours": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_measures_incidence_of_respiratory_finding_inthefuture24hours": {
+        "conceptId": "106048009",
+        "preferred_term": "Respiratory finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "respiratory_finding"
+      },
+      "trial_measures_incidence_of_ear_nose_and_throat_finding_inthefuture24hours": {
+        "conceptId": "297268004",
+        "preferred_term": "Ear, nose and throat finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "ear_nose_and_throat_finding"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_by_site_inthefuture24hours": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_incidence_of_pain_inthefuture24hours": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_pain_in_throat_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_incidence_of_gastrointestinal_and_digestive_injury_inthefuture24hours": {
+        "conceptId": "282007005",
+        "preferred_term": "Gastrointestinal and digestive injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "gastrointestinal_and_digestive_injury"
+      },
+      "trial_measures_incidence_of_disease_of_mouth_inthefuture24hours": {
+        "conceptId": "118938008",
+        "preferred_term": "Disease of mouth",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disease_of_mouth"
+      },
+      "trial_measures_incidence_of_injury_of_head_inthefuture24hours": {
+        "conceptId": "82271004",
+        "preferred_term": "Injury of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "injury_of_head"
+      },
+      "trial_measures_incidence_of_injury_of_head_and_or_neck_inthefuture24hours": {
+        "conceptId": "897601009",
+        "preferred_term": "Injury of head and/or neck",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "injury_of_head_and_or_neck"
+      },
+      "trial_measures_incidence_of_disorder_of_head_inthefuture24hours": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture24hours": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture24hours": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_injury_of_mouth_inthefuture24hours",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24hours",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_insertion_of_endotracheal_tube": {
+        "conceptId": "112798008",
+        "preferred_term": "Insertion of endotracheal tube",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "insertion_of_endotracheal_tube"
+      },
+      "trial_uses_intubation_of_respiratory_tract": {
+        "conceptId": "447996002",
+        "preferred_term": "Intubation of respiratory tract",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "intubation_of_respiratory_tract"
+      },
+      "trial_uses_insertion_of_artificial_airway": {
+        "conceptId": "426153007",
+        "preferred_term": "Insertion of artificial airway",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_of_artificial_airway"
+      },
+      "trial_uses_procedure_on_trachea": {
+        "conceptId": "118792002",
+        "preferred_term": "Procedure on trachea",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_trachea"
+      },
+      "trial_uses_respiratory_tract_procedure": {
+        "conceptId": "387662008",
+        "preferred_term": "Respiratory tract procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "respiratory_tract_procedure"
+      },
+      "trial_uses_procedure_on_organ": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_uses_intubation": {
+        "conceptId": "52765003",
+        "preferred_term": "Intubation",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "intubation"
+      },
+      "trial_uses_biomedical_equipment_procedure": {
+        "conceptId": "710955000",
+        "preferred_term": "Biomedical equipment procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "biomedical_equipment_procedure"
+      },
+      "trial_uses_insertion_of_device_into_airway": {
+        "conceptId": "397982008",
+        "preferred_term": "Insertion of device into airway",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_of_device_into_airway"
+      },
+      "trial_uses_procedure_on_tracheobronchial_tree": {
+        "conceptId": "129254006",
+        "preferred_term": "Procedure on tracheobronchial tree",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_tracheobronchial_tree"
+      },
+      "trial_uses_procedure_by_site": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_uses_procedure_on_respiratory_system": {
+        "conceptId": "118669005",
+        "preferred_term": "Procedure on respiratory system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_respiratory_system"
+      },
+      "trial_uses_procedure_on_lower_respiratory_tract": {
+        "conceptId": "118671005",
+        "preferred_term": "Procedure on lower respiratory tract",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_lower_respiratory_tract"
+      },
+      "trial_uses_insertion_procedure": {
+        "conceptId": "782901001",
+        "preferred_term": "Insertion procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_procedure"
+      },
+      "trial_uses_airway_procedure": {
+        "conceptId": "232663008",
+        "preferred_term": "Airway procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "airway_procedure"
+      },
+      "trial_uses_insertion_of_tube": {
+        "conceptId": "1263464003",
+        "preferred_term": "Insertion of tube",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_endotracheal_tube",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_of_tube"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 16,
+      "original_variables": 2,
+      "entailed_variables": 14
+    },
+    "endpoint": {
+      "total_variables": 32,
+      "original_variables": 4,
+      "entailed_variables": 28
+    },
+    "active_intervention": {
+      "total_variables": 16,
+      "original_variables": 1,
+      "entailed_variables": 15
+    }
+  }
+}

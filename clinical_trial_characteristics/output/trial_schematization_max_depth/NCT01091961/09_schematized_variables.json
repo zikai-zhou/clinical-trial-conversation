@@ -1,0 +1,236 @@
+{
+  "trial_id": "NCT01091961",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_preoperative_care_inthefuture": {
+        "conceptId": "133898004",
+        "preferred_term": "Preoperative care",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "preoperative_care"
+      },
+      "trial_helps_monitor_optional_surgery_inthefuture": {
+        "conceptId": "274075007",
+        "preferred_term": "Optional surgery",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "optional_surgery"
+      },
+      "trial_helps_monitor_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_optional_surgery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_helps_monitor_perioperative_care_inthefuture": {
+        "conceptId": "133897009",
+        "preferred_term": "Perioperative care",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_preoperative_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "perioperative_care"
+      },
+      "trial_helps_monitor_surgery_care_inthefuture": {
+        "conceptId": "736770009",
+        "preferred_term": "Surgery care",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_preoperative_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgery_care"
+      },
+      "trial_helps_monitor_care_of_patient_states_inthefuture": {
+        "conceptId": "225355000",
+        "preferred_term": "Care of patient states",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_preoperative_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_of_patient_states"
+      },
+      "trial_helps_monitor_care_regime_inthefuture": {
+        "conceptId": "225365006",
+        "preferred_term": "Care regime",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_preoperative_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "care_regime"
+      },
+      "trial_helps_monitor_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_optional_surgery_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_adverse_incident_outcome_inthefuture30days": {
+        "conceptId": "405533003",
+        "preferred_term": "Adverse incident outcome",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "adverse_incident_outcome"
+      },
+      "trial_measures_incidence_of_hypertensive_disorder_inthefuture30days": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture30days": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hypertensive_disorder_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture30days": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hypertensive_disorder_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product": {
+        "conceptId": "41549009",
+        "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist_containing_product": {
+        "conceptId": "96308008",
+        "preferred_term": "Angiotensin II receptor antagonist-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_peptide_hydrolase_inhibitor_containing_product": {
+        "conceptId": "422745008",
+        "preferred_term": "Peptide hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_hydrolase_inhibitor_containing_product": {
+        "conceptId": "427395002",
+        "preferred_term": "Hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrolase_inhibitor_containing_product"
+      },
+      "trial_uses_enzyme_inhibitor_containing_product": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_hormone_receptor_antagonist_containing_product": {
+        "conceptId": "327298003",
+        "preferred_term": "Hormone receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone_receptor_antagonist_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    },
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 2,
+      "entailed_variables": 2
+    },
+    "active_intervention": {
+      "total_variables": 9,
+      "original_variables": 3,
+      "entailed_variables": 6
+    }
+  }
+}

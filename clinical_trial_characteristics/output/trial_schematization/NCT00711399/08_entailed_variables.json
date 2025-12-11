@@ -1,0 +1,257 @@
+{
+  "trial_id": "NCT00711399",
+  "original_variables": [
+    "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+    "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+    "trial_helps_monitor_cough_inthefuture",
+    "trial_helps_monitor_wheezing_inthefuture",
+    "trial_measures_change_in_respiratory_sounds_foradurationof1hour"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_monitor_finding_of_respiratory_function_inthefuture",
+      "base_name": "trial_helps_monitor_finding_of_respiratory_function",
+      "conceptId": "365852007",
+      "preferred_term": "Finding of respiratory function",
+      "source_variable": "trial_helps_monitor_cough_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_of_respiration_inthefuture",
+      "base_name": "trial_helps_monitor_finding_of_respiration",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "source_variable": "trial_helps_monitor_cough_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_functional_finding_inthefuture",
+      "base_name": "trial_helps_monitor_functional_finding",
+      "conceptId": "118228005",
+      "preferred_term": "Functional finding",
+      "source_variable": "trial_helps_monitor_cough_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_respiratory_finding_inthefuture",
+      "base_name": "trial_helps_monitor_respiratory_finding",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "source_variable": "trial_helps_monitor_cough_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_of_sound_of_breathing_inthefuture",
+      "base_name": "trial_helps_monitor_finding_of_sound_of_breathing",
+      "conceptId": "301285005",
+      "preferred_term": "Finding of sound of breathing",
+      "source_variable": "trial_helps_monitor_wheezing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_related_to_respiratory_sounds_inthefuture",
+      "base_name": "trial_helps_monitor_finding_related_to_respiratory_sounds",
+      "conceptId": "106051002",
+      "preferred_term": "Finding related to respiratory sounds",
+      "source_variable": "trial_helps_monitor_wheezing_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_chest_auscultation_feature_foradurationof1hour",
+      "base_name": "trial_measures_change_in_chest_auscultation_feature_foradurationof1hour",
+      "conceptId": "364060002",
+      "preferred_term": "Chest auscultation feature",
+      "source_variable": "trial_measures_change_in_respiratory_sounds_foradurationof1hour",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_measures_change_in_respiratory_characteristics_of_chest_foradurationof1hour",
+      "base_name": "trial_measures_change_in_respiratory_characteristics_of_chest_foradurationof1hour",
+      "conceptId": "364055001",
+      "preferred_term": "Respiratory characteristics of chest",
+      "source_variable": "trial_measures_change_in_respiratory_sounds_foradurationof1hour",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_measures_change_in_respiratory_observable_foradurationof1hour",
+      "base_name": "trial_measures_change_in_respiratory_observable_foradurationof1hour",
+      "conceptId": "364048003",
+      "preferred_term": "Respiratory observable",
+      "source_variable": "trial_measures_change_in_respiratory_sounds_foradurationof1hour",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_measures_change_in_clinical_history_examination_observable_foradurationof1hour",
+      "base_name": "trial_measures_change_in_clinical_history_examination_observable_foradurationof1hour",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_change_in_respiratory_sounds_foradurationof1hour",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_has_side_effect_lesion_of_skin_and_or_skin_associated_mucous_membrane_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_lesion_of_skin_and_or_skin_associated_mucous_membrane_{likelihood}",
+      "conceptId": "714974000",
+      "preferred_term": "Lesion of skin and/or skin-associated mucous membrane",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_lesion_of_soft_tissue_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_lesion_of_soft_tissue_{likelihood}",
+      "conceptId": "239953001",
+      "preferred_term": "Lesion of soft tissue",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_disorder_of_skin_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_disorder_of_skin_{likelihood}",
+      "conceptId": "95320005",
+      "preferred_term": "Disorder of skin",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_disorder_of_body_system_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_disorder_of_body_system_{likelihood}",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_skin_or_mucosa_lesion_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_skin_or_mucosa_lesion_{likelihood}",
+      "conceptId": "247440002",
+      "preferred_term": "Skin or mucosa lesion",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_disorder_of_integument_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_disorder_of_integument_{likelihood}",
+      "conceptId": "128598002",
+      "preferred_term": "Disorder of integument",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_disorder_of_skin_and_or_subcutaneous_tissue_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_disorder_of_skin_and_or_subcutaneous_tissue_{likelihood}",
+      "conceptId": "80659006",
+      "preferred_term": "Disorder of skin and/or subcutaneous tissue",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_disease_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_disease_{likelihood}",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_disorder_of_soft_tissue_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_disorder_of_soft_tissue_{likelihood}",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_has_side_effect_skin_lesion_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_difficulty_breathing_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_difficulty_breathing_{likelihood}",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "source_variable": "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_distress_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_distress_{likelihood}",
+      "conceptId": "69328002",
+      "preferred_term": "Distress",
+      "source_variable": "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_ease_of_respiration_finding_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_ease_of_respiration_finding_{likelihood}",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "source_variable": "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_finding_of_respiration_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_finding_of_respiration_{likelihood}",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "source_variable": "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_has_side_effect_respiratory_finding_{likelihood}_inthefuture",
+      "base_name": "trial_has_side_effect_respiratory_finding_{likelihood}",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "source_variable": "trial_has_side_effect_respiratory_distress_unknown_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 5,
+    "entailed_count": 24,
+    "total_count": 29
+  }
+}

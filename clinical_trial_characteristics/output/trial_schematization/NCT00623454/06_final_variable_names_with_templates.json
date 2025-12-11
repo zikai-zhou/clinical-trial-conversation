@@ -1,0 +1,50 @@
+{
+  "original_text": "{\"id\": \"NCT00623454\", \"title\": \"Non Cardiac Chest Pain and Benign Palpitations\", \"summary\": \"All Patients between 18 and 65 years are asked 6 month after investigation for chest pain or palpitation at Cardiological Out-patient Clinic, Molde Hospital, about if they still have symptoms of chest pain or palpitation. If they still have some of the symptoms they are invited to participate in a coping course to learn a better way to deal with their symptoms.\\n\\nThe coping course consist of three sessions of cognitive behaviour therapy.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* investigated for chest pain or palpitation 6 month ago at Cardiological Out-patient Clinic, Molde Hospital\\n* suffer of chest pain or palpitations\\n\\nExclusion Criteria:\\n\\n* do not speak norwegian properly\\n* mentally retarded\\n* psychosis last 6 month\\n* current alcohol or drug misuse\", \"conditions\": [\"Anxiety/Depression in Cardiological Unit\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"TREATMENT\", \"status\": \"COMPLETED\", \"sponsor_name\": \"Norwegian University of Science and Technology\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Cardiological Out-patient Clinic\", \"city\": \"Molde\", \"state\": \"Molde\", \"zip\": \"6400\", \"country\": \"Norway\", \"geoPoint\": {\"lat\": 62.73752, \"lon\": 7.15912}}], \"phases\": [\"PHASE4\"], \"enrollment\": 40, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Body sensation questionnaire (BSQ)\", \"timeFrame\": \"end of treatment, after 3 month and after 12 month\"}, {\"measure\": \"Beck Depression Inventory (BDI)\", \"timeFrame\": \"end of treatment, after 3 and 12 months\"}]}, \"intervention_types\": [\"BEHAVIORAL\"], \"risk\": \"LOW\", \"interventions\": [{\"type\": \"BEHAVIORAL\", \"name\": \"Cognitive behaviour therapy\", \"description\": \"Three hours with cognitive therapy focusing on the chest pain and palpitations.\"}]}",
+  "coded_variables": {
+    "trial_helps_treat_non_cardiac_chest_pain_inthefuture": {
+      "conceptId": "274668005",
+      "preferred_term": "Non-cardiac chest pain",
+      "fully_specified_name": "Non-cardiac chest pain (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "Non Cardiac Chest Pain",
+      "entity_name": "Non Cardiac Chest Pain",
+      "type": "Clinical finding",
+      "offset": [
+        32,
+        54
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "non_cardiac_chest_pain"
+      },
+      "entity_canonical_form": "non_cardiac_chest_pain",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_palpitations_inthefuture": {
+      "conceptId": "80313002",
+      "preferred_term": "Palpitations",
+      "fully_specified_name": "Palpitations (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "palpitations",
+      "entity_name": "palpitations",
+      "type": "Clinical finding",
+      "offset": [
+        66,
+        78
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "palpitations"
+      },
+      "entity_canonical_form": "palpitations",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 2
+  }
+}

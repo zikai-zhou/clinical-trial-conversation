@@ -1,0 +1,652 @@
+[
+  {
+    "extracted_span": "Grand Autohemo-Therapy With Oxygen-ozone",
+    "entity_name": "Grand Autohemo-Therapy With Oxygen-ozone",
+    "offset": [32, 72],
+    "decision": "KEEP",
+    "preferred_term": "Ozone therapy",
+    "synonyms": ["Ozone therapy", "Ozone therapy (regime/therapy)"],
+    "definition": null,
+    "why": "The extracted span refers to a therapy involving oxygen-ozone, which matches the concept of ozone therapy as a regime/therapy. The SNOMED concept type is appropriate."
+  },
+  {
+    "extracted_span": "autohemotherapy",
+    "entity_name": "autohemotherapy",
+    "offset": [194, 209],
+    "decision": "KEEP",
+    "preferred_term": "Autotransfusion",
+    "synonyms": ["ABT - Autologous blood transfusion", "Abt - autologous blood transfusion", "Autologous blood transfusion", "Autotransfusion", "Autotransfusion (procedure)"],
+    "definition": "Reinfusion of blood or blood products derived from the patient's own circulation. (Dorland, 27th ed)",
+    "why": "Autohemotherapy is a procedure where a patient's own blood is treated and reinfused, which matches the SNOMED concept of autotransfusion. The concept type is appropriate."
+  },
+  {
+    "extracted_span": "oxygen-ozone",
+    "entity_name": "oxygen-ozone",
+    "offset": [60, 72],
+    "decision": "REJECT",
+    "preferred_term": "Ozone therapy",
+    "synonyms": ["Ozone therapy", "Ozone therapy (regime/therapy)"],
+    "definition": null,
+    "why": "The extracted span 'oxygen-ozone' refers to the substances used, not the therapy itself. The SNOMED concept is a regime/therapy, not a substance, so the type does not match."
+  },
+  {
+    "extracted_span": "oxygen-ozone",
+    "entity_name": "oxygen-ozone",
+    "offset": [215, 227],
+    "decision": "REJECT",
+    "preferred_term": "Ozone therapy",
+    "synonyms": ["Ozone therapy", "Ozone therapy (regime/therapy)"],
+    "definition": null,
+    "why": "At this offset, 'oxygen-ozone' refers to the substances used in the therapy, not the therapy itself. The SNOMED concept is a regime/therapy, so the type does not match."
+  },
+  {
+    "extracted_span": "oxygen-ozone",
+    "entity_name": "oxygen-ozone",
+    "offset": [2404, 2416],
+    "decision": "REJECT",
+    "preferred_term": "Ozone therapy",
+    "synonyms": ["Ozone therapy", "Ozone therapy (regime/therapy)"],
+    "definition": null,
+    "why": "Here, 'oxygen-ozone' refers to the substances administered, not the therapy as a whole. The SNOMED concept is a therapy, so the type does not match."
+  },
+  {
+    "extracted_span": "hyperbaric ozone therapy",
+    "entity_name": "hyperbaric ozone therapy",
+    "offset": [229, 253],
+    "decision": "KEEP",
+    "preferred_term": "Ozone therapy",
+    "synonyms": ["Ozone therapy", "Ozone therapy (regime/therapy)"],
+    "definition": null,
+    "why": "Hyperbaric ozone therapy is a specific form of ozone therapy. The SNOMED concept covers this meaning, and the type is appropriate."
+  },
+  {
+    "extracted_span": "mean blood pressure",
+    "entity_name": "mean blood pressure",
+    "offset": [373, 392],
+    "decision": "KEEP",
+    "preferred_term": "Mean blood pressure",
+    "synonyms": ["MAP - Mean arterial pressure", "MBP - Mean blood pressure", "MBP - mean blood pressure", "Mean blood pressure", "Mean blood pressure (observable entity)"],
+    "definition": "Průměrný arteriální tlak během jednoho srdečního cyklu. Lze jej odhadnout jako diastolický krevní tlak plus jednu třetinu rozdílu diastolického a systolického krevního tlaku.",
+    "why": "The extracted span refers to the mean blood pressure, which matches the SNOMED concept exactly. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [378, 392],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [706, 720],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [2199, 2213],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [2292, 2306],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [2332, 2346],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [2476, 2490],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood pressure",
+    "entity_name": "blood pressure",
+    "offset": [2538, 2552],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure",
+    "synonyms": ["BP - Blood pressure", "Blood pressure", "Blood pressure (observable entity)"],
+    "definition": "PRESSURE of the BLOOD on the ARTERIES and other BLOOD VESSELS.",
+    "why": "The extracted span refers to blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "immune system",
+    "entity_name": "immune system",
+    "offset": [457, 470],
+    "decision": "REJECT",
+    "preferred_term": "Immune response",
+    "synonyms": ["Immune response", "Immune response (function)", "Immune response, function", "Immune response, function (observable entity)"],
+    "definition": "Nonsusceptibility to the invasive or pathogenic effects of foreign microorganisms or to the toxic effect of antigenic substances.",
+    "why": "The extracted span refers to the immune system as an anatomical/physiological system, not the immune response as a function. The SNOMED concept type does not match."
+  },
+  {
+    "extracted_span": "sleep quality",
+    "entity_name": "sleep quality",
+    "offset": [495, 508],
+    "decision": "KEEP",
+    "preferred_term": "Quality of sleep",
+    "synonyms": ["Quality of sleep", "Quality of sleep (finding)", "Quality of sleep (observable entity)"],
+    "definition": "Satisfaction with the sleep experience, integrating aspects of sleep initiation, sleep maintenance, sleep quantity, and refreshment upon awakening.",
+    "why": "The extracted span refers to the quality of sleep, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood levels",
+    "entity_name": "blood levels",
+    "offset": [655, 667],
+    "decision": "KEEP",
+    "preferred_term": "Finding of blood substance level",
+    "synonyms": ["Finding of blood substance level", "Finding of blood substance level (finding)"],
+    "definition": null,
+    "why": "The extracted span refers to levels of substances in the blood, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "pre-medication to lower blood pressure",
+    "entity_name": "pre-medication to lower blood pressure",
+    "offset": [682, 720],
+    "decision": "KEEP",
+    "preferred_term": "Hypotensive therapy",
+    "synonyms": ["Hypotensive therapy", "Hypotensive therapy (procedure)"],
+    "definition": "The treatment of hypertension via pharmacologic intervention, managing one's lifestyle (diet modification and exercise), or surgery.",
+    "why": "The extracted span refers to therapy to lower blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "derailed diabetes",
+    "entity_name": "diabetes",
+    "offset": [835, 852],
+    "decision": "KEEP",
+    "preferred_term": "Diabetes mellitus",
+    "synonyms": ["DM - Diabetes mellitus", "Diabetes mellitus", "Diabetes mellitus (disorder)"],
+    "definition": "A heterogeneous group of disorders characterized by HYPERGLYCEMIA and GLUCOSE INTOLERANCE.",
+    "why": "The extracted span refers to diabetes mellitus, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "renal impairment",
+    "entity_name": "renal impairment",
+    "offset": [856, 872],
+    "decision": "KEEP",
+    "preferred_term": "Renal impairment",
+    "synonyms": ["Impaired renal function", "Renal dysfunction", "Renal impairment", "Renal impairment (disorder)"],
+    "definition": "Conditions in which the KIDNEYS perform below the normal level in the ability to remove wastes, concentrate URINE, and maintain ELECTROLYTE BALANCE; BLOOD PRESSURE; and CALCIUM metabolism. Renal insufficiency can be classified by the degree of kidney damage (as measured by the level of PROTEINURIA) and reduction in GLOMERULAR FILTRATION RATE.",
+    "why": "The extracted span refers to renal impairment, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "renal creatinine clear",
+    "entity_name": "renal creatinine clear",
+    "offset": [875, 897],
+    "decision": "KEEP",
+    "preferred_term": "Creatinine renal clearance",
+    "synonyms": ["Creatinine renal clearance", "Creatinine renal clearance (function)", "Creatinine renal clearance, function", "Creatinine renal clearance, function (observable entity)"],
+    "definition": null,
+    "why": "The extracted span refers to creatinine clearance by the kidneys, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Non - austherapierte cancer",
+    "entity_name": "cancer",
+    "offset": [910, 937],
+    "decision": "KEEP",
+    "preferred_term": "Malignant neoplastic disease",
+    "synonyms": ["CA - Cancer", "Cancer", "Malignant neoplasm", "Malignant neoplastic disease", "Malignant neoplastic disease (disorder)", "Malignant tumor", "Malignant tumor (disorder)", "Malignant tumour"],
+    "definition": "A neoplasm composed of atypical neoplastic, often pleomorphic cells that invade other tissues. Malignant neoplasms often metastasize to distant anatomic sites and may recur after excision. The most common malignant neoplasms are carcinomas, Hodgkin and non-Hodgkin lymphomas, leukemias, melanomas, and sarcomas.",
+    "why": "The extracted span refers to cancer, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "tumor",
+    "entity_name": "tumor",
+    "offset": [940, 945],
+    "decision": "KEEP",
+    "preferred_term": "Neoplastic disease",
+    "synonyms": ["NG - Neoplastic growth", "NG - New growth", "Neoplasia", "Neoplasm", "Neoplastic disease", "Neoplastic disease (disorder)", "Neoplastic growth", "Neoplastic syndrome", "New growth"],
+    "definition": "A broad classification for disorders in which the development of neoplasms typically occur in association with a characteristic set of signs or symptoms. These disorders may be inherited or acquired.",
+    "why": "The extracted span refers to tumor, which matches the SNOMED concept of neoplastic disease. The type is appropriate."
+  },
+  {
+    "extracted_span": "Non - adjusted thyroid dysfunction",
+    "entity_name": "thyroid dysfunction",
+    "offset": [958, 992],
+    "decision": "KEEP",
+    "preferred_term": "Thyroid dysfunction",
+    "synonyms": ["Thyroid dysfunction", "Thyroid dysfunction (disorder)"],
+    "definition": null,
+    "why": "The extracted span refers to thyroid dysfunction, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "BMI",
+    "entity_name": "BMI",
+    "offset": [996, 999],
+    "decision": "KEEP",
+    "preferred_term": "Body mass index",
+    "synonyms": ["BMI - Body mass index", "Body mass index", "Body mass index (observable entity)", "Quetelet index", "Weight: body mass"],
+    "definition": "An indicator of body density as determined by the relationship of BODY WEIGHT to BODY HEIGHT. BMI=weight (kg)/height squared (m2). BMI correlates with body fat (ADIPOSE TISSUE). Their relationship varies with age and gender. For adults, BMI falls into these categories: below 18.5 (underweight); 18.5-24.9 (normal); 25.0-29.9 (overweight); 30.0 and above (obese). (National Center for Health Statistics, Centers for Disease Control and Prevention)",
+    "why": "The extracted span refers to BMI, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "LVEF",
+    "entity_name": "LVEF",
+    "offset": [1009, 1013],
+    "decision": "KEEP",
+    "preferred_term": "Left ventricular ejection fraction",
+    "synonyms": ["LVEF - Left ventricular ejection fraction", "Left ventricular ejection fraction", "Left ventricular ejection fraction (observable entity)"],
+    "definition": "The fraction of the left ventricular end diastolic volume ejected with each beat. The left ventricular ejection fraction is equal to the left ventricular stroke volume divided by the left ventricular end diastolic volume.",
+    "why": "The extracted span refers to LVEF, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "ABI - measurement",
+    "entity_name": "ABI - measurement",
+    "offset": [1057, 1074],
+    "decision": "KEEP",
+    "preferred_term": "Ankle brachial pressure index",
+    "synonyms": ["ABPI - Ankle brachial pressure index", "Ankle brachial pressure index", "Ankle brachial pressure index (procedure)", "Ankle brachial pressure index - ABPI", "Ankle brachial pressure index - ABPI (procedure)"],
+    "definition": null,
+    "why": "The extracted span refers to ABI measurement, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "regurgitation",
+    "entity_name": "regurgitation",
+    "offset": [1093, 1106],
+    "decision": "REJECT",
+    "preferred_term": "Regurgitates after swallowing",
+    "synonyms": ["Regurgitates after swallowing", "Regurgitates after swallowing (finding)", "Regurgitates feed", "Regurgitation"],
+    "definition": null,
+    "why": "In this context, 'regurgitation' refers to cardiac valve regurgitation, not gastrointestinal regurgitation after swallowing. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "abdominal aneurysm",
+    "entity_name": "abdominal aneurysm",
+    "offset": [1122, 1140],
+    "decision": "KEEP",
+    "preferred_term": "Abdominal aortic aneurysm",
+    "synonyms": ["AAA - Abdominal aortic aneurysm", "Abdominal aortic aneurysm", "Abdominal aortic aneurysm (disorder)"],
+    "definition": "An abnormal balloon- or sac-like dilatation in the wall of the ABDOMINAL AORTA which gives rise to the visceral, the parietal, and the terminal (iliac) branches below the aortic hiatus at the diaphragm.",
+    "why": "The extracted span refers to abdominal aneurysm, which matches the SNOMED concept of abdominal aortic aneurysm. The type is appropriate."
+  },
+  {
+    "extracted_span": "infections",
+    "entity_name": "infections",
+    "offset": [1144, 1154],
+    "decision": "KEEP",
+    "preferred_term": "Infectious disease",
+    "synonyms": ["Disease due to infection", "Disorder due to infection", "Infection", "Infectious disease", "Infectious disease (disorder)", "Infective disorder"],
+    "definition": "An illness caused by an infectious agent or its toxins that occurs through the direct or indirect transmission of the infectious agent or its products from an infected individual or via an animal, vector or the inanimate environment to a susceptible animal or human host.",
+    "why": "The extracted span refers to infections, which matches the SNOMED concept of infectious disease. The type is appropriate."
+  },
+  {
+    "extracted_span": "infections",
+    "entity_name": "infections",
+    "offset": [1172, 1182],
+    "decision": "KEEP",
+    "preferred_term": "Infectious disease",
+    "synonyms": ["Disease due to infection", "Disorder due to infection", "Infection", "Infectious disease", "Infectious disease (disorder)", "Infective disorder"],
+    "definition": "An illness caused by an infectious agent or its toxins that occurs through the direct or indirect transmission of the infectious agent or its products from an infected individual or via an animal, vector or the inanimate environment to a susceptible animal or human host.",
+    "why": "The extracted span refers to infections, which matches the SNOMED concept of infectious disease. The type is appropriate."
+  },
+  {
+    "extracted_span": "acute febrile infections",
+    "entity_name": "acute febrile infections",
+    "offset": [1158, 1182],
+    "decision": "KEEP",
+    "preferred_term": "Acute infectious disease",
+    "synonyms": ["Acute infection", "Acute infectious disease", "Acute infectious disease (disorder)"],
+    "definition": null,
+    "why": "The extracted span refers to acute febrile infections, which matches the SNOMED concept of acute infectious disease. The type is appropriate."
+  },
+  {
+    "extracted_span": "COPD",
+    "entity_name": "COPD",
+    "offset": [1221, 1225],
+    "decision": "KEEP",
+    "preferred_term": "Chronic obstructive pulmonary disease",
+    "synonyms": ["CAFL - Chronic airflow limitation", "CAL - Chronic airflow limitation", "CAO - Chronic airflow obstruction", "COAD - Chronic obstructive airways disease", "COLD", "COLD - Chronic obstructive lung disease", "COPD", "COPD - Chronic obstructive pulmonary disease", "Chronic airflow limitation", "Chronic airflow obstruction", "Chronic airway disease", "Chronic airway obstruction", "Chronic irreversible airway obstruction", "Chronic obstructive airway disease", "Chronic obstructive lung disease", "Chronic obstructive lung disease (disorder)", "Chronic obstructive pulmonary disease", "Chronic obstructive pulmonary disease (disorder)"],
+    "definition": "A disease of chronic diffuse irreversible airflow obstruction. Subcategories of COPD include CHRONIC BRONCHITIS and PULMONARY EMPHYSEMA.",
+    "why": "The extracted span refers to COPD, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "asthma",
+    "entity_name": "asthma",
+    "offset": [1230, 1236],
+    "decision": "KEEP",
+    "preferred_term": "Asthma",
+    "synonyms": ["Airway hyperreactivity", "Asthma", "Asthma (disorder)", "Asthmatic", "BHR - Bronchial hyperreactivity", "Bronchial asthma", "Bronchial hyperreactivity", "Bronchial hyperresponsiveness", "Bronchial hypersensitivity", "Hyperreactive airway disease"],
+    "definition": "Tendency of the smooth muscle of the tracheobronchial tree to contract more intensely in response to a given stimulus than it does in the response seen in normal individuals. This condition is present in virtually all symptomatic patients with asthma. The most prominent manifestation of this smooth muscle contraction is a decrease in airway caliber that can be readily measured in the pulmonary function laboratory.",
+    "why": "The extracted span refers to asthma, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "dyspnea NYHA",
+    "entity_name": "dyspnea",
+    "offset": [1253, 1265],
+    "decision": "KEEP",
+    "preferred_term": "Dyspnea",
+    "synonyms": ["Breathless", "Breathlessness", "Dyspnea", "Dyspnea (finding)", "Dyspnoea", "SOB - Shortness of breath", "Shortness of breath"],
+    "definition": "Difficult or labored breathing.",
+    "why": "The extracted span refers to dyspnea, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "z.n. Stroke",
+    "entity_name": "Stroke",
+    "offset": [1283, 1294],
+    "decision": "KEEP",
+    "preferred_term": "Cerebrovascular accident",
+    "synonyms": ["CVA - Cerebrovascular accident", "Cerebrovascular accident", "Cerebrovascular accident (disorder)", "Stroke"],
+    "definition": "A group of pathological conditions characterized by sudden, non-convulsive loss of neurological function due to BRAIN ISCHEMIA or INTRACRANIAL HEMORRHAGES. Stroke is classified by the type of tissue NECROSIS, such as the anatomic location, vasculature involved, etiology, age of the affected individual, and hemorrhagic vs. non-hemorrhagic nature. (From Adams et al., Principles of Neurology, 6th ed, pp777-810)",
+    "why": "The extracted span refers to stroke, which matches the SNOMED concept of cerebrovascular accident. The type is appropriate."
+  },
+  {
+    "extracted_span": "Acute liver failure",
+    "entity_name": "liver failure",
+    "offset": [1320, 1339],
+    "decision": "KEEP",
+    "preferred_term": "Hepatic failure",
+    "synonyms": ["Hepatic failure", "Hepatic failure (disorder)", "Hepatic insufficiency", "Liver decompensation", "Liver failure", "Liver function failure"],
+    "definition": "Conditions in which the LIVER functions fall below the normal ranges. Severe hepatic insufficiency may cause LIVER FAILURE or DEATH. Treatment may include LIVER TRANSPLANTATION.",
+    "why": "The extracted span refers to liver failure, which matches the SNOMED concept of hepatic failure. The type is appropriate."
+  },
+  {
+    "extracted_span": "Acute Apoplexy",
+    "entity_name": "apoplexy",
+    "offset": [1343, 1357],
+    "decision": "KEEP",
+    "preferred_term": "Cerebrovascular accident",
+    "synonyms": [],
+    "definition": "",
+    "why": "In this context, 'apoplexy' refers to acute stroke, which matches the SNOMED concept of cerebrovascular accident. The type is appropriate."
+  },
+  {
+    "extracted_span": "Severe poisoning",
+    "entity_name": "poisoning",
+    "offset": [1361, 1377],
+    "decision": "KEEP",
+    "preferred_term": "Poisoning",
+    "synonyms": ["Intoxication", "Poisoning", "Poisoning (disorder)", "Poisoning by", "Poisoning syndrome", "Toxic effect", "Toxic effect of", "Toxicity", "Toxicosis"],
+    "definition": "The finding of bodily harm due to the poisonous effects of something.",
+    "why": "The extracted span refers to poisoning, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "drug addiction",
+    "entity_name": "drug addiction",
+    "offset": [1381, 1395],
+    "decision": "KEEP",
+    "preferred_term": "Psychoactive substance dependence",
+    "synonyms": ["Dependence syndrome", "Drug dependence", "Psychoactive substance dependence", "Psychoactive substance dependence (disorder)", "Substance dependence"],
+    "definition": "Drug dependence - replaced the term \"drug addiction\" and is defined as a state, psychic and sometimes also physical, resulting from the interaction between a living organism and a drug, characterized by behavioral and other responses that always include a compulsion to take the drug on a continuous or periodic basis in order to experience its psychic effects, and sometimes to avoid the discomfort of its absence. Tolerance may or may not be present. A person may be dependent on more than one drug.",
+    "why": "The extracted span refers to drug addiction, which matches the SNOMED concept of psychoactive substance dependence. The type is appropriate."
+  },
+  {
+    "extracted_span": "hyperthyroidism",
+    "entity_name": "hyperthyroidism",
+    "offset": [1399, 1414],
+    "decision": "KEEP",
+    "preferred_term": "Hyperthyroidism",
+    "synonyms": ["Hyperthyroidism", "Hyperthyroidism (disorder)"],
+    "definition": "Hypersecretion of THYROID HORMONES from the THYROID GLAND. Elevated levels of thyroid hormones increase BASAL METABOLIC RATE.",
+    "why": "The extracted span refers to hyperthyroidism, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Hypotension",
+    "entity_name": "Hypotension",
+    "offset": [1418, 1429],
+    "decision": "KEEP",
+    "preferred_term": "Low blood pressure",
+    "synonyms": ["Arterial hypotension", "Hypopiesis", "Hypotension", "Low blood pressure", "Low blood pressure (disorder)"],
+    "definition": "Abnormally low BLOOD PRESSURE that can result in inadequate blood flow to the brain and other vital organs. Common symptom is DIZZINESS but greater negative impacts on the body occur when there is prolonged depravation of oxygen and nutrients.",
+    "why": "The extracted span refers to hypotension, which matches the SNOMED concept of low blood pressure. The type is appropriate."
+  },
+  {
+    "extracted_span": "hypocalcemia",
+    "entity_name": "hypocalcemia",
+    "offset": [1433, 1445],
+    "decision": "KEEP",
+    "preferred_term": "Hypocalcemia",
+    "synonyms": ["Calcium deficiency disease", "Hypocalcaemia", "Hypocalcaemia syndrome", "Hypocalcemia", "Hypocalcemia (disorder)", "Hypocalcemia syndrome"],
+    "definition": "Reduction of the blood calcium below normal. Manifestations include hyperactive deep tendon reflexes, Chvostek's sign, muscle and abdominal cramps, and carpopedal spasm. (Dorland, 27th ed)",
+    "why": "The extracted span refers to hypocalcemia, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "hypoglycemia",
+    "entity_name": "hypoglycemia",
+    "offset": [1449, 1461],
+    "decision": "KEEP",
+    "preferred_term": "Hypoglycemia",
+    "synonyms": ["Hypoglycaemia", "Hypoglycemia", "Hypoglycemia (disorder)"],
+    "definition": "A syndrome of abnormally low BLOOD GLUCOSE level. Clinical hypoglycemia has diverse etiologies. Severe hypoglycemia eventually lead to glucose deprivation of the CENTRAL NERVOUS SYSTEM resulting in HUNGER; SWEATING; PARESTHESIA; impaired mental function; SEIZURES; COMA; and even DEATH.",
+    "why": "The extracted span refers to hypoglycemia, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "pregnancy",
+    "entity_name": "pregnancy",
+    "offset": [1482, 1491],
+    "decision": "KEEP",
+    "preferred_term": "Pregnancy",
+    "synonyms": ["Gestation", "Patient currently pregnant", "Patient currently pregnant (finding)", "Pregnancy", "Pregnancy (finding)", "Pregnancy confirmed", "Pregnancy not delivered", "Pregnant", "Pregnant (finding)"],
+    "definition": "The status during which female mammals carry their developing young (EMBRYOS or FETUSES) in utero before birth, beginning from FERTILIZATION to BIRTH.",
+    "why": "The extracted span refers to pregnancy, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "clotting problems ( hemophilia )",
+    "entity_name": "clotting problems",
+    "offset": [1495, 1527],
+    "decision": "KEEP",
+    "preferred_term": "Blood coagulation disorder",
+    "synonyms": ["Bleeding diathesis", "Bleeding disorder", "Bleeding tendency", "Blood clotting disorder", "Blood clotting disorder, NOS", "Blood coagulation disorder", "Blood coagulation disorder (disorder)", "Blood coagulation disorder, NOS", "Clotting disorder", "Coagulation disorder", "Coagulation disorder, NOS", "Coagulopathy", "Coagulopathy, NOS", "Disorder of haemostasis", "Disorder of haemostasis, NOS", "Disorder of hemostasis", "Disorder of hemostasis, NOS"],
+    "definition": "A coagulation disorder characterized by a tendency for excessive bleeding.",
+    "why": "The extracted span refers to clotting problems, which matches the SNOMED concept of blood coagulation disorder. The type is appropriate."
+  },
+  {
+    "extracted_span": "hemophilia",
+    "entity_name": "hemophilia",
+    "offset": [1515, 1525],
+    "decision": "KEEP",
+    "preferred_term": "Hemophilia",
+    "synonyms": ["Haemophilia", "Hemophilia", "Hemophilia (disorder)"],
+    "definition": "A deficiency or abnormality of a blood coagulation factor characterized by the tendency to hemorrhage. Hemophilia is typically a hereditary disorder but, rarely, may be acquired. Inherited coagulation factor-deficient hemophilias include hemophilia A or classic hemophilia (hereditary factor VIII deficiency) hemophilia B or Christmas disease (hereditary factor IX deficiency), and hemophilia C (hereditary factor XI deficiency). Factor VIII inhibitors may occur spontaneously as autoantibodies, resulting in acquired hemophilia known as acquired factor VIII deficiency. Approximately 10% of patients with acquired hemophilia have an underlying malignancy.",
+    "why": "The extracted span refers to hemophilia, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "hemoglobin",
+    "entity_name": "hemoglobin",
+    "offset": [1559, 1569],
+    "decision": "KEEP",
+    "preferred_term": "Hemoglobin",
+    "synonyms": ["HGB - Haemoglobin", "HGB - Hemoglobin", "Haemoglobin", "Hb", "Hb - Haemoglobin", "Hb - Hemoglobin", "Hemoglobin", "Hemoglobin (substance)"],
+    "definition": "The oxygen-carrying proteins of ERYTHROCYTES. They are found in all vertebrates and some invertebrates. The number of globin subunits in the hemoglobin quaternary structure differs between species. Structures range from monomeric to a variety of multimeric arrangements.",
+    "why": "The extracted span refers to hemoglobin, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Fresh myocardial infarction",
+    "entity_name": "myocardial infarction",
+    "offset": [1584, 1611],
+    "decision": "KEEP",
+    "preferred_term": "Acute myocardial infarction",
+    "synonyms": ["AMI - Acute myocardial infarction", "Acute myocardial infarction", "Acute myocardial infarction (disorder)"],
+    "definition": "Necrosis of the myocardium, as a result of interruption of the blood supply to the area. It is characterized by a severe and rapid onset of symptoms that may include chest pain, often radiating to the left arm and left side of the neck, dyspnea, sweating, and palpitations.",
+    "why": "The extracted span refers to acute myocardial infarction, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Internal bleeding",
+    "entity_name": "Internal bleeding",
+    "offset": [1615, 1632],
+    "decision": "KEEP",
+    "preferred_term": "Bleeding",
+    "synonyms": ["Bleeding", "Bleeding (finding)", "Haemorrhage", "Hemorrhage"],
+    "definition": "Bleeding or escape of blood from a vessel.",
+    "why": "The extracted span refers to internal bleeding, which matches the SNOMED concept of bleeding. The type is appropriate."
+  },
+  {
+    "extracted_span": "thrombocytopenia",
+    "entity_name": "thrombocytopenia",
+    "offset": [1636, 1652],
+    "decision": "KEEP",
+    "preferred_term": "Thrombocytopenic disorder",
+    "synonyms": ["Thrombocytopenia", "Thrombocytopenic disorder", "Thrombocytopenic disorder (disorder)"],
+    "definition": "A subnormal level of BLOOD PLATELETS.",
+    "why": "The extracted span refers to thrombocytopenia, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Acute alcohol",
+    "entity_name": "Acute alcohol",
+    "offset": [1656, 1669],
+    "decision": "KEEP",
+    "preferred_term": "Acute alcohol intoxication",
+    "synonyms": ["Acute alcohol intoxication", "Acute alcohol intoxication (disorder)"],
+    "definition": "A dosing measurement based on the drink unit.",
+    "why": "The extracted span refers to acute alcohol intoxication, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Citrus allergy",
+    "entity_name": "Citrus allergy",
+    "offset": [1673, 1687],
+    "decision": "KEEP",
+    "preferred_term": "Allergy to citrus fruit",
+    "synonyms": ["Allergy to citrus fruit", "Allergy to citrus fruit (disorder)", "Allergy to citrus fruit (finding)"],
+    "definition": null,
+    "why": "The extracted span refers to allergy to citrus fruit, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "sodium citrate",
+    "entity_name": "sodium citrate",
+    "offset": [1699, 1713],
+    "decision": "KEEP",
+    "preferred_term": "Sodium citrate",
+    "synonyms": ["Citrate sodium", "Monosodium citrate", "Sodium citrate", "Sodium citrate (substance)"],
+    "definition": "Sodium salts of citric acid that are used as buffers and food preservatives. They are used medically as anticoagulants in stored blood, and for urine alkalization in the prevention of KIDNEY STONES.",
+    "why": "The extracted span refers to sodium citrate, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Hypertonia",
+    "entity_name": "Hypertonia",
+    "offset": [90, 100],
+    "decision": "REJECT",
+    "preferred_term": "Increased muscle tone",
+    "synonyms": ["High muscle tone", "Hypertonia", "Increased muscle tone", "Increased muscle tone (finding)", "Muscle hypertonia", "Tight muscle"],
+    "definition": "Abnormal increase in skeletal or smooth muscle tone. Skeletal muscle hypertonicity may be associated with PYRAMIDAL TRACT lesions or BASAL GANGLIA DISEASES.",
+    "why": "In this context, 'Hypertonia' refers to hypertension (high blood pressure), not increased muscle tone. The SNOMED concept is not appropriate."
+  },
+  {
+    "extracted_span": "Hypertonia",
+    "entity_name": "Hypertonia",
+    "offset": [1732, 1742],
+    "decision": "REJECT",
+    "preferred_term": "Increased muscle tone",
+    "synonyms": ["High muscle tone", "Hypertonia", "Increased muscle tone", "Increased muscle tone (finding)", "Muscle hypertonia", "Tight muscle"],
+    "definition": "Abnormal increase in skeletal or smooth muscle tone. Skeletal muscle hypertonicity may be associated with PYRAMIDAL TRACT lesions or BASAL GANGLIA DISEASES.",
+    "why": "In this context, 'Hypertonia' refers to hypertension (high blood pressure), not increased muscle tone. The SNOMED concept is not appropriate."
+  },
+  {
+    "extracted_span": "Change of blood pressure",
+    "entity_name": "Change of blood pressure",
+    "offset": [2189, 2213],
+    "decision": "KEEP",
+    "preferred_term": "Blood pressure alteration",
+    "synonyms": ["Blood pressure alteration", "Blood pressure alteration (finding)"],
+    "definition": "Change in or modification of the systolic or diastolic pressure",
+    "why": "The extracted span refers to a change in blood pressure, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Pulse",
+    "entity_name": "Pulse",
+    "offset": [2673, 2678],
+    "decision": "KEEP",
+    "preferred_term": "Pulse",
+    "synonyms": ["Pulse", "Pulse (function)", "Pulse, function", "Pulse, function (observable entity)"],
+    "definition": null,
+    "why": "The extracted span refers to pulse, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "Pulse",
+    "entity_name": "Pulse",
+    "offset": [2701, 2706],
+    "decision": "KEEP",
+    "preferred_term": "Pulse",
+    "synonyms": ["Pulse", "Pulse (function)", "Pulse, function", "Pulse, function (observable entity)"],
+    "definition": null,
+    "why": "The extracted span refers to pulse, which matches the SNOMED concept. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood count",
+    "entity_name": "blood count",
+    "offset": [2843, 2854],
+    "decision": "KEEP",
+    "preferred_term": "Complete blood count",
+    "synonyms": ["CBC", "CBC - complete blood count", "Complete blood count", "Complete blood count (procedure)", "FBC - Full blood count"],
+    "definition": "The determination of the number of red blood cells, white blood cells, and platelets in a biospecimen.",
+    "why": "The extracted span refers to blood count, which matches the SNOMED concept of complete blood count. The type is appropriate."
+  },
+  {
+    "extracted_span": "blood count",
+    "entity_name": "blood count",
+    "offset": [2913, 2924],
+    "decision": "KEEP",
+    "preferred_term": "Complete blood count",
+    "synonyms": ["CBC", "CBC - complete blood count", "Complete blood count", "Complete blood count (procedure)", "FBC - Full blood count"],
+    "definition": "The determination of the number of red blood cells, white blood cells, and platelets in a biospecimen.",
+    "why": "The extracted span refers to blood count, which matches the SNOMED concept of complete blood count. The type is appropriate."
+  },
+  {
+    "extracted_span": "immune activity",
+    "entity_name": "immune activity",
+    "offset": [2983, 2998],
+    "decision": "KEEP",
+    "preferred_term": "Immune response",
+    "synonyms": ["Immune response", "Immune response (function)", "Immune response, function", "Immune response, function (observable entity)"],
+    "definition": "Nonsusceptibility to the invasive or pathogenic effects of foreign microorganisms or to the toxic effect of antigenic substances.",
+    "why": "The extracted span refers to immune activity, which matches the SNOMED concept of immune response. The type is appropriate."
+  },
+  {
+    "extracted_span": "adverse event",
+    "entity_name": "adverse event",
+    "offset": [3075, 3088],
+    "decision": "REJECT",
+    "preferred_term": "Adverse incident outcome",
+    "synonyms": ["Adverse event outcome", "Adverse incident outcome", "Adverse incident outcome (finding)", "Adverse incident outcome categories", "Adverse incident outcome categories (finding)"],
+    "definition": "A condition or event that is attributed to the adverse event and is the result or conclusion of the adverse event.",
+    "why": "The extracted span refers to the adverse event itself, not the outcome of an adverse event. The SNOMED concept is for the outcome, so the type does not match."
+  },
+  {
+    "extracted_span": "Sleeping quality",
+    "entity_name": "Sleeping quality",
+    "offset": [3226, 3242],
+    "decision": "KEEP",
+    "preferred_term": "Quality of sleep",
+    "synonyms": ["Quality of sleep", "Quality of sleep (finding)", "Quality of sleep (observable entity)"],
+    "definition": "Satisfaction with the sleep experience, integrating aspects of sleep initiation, sleep maintenance, sleep quantity, and refreshment upon awakening.",
+    "why": "The extracted span refers to sleeping quality, which matches the SNOMED concept of quality of sleep. The type is appropriate."
+  },
+  {
+    "extracted_span": "Sleeping quality",
+    "entity_name": "Sleeping quality",
+    "offset": [3280, 3296],
+    "decision": "KEEP",
+    "preferred_term": "Quality of sleep",
+    "synonyms": ["Quality of sleep", "Quality of sleep (finding)", "Quality of sleep (observable entity)"],
+    "definition": "Satisfaction with the sleep experience, integrating aspects of sleep initiation, sleep maintenance, sleep quantity, and refreshment upon awakening.",
+    "why": "The extracted span refers to sleeping quality, which matches the SNOMED concept of quality of sleep. The type is appropriate."
+  }
+]

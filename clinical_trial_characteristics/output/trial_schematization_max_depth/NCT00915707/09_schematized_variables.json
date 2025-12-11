@@ -1,0 +1,680 @@
+{
+  "trial_id": "NCT00915707",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_treat_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_treat_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_diabetes_mellitus_inthefuture3months": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_measures_incidence_of_normal_weight_inthefuture": {
+        "conceptId": "43664005",
+        "preferred_term": "Normal weight",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "normal_weight"
+      },
+      "trial_measures_incidence_of_sleep_disorder_inthefuture": {
+        "conceptId": "39898005",
+        "preferred_term": "Sleep disorder",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleep_disorder"
+      },
+      "trial_measures_incidence_of_overweight_inthefuture": {
+        "conceptId": "238131007",
+        "preferred_term": "Overweight",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "overweight"
+      },
+      "trial_measures_caffeine_inthefuture": {
+        "conceptId": "255641001",
+        "preferred_term": "Caffeine",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "caffeine"
+      },
+      "trial_measures_alcohol_intake_finding_inthefuture": {
+        "conceptId": "365967005",
+        "preferred_term": "Alcohol intake - finding",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "alcohol_intake_finding"
+      },
+      "trial_measures_tobacco_smoking_behavior_finding_inthefuture": {
+        "conceptId": "365981007",
+        "preferred_term": "Tobacco smoking behavior - finding",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tobacco_smoking_behavior_finding"
+      },
+      "trial_measures_at_increased_risk_of_diabetes_mellitus_inthefuture3months": {
+        "conceptId": "161641009",
+        "preferred_term": "At increased risk of diabetes mellitus",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "at_increased_risk_of_diabetes_mellitus"
+      },
+      "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture3months": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_measures_incidence_of_disorder_of_glucose_metabolism_inthefuture3months": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture3months": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture3months": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_measures_incidence_of_metabolic_disease_inthefuture3months": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_measures_incidence_of_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_normal_weight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      },
+      "trial_measures_incidence_of_body_measurement_finding_inthefuture": {
+        "conceptId": "365605003",
+        "preferred_term": "Body measurement finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_normal_weight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measurement_finding"
+      },
+      "trial_measures_incidence_of_high_body_weight_inthefuture": {
+        "conceptId": "840358001",
+        "preferred_term": "High body weight",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "high_body_weight"
+      },
+      "trial_measures_psychostimulant_inthefuture": {
+        "conceptId": "387459000",
+        "preferred_term": "Psychostimulant",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychostimulant"
+      },
+      "trial_measures_phosphodiesterase_inhibitor_inthefuture": {
+        "conceptId": "373692009",
+        "preferred_term": "Phosphodiesterase inhibitor",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phosphodiesterase_inhibitor"
+      },
+      "trial_measures_phytochemical_inthefuture": {
+        "conceptId": "301054007",
+        "preferred_term": "Phytochemical",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phytochemical"
+      },
+      "trial_measures_methyl_xanthine_inthefuture": {
+        "conceptId": "259553003",
+        "preferred_term": "Methyl xanthine",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "methyl_xanthine"
+      },
+      "trial_measures_hydrolase_inhibitor_inthefuture": {
+        "conceptId": "427117001",
+        "preferred_term": "Hydrolase inhibitor",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hydrolase_inhibitor"
+      },
+      "trial_measures_xanthine_derivative_inthefuture": {
+        "conceptId": "1172581002",
+        "preferred_term": "Xanthine derivative",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "xanthine_derivative"
+      },
+      "trial_measures_respiratory_system_agent_inthefuture": {
+        "conceptId": "373272007",
+        "preferred_term": "Respiratory system agent",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "respiratory_system_agent"
+      },
+      "trial_measures_psychotropic_agent_inthefuture": {
+        "conceptId": "418183005",
+        "preferred_term": "Psychotropic agent",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychotropic_agent"
+      },
+      "trial_measures_stimulant_inthefuture": {
+        "conceptId": "373333006",
+        "preferred_term": "Stimulant",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stimulant"
+      },
+      "trial_measures_substance_categorized_functionally_inthefuture": {
+        "conceptId": "312412007",
+        "preferred_term": "Substance categorized functionally",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "substance_categorized_functionally"
+      },
+      "trial_measures_plant_material_inthefuture": {
+        "conceptId": "256248008",
+        "preferred_term": "Plant material",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "plant_material"
+      },
+      "trial_measures_enzyme_inhibitor_inthefuture": {
+        "conceptId": "407312007",
+        "preferred_term": "Enzyme inhibitor",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "enzyme_inhibitor"
+      },
+      "trial_measures_psychoactive_substance_inthefuture": {
+        "conceptId": "418149003",
+        "preferred_term": "Psychoactive substance",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "psychoactive_substance"
+      },
+      "trial_measures_central_nervous_system_agent_inthefuture": {
+        "conceptId": "372752008",
+        "preferred_term": "Central nervous system agent",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "central_nervous_system_agent"
+      },
+      "trial_measures_organic_natural_material_inthefuture": {
+        "conceptId": "289958009",
+        "preferred_term": "Organic natural material",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_natural_material"
+      },
+      "trial_measures_xanthine_and_or_xanthine_derivative_inthefuture": {
+        "conceptId": "768845000",
+        "preferred_term": "Xanthine and/or xanthine derivative",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "xanthine_and_or_xanthine_derivative"
+      },
+      "trial_measures_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_caffeine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_measures_nutrient_intake_finding_inthefuture": {
+        "conceptId": "366358006",
+        "preferred_term": "Nutrient intake - finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_alcohol_intake_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutrient_intake_finding"
+      },
+      "trial_measures_drink_intake_finding_inthefuture": {
+        "conceptId": "366357001",
+        "preferred_term": "Drink intake - finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_alcohol_intake_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drink_intake_finding"
+      },
+      "trial_measures_nutritional_finding_inthefuture": {
+        "conceptId": "300893006",
+        "preferred_term": "Nutritional finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_alcohol_intake_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutritional_finding"
+      },
+      "trial_measures_food_and_drink_intake_finding_inthefuture": {
+        "conceptId": "366356005",
+        "preferred_term": "Food and drink intake - finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_alcohol_intake_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "food_and_drink_intake_finding"
+      },
+      "trial_measures_finding_of_tobacco_use_and_exposure_inthefuture": {
+        "conceptId": "365980008",
+        "preferred_term": "Finding of tobacco use and exposure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_tobacco_smoking_behavior_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_tobacco_use_and_exposure"
+      },
+      "trial_measures_health_related_behavior_finding_inthefuture": {
+        "conceptId": "365949003",
+        "preferred_term": "Health-related behavior finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_tobacco_smoking_behavior_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "health_related_behavior_finding"
+      },
+      "trial_measures_behavior_finding_inthefuture": {
+        "conceptId": "844005",
+        "preferred_term": "Behavior finding",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_tobacco_smoking_behavior_finding_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavior_finding"
+      },
+      "trial_measures_at_increased_risk_of_disease_inthefuture3months": {
+        "conceptId": "313424005",
+        "preferred_term": "At increased risk of disease",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_at_increased_risk_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "at_increased_risk_of_disease"
+      },
+      "trial_measures_finding_of_increased_risk_level_inthefuture3months": {
+        "conceptId": "1255670000",
+        "preferred_term": "Finding of increased risk level",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_at_increased_risk_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "finding_of_increased_risk_level"
+      },
+      "trial_measures_finding_of_risk_level_inthefuture3months": {
+        "conceptId": "1281820001",
+        "preferred_term": "Finding of risk level",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_at_increased_risk_of_diabetes_mellitus_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "finding_of_risk_level"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_sleep_deprivation": {
+        "conceptId": "130989002",
+        "preferred_term": "Sleep deprivation",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "sleep_deprivation"
+      },
+      "trial_uses_poor_sleep_pattern": {
+        "conceptId": "314938000",
+        "preferred_term": "Poor sleep pattern",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "poor_sleep_pattern"
+      },
+      "trial_uses_sleep": {
+        "conceptId": "258158006",
+        "preferred_term": "Sleep",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "sleep"
+      },
+      "trial_uses_disturbance_in_sleep_behavior": {
+        "conceptId": "53888004",
+        "preferred_term": "Disturbance in sleep behavior",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep_deprivation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "disturbance_in_sleep_behavior"
+      },
+      "trial_uses_sleep_behavior_finding": {
+        "conceptId": "247950007",
+        "preferred_term": "Sleep behavior finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep_deprivation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sleep_behavior_finding"
+      },
+      "trial_uses_consciousness_and_or_awareness_finding": {
+        "conceptId": "365929007",
+        "preferred_term": "Consciousness and/or awareness finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep_deprivation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "consciousness_and_or_awareness_finding"
+      },
+      "trial_uses_finding_related_to_sleep": {
+        "conceptId": "106168000",
+        "preferred_term": "Finding related to sleep",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep_deprivation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "finding_related_to_sleep"
+      },
+      "trial_uses_behavior_finding": {
+        "conceptId": "844005",
+        "preferred_term": "Behavior finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep_deprivation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "behavior_finding"
+      },
+      "trial_uses_sleep_pattern": {
+        "conceptId": "401175000",
+        "preferred_term": "Sleep pattern",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_poor_sleep_pattern",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sleep_pattern"
+      },
+      "trial_uses_function": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sleep",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "function"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_baseline_state_inthefuture": {
+        "conceptId": "128974000",
+        "preferred_term": "Baseline state",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "baseline_state"
+      },
+      "trial_uses_good_sleep_pattern": {
+        "conceptId": "314939008",
+        "preferred_term": "Good sleep pattern",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "good_sleep_pattern"
+      },
+      "trial_uses_control_finding_related_physiologic_patient_state_inthefuture": {
+        "conceptId": "128973006",
+        "preferred_term": "Finding related physiologic patient state",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_baseline_state_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_physiologic_patient_state"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "endpoint": {
+      "total_variables": 43,
+      "original_variables": 8,
+      "entailed_variables": 35
+    },
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 3,
+      "entailed_variables": 7
+    },
+    "comparator_intervention": {
+      "total_variables": 3,
+      "original_variables": 2,
+      "entailed_variables": 1
+    }
+  }
+}

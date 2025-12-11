@@ -1,0 +1,509 @@
+{
+  "trial_id": "NCT02319161",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_hypertensive_disorder_inthefuture": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_carpal_tunnel_syndrome_inthefuture": {
+        "conceptId": "57406009",
+        "preferred_term": "Carpal tunnel syndrome",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "carpal_tunnel_syndrome"
+      },
+      "trial_helps_treat_median_nerve_entrapment_inthefuture": {
+        "conceptId": "246611002",
+        "preferred_term": "Median nerve entrapment",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "median_nerve_entrapment"
+      },
+      "trial_helps_treat_disorder_of_wrist_inthefuture": {
+        "conceptId": "128130001",
+        "preferred_term": "Disorder of wrist",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_wrist"
+      },
+      "trial_helps_treat_entrapment_neuropathy_of_upper_limb_inthefuture": {
+        "conceptId": "423023005",
+        "preferred_term": "Entrapment neuropathy of upper limb",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "entrapment_neuropathy_of_upper_limb"
+      },
+      "trial_helps_treat_lesion_of_median_nerve_inthefuture": {
+        "conceptId": "397751001",
+        "preferred_term": "Lesion of median nerve",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_median_nerve"
+      },
+      "trial_helps_treat_disorder_of_joint_region_inthefuture": {
+        "conceptId": "785875003",
+        "preferred_term": "Disorder of joint region",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_joint_region"
+      },
+      "trial_helps_treat_disorder_of_upper_limb_inthefuture": {
+        "conceptId": "118947000",
+        "preferred_term": "Disorder of upper limb",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_upper_limb"
+      },
+      "trial_helps_treat_median_neuropathy_inthefuture": {
+        "conceptId": "397828008",
+        "preferred_term": "Median neuropathy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "median_neuropathy"
+      },
+      "trial_helps_treat_upper_limb_nerve_lesion_inthefuture": {
+        "conceptId": "297945000",
+        "preferred_term": "Upper limb nerve lesion",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "upper_limb_nerve_lesion"
+      },
+      "trial_helps_treat_disorder_of_limb_inthefuture": {
+        "conceptId": "128605003",
+        "preferred_term": "Disorder of limb",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_limb"
+      },
+      "trial_helps_treat_compression_neuropathy_of_upper_limb_inthefuture": {
+        "conceptId": "230627003",
+        "preferred_term": "Compression neuropathy of upper limb",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "compression_neuropathy_of_upper_limb"
+      },
+      "trial_helps_treat_peripheral_nerve_entrapment_syndrome_inthefuture": {
+        "conceptId": "45781009",
+        "preferred_term": "Peripheral nerve entrapment syndrome",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_carpal_tunnel_syndrome_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_nerve_entrapment_syndrome"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_calcium_channel_blocker": {
+        "conceptId": "373304005",
+        "preferred_term": "Calcium channel blocker",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "calcium_channel_blocker"
+      },
+      "trial_uses_beta_adrenergic_receptor_antagonist": {
+        "conceptId": "373254001",
+        "preferred_term": "Beta adrenergic receptor antagonist",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "beta_adrenergic_receptor_antagonist"
+      },
+      "trial_uses_administration_via_intravenous_route": {
+        "conceptId": "1285293005",
+        "preferred_term": "Administration via intravenous route",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "administration_via_intravenous_route"
+      },
+      "trial_uses_diltiazem_containing_product": {
+        "conceptId": "59941008",
+        "preferred_term": "Diltiazem-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "diltiazem_containing_product"
+      },
+      "trial_uses_esmolol_containing_product": {
+        "conceptId": "77856005",
+        "preferred_term": "Esmolol-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "esmolol_containing_product"
+      },
+      "trial_uses_cellular_transport_inhibitor": {
+        "conceptId": "771357006",
+        "preferred_term": "Cellular transport inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calcium_channel_blocker",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cellular_transport_inhibitor"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calcium_channel_blocker",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calcium_channel_blocker",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_calcium_channel_blocker",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_substance_with_adrenergic_receptor_antagonist_mechanism_of_action": {
+        "conceptId": "771351007",
+        "preferred_term": "Substance with adrenergic receptor antagonist mechanism of action",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_with_adrenergic_receptor_antagonist_mechanism_of_action"
+      },
+      "trial_uses_autonomic_agent": {
+        "conceptId": "85417000",
+        "preferred_term": "Autonomic agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_esmolol_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "autonomic_agent"
+      },
+      "trial_uses_hypotensive_agent": {
+        "conceptId": "372586001",
+        "preferred_term": "Hypotensive agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hypotensive_agent"
+      },
+      "trial_uses_receptor_antagonist": {
+        "conceptId": "771382006",
+        "preferred_term": "Receptor antagonist",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_beta_adrenergic_receptor_antagonist",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "receptor_antagonist"
+      },
+      "trial_uses_administration_via_specific_route": {
+        "conceptId": "1285465008",
+        "preferred_term": "Administration via specific route",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_via_specific_route"
+      },
+      "trial_uses_procedure_on_vein": {
+        "conceptId": "386609006",
+        "preferred_term": "Procedure on vein",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_vein"
+      },
+      "trial_uses_procedure_on_blood_vessel": {
+        "conceptId": "118804001",
+        "preferred_term": "Procedure on blood vessel",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_blood_vessel"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_uses_procedure_on_soft_tissue": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_uses_procedure_on_organ": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_uses_procedure_on_cardiovascular_system": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_administration_via_intravenous_route",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_benzazepine_containing_product": {
+        "conceptId": "768607004",
+        "preferred_term": "Benzazepine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_diltiazem_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzazepine_containing_product"
+      },
+      "trial_uses_calcium_channel_blocker_containing_product": {
+        "conceptId": "48698004",
+        "preferred_term": "Calcium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_diltiazem_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calcium_channel_blocker_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_diltiazem_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_diltiazem_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_diltiazem_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_esmolol_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_alcohol_containing_product": {
+        "conceptId": "333164008",
+        "preferred_term": "Alcohol-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_esmolol_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "alcohol_containing_product"
+      },
+      "trial_uses_beta_1_adrenergic_receptor_antagonist_containing_product": {
+        "conceptId": "15772006",
+        "preferred_term": "Beta-1 adrenergic receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_esmolol_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "beta_1_adrenergic_receptor_antagonist_containing_product"
+      },
+      "trial_uses_beta_adrenergic_receptor_antagonist_containing_product": {
+        "conceptId": "33252009",
+        "preferred_term": "Beta adrenergic receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_esmolol_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "beta_adrenergic_receptor_antagonist_containing_product"
+      },
+      "trial_uses_adrenergic_receptor_antagonist_containing_product": {
+        "conceptId": "1002243003",
+        "preferred_term": "Adrenergic receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_esmolol_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "adrenergic_receptor_antagonist_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "secondary_goal": {
+      "total_variables": 12,
+      "original_variables": 1,
+      "entailed_variables": 11
+    },
+    "active_intervention": {
+      "total_variables": 31,
+      "original_variables": 5,
+      "entailed_variables": 26
+    }
+  }
+}

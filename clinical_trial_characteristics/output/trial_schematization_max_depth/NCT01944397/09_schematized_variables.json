@@ -1,0 +1,288 @@
+{
+  "trial_id": "NCT01944397",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_atrial_fibrillation_inthefuture": {
+        "conceptId": "49436004",
+        "preferred_term": "Atrial fibrillation",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_fibrillation"
+      },
+      "trial_helps_understand_fibrillation_inthefuture": {
+        "conceptId": "40593004",
+        "preferred_term": "Fibrillation",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fibrillation"
+      },
+      "trial_helps_understand_atrial_arrhythmia_inthefuture": {
+        "conceptId": "17366009",
+        "preferred_term": "Atrial arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_arrhythmia"
+      },
+      "trial_helps_understand_supraventricular_tachycardia_inthefuture": {
+        "conceptId": "6456007",
+        "preferred_term": "Supraventricular tachycardia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "supraventricular_tachycardia"
+      },
+      "trial_helps_understand_supraventricular_arrhythmia_inthefuture": {
+        "conceptId": "72654001",
+        "preferred_term": "Supraventricular arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "supraventricular_arrhythmia"
+      },
+      "trial_helps_understand_tachyarrhythmia_inthefuture": {
+        "conceptId": "6285003",
+        "preferred_term": "Tachyarrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tachyarrhythmia"
+      },
+      "trial_helps_understand_atrial_cardiopathy_inthefuture": {
+        "conceptId": "870575001",
+        "preferred_term": "Atrial cardiopathy",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrial_cardiopathy"
+      },
+      "trial_helps_understand_cardiac_arrhythmia_inthefuture": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_helps_understand_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_atrial_fibrillation_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_heart_failure_inthefuture12years": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_measures_incidence_of_myocardial_infarction_inthefuture12years": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture12years": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture12years": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture12years": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture12years": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture12years": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_myocardial_necrosis_inthefuture12years": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture12years": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture12years": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_necrosis_of_anatomical_site_inthefuture12years": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_measures_incidence_of_myocardial_lesion_inthefuture12years": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_measures_incidence_of_myocardial_disease_inthefuture12years": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture12years": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture12years": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture12years": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture12years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12years",
+        "entity_canonical_form": "cardiovascular_injury"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 9,
+      "original_variables": 1,
+      "entailed_variables": 8
+    },
+    "endpoint": {
+      "total_variables": 16,
+      "original_variables": 2,
+      "entailed_variables": 14
+    }
+  }
+}

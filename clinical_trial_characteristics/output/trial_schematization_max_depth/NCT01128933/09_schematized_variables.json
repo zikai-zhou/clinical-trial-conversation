@@ -1,0 +1,801 @@
+{
+  "trial_id": "NCT01128933",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_rate_of_angiography_inthefuture": {
+        "conceptId": "77343006",
+        "preferred_term": "Angiography",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "angiography"
+      },
+      "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture": {
+        "conceptId": "425414000",
+        "preferred_term": "Bilateral renal artery stenosis",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bilateral_renal_artery_stenosis"
+      },
+      "trial_measures_incidence_of_atrophy_of_kidney_inthefuture": {
+        "conceptId": "197659005",
+        "preferred_term": "Atrophy of kidney",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "atrophy_of_kidney"
+      },
+      "trial_measures_incidence_of_renal_artery_stenosis_inthefuture": {
+        "conceptId": "302233006",
+        "preferred_term": "Renal artery stenosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_artery_stenosis"
+      },
+      "trial_measures_rate_of_imaging_of_cardiovascular_system_inthefuture": {
+        "conceptId": "1337998006",
+        "preferred_term": "Imaging of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_cardiovascular_system"
+      },
+      "trial_measures_rate_of_imaging_of_soft_tissue_inthefuture": {
+        "conceptId": "414457001",
+        "preferred_term": "Imaging of soft tissue",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging_of_soft_tissue"
+      },
+      "trial_measures_rate_of_procedure_on_blood_vessel_inthefuture": {
+        "conceptId": "118804001",
+        "preferred_term": "Procedure on blood vessel",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_blood_vessel"
+      },
+      "trial_measures_rate_of_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_rate_of_imaging_inthefuture": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_measures_rate_of_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_measures_rate_of_cardiovascular_investigation_inthefuture": {
+        "conceptId": "276341003",
+        "preferred_term": "Cardiovascular investigation",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_investigation"
+      },
+      "trial_measures_rate_of_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_measures_rate_of_procedure_on_soft_tissue_inthefuture": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_measures_rate_of_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_measures_rate_of_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_measures_rate_of_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_angiography_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_measures_incidence_of_peripheral_arterial_disease_inthefuture": {
+        "conceptId": "840580004",
+        "preferred_term": "Peripheral arterial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_abdominopelvic_segment_of_trunk_inthefuture": {
+        "conceptId": "822988000",
+        "preferred_term": "Disorder of abdominopelvic segment of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdominopelvic_segment_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_retroperitoneum_inthefuture": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_measures_incidence_of_stenosis_of_artery_inthefuture": {
+        "conceptId": "726490008",
+        "preferred_term": "Stenosis of artery",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stenosis_of_artery"
+      },
+      "trial_measures_incidence_of_disease_of_non_coronary_systemic_artery_inthefuture": {
+        "conceptId": "473449006",
+        "preferred_term": "Disease of non-coronary systemic artery",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_non_coronary_systemic_artery"
+      },
+      "trial_measures_incidence_of_peripheral_vascular_disease_inthefuture": {
+        "conceptId": "400047006",
+        "preferred_term": "Peripheral vascular disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_vascular_disease"
+      },
+      "trial_measures_incidence_of_peripheral_arterial_occlusive_disease_inthefuture": {
+        "conceptId": "399957001",
+        "preferred_term": "Peripheral arterial occlusive disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_occlusive_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_measures_incidence_of_disorder_of_soft_tissue_of_trunk_inthefuture": {
+        "conceptId": "280133005",
+        "preferred_term": "Disorder of soft tissue of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_soft_tissue_of_abdominal_cavity_inthefuture": {
+        "conceptId": "280130008",
+        "preferred_term": "Disorder of soft tissue of abdominal cavity",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_abdominal_cavity"
+      },
+      "trial_measures_incidence_of_disorder_of_soft_tissue_of_body_cavity_inthefuture": {
+        "conceptId": "280128006",
+        "preferred_term": "Disorder of soft tissue of body cavity",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue_of_body_cavity"
+      },
+      "trial_measures_incidence_of_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_measures_incidence_of_disorder_of_trunk_inthefuture": {
+        "conceptId": "128121009",
+        "preferred_term": "Disorder of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_trunk"
+      },
+      "trial_measures_incidence_of_disorder_of_retroperitoneal_region_excluding_major_organs_inthefuture": {
+        "conceptId": "128071005",
+        "preferred_term": "Disorder of retroperitoneal region, excluding major organs",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_retroperitoneal_region_excluding_major_organs"
+      },
+      "trial_measures_incidence_of_vascular_disease_of_abdomen_inthefuture": {
+        "conceptId": "128052008",
+        "preferred_term": "Vascular disease of abdomen",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disease_of_abdomen"
+      },
+      "trial_measures_incidence_of_disorder_of_abdomen_inthefuture": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_measures_incidence_of_disease_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_measures_incidence_of_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      },
+      "trial_measures_incidence_of_renal_vascular_disorder_inthefuture": {
+        "conceptId": "16934004",
+        "preferred_term": "Renal vascular disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_bilateral_renal_artery_stenosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "renal_vascular_disorder"
+      },
+      "trial_measures_incidence_of_degenerative_disorder_inthefuture": {
+        "conceptId": "362975008",
+        "preferred_term": "Degenerative disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrophy_of_kidney_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "degenerative_disorder"
+      },
+      "trial_measures_incidence_of_kidney_disease_inthefuture": {
+        "conceptId": "90708001",
+        "preferred_term": "Kidney disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrophy_of_kidney_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "kidney_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_kidney_and_or_ureter_inthefuture": {
+        "conceptId": "443820000",
+        "preferred_term": "Disorder of kidney and/or ureter",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrophy_of_kidney_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_kidney_and_or_ureter"
+      },
+      "trial_measures_incidence_of_disorder_of_urinary_system_inthefuture": {
+        "conceptId": "128606002",
+        "preferred_term": "Disorder of urinary system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrophy_of_kidney_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_urinary_system"
+      },
+      "trial_measures_incidence_of_disorder_of_the_genitourinary_system_inthefuture": {
+        "conceptId": "42030000",
+        "preferred_term": "Disorder of the genitourinary system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_atrophy_of_kidney_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_the_genitourinary_system"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_insertion_of_renal_artery_stent": {
+        "conceptId": "414512008",
+        "preferred_term": "Insertion of renal artery stent",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "insertion_of_renal_artery_stent"
+      },
+      "trial_uses_retroperitoneal_tissue_operations": {
+        "conceptId": "288017008",
+        "preferred_term": "Retroperitoneal tissue operations",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "retroperitoneal_tissue_operations"
+      },
+      "trial_uses_insertion_of_arterial_stent": {
+        "conceptId": "233404000",
+        "preferred_term": "Insertion of arterial stent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_of_arterial_stent"
+      },
+      "trial_uses_branches_of_abdominal_aorta_operations": {
+        "conceptId": "175472009",
+        "preferred_term": "Branches of abdominal aorta operations",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "branches_of_abdominal_aorta_operations"
+      },
+      "trial_uses_insertion_of_stent": {
+        "conceptId": "1296925008",
+        "preferred_term": "Insertion of stent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_of_stent"
+      },
+      "trial_uses_insertion_procedure": {
+        "conceptId": "782901001",
+        "preferred_term": "Insertion procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "insertion_procedure"
+      },
+      "trial_uses_procedure_on_body_region": {
+        "conceptId": "771329004",
+        "preferred_term": "Procedure on body region",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_region"
+      },
+      "trial_uses_surgical_procedure": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_uses_surgical_procedure_on_soft_tissue": {
+        "conceptId": "373351007",
+        "preferred_term": "Surgical procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "surgical_procedure_on_soft_tissue"
+      },
+      "trial_uses_procedure_by_site": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_procedure_on_retroperitoneum": {
+        "conceptId": "118849003",
+        "preferred_term": "Procedure on retroperitoneum",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_retroperitoneum"
+      },
+      "trial_uses_procedure_on_artery_of_abdomen": {
+        "conceptId": "118811002",
+        "preferred_term": "Procedure on artery of abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_artery_of_abdomen"
+      },
+      "trial_uses_procedure_on_artery_of_thorax_and_abdomen": {
+        "conceptId": "118808003",
+        "preferred_term": "Procedure on artery of thorax and abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_artery_of_thorax_and_abdomen"
+      },
+      "trial_uses_procedure_on_artery": {
+        "conceptId": "118805000",
+        "preferred_term": "Procedure on artery",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_artery"
+      },
+      "trial_uses_procedure_on_blood_vessel": {
+        "conceptId": "118804001",
+        "preferred_term": "Procedure on blood vessel",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_blood_vessel"
+      },
+      "trial_uses_procedure_on_soft_tissue": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_uses_procedure_on_organ": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_uses_procedure_on_abdomen": {
+        "conceptId": "118698009",
+        "preferred_term": "Procedure on abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_abdomen"
+      },
+      "trial_uses_procedure_on_trunk": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_uses_procedure_on_cardiovascular_system": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_uses_cardiovascular_surgical_procedure": {
+        "conceptId": "112802009",
+        "preferred_term": "Cardiovascular surgical procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_surgical_procedure"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_uses_operation_on_trunk": {
+        "conceptId": "74943008",
+        "preferred_term": "Operation on trunk",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operation_on_trunk"
+      },
+      "trial_uses_operative_procedure_on_the_arteries_of_the_thorax_and_abdomen": {
+        "conceptId": "38629001",
+        "preferred_term": "Operative procedure on the arteries of the thorax and abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operative_procedure_on_the_arteries_of_the_thorax_and_abdomen"
+      },
+      "trial_uses_operation_on_retroperitoneum": {
+        "conceptId": "34969007",
+        "preferred_term": "Operation on retroperitoneum",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operation_on_retroperitoneum"
+      },
+      "trial_uses_vascular_surgery_procedure": {
+        "conceptId": "30904006",
+        "preferred_term": "Vascular surgery procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "vascular_surgery_procedure"
+      },
+      "trial_uses_operation_on_abdominal_region": {
+        "conceptId": "21371007",
+        "preferred_term": "Operation on abdominal region",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operation_on_abdominal_region"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 43,
+      "original_variables": 3,
+      "entailed_variables": 40
+    },
+    "active_intervention": {
+      "total_variables": 29,
+      "original_variables": 1,
+      "entailed_variables": 28
+    }
+  }
+}

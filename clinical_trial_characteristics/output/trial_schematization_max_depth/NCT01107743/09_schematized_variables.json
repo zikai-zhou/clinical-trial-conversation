@@ -1,0 +1,121 @@
+{
+  "trial_id": "NCT01107743",
+  "schematization_version": "1.1",
+  "families": {
+    "active_intervention": {
+      "trial_uses_amlodipine_and_atorvastatin_containing_product": {
+        "conceptId": "409411009",
+        "preferred_term": "Amlodipine- and atorvastatin-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "amlodipine_and_atorvastatin_containing_product"
+      },
+      "trial_uses_atorvastatin_containing_product": {
+        "conceptId": "108600003",
+        "preferred_term": "Atorvastatin-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "atorvastatin_containing_product"
+      },
+      "trial_uses_amlodipine_containing_product": {
+        "conceptId": "108537001",
+        "preferred_term": "Amlodipine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "amlodipine_containing_product"
+      },
+      "trial_uses_azole_containing_product": {
+        "conceptId": "764881006",
+        "preferred_term": "Azole-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "azole_containing_product"
+      },
+      "trial_uses_hmg_coa_reductase_inhibitor_containing_product": {
+        "conceptId": "96302009",
+        "preferred_term": "HMG-CoA reductase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hmg_coa_reductase_inhibitor_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_calcium_channel_blocker_containing_product": {
+        "conceptId": "48698004",
+        "preferred_term": "Calcium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calcium_channel_blocker_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_enzyme_inhibitor_containing_product": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_amlodipine_and_atorvastatin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 1,
+      "entailed_variables": 9
+    }
+  }
+}

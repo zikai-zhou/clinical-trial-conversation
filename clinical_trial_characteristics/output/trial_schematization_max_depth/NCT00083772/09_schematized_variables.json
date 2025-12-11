@@ -1,0 +1,273 @@
+{
+  "trial_id": "NCT00083772",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_acute_diastolic_heart_failure_inthefuture": {
+        "conceptId": "443343001",
+        "preferred_term": "Acute diastolic heart failure",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_diastolic_heart_failure"
+      },
+      "trial_helps_treat_diastolic_heart_failure_inthefuture": {
+        "conceptId": "418304008",
+        "preferred_term": "Diastolic heart failure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diastolic_heart_failure"
+      },
+      "trial_helps_treat_acute_heart_failure_inthefuture": {
+        "conceptId": "56675007",
+        "preferred_term": "Acute heart failure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_heart_failure"
+      },
+      "trial_helps_treat_acute_heart_disease_inthefuture": {
+        "conceptId": "127337006",
+        "preferred_term": "Acute heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_heart_disease"
+      },
+      "trial_helps_treat_heart_failure_inthefuture": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_helps_treat_disorder_of_cardiac_function_inthefuture": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_helps_treat_acute_disease_of_cardiovascular_system_inthefuture": {
+        "conceptId": "128487001",
+        "preferred_term": "Acute disease of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease_of_cardiovascular_system"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_diastolic_heart_failure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_improve_exercise_tolerance_inthefuture": {
+        "conceptId": "248243004",
+        "preferred_term": "Exercise tolerance",
+        "is_original": true,
+        "template": "trial_helps_improve_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "exercise_tolerance"
+      },
+      "trial_helps_treat_diastolic_heart_failure_inthefuture": {
+        "conceptId": "418304008",
+        "preferred_term": "Diastolic heart failure",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diastolic_heart_failure"
+      },
+      "trial_helps_improve_energy_stamina_inthefuture": {
+        "conceptId": "359755007",
+        "preferred_term": "Energy / stamina",
+        "is_original": false,
+        "template": "trial_helps_improve_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_exercise_tolerance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_stamina"
+      },
+      "trial_helps_improve_metabolic_observable_inthefuture": {
+        "conceptId": "364392006",
+        "preferred_term": "Metabolic observable",
+        "is_original": false,
+        "template": "trial_helps_improve_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_exercise_tolerance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_observable"
+      },
+      "trial_helps_improve_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_improve_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_improve_exercise_tolerance_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_diastolic_heart_failure_inthefuture2years": {
+        "conceptId": "418304008",
+        "preferred_term": "Diastolic heart failure",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "diastolic_heart_failure"
+      },
+      "trial_measures_incidence_of_heart_failure_inthefuture2years": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diastolic_heart_failure_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture2years": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diastolic_heart_failure_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture2years": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_diastolic_heart_failure_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "heart_disease"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_nesiritide_containing_product": {
+        "conceptId": "385680000",
+        "preferred_term": "Nesiritide-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "nesiritide_containing_product"
+      },
+      "trial_uses_peptide_hormone_containing_product": {
+        "conceptId": "787864003",
+        "preferred_term": "Peptide hormone-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_nesiritide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_hormone_containing_product"
+      },
+      "trial_uses_peptide_containing_product": {
+        "conceptId": "768599000",
+        "preferred_term": "Peptide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_nesiritide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "peptide_containing_product"
+      },
+      "trial_uses_hormone_containing_product": {
+        "conceptId": "22091006",
+        "preferred_term": "Hormone-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_nesiritide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_nesiritide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_nesiritide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    },
+    "secondary_goal": {
+      "total_variables": 5,
+      "original_variables": 2,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "active_intervention": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

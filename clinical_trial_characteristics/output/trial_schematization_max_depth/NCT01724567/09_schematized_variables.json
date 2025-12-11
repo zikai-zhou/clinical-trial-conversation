@@ -1,0 +1,953 @@
+{
+  "trial_id": "NCT01724567",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_chronic_ischemic_heart_disease_inthefuture": {
+        "conceptId": "413838009",
+        "preferred_term": "Chronic ischemic heart disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_ischemic_heart_disease"
+      },
+      "trial_helps_treat_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_treat_stenosis_of_left_coronary_artery_main_stem_inthefuture": {
+        "conceptId": "876857001",
+        "preferred_term": "Stenosis of left coronary artery main stem",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stenosis_of_left_coronary_artery_main_stem"
+      },
+      "trial_helps_treat_asthma_inthefuture": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_includes_procedure_exercise_tolerance_test_inthefuture": {
+        "conceptId": "165079009",
+        "preferred_term": "Exercise tolerance test",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "exercise_tolerance_test"
+      },
+      "trial_includes_procedure_hormone_therapy_inthefuture": {
+        "conceptId": "169413002",
+        "preferred_term": "Hormone therapy",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hormone_therapy"
+      },
+      "trial_helps_treat_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_treat_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_treat_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_treat_chest_injury_inthefuture": {
+        "conceptId": "262525000",
+        "preferred_term": "Chest injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_injury"
+      },
+      "trial_helps_treat_injury_of_internal_organ_inthefuture": {
+        "conceptId": "105612003",
+        "preferred_term": "Injury of internal organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_internal_organ"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_mediastinum_inthefuture": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_helps_treat_chronic_heart_disease_inthefuture": {
+        "conceptId": "128238001",
+        "preferred_term": "Chronic heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_heart_disease"
+      },
+      "trial_helps_treat_chronic_disease_of_cardiovascular_system_inthefuture": {
+        "conceptId": "128292002",
+        "preferred_term": "Chronic disease of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease_of_cardiovascular_system"
+      },
+      "trial_helps_treat_chronic_disease_inthefuture": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chronic_ischemic_heart_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease"
+      },
+      "trial_helps_treat_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_treat_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetes_mellitus_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_treat_coronary_artery_stenosis_inthefuture": {
+        "conceptId": "233970002",
+        "preferred_term": "Coronary artery stenosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_stenosis_of_left_coronary_artery_main_stem_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "coronary_artery_stenosis"
+      },
+      "trial_helps_treat_stenosis_of_artery_inthefuture": {
+        "conceptId": "726490008",
+        "preferred_term": "Stenosis of artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_stenosis_of_left_coronary_artery_main_stem_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stenosis_of_artery"
+      },
+      "trial_helps_treat_disorder_of_coronary_artery_inthefuture": {
+        "conceptId": "414024009",
+        "preferred_term": "Disorder of coronary artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_stenosis_of_left_coronary_artery_main_stem_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_coronary_artery"
+      },
+      "trial_helps_treat_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_stenosis_of_left_coronary_artery_main_stem_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_treat_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_stenosis_of_left_coronary_artery_main_stem_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_asthma_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_includes_procedure_cardiovascular_investigation_inthefuture": {
+        "conceptId": "276341003",
+        "preferred_term": "Cardiovascular investigation",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_exercise_tolerance_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_investigation"
+      },
+      "trial_includes_procedure_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_exercise_tolerance_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_includes_procedure_procedure_on_cardiovascular_system_inthefuture": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_exercise_tolerance_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_includes_procedure_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_exercise_tolerance_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_includes_procedure_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_exercise_tolerance_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_includes_procedure_drug_therapy_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_hormone_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_includes_procedure_administration_of_hormone_inthefuture": {
+        "conceptId": "65541007",
+        "preferred_term": "Administration of hormone",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_hormone_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_hormone"
+      },
+      "trial_includes_procedure_administration_of_medication_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_hormone_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_includes_procedure_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_hormone_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_includes_procedure_introduction_procedure_inthefuture": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_hormone_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_includes_procedure_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_hormone_therapy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks": {
+        "conceptId": "233823002",
+        "preferred_term": "Silent myocardial ischemia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "silent_myocardial_ischemia"
+      },
+      "trial_measures_change_in_body_composition_inthefuture52weeks": {
+        "conceptId": "68592003",
+        "preferred_term": "Body composition",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "body_composition"
+      },
+      "trial_measures_dual_energy_x_ray_absorptiometry_inthefuture52weeks": {
+        "conceptId": "241686001",
+        "preferred_term": "Dual energy X-ray absorptiometry",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "dual_energy_x_ray_absorptiometry"
+      },
+      "trial_measures_change_in_lean_body_mass_inthefuture52weeks": {
+        "conceptId": "248362003",
+        "preferred_term": "Lean body mass",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "lean_body_mass"
+      },
+      "trial_measures_mri_of_abdomen_inthefuture52weeks": {
+        "conceptId": "241621009",
+        "preferred_term": "MRI of abdomen",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "mri_of_abdomen"
+      },
+      "trial_measures_change_in_body_fat_observable_inthefuture52weeks": {
+        "conceptId": "248300009",
+        "preferred_term": "Body fat observable",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "body_fat_observable"
+      },
+      "trial_measures_change_in_myocardial_perfusion_inthefuture52weeks": {
+        "conceptId": "251053005",
+        "preferred_term": "Myocardial perfusion",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "myocardial_perfusion"
+      },
+      "trial_measures_change_in_maximum_oxygen_uptake_inthefuture52weeks": {
+        "conceptId": "251898000",
+        "preferred_term": "Maximum oxygen uptake",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "maximum_oxygen_uptake"
+      },
+      "trial_measures_change_in_blood_pressure_inthefuture52weeks": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks": {
+        "conceptId": "405152002",
+        "preferred_term": "Quality of life satisfaction",
+        "is_original": true,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "quality_of_life_satisfaction"
+      },
+      "trial_measures_incidence_of_myocardial_ischemia_inthefuture52weeks": {
+        "conceptId": "414795007",
+        "preferred_term": "Myocardial ischemia",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "myocardial_ischemia"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture52weeks": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_myocardial_lesion_inthefuture52weeks": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture52weeks": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_myocardial_disease_inthefuture52weeks": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture52weeks": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_silent_myocardial_ischemia_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_change_in_body_composition_measure_inthefuture52weeks": {
+        "conceptId": "363810004",
+        "preferred_term": "Body composition measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_composition_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "body_composition_measure"
+      },
+      "trial_measures_change_in_body_measure_inthefuture52weeks": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_composition_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture52weeks": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_composition_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_radiographic_imaging_procedure_inthefuture52weeks": {
+        "conceptId": "363680008",
+        "preferred_term": "Radiographic imaging procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_dual_energy_x_ray_absorptiometry_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "radiographic_imaging_procedure"
+      },
+      "trial_measures_imaging_inthefuture52weeks": {
+        "conceptId": "363679005",
+        "preferred_term": "Imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_dual_energy_x_ray_absorptiometry_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "imaging"
+      },
+      "trial_measures_evaluation_procedure_inthefuture52weeks": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_dual_energy_x_ray_absorptiometry_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_imaging_of_abdomen_inthefuture52weeks": {
+        "conceptId": "441987005",
+        "preferred_term": "Imaging of abdomen",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_abdomen_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "imaging_of_abdomen"
+      },
+      "trial_measures_magnetic_resonance_imaging_inthefuture52weeks": {
+        "conceptId": "113091000",
+        "preferred_term": "Magnetic resonance imaging",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_abdomen_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "magnetic_resonance_imaging"
+      },
+      "trial_measures_procedure_on_abdomen_inthefuture52weeks": {
+        "conceptId": "118698009",
+        "preferred_term": "Procedure on abdomen",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_abdomen_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "procedure_on_abdomen"
+      },
+      "trial_measures_procedure_on_trunk_inthefuture52weeks": {
+        "conceptId": "118694006",
+        "preferred_term": "Procedure on trunk",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_mri_of_abdomen_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "procedure_on_trunk"
+      },
+      "trial_measures_change_in_body_form_inthefuture52weeks": {
+        "conceptId": "271600004",
+        "preferred_term": "Body form",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_fat_observable_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "body_form"
+      },
+      "trial_measures_change_in_general_characteristic_of_appearance_inthefuture52weeks": {
+        "conceptId": "363790008",
+        "preferred_term": "General characteristic of appearance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_fat_observable_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "general_characteristic_of_appearance"
+      },
+      "trial_measures_change_in_myocardial_feature_inthefuture52weeks": {
+        "conceptId": "364085006",
+        "preferred_term": "Myocardial feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_myocardial_perfusion_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "myocardial_feature"
+      },
+      "trial_measures_change_in_cardiac_feature_inthefuture52weeks": {
+        "conceptId": "364072008",
+        "preferred_term": "Cardiac feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_myocardial_perfusion_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "cardiac_feature"
+      },
+      "trial_measures_change_in_feature_of_anatomical_entity_inthefuture52weeks": {
+        "conceptId": "414236006",
+        "preferred_term": "Feature of anatomical entity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_myocardial_perfusion_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "feature_of_anatomical_entity"
+      },
+      "trial_measures_change_in_cardiovascular_observable_inthefuture52weeks": {
+        "conceptId": "364066008",
+        "preferred_term": "Cardiovascular observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_myocardial_perfusion_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "cardiovascular_observable"
+      },
+      "trial_measures_change_in_oxygen_uptake_inthefuture52weeks": {
+        "conceptId": "251832002",
+        "preferred_term": "Oxygen uptake",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_maximum_oxygen_uptake_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "oxygen_uptake"
+      },
+      "trial_measures_change_in_metabolic_observable_inthefuture52weeks": {
+        "conceptId": "364392006",
+        "preferred_term": "Metabolic observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_maximum_oxygen_uptake_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "metabolic_observable"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture52weeks": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_maximum_oxygen_uptake_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture52weeks": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_blood_pressure_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_patient_reported_general_wellbeing_inthefuture52weeks": {
+        "conceptId": "363800008",
+        "preferred_term": "General wellbeing",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "general_wellbeing"
+      },
+      "trial_measures_patient_reported_health_status_inthefuture52weeks": {
+        "conceptId": "406221003",
+        "preferred_term": "Health status",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "health_status"
+      },
+      "trial_measures_patient_reported_characteristic_of_psychosocial_functioning_inthefuture52weeks": {
+        "conceptId": "363910003",
+        "preferred_term": "Characteristic of psychosocial functioning",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "characteristic_of_psychosocial_functioning"
+      },
+      "trial_measures_patient_reported_mental_state_behavior_psychosocial_function_observable_inthefuture52weeks": {
+        "conceptId": "363870007",
+        "preferred_term": "Mental state, behavior / psychosocial function observable",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable"
+      },
+      "trial_measures_patient_reported_psychological_function_inthefuture52weeks": {
+        "conceptId": "3850002",
+        "preferred_term": "Psychological function",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "psychological_function"
+      },
+      "trial_measures_patient_reported_general_clinical_state_inthefuture52weeks": {
+        "conceptId": "278844005",
+        "preferred_term": "General clinical state",
+        "is_original": false,
+        "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_patient_reported_quality_of_life_satisfaction_inthefuture52weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture52weeks",
+        "entity_canonical_form": "general_clinical_state"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_weight_loss": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_uses_weight_loss_amount": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_loss",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_uses_weight_change": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_loss",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_uses_weight_trend": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_weight_loss",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "weight_trend"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 43,
+      "original_variables": 7,
+      "entailed_variables": 36
+    },
+    "endpoint": {
+      "total_variables": 42,
+      "original_variables": 10,
+      "entailed_variables": 32
+    },
+    "active_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

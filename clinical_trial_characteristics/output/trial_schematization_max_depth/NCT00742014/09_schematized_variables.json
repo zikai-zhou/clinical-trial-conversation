@@ -1,0 +1,235 @@
+{
+  "trial_id": "NCT00742014",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_sildenafil_containing_product_inthefuture": {
+        "conceptId": "109123009",
+        "preferred_term": "Sildenafil-containing product",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sildenafil_containing_product"
+      },
+      "trial_helps_treat_piperazine_derivative_containing_product_inthefuture": {
+        "conceptId": "764884003",
+        "preferred_term": "Piperazine derivative-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "piperazine_derivative_containing_product"
+      },
+      "trial_helps_treat_sulfonamide_containing_product_inthefuture": {
+        "conceptId": "763875007",
+        "preferred_term": "Sulfonamide-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sulfonamide_containing_product"
+      },
+      "trial_helps_treat_phosphodiesterase_5_inhibitor_containing_product_inthefuture": {
+        "conceptId": "407316005",
+        "preferred_term": "Phosphodiesterase 5 inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phosphodiesterase_5_inhibitor_containing_product"
+      },
+      "trial_helps_treat_piperazine_and_or_piperazine_derivative_containing_product_inthefuture": {
+        "conceptId": "785328007",
+        "preferred_term": "Piperazine and/or piperazine derivative-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "piperazine_and_or_piperazine_derivative_containing_product"
+      },
+      "trial_helps_treat_phosphodiesterase_inhibitor_containing_product_inthefuture": {
+        "conceptId": "346625000",
+        "preferred_term": "Phosphodiesterase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phosphodiesterase_inhibitor_containing_product"
+      },
+      "trial_helps_treat_nitrogen_and_or_nitrogen_compound_containing_product_inthefuture": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_helps_treat_sulfur_and_or_sulfur_compound_containing_product_inthefuture": {
+        "conceptId": "768610006",
+        "preferred_term": "Sulfur and/or sulfur compound-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sulfur_and_or_sulfur_compound_containing_product"
+      },
+      "trial_helps_treat_medicinal_product_categorized_by_structure_inthefuture": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_helps_treat_hydrolase_inhibitor_containing_product_inthefuture": {
+        "conceptId": "427395002",
+        "preferred_term": "Hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_sildenafil_containing_product_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hydrolase_inhibitor_containing_product"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_sildenafil_containing_product": {
+        "conceptId": "109123009",
+        "preferred_term": "Sildenafil-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "sildenafil_containing_product"
+      },
+      "trial_uses_piperazine_derivative_containing_product": {
+        "conceptId": "764884003",
+        "preferred_term": "Piperazine derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "piperazine_derivative_containing_product"
+      },
+      "trial_uses_sulfonamide_containing_product": {
+        "conceptId": "763875007",
+        "preferred_term": "Sulfonamide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sulfonamide_containing_product"
+      },
+      "trial_uses_phosphodiesterase_5_inhibitor_containing_product": {
+        "conceptId": "407316005",
+        "preferred_term": "Phosphodiesterase 5 inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "phosphodiesterase_5_inhibitor_containing_product"
+      },
+      "trial_uses_piperazine_and_or_piperazine_derivative_containing_product": {
+        "conceptId": "785328007",
+        "preferred_term": "Piperazine and/or piperazine derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "piperazine_and_or_piperazine_derivative_containing_product"
+      },
+      "trial_uses_phosphodiesterase_inhibitor_containing_product": {
+        "conceptId": "346625000",
+        "preferred_term": "Phosphodiesterase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "phosphodiesterase_inhibitor_containing_product"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_sulfur_and_or_sulfur_compound_containing_product": {
+        "conceptId": "768610006",
+        "preferred_term": "Sulfur and/or sulfur compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sulfur_and_or_sulfur_compound_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_hydrolase_inhibitor_containing_product": {
+        "conceptId": "427395002",
+        "preferred_term": "Hydrolase inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_sildenafil_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrolase_inhibitor_containing_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 10,
+      "original_variables": 1,
+      "entailed_variables": 9
+    },
+    "active_intervention": {
+      "total_variables": 10,
+      "original_variables": 1,
+      "entailed_variables": 9
+    }
+  }
+}

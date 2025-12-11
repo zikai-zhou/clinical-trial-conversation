@@ -1,0 +1,134 @@
+{
+  "trial_id": "NCT02300155",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_pregnancy_inthefuture": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_helps_treat_finding_related_to_pregnancy_inthefuture": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_helps_treat_pregnancy_childbirth_and_puerperium_finding_inthefuture": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_use_of_multivitamin_agent_inthefuture36weeks": {
+        "conceptId": "412250002",
+        "preferred_term": "Multivitamin agent",
+        "is_original": true,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "use_of_multivitamin_agent"
+      },
+      "trial_measures_pregnancy_status_inthefuture36weeks": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "pregnancy_status"
+      },
+      "trial_measures_vitamin_inthefuture36weeks": {
+        "conceptId": "87708000",
+        "preferred_term": "Vitamin",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_use_of_multivitamin_agent_inthefuture36weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "vitamin"
+      },
+      "trial_measures_drug_or_medicament_inthefuture36weeks": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_use_of_multivitamin_agent_inthefuture36weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_measures_nutrients_inthefuture36weeks": {
+        "conceptId": "226355009",
+        "preferred_term": "Nutrients",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_use_of_multivitamin_agent_inthefuture36weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "nutrients"
+      },
+      "trial_measures_biological_substance_inthefuture36weeks": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_use_of_multivitamin_agent_inthefuture36weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_measures_change_in_finding_related_to_pregnancy_inthefuture36weeks": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_pregnancy_status_inthefuture36weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_measures_change_in_pregnancy_childbirth_and_puerperium_finding_inthefuture36weeks": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_pregnancy_status_inthefuture36weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture36weeks",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "endpoint": {
+      "total_variables": 8,
+      "original_variables": 2,
+      "entailed_variables": 6
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "trial_id": "NCT00759993",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_weight_gain_inthefuture": {
+        "conceptId": "442428005",
+        "preferred_term": "Chromium picolinate",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_gain"
+      },
+      "trial_helps_prevent_chromium_compound_inthefuture": {
+        "conceptId": "34865002",
+        "preferred_term": "Chromium compound",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_weight_gain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chromium_compound"
+      },
+      "trial_helps_prevent_chromium_and_or_chromium_compound_inthefuture": {
+        "conceptId": "767206002",
+        "preferred_term": "Chromium and/or chromium compound",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_weight_gain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chromium_and_or_chromium_compound"
+      },
+      "trial_helps_prevent_metal_and_or_metal_compound_inthefuture": {
+        "conceptId": "767098004",
+        "preferred_term": "Metal and/or metal compound",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_weight_gain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metal_and_or_metal_compound"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_chromium_picolinate": {
+        "conceptId": "442428005",
+        "preferred_term": "Chromium picolinate",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "chromium_picolinate"
+      },
+      "trial_uses_chromium_compound": {
+        "conceptId": "34865002",
+        "preferred_term": "Chromium compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_chromium_picolinate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chromium_compound"
+      },
+      "trial_uses_chromium_and_or_chromium_compound": {
+        "conceptId": "767206002",
+        "preferred_term": "Chromium and/or chromium compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_chromium_picolinate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "chromium_and_or_chromium_compound"
+      },
+      "trial_uses_metal_and_or_metal_compound": {
+        "conceptId": "767098004",
+        "preferred_term": "Metal and/or metal compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_chromium_picolinate",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "metal_and_or_metal_compound"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "active_intervention": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

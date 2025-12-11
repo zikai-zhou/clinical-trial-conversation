@@ -1,0 +1,221 @@
+{
+  "original_text": "{\"id\": \"NCT00067691\", \"title\": \"Acupuncture for Shortness of Breath in Cancer Patients\", \"summary\": \"The purpose of this study is to determine whether acupuncture is effective in relieving shortness of breath among breast and lung cancer patients.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Diagnosis of local or metastatic breast or lung cancer\\n* Shortness of breath with onset after cancer diagnosis\\n* Life expectancy of at least 4 weeks\\n\\nExclusion Criteria:\\n\\n* Prior acupuncture\\n* Other conditions suspected of causing shortness of breath, such as congestive heart failure, sarcoid disease, pneumonia, or obesity\\n* No chest wall deformity\\n* Neuromuscular disorders\\n* Pulmonary vascular disease\\n* Anemia\\n* Uncontrolled pain or infection\\n* Heart valve dysfunction\", \"conditions\": [\"Lung Neoplasms\", \"Breast Neoplasms\"], \"study_type\": \"INTERVENTIONAL\", \"purpose\": \"TREATMENT\", \"status\": \"COMPLETED\", \"sponsor_name\": \"National Center for Complementary and Integrative Health (NCCIH)\", \"sponsor_class\": \"NIH\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Memorial Sloan-Kettering Institute for Cancer Research\", \"city\": \"New York\", \"state\": \"New York\", \"zip\": \"10021\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 40.71427, \"lon\": -74.00597}}], \"phases\": [\"NA\"], \"enrollment\": 40, \"endpoints\": {}, \"intervention_types\": [\"PROCEDURE\"], \"risk\": \"HIGH\", \"interventions\": [{\"type\": \"PROCEDURE\", \"name\": \"Acupuncture\"}]}",
+  "coded_variables": {
+    "trial_uses_acupuncture": {
+      "conceptId": "44868003",
+      "preferred_term": "Acupuncture",
+      "fully_specified_name": "Acupuncture (procedure)",
+      "context_role": "active_intervention",
+      "extracted_span": "Acupuncture",
+      "entity_name": "Acupuncture",
+      "type": "Procedure",
+      "offset": [
+        151,
+        162
+      ],
+      "template": "trial_uses_{entity_canonical_form}",
+      "slot_values": {
+        "entity_canonical_form": "acupuncture"
+      },
+      "entity_canonical_form": "acupuncture",
+      "timeframe": "",
+      "likelihood": ""
+    },
+    "trial_helps_treat_dyspnea_inthefuture": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "shortness of breath",
+      "entity_name": "shortness of breath",
+      "type": "Clinical finding",
+      "offset": [
+        48,
+        67
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "entity_canonical_form": "dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_dyspnea_inthefuture": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "context_role": "endpoint",
+      "extracted_span": "shortness of breath",
+      "entity_name": "shortness of breath",
+      "type": "Clinical finding",
+      "offset": [
+        189,
+        208
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "entity_canonical_form": "dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture": {
+      "conceptId": "363358000",
+      "preferred_term": "Malignant neoplasm of lung",
+      "fully_specified_name": "Malignant neoplasm of lung (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "lung cancer",
+      "entity_name": "lung cancer",
+      "type": "Clinical finding",
+      "offset": [
+        226,
+        237
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "malignant_neoplasm_of_lung"
+      },
+      "entity_canonical_form": "malignant_neoplasm_of_lung",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_neoplasm_of_lung_inthefuture": {
+      "conceptId": "126713003",
+      "preferred_term": "Neoplasm of lung",
+      "fully_specified_name": "Neoplasm of lung (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Lung Neoplasms",
+      "entity_name": "Lung Neoplasms",
+      "type": "Clinical finding",
+      "offset": [
+        805,
+        819
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_lung"
+      },
+      "entity_canonical_form": "neoplasm_of_lung",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_treat_neoplasm_of_breast_inthefuture": {
+      "conceptId": "126926005",
+      "preferred_term": "Neoplasm of breast",
+      "fully_specified_name": "Neoplasm of breast (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Breast Neoplasms",
+      "entity_name": "Breast Neoplasms",
+      "type": "Clinical finding",
+      "offset": [
+        823,
+        839
+      ],
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_of_breast"
+      },
+      "entity_canonical_form": "neoplasm_of_breast",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_has_side_effect_pneumonia_unknown_inthefuture": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "context_role": "adverse_effect",
+      "extracted_span": "pneumonia",
+      "entity_name": "pneumonia",
+      "type": "Clinical finding",
+      "offset": [
+        610,
+        619
+      ],
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "likelihood": "unknown",
+        "entity_canonical_form": "pneumonia"
+      },
+      "entity_canonical_form": "pneumonia",
+      "timeframe": "inthefuture",
+      "likelihood": "unknown"
+    },
+    "trial_has_side_effect_obesity_unknown_inthefuture": {
+      "conceptId": "414916001",
+      "preferred_term": "Obesity",
+      "fully_specified_name": "Obesity (disorder)",
+      "context_role": "adverse_effect",
+      "extracted_span": "obesity",
+      "entity_name": "obesity",
+      "type": "Clinical finding",
+      "offset": [
+        624,
+        631
+      ],
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "likelihood": "unknown",
+        "entity_canonical_form": "obesity"
+      },
+      "entity_canonical_form": "obesity",
+      "timeframe": "inthefuture",
+      "likelihood": "unknown"
+    },
+    "trial_has_side_effect_anemia_unknown_inthefuture": {
+      "conceptId": "271737000",
+      "preferred_term": "Anemia",
+      "fully_specified_name": "Anemia (disorder)",
+      "context_role": "adverse_effect",
+      "extracted_span": "Anemia",
+      "entity_name": "anemia",
+      "type": "Clinical finding",
+      "offset": [
+        719,
+        725
+      ],
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "likelihood": "unknown",
+        "entity_canonical_form": "anemia"
+      },
+      "entity_canonical_form": "anemia",
+      "timeframe": "inthefuture",
+      "likelihood": "unknown"
+    },
+    "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture": {
+      "conceptId": "14040001000004109",
+      "preferred_term": "Uncontrolled pain",
+      "fully_specified_name": "Uncontrolled pain (finding)",
+      "context_role": "adverse_effect",
+      "extracted_span": "Uncontrolled pain",
+      "entity_name": "Uncontrolled pain",
+      "type": "Clinical finding",
+      "offset": [
+        729,
+        746
+      ],
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "likelihood": "unknown",
+        "entity_canonical_form": "uncontrolled_pain"
+      },
+      "entity_canonical_form": "uncontrolled_pain",
+      "timeframe": "inthefuture",
+      "likelihood": "unknown"
+    }
+  },
+  "stats": {
+    "total_variables": 10
+  }
+}

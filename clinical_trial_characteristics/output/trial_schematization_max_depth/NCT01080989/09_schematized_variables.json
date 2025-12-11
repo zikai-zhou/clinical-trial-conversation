@@ -1,0 +1,716 @@
+{
+  "trial_id": "NCT01080989",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_genetic_investigation_procedure_inthefuture": {
+        "conceptId": "53973008",
+        "preferred_term": "Genetic investigation procedure",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "genetic_investigation_procedure"
+      },
+      "trial_helps_monitor_infectious_disease_inthefuture": {
+        "conceptId": "40733004",
+        "preferred_term": "Infectious disease",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "infectious_disease"
+      },
+      "trial_helps_monitor_metabolic_syndrome_x_inthefuture": {
+        "conceptId": "237602007",
+        "preferred_term": "Metabolic syndrome X",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_syndrome_x"
+      },
+      "trial_helps_monitor_screening_health_check_inthefuture": {
+        "conceptId": "275926002",
+        "preferred_term": "Screening - health check",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "screening_health_check"
+      },
+      "trial_helps_diagnose_procedures_related_to_diagnosis_inthefuture": {
+        "conceptId": "165196007",
+        "preferred_term": "Procedures related to diagnosis",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedures_related_to_diagnosis"
+      },
+      "trial_helps_treat_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_monitor_history_taking_self_administered_questionnaire_inthefuture": {
+        "conceptId": "32166003",
+        "preferred_term": "History taking, self-administered, questionnaire",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "history_taking_self_administered_questionnaire"
+      },
+      "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture": {
+        "conceptId": "609022008",
+        "preferred_term": "Microscopic examination of stool specimen for parasites",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "microscopic_examination_of_stool_specimen_for_parasites"
+      },
+      "trial_helps_monitor_blood_test_inthefuture": {
+        "conceptId": "396550006",
+        "preferred_term": "Blood test",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "blood_test"
+      },
+      "trial_helps_understand_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_genetic_investigation_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_helps_understand_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_genetic_investigation_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_monitor_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_metabolic_syndrome_x_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_monitor_screening_procedure_inthefuture": {
+        "conceptId": "20135006",
+        "preferred_term": "Screening procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_screening_health_check_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "screening_procedure"
+      },
+      "trial_helps_monitor_evaluation_procedure_inthefuture": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_screening_health_check_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_helps_monitor_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_screening_health_check_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_monitor_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_screening_health_check_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_diagnose_administrative_procedure_inthefuture": {
+        "conceptId": "14734007",
+        "preferred_term": "Administrative procedure",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_procedures_related_to_diagnosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administrative_procedure"
+      },
+      "trial_helps_treat_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_therapeutic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_monitor_history_taking_inthefuture": {
+        "conceptId": "84100007",
+        "preferred_term": "History taking",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_history_taking_self_administered_questionnaire_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "history_taking"
+      },
+      "trial_helps_monitor_interview_history_and_or_physical_examination_inthefuture": {
+        "conceptId": "108217004",
+        "preferred_term": "Interview, history AND/OR physical examination",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_history_taking_self_administered_questionnaire_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "interview_history_and_or_physical_examination"
+      },
+      "trial_helps_monitor_stool_microscopy_inthefuture": {
+        "conceptId": "252393000",
+        "preferred_term": "Stool microscopy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "stool_microscopy"
+      },
+      "trial_helps_monitor_microscopic_examination_for_parasites_inthefuture": {
+        "conceptId": "122039005",
+        "preferred_term": "Microscopic examination for parasites",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "microscopic_examination_for_parasites"
+      },
+      "trial_helps_monitor_examination_of_feces_inthefuture": {
+        "conceptId": "167592004",
+        "preferred_term": "Examination of feces",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_of_feces"
+      },
+      "trial_helps_monitor_microscopy_inthefuture": {
+        "conceptId": "117259009",
+        "preferred_term": "Microscopy",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "microscopy"
+      },
+      "trial_helps_monitor_inspection_inthefuture": {
+        "conceptId": "32750006",
+        "preferred_term": "Inspection",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inspection"
+      },
+      "trial_helps_monitor_evaluation_of_stool_specimen_inthefuture": {
+        "conceptId": "442514001",
+        "preferred_term": "Evaluation of stool specimen",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "evaluation_of_stool_specimen"
+      },
+      "trial_helps_monitor_examination_by_method_inthefuture": {
+        "conceptId": "315306007",
+        "preferred_term": "Examination by method",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_microscopic_examination_of_stool_specimen_for_parasites_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_by_method"
+      },
+      "trial_helps_monitor_laboratory_test_inthefuture": {
+        "conceptId": "15220000",
+        "preferred_term": "Laboratory test",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "laboratory_test"
+      },
+      "trial_helps_monitor_laboratory_procedure_inthefuture": {
+        "conceptId": "108252007",
+        "preferred_term": "Laboratory procedure",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_blood_test_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "laboratory_procedure"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_metabolic_syndrome_x_inthefuture1year": {
+        "conceptId": "237602007",
+        "preferred_term": "Metabolic syndrome X",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "metabolic_syndrome_x"
+      },
+      "trial_measures_rate_of_screening_health_check_inthefuture1year": {
+        "conceptId": "275926002",
+        "preferred_term": "Screening - health check",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "screening_health_check"
+      },
+      "trial_measures_incidence_of_metabolic_disease_inthefuture1year": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_metabolic_syndrome_x_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_measures_rate_of_screening_procedure_inthefuture1year": {
+        "conceptId": "20135006",
+        "preferred_term": "Screening procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_screening_health_check_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "screening_procedure"
+      },
+      "trial_measures_rate_of_evaluation_procedure_inthefuture1year": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_screening_health_check_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_measures_rate_of_procedure_by_intent_inthefuture1year": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_screening_health_check_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_measures_rate_of_procedure_by_method_inthefuture1year": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_screening_health_check_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_screening_health_check": {
+        "conceptId": "275926002",
+        "preferred_term": "Screening - health check",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "screening_health_check"
+      },
+      "trial_uses_procedures_related_to_diagnosis": {
+        "conceptId": "165196007",
+        "preferred_term": "Procedures related to diagnosis",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "procedures_related_to_diagnosis"
+      },
+      "trial_uses_therapeutic_procedure": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_uses_history_taking_self_administered_questionnaire": {
+        "conceptId": "32166003",
+        "preferred_term": "History taking, self-administered, questionnaire",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "history_taking_self_administered_questionnaire"
+      },
+      "trial_uses_venous_blood": {
+        "conceptId": "53130003",
+        "preferred_term": "Venous blood",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "venous_blood"
+      },
+      "trial_uses_feces": {
+        "conceptId": "39477002",
+        "preferred_term": "Feces",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "feces"
+      },
+      "trial_uses_collection_of_blood_specimen_for_laboratory": {
+        "conceptId": "82078001",
+        "preferred_term": "Collection of blood specimen for laboratory",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "collection_of_blood_specimen_for_laboratory"
+      },
+      "trial_uses_screening_procedure": {
+        "conceptId": "20135006",
+        "preferred_term": "Screening procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_screening_health_check",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "screening_procedure"
+      },
+      "trial_uses_evaluation_procedure": {
+        "conceptId": "386053000",
+        "preferred_term": "Evaluation procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_screening_health_check",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "evaluation_procedure"
+      },
+      "trial_uses_procedure_by_intent": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_screening_health_check",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_screening_health_check",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_administrative_procedure": {
+        "conceptId": "14734007",
+        "preferred_term": "Administrative procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_procedures_related_to_diagnosis",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administrative_procedure"
+      },
+      "trial_uses_history_taking": {
+        "conceptId": "84100007",
+        "preferred_term": "History taking",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_history_taking_self_administered_questionnaire",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "history_taking"
+      },
+      "trial_uses_interview_history_and_or_physical_examination": {
+        "conceptId": "108217004",
+        "preferred_term": "Interview, history AND/OR physical examination",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_history_taking_self_administered_questionnaire",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "interview_history_and_or_physical_examination"
+      },
+      "trial_uses_blood": {
+        "conceptId": "87612001",
+        "preferred_term": "Blood",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_venous_blood",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "blood"
+      },
+      "trial_uses_blood_material": {
+        "conceptId": "256906008",
+        "preferred_term": "Blood material",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_venous_blood",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "blood_material"
+      },
+      "trial_uses_body_fluid": {
+        "conceptId": "32457005",
+        "preferred_term": "Body fluid",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_venous_blood",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "body_fluid"
+      },
+      "trial_uses_biological_substance": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_venous_blood",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_uses_body_material": {
+        "conceptId": "413674002",
+        "preferred_term": "Body material",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_venous_blood",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "body_material"
+      },
+      "trial_uses_liquid_substance": {
+        "conceptId": "33463005",
+        "preferred_term": "Liquid substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_venous_blood",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "liquid_substance"
+      },
+      "trial_uses_rectal_contents": {
+        "conceptId": "74722002",
+        "preferred_term": "Rectal contents",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_feces",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "rectal_contents"
+      },
+      "trial_uses_intestinal_contents": {
+        "conceptId": "84650004",
+        "preferred_term": "Intestinal contents",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_feces",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "intestinal_contents"
+      },
+      "trial_uses_gastrointestinal_contents": {
+        "conceptId": "61268003",
+        "preferred_term": "Gastrointestinal contents",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_feces",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gastrointestinal_contents"
+      },
+      "trial_uses_collection_of_fluid_specimen": {
+        "conceptId": "764928002",
+        "preferred_term": "Collection of fluid specimen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "collection_of_fluid_specimen"
+      },
+      "trial_uses_procedure_on_blood_vessel": {
+        "conceptId": "118804001",
+        "preferred_term": "Procedure on blood vessel",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_blood_vessel"
+      },
+      "trial_uses_procedure_on_soft_tissue": {
+        "conceptId": "118738001",
+        "preferred_term": "Procedure on soft tissue",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_soft_tissue"
+      },
+      "trial_uses_procedure_on_organ": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_uses_procedure_on_cardiovascular_system": {
+        "conceptId": "118672003",
+        "preferred_term": "Procedure on cardiovascular system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_cardiovascular_system"
+      },
+      "trial_uses_specimen_collection": {
+        "conceptId": "17636008",
+        "preferred_term": "Specimen collection",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "specimen_collection"
+      },
+      "trial_uses_removal": {
+        "conceptId": "118292001",
+        "preferred_term": "Removal",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "removal"
+      },
+      "trial_uses_procedure_by_site": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_collection_of_blood_specimen_for_laboratory",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 29,
+      "original_variables": 9,
+      "entailed_variables": 20
+    },
+    "endpoint": {
+      "total_variables": 7,
+      "original_variables": 2,
+      "entailed_variables": 5
+    },
+    "active_intervention": {
+      "total_variables": 32,
+      "original_variables": 7,
+      "entailed_variables": 25
+    }
+  }
+}

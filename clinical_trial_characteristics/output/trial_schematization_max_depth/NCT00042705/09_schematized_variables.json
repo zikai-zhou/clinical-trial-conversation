@@ -1,0 +1,611 @@
+{
+  "trial_id": "NCT00042705",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_monitor_asthma_inthefuture12months": {
+        "conceptId": "195967001",
+        "preferred_term": "Asthma",
+        "is_original": true,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "asthma"
+      },
+      "trial_helps_monitor_disorder_of_respiratory_system_inthefuture12months": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_asthma_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_monitor_disorder_of_body_system_inthefuture12months": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_monitor_asthma_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "disorder_of_body_system"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_environment_contains_allergens_inthefuture12months": {
+        "conceptId": "423147000",
+        "preferred_term": "Environment contains allergens",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "environment_contains_allergens"
+      },
+      "trial_measures_rate_of_environment_contains_mold_inthefuture12months": {
+        "conceptId": "422896003",
+        "preferred_term": "Environment contains mold",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "environment_contains_mold"
+      },
+      "trial_measures_rate_of_nitrogen_dioxide_inthefuture12months": {
+        "conceptId": "91424007",
+        "preferred_term": "Nitrogen dioxide",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "nitrogen_dioxide"
+      },
+      "trial_measures_rate_of_nicotine_inthefuture12months": {
+        "conceptId": "68540007",
+        "preferred_term": "Nicotine",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "nicotine"
+      },
+      "trial_measures_rate_of_wheezing_inthefuture12months": {
+        "conceptId": "56018004",
+        "preferred_term": "Wheezing",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "wheezing"
+      },
+      "trial_measures_rate_of_tight_chest_inthefuture12months": {
+        "conceptId": "23924001",
+        "preferred_term": "Tight chest",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "tight_chest"
+      },
+      "trial_measures_rate_of_dyspnea_inthefuture12months": {
+        "conceptId": "267036007",
+        "preferred_term": "Dyspnea",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "dyspnea"
+      },
+      "trial_measures_rate_of_taking_medication_inthefuture12months": {
+        "conceptId": "129019007",
+        "preferred_term": "Taking medication",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "taking_medication"
+      },
+      "trial_measures_rate_of_sanitation_finding_inthefuture12months": {
+        "conceptId": "129683001",
+        "preferred_term": "Sanitation finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_environment_contains_allergens_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "sanitation_finding"
+      },
+      "trial_measures_rate_of_environmental_finding_inthefuture12months": {
+        "conceptId": "129681004",
+        "preferred_term": "Environmental finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_environment_contains_allergens_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "environmental_finding"
+      },
+      "trial_measures_rate_of_social_and_personal_history_finding_inthefuture12months": {
+        "conceptId": "365448001",
+        "preferred_term": "Social and personal history finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_environment_contains_allergens_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "social_and_personal_history_finding"
+      },
+      "trial_measures_rate_of_history_finding_inthefuture12months": {
+        "conceptId": "365854008",
+        "preferred_term": "History finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_environment_contains_mold_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "history_finding"
+      },
+      "trial_measures_rate_of_oxide_of_nitrogen_inthefuture12months": {
+        "conceptId": "311735009",
+        "preferred_term": "Oxide of nitrogen",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nitrogen_dioxide_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "oxide_of_nitrogen"
+      },
+      "trial_measures_rate_of_gaseous_substance_inthefuture12months": {
+        "conceptId": "74947009",
+        "preferred_term": "Gaseous substance",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nitrogen_dioxide_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "gaseous_substance"
+      },
+      "trial_measures_rate_of_nitrogen_compound_inthefuture12months": {
+        "conceptId": "11257001",
+        "preferred_term": "Nitrogen compound",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nitrogen_dioxide_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "nitrogen_compound"
+      },
+      "trial_measures_rate_of_nitrogen_and_or_nitrogen_compound_inthefuture12months": {
+        "conceptId": "767307008",
+        "preferred_term": "Nitrogen and/or nitrogen compound",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nitrogen_dioxide_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound"
+      },
+      "trial_measures_rate_of_substance_categorized_by_physical_state_inthefuture12months": {
+        "conceptId": "115669006",
+        "preferred_term": "Substance categorized by physical state",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nitrogen_dioxide_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "substance_categorized_by_physical_state"
+      },
+      "trial_measures_rate_of_nicotinic_receptor_agonist_inthefuture12months": {
+        "conceptId": "712888001",
+        "preferred_term": "Nicotinic receptor agonist",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "nicotinic_receptor_agonist"
+      },
+      "trial_measures_rate_of_psychoactive_substance_inthefuture12months": {
+        "conceptId": "418149003",
+        "preferred_term": "Psychoactive substance",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "psychoactive_substance"
+      },
+      "trial_measures_rate_of_phytotoxin_inthefuture12months": {
+        "conceptId": "63037001",
+        "preferred_term": "Phytotoxin",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "phytotoxin"
+      },
+      "trial_measures_rate_of_plant_alkaloid_inthefuture12months": {
+        "conceptId": "45695000",
+        "preferred_term": "Plant alkaloid",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "plant_alkaloid"
+      },
+      "trial_measures_rate_of_naturally_occurring_alkaloid_inthefuture12months": {
+        "conceptId": "373285005",
+        "preferred_term": "Naturally occurring alkaloid",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "naturally_occurring_alkaloid"
+      },
+      "trial_measures_rate_of_phytochemical_inthefuture12months": {
+        "conceptId": "301054007",
+        "preferred_term": "Phytochemical",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "phytochemical"
+      },
+      "trial_measures_rate_of_plant_product_inthefuture12months": {
+        "conceptId": "62873003",
+        "preferred_term": "Plant product",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "plant_product"
+      },
+      "trial_measures_rate_of_toxin_inthefuture12months": {
+        "conceptId": "80917008",
+        "preferred_term": "Toxin",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "toxin"
+      },
+      "trial_measures_rate_of_acetylcholine_receptor_agonist_inthefuture12months": {
+        "conceptId": "421148003",
+        "preferred_term": "Acetylcholine receptor agonist",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "acetylcholine_receptor_agonist"
+      },
+      "trial_measures_rate_of_central_nervous_system_agent_inthefuture12months": {
+        "conceptId": "372752008",
+        "preferred_term": "Central nervous system agent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "central_nervous_system_agent"
+      },
+      "trial_measures_rate_of_alkaloid_inthefuture12months": {
+        "conceptId": "419001004",
+        "preferred_term": "Alkaloid",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "alkaloid"
+      },
+      "trial_measures_rate_of_drug_or_medicament_inthefuture12months": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_measures_rate_of_plant_material_inthefuture12months": {
+        "conceptId": "256248008",
+        "preferred_term": "Plant material",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "plant_material"
+      },
+      "trial_measures_rate_of_etiopathic_disposition_inthefuture12months": {
+        "conceptId": "771389002",
+        "preferred_term": "Etiopathic disposition",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "etiopathic_disposition"
+      },
+      "trial_measures_rate_of_receptor_agonist_inthefuture12months": {
+        "conceptId": "771380003",
+        "preferred_term": "Receptor agonist",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "receptor_agonist"
+      },
+      "trial_measures_rate_of_parasympathomimetic_agent_inthefuture12months": {
+        "conceptId": "372668005",
+        "preferred_term": "Parasympathomimetic agent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "parasympathomimetic_agent"
+      },
+      "trial_measures_rate_of_substance_categorized_functionally_inthefuture12months": {
+        "conceptId": "312412007",
+        "preferred_term": "Substance categorized functionally",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_nicotine_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "substance_categorized_functionally"
+      },
+      "trial_measures_rate_of_finding_of_sound_of_breathing_inthefuture12months": {
+        "conceptId": "301285005",
+        "preferred_term": "Finding of sound of breathing",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_wheezing_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_of_sound_of_breathing"
+      },
+      "trial_measures_rate_of_finding_related_to_respiratory_sounds_inthefuture12months": {
+        "conceptId": "106051002",
+        "preferred_term": "Finding related to respiratory sounds",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_wheezing_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_related_to_respiratory_sounds"
+      },
+      "trial_measures_rate_of_finding_of_respiration_inthefuture12months": {
+        "conceptId": "301282008",
+        "preferred_term": "Finding of respiration",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_wheezing_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_of_respiration"
+      },
+      "trial_measures_rate_of_finding_of_sensation_by_site_inthefuture12months": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_rate_of_tightness_sensation_inthefuture12months": {
+        "conceptId": "299954009",
+        "preferred_term": "Tightness sensation",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "tightness_sensation"
+      },
+      "trial_measures_rate_of_finding_of_region_of_thorax_inthefuture12months": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_rate_of_finding_of_upper_trunk_inthefuture12months": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_rate_of_observation_of_sensation_inthefuture12months": {
+        "conceptId": "271712005",
+        "preferred_term": "Observation of sensation",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "observation_of_sensation"
+      },
+      "trial_measures_rate_of_sensory_nervous_system_finding_inthefuture12months": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_measures_rate_of_pain_sensation_finding_inthefuture12months": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_measures_rate_of_neurological_finding_inthefuture12months": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "neurological_finding"
+      },
+      "trial_measures_rate_of_finding_of_trunk_structure_inthefuture12months": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_tight_chest_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_rate_of_difficulty_breathing_inthefuture12months": {
+        "conceptId": "230145002",
+        "preferred_term": "Difficulty breathing",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_dyspnea_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "trial_measures_rate_of_ease_of_respiration_finding_inthefuture12months": {
+        "conceptId": "366139009",
+        "preferred_term": "Ease of respiration - finding",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_dyspnea_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "ease_of_respiration_finding"
+      },
+      "trial_measures_rate_of_instrumental_activity_of_daily_living_inthefuture12months": {
+        "conceptId": "414514009",
+        "preferred_term": "Instrumental activity of daily living",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_taking_medication_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "instrumental_activity_of_daily_living"
+      },
+      "trial_measures_rate_of_personal_care_activity_inthefuture12months": {
+        "conceptId": "285592006",
+        "preferred_term": "Personal care activity",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_taking_medication_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "personal_care_activity"
+      },
+      "trial_measures_rate_of_activity_of_daily_living_inthefuture12months": {
+        "conceptId": "129025006",
+        "preferred_term": "Activity of daily living",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_taking_medication_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "activity_of_daily_living"
+      },
+      "trial_measures_rate_of_activity_inthefuture12months": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_taking_medication_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "activity"
+      },
+      "trial_measures_rate_of_function_inthefuture12months": {
+        "conceptId": "246464006",
+        "preferred_term": "Function",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_taking_medication_inthefuture12months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture12months",
+        "entity_canonical_form": "function"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "endpoint": {
+      "total_variables": 53,
+      "original_variables": 8,
+      "entailed_variables": 45
+    }
+  }
+}

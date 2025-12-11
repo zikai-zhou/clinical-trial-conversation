@@ -1,0 +1,1935 @@
+{
+  "trial_id": "NCT00163709",
+  "original_count": 11,
+  "enriched_count": 59,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "conceptId": "390917008",
+      "preferred_term": "Brain natriuretic peptide measurement",
+      "fully_specified_name": "Brain natriuretic peptide measurement (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "brain_natriuretic_peptide_measurement",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "122445005",
+          "preferred_term": "Hormone measurement",
+          "fully_specified_name": "Hormone measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "430925007",
+          "preferred_term": "Measurement of substance",
+          "fully_specified_name": "Measurement of substance (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "122869004",
+          "preferred_term": "Measurement",
+          "fully_specified_name": "Measurement procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "122445005",
+          "preferred_term": "Hormone measurement",
+          "fully_specified_name": "Hormone measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_brain_natriuretic_peptide_measurement",
+      "conceptId": "390917008",
+      "preferred_term": "Brain natriuretic peptide measurement",
+      "fully_specified_name": "Brain natriuretic peptide measurement (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "brain_natriuretic_peptide_measurement",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "122445005",
+          "preferred_term": "Hormone measurement",
+          "fully_specified_name": "Hormone measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "430925007",
+          "preferred_term": "Measurement of substance",
+          "fully_specified_name": "Measurement of substance (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "122869004",
+          "preferred_term": "Measurement",
+          "fully_specified_name": "Measurement procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "122445005",
+          "preferred_term": "Hormone measurement",
+          "fully_specified_name": "Hormone measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_dyspnea_inthefuture",
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dyspnea",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366139009",
+          "preferred_term": "Ease of respiration - finding",
+          "fully_specified_name": "Finding of ease of respiration (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301282008",
+          "preferred_term": "Finding of respiration",
+          "fully_specified_name": "Finding of respiration (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dyspnea",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366139009",
+          "preferred_term": "Ease of respiration - finding",
+          "fully_specified_name": "Finding of ease of respiration (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301282008",
+          "preferred_term": "Finding of respiration",
+          "fully_specified_name": "Finding of respiration (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "congestive_heart_failure",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "conceptId": "89138009",
+      "preferred_term": "Cardiogenic shock",
+      "fully_specified_name": "Cardiogenic shock (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiogenic_shock",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "128487001",
+          "preferred_term": "Acute disease of cardiovascular system",
+          "fully_specified_name": "Acute disease of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105980002",
+          "preferred_term": "Disease affecting entire cardiovascular system",
+          "fully_specified_name": "Disease affecting entire cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "27942005",
+          "preferred_term": "Shock",
+          "fully_specified_name": "Shock (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128487001",
+          "preferred_term": "Acute disease of cardiovascular system",
+          "fully_specified_name": "Acute disease of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105980002",
+          "preferred_term": "Disease affecting entire cardiovascular system",
+          "fully_specified_name": "Disease affecting entire cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "27942005",
+          "preferred_term": "Shock",
+          "fully_specified_name": "Shock (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "2704003",
+          "preferred_term": "Acute disease",
+          "fully_specified_name": "Acute disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "congestive_heart_failure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_heart_failure_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_heart_failure_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_resource_use_loop_diuretic_inthefuture",
+      "conceptId": "372691009",
+      "preferred_term": "Loop diuretic",
+      "fully_specified_name": "Loop diuretic (substance)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "loop_diuretic",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "372695000",
+          "preferred_term": "Diuretic",
+          "fully_specified_name": "Diuretic (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "410942007",
+          "preferred_term": "Drug or medicament",
+          "fully_specified_name": "Drug or medicament (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "372695000",
+          "preferred_term": "Diuretic",
+          "fully_specified_name": "Diuretic (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "105590001",
+          "preferred_term": "Substance",
+          "fully_specified_name": "Substance (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_resource_use_inpatient_stay_inthefuture",
+      "conceptId": "308540004",
+      "preferred_term": "Inpatient stay",
+      "fully_specified_name": "Inpatient stay (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "inpatient_stay",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "308277006",
+          "preferred_term": "Admission statuses",
+          "fully_specified_name": "Admission statuses (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "308277006",
+          "preferred_term": "Admission statuses",
+          "fully_specified_name": "Admission statuses (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "307824009",
+          "preferred_term": "Administrative statuses",
+          "fully_specified_name": "Administrative statuses (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_hormone_measurement_inthefuture",
+      "conceptId": "122445005",
+      "preferred_term": "Hormone measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hormone_measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_measurement_of_substance_inthefuture",
+      "conceptId": "430925007",
+      "preferred_term": "Measurement of substance",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "measurement_of_substance",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_measurement_inthefuture",
+      "conceptId": "122869004",
+      "preferred_term": "Measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_brain_natriuretic_peptide_measurement_inthefuture",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_uses_hormone_measurement",
+      "conceptId": "122445005",
+      "preferred_term": "Hormone measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "hormone_measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_brain_natriuretic_peptide_measurement",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_measurement_of_substance",
+      "conceptId": "430925007",
+      "preferred_term": "Measurement of substance",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "measurement_of_substance",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_brain_natriuretic_peptide_measurement",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_evaluation_procedure",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_brain_natriuretic_peptide_measurement",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_brain_natriuretic_peptide_measurement",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_measurement",
+      "conceptId": "122869004",
+      "preferred_term": "Measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_brain_natriuretic_peptide_measurement",
+      "source_conceptId": "390917008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_difficulty_breathing_inthefuture",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "difficulty_breathing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_ease_of_respiration_finding_inthefuture",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ease_of_respiration_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_finding_of_respiration_inthefuture",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_respiration",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_respiratory_finding_inthefuture",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "respiratory_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_difficulty_breathing_inthefuture",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "difficulty_breathing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_ease_of_respiration_finding_inthefuture",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ease_of_respiration_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_finding_of_respiration_inthefuture",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_respiration",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_respiratory_finding_inthefuture",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "respiratory_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_cardiac_ventricle_inthefuture",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_ventricle",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_heart_failure_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_trunk_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_thorax_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_cardiac_function_inthefuture",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_heart_disease_inthefuture",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_cardiovascular_system_inthefuture",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_diagnose_disorder_of_mediastinum_inthefuture",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_diagnose_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_acute_disease_of_cardiovascular_system_inthefuture",
+      "conceptId": "128487001",
+      "preferred_term": "Acute disease of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acute_disease_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disease_affecting_entire_cardiovascular_system_inthefuture",
+      "conceptId": "105980002",
+      "preferred_term": "Disease affecting entire cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease_affecting_entire_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_shock_inthefuture",
+      "conceptId": "27942005",
+      "preferred_term": "Shock",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "shock",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_acute_disease_inthefuture",
+      "conceptId": "2704003",
+      "preferred_term": "Acute disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acute_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_cardiogenic_shock_inthefuture",
+      "source_conceptId": "89138009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_cardiac_ventricle_inthefuture",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_ventricle",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_heart_failure_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_trunk_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_thorax_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_heart_disease_inthefuture",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_congestive_heart_failure_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_diuretic_inthefuture",
+      "conceptId": "372695000",
+      "preferred_term": "Diuretic",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diuretic",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_resource_use_loop_diuretic_inthefuture",
+      "source_conceptId": "372691009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_drug_or_medicament_inthefuture",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "drug_or_medicament",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_resource_use_loop_diuretic_inthefuture",
+      "source_conceptId": "372691009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_admission_statuses_inthefuture",
+      "conceptId": "308277006",
+      "preferred_term": "Admission statuses",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "admission_statuses",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_resource_use_inpatient_stay_inthefuture",
+      "source_conceptId": "308540004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_administrative_statuses_inthefuture",
+      "conceptId": "307824009",
+      "preferred_term": "Administrative statuses",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "administrative_statuses",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_resource_use_inpatient_stay_inthefuture",
+      "source_conceptId": "308540004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    }
+  ]
+}

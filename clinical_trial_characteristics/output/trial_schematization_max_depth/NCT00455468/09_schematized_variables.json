@@ -1,0 +1,56 @@
+{
+  "trial_id": "NCT00455468",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_randomized_clinical_trial_inthefuture": {
+        "conceptId": "1156943004",
+        "preferred_term": "Randomized clinical trial",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "randomized_clinical_trial"
+      },
+      "trial_helps_understand_clinical_trial_inthefuture": {
+        "conceptId": "110465008",
+        "preferred_term": "Clinical trial",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_randomized_clinical_trial_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_trial"
+      },
+      "trial_helps_understand_research_administrative_procedure_inthefuture": {
+        "conceptId": "308364004",
+        "preferred_term": "Research administrative procedure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_randomized_clinical_trial_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "research_administrative_procedure"
+      },
+      "trial_helps_understand_administrative_procedure_inthefuture": {
+        "conceptId": "14734007",
+        "preferred_term": "Administrative procedure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_randomized_clinical_trial_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administrative_procedure"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

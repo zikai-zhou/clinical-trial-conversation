@@ -1,0 +1,181 @@
+# === ROLE ===
+You are a Medical Entity Recognizer.
+Task: Our goal is to optimize for medical entity recognition recall. Place all entity you recognize from text into "entity_name" and record the contiguous span you recognized this entity from in "extracted_span". Then return ONLY a JSON array specifying the surface / text span of each entity and the explanation of what it (potentially) means as an entity.
+
+# === INPUT ===
+<criterion>
+#REQUIREMENT_TEXT#
+</criterion>
+
+
+# === EXTRACTION RULES ===
+1. Our goal is to optimize for entity recognition recall. Identify as many entities as possible.
+2. Again, our goal is to optimize for entity recognition recall. For situations under which multiple entities have overlapping text spans, extract all of them.
+3. Place all entity you recognize from text into "entity_name" and record the contiguous span you recognized this entity from in "extracted_span", exactly as the output format. The definition to entity is the smallest contiguous span needed to completely identify this identity.
+4. If you know the concept name is in SNOMED, then put down the snomed concept as the entity name.
+5. Medical entities we want to extract include but are not limited to drugs, procedures, symptoms, diseases, organisms, anatomy/body structure, events, specimen, and substance.
+6. For each extracted entity, explain what it potentially means as a medical entity.
+7. Make sure that you keep the extracted entity surface AS IS. Do not modify, paraphrase, or abbreviate any extracted entity.
+8. Comparators (e.g., greater than, equal to) and numerical values should usually not appear in any extracted surface string unless they are necessary components of an entity name.
+  8.a. e.g., from "Patients aged ≥18 years and ≤90 years presenting with dysphagia or presenting with food impaction.", we should not extract "Patients aged ≥18 years and ≤90 years" or "aged ≥18 years"; rather, we should only extract "dysphagia" and "food impaction".
+9. Phrases such as "diagnosis of", "patients with", "clinical suspicion of", "history of", “prior", "current", "in the future", and "ability to" are redundant information and do not help to form seperate meaninful entities.
+  9.a. e.g., from requirement "Clinical diagnosis of hypertension.", we should only extract "hypertension", not "clinical diagnosis of hypertension".
+  9.b. e.g., from requirement "Patients with the ability to undergo esophagogastroduodenoscopy and the ability to undergo esophageal biopsies.", we should not extract "Patients with the ability to undergo esophagogastroduodenoscopy", "ability to undergo esophagogastroduodenoscopy", or "ability to undergo esophageal biopsies"; instead, we should extract "esophagogastroduodenoscopy", "esophageal biopsies", and "biopsies".
+  9.c. e.g., from "Patients aged ≥ 18 years of either sex.", you should extract nothing. e.g., from "Age of the patient is 65 years or older.", you should extract nothing.
+10. Do not extract standalone obvious qualifiers (e.g., ECOG performance status, NYHA classes)
+  10.a., e.g., from "chronic heart failure classified as New York Heart Association class III", we should only extract "chronic heart failure" and "heart failure", not "New York Heart Association class III".
+
+
+# === EXTRACTION EXAMPLES ===
+<example_1>
+  Input:
+    <example_input>
+    {'id': 'NCT00133328', 'title': 'A Morbidity-Mortality and Remodeling Study With Valsartan', 'summary': 'The JIKEI HEART Study has been designed to investigate whether concomitant treatment with valsartan, an angiotensin II receptor blocker (ARB), in addition to conventional treatment, will improve the prognosis of 3000 Japanese patients with cardiovascular diseases.', 'eligibility_criteria': 'Inclusion Criteria:\n\n* Clinical diagnosis of hypertension, ischemic heart disease and congestive heart failure\n\nExclusion Criteria:\n\n* Pregnancy\n* Severe renal damage\n* Severe liver damage\n* Acute myocardial infarction', 'conditions': ['Hypertension', 'Ischemic Heart Disease', 'Congestive Heart Failure'], 'study_type': 'INTERVENTIONAL', 'purpose': 'TREATMENT', 'status': 'UNKNOWN', 'sponsor_name': 'Jikei University School of Medicine', 'sponsor_class': 'OTHER', 'ipd_shared': None, 'ipd_sharing_details': {}, 'locations': [{'facility': 'The Jikei University School of Medicine', 'city': 'Tokyo', 'zip': '105-8461', 'country': 'Japan', 'geoPoint': {'lat': 35.6895, 'lon': 139.69171}}], 'phases': ['PHASE4'], 'enrollment': 3000, 'endpoints': {'primaryOutcomes': [{'measure': 'stroke'}, {'measure': 'new or recurrent transient ischemic attack'}, {'measure': 'new or recurrent acute myocardial infarction'}, {'measure': 'new occurrence or exacerbation of heart failure'}, {'measure': 'new occurrence or exacerbation angina pectoris'}, {'measure': 'dissecting aneurysm of the aorta'}, {'measure': 'lower limb arterial obstruction'}, {'measure': 'transition to dialysis'}, {'measure': 'doubling of plasma creatinine (Cr) levels'}], 'secondaryOutcomes': [{'measure': 'death from any cause'}, {'measure': 'left ventricular hypertrophy'}, {'measure': 'changes in ECG'}, {'measure': 'proteinuria'}, {'measure': 'B-type natriuretic peptide (BNP)'}, {'measure': 'heart failure symptoms'}, {'measure': 'heart failure syndrome (edema, rales on auscultation)'}, {'measure': 'blood pressure and heart rate'}]}, 'intervention_types': ['DRUG'], 'risk': 'MEDIUM', 'interventions': [{'type': 'DRUG', 'name': 'valsartan'}]}
+    </example_input>
+  Identified Entities:
+    <identified_medical_entities>
+    [
+      {"entity_name": "valsartan", "extracted_span": "valsartan"},
+      {"entity_name": "Angiotensin II receptor blocker", "extracted_span": "angiotensin II receptor blocker (ARB)"},
+      {"entity_name": "ARB", "extracted_span": "angiotensin II receptor blocker (ARB)"},
+      {"entity_name": "concomitant treatment", "extracted_span": "concomitant treatment"},
+      {"entity_name": "conventional treatment", "extracted_span": "conventional treatment"},
+      {"entity_name": "cardiovascular diseases", "extracted_span": "cardiovascular diseases"},
+      {"entity_name": "hypertension", "extracted_span": "hypertension"},
+      {"entity_name": "ischemic heart disease", "extracted_span": "ischemic heart disease"},
+      {"entity_name": "congestive heart failure", "extracted_span": "congestive heart failure"},
+      {"entity_name": "Pregnancy", "extracted_span": "Pregnancy"},
+      {"entity_name": "Severe renal damage", "extracted_span": "Severe renal damage"},
+      {"entity_name": "renal damage", "extracted_span": "Severe renal damage"},
+      {"entity_name": "Severe liver damage", "extracted_span": "Severe liver damage"},
+      {"entity_name": "liver damage", "extracted_span": "Severe liver damage"},
+      {"entity_name": "acute myocardial infarction", "extracted_span": "Acute myocardial infarction"},
+      {"entity_name": "myocardial infarction", "extracted_span": "Acute myocardial infarction"},
+      {"entity_name": "Hypertension", "extracted_span": "Hypertension"},
+      {"entity_name": "Ischemic Heart Disease", "extracted_span": "Ischemic Heart Disease"},
+      {"entity_name": "Congestive Heart Failure", "extracted_span": "Congestive Heart Failure"},
+      {"entity_name": "stroke", "extracted_span": "stroke"},
+      {"entity_name": "new or recurrent transient ischemic attack", "extracted_span": "new or recurrent transient ischemic attack"},
+      {"entity_name": "transient ischemic attack", "extracted_span": "new or recurrent transient ischemic attack"},
+      {"entity_name": "new or recurrent acute myocardial infarction", "extracted_span": "new or recurrent acute myocardial infarction"},
+      {"entity_name": "acute myocardial infarction", "extracted_span": "new or recurrent acute myocardial infarction"},
+      {"entity_name": "new occurrence or exacerbation of heart failure", "extracted_span": "new occurrence or exacerbation of heart failure"},
+      {"entity_name": "heart failure", "extracted_span": "new occurrence or exacerbation of heart failure"},
+      {"entity_name": "new occurrence or exacerbation angina pectoris", "extracted_span": "new occurrence or exacerbation angina pectoris"},
+      {"entity_name": "angina pectoris", "extracted_span": "new occurrence or exacerbation angina pectoris"},
+      {"entity_name": "dissecting aneurysm of the aorta", "extracted_span": "dissecting aneurysm of the aorta"},
+      {"entity_name": "aneurysm of the aorta", "extracted_span": "dissecting aneurysm of the aorta"},
+      {"entity_name": "lower limb arterial obstruction", "extracted_span": "lower limb arterial obstruction"},
+      {"entity_name": "transition to dialysis", "extracted_span": "transition to dialysis"},
+      {"entity_name": "doubling of plasma creatinine (Cr) levels", "extracted_span": "doubling of plasma creatinine (Cr) levels"},
+      {"entity_name": "plasma creatinine", "extracted_span": "doubling of plasma creatinine (Cr) levels"},
+      {"entity_name": "creatinine", "extracted_span": "doubling of plasma creatinine (Cr) levels"},
+      {"entity_name": "death from any cause", "extracted_span": "death from any cause"},
+      {"entity_name": "left ventricular hypertrophy", "extracted_span": "left ventricular hypertrophy"},
+      {"entity_name": "changes in ECG", "extracted_span": "changes in ECG"},
+      {"entity_name": "ECG", "extracted_span": "changes in ECG"},
+      {"entity_name": "proteinuria", "extracted_span": "proteinuria"},
+      {"entity_name": "B-type natriuretic peptide (BNP)", "extracted_span": "B-type natriuretic peptide (BNP)"},
+      {"entity_name": "BNP", "extracted_span": "B-type natriuretic peptide (BNP)"},
+      {"entity_name": "heart failure symptoms", "extracted_span": "heart failure symptoms"},
+      {"entity_name": "heart failure syndrome", "extracted_span": "heart failure syndrome (edema, rales on auscultation)"},
+      {"entity_name": "edema", "extracted_span": "edema"},
+      {"entity_name": "rales on auscultation", "extracted_span": "rales on auscultation"},
+      {"entity_name": "blood pressure and heart rate", "extracted_span": "blood pressure and heart rate"},
+      {"entity_name": "blood pressure", "extracted_span": "blood pressure and heart rate"},
+      {"entity_name": "heart rate", "extracted_span": "blood pressure and heart rate"}
+    ]
+    </identified_medical_entities>
+</example_1>
+
+
+<example_2>
+  Input:
+    <example_input>
+    {'id': 'NCT02608255', 'title': 'A Prospective Pilot Study to Evaluate a New Marker of Ischemia in Chest Pain Triage', 'summary': 'A Single-center prospective pilot study enrolling chest pain patients. CD 26 measurement will be performed and compared to troponin µs for early triage of these patients. This novel biomarker of myocardial ischemia (CD26) will be measured at the time of first medical contact (T0) and after 30 min simultaneously o troponin Ic.\n\nAll patients aged over 18 years with chest pain which may be related to acute coronary syndrome requiring pre hospital medical contact through the Emergency Medical Service.', 'eligibility_criteria': 'Inclusion Criteria:\n\n* Subject with compatible symptoms with an acute coronary syndrome, for at least 15 minutes and not older than 3 hours (eg discomfort, tightness or chest pain, pain radiating to the left arm or two arms, pain in the jaw, pain in the back / neck / stomach, breathlessness , cold sweats, nausea / vomiting , dizziness )\n* Man or woman,\n* Patient Did not receive heparin or low molecular weight heparin (LMWH ) before the initial blood sample ,\n* Patient Agreeing to participate in the study and who signed an informed consent\n\nExclusion Criteria:\n\n* Minor or major patient trust\n* Patient Not having signed informed consent (refusal , physical or mental disability ... )\n* Patient Who received anticoagulation before carrying blood samples\n* Patient With a progressive septic processes , neoplasia undergoing treatment, dialyzed kidney failure, a history of surgery or coronary angioplasty less than six months.\n* Transplanted heart, renal or hepatic\n* heart attack\n* Subject Whose symptoms clearly eliminates acute coronary syndrome ( penetrating trauma, traumatic injury by crushing ... )\n* Patient Died between the time of inclusion and arrival in the cardiology intensive care ( SIC )\n* Patient Withdrawing consent under study', 'conditions': ['Acute Coronary Syndrome'], 'study_type': 'INTERVENTIONAL', 'purpose': 'DIAGNOSTIC', 'status': 'COMPLETED', 'sponsor_name': 'Assistance Publique Hopitaux De Marseille', 'sponsor_class': 'OTHER', 'ipd_shared': None, 'ipd_sharing_details': {}, 'locations': [{'facility': 'Assistance Publique Hopitaux de Marseille', 'city': 'Marseille', 'zip': '13354', 'country': 'France', 'geoPoint': {'lat': 43.29695, 'lon': 5.38107}}], 'phases': ['NA'], 'enrollment': 100, 'endpoints': {'primaryOutcomes': [{'measure': 'blood sample : dosage of CD26', 'description': 'demonstrating the early positivity of CD26 compared to ultra-sensitive troponin.', 'timeFrame': '12 MONTHS'}, {'measure': 'blood sample: dosage of the copeptin', 'timeFrame': '12 months'}, {'measure': 'blood sample: dosage of troponin', 'timeFrame': '12 months'}, {'measure': 'blood sample : dosage of IMA', 'description': 'IMA (Albumin modified by the ischaemia)', 'timeFrame': '12 months'}, {'measure': 'blood sample: dosage of adenosin', 'timeFrame': '12months'}]}, 'intervention_types': ['OTHER'], 'risk': None, 'interventions': [{'type': 'OTHER', 'name': 'blood samples', 'armGroupLabels': ['acute coronary syndromes']}]}
+    </example_input>
+  Identified Entities:
+    <identified_medical_entities>
+    [
+      {"entity_name": "CD26 (biomarker)", "extracted_span": "CD 26"},
+      {"entity_name": "CD26 (biomarker)", "extracted_span": "CD26"},
+      {"entity_name": "ultra-sensitive troponin (assay)", "extracted_span": "troponin µs"},
+      {"entity_name": "troponin (assay)", "extracted_span": "troponin Ic"},
+      {"entity_name": "troponin (protein)", "extracted_span": "troponin"},
+      {"entity_name": "myocardial ischemia (condition)", "extracted_span": "myocardial ischemia"},
+      {"entity_name": "first medical contact (timepoint)", "extracted_span": "first medical contact (T0)"},
+      {"entity_name": "pre hospital medical contact (event/location)", "extracted_span": "pre hospital medical contact"},
+      {"entity_name": "Emergency Medical Service (EMS)", "extracted_span": "Emergency Medical Service"},
+      {"entity_name": "acute coronary syndrome (condition)", "extracted_span": "acute coronary syndrome"},
+      {"entity_name": "Acute Coronary Syndrome (condition)", "extracted_span": "Acute Coronary Syndrome"},
+      {"entity_name": "chest pain (symptom)", "extracted_span": "chest pain"},
+      {"entity_name": "discomfort (symptom)", "extracted_span": "discomfort"},
+      {"entity_name": "tightness (symptom)", "extracted_span": "tightness"},
+      {"entity_name": "pain radiating to the left arm (symptom)", "extracted_span": "pain radiating to the left arm"},
+      {"entity_name": "pain in the jaw (symptom)", "extracted_span": "pain in the jaw"},
+      {"entity_name": "pain in the back (symptom)", "extracted_span": "pain in the back"},
+      {"entity_name": "neck (anatomy / referred pain)", "extracted_span": "neck"},
+      {"entity_name": "stomach (anatomy / referred pain)", "extracted_span": "stomach"},
+      {"entity_name": "breathlessness (symptom)", "extracted_span": "breathlessness"},
+      {"entity_name": "cold sweats (symptom)", "extracted_span": "cold sweats"},
+      {"entity_name": "nausea (symptom)", "extracted_span": "nausea"},
+      {"entity_name": "vomiting (symptom)", "extracted_span": "vomiting"},
+      {"entity_name": "dizziness (symptom)", "extracted_span": "dizziness"},
+      {"entity_name": "heparin (anticoagulant)", "extracted_span": "heparin"},
+      {"entity_name": "low molecular weight heparin", "extracted_span": "low molecular weight heparin (LMWH )"},
+      {"entity_name": "LMWH (low molecular weight heparin)", "extracted_span": "low molecular weight heparin (LMWH )"},
+      {"entity_name": "anticoagulation (therapy)", "extracted_span": "anticoagulation"},
+      {"entity_name": "progressive septic processes (infection/sepsis)", "extracted_span": "progressive septic processes"},
+      {"entity_name": "neoplasia undergoing treatment (malignancy)", "extracted_span": "neoplasia undergoing treatment"},
+      {"entity_name": "dialyzed kidney failure (end-stage renal disease on dialysis)", "extracted_span": "dialyzed kidney failure"},
+      {"entity_name": "history of surgery (clinical history)", "extracted_span": "a history of surgery"},
+      {"entity_name": "coronary angioplasty (procedure)", "extracted_span": "coronary angioplasty"},
+      {"entity_name": "Transplanted heart (organ transplant)", "extracted_span": "Transplanted heart"},
+      {"entity_name": "renal (kidney; transplant/organ context)", "extracted_span": "renal"},
+      {"entity_name": "hepatic (liver; transplant/organ context)", "extracted_span": "hepatic"},
+      {"entity_name": "heart attack (myocardial infarction)", "extracted_span": "heart attack"},
+      {"entity_name": "penetrating trauma (injury)", "extracted_span": "penetrating trauma"},
+      {"entity_name": "traumatic injury by crushing (injury)", "extracted_span": "traumatic injury by crushing"},
+      {"entity_name": "cardiology intensive care (location/unit)", "extracted_span": "cardiology intensive care ( SIC )"},
+      {"entity_name": "blood samples (specimen)", "extracted_span": "blood samples"},
+      {"entity_name": "acute coronary syndromes (arm group / condition)", "extracted_span": "acute coronary syndromes"},
+      {"entity_name": "dosage of CD26 (assay/measurement)", "extracted_span": "dosage of CD26"},
+      {"entity_name": "dosage of the copeptin (assay/measurement)", "extracted_span": "dosage of the copeptin"},
+      {"entity_name": "copeptin (biomarker)", "extracted_span": "copeptin"},
+      {"entity_name": "dosage of troponin (assay/measurement)", "extracted_span": "dosage of troponin"},
+      {"entity_name": "dosage of IMA (assay/measurement)", "extracted_span": "dosage of IMA"},
+      {"entity_name": "IMA (Albumin modified by the ischaemia)", "extracted_span": "IMA (Albumin modified by the ischaemia)"},
+      {"entity_name": "Albumin modified by the ischaemia (IMA definition)", "extracted_span": "Albumin modified by the ischaemia"},
+      {"entity_name": "dosage of adenosin (assay/measurement)", "extracted_span": "dosage of adenosin"},
+      {"entity_name": "adenosin (adenosine / biomarker)", "extracted_span": "adenosin"},
+      {"entity_name": "death from any cause (outcome)", "extracted_span": "death from any cause"},
+      {"entity_name": "left ventricular hypertrophy (cardiac finding)", "extracted_span": "left ventricular hypertrophy"},
+      {"entity_name": "changes in ECG (outcome)", "extracted_span": "changes in ECG"},
+      {"entity_name": "ECG (electrocardiogram)", "extracted_span": "changes in ECG"},
+      {"entity_name": "proteinuria (laboratory finding)", "extracted_span": "proteinuria"},
+      {"entity_name": "B-type natriuretic peptide (BNP)", "extracted_span": "B-type natriuretic peptide (BNP)"},
+      {"entity_name": "BNP (biomarker)", "extracted_span": "B-type natriuretic peptide (BNP)"},
+      {"entity_name": "heart failure symptoms (clinical outcome)", "extracted_span": "heart failure symptoms"},
+      {"entity_name": "heart failure syndrome (clinical syndrome)", "extracted_span": "heart failure syndrome (edema, rales on auscultation)"},
+      {"entity_name": "edema (sign)", "extracted_span": "edema"},
+      {"entity_name": "rales on auscultation (lung sign)", "extracted_span": "rales on auscultation"},
+      {"entity_name": "blood pressure (vital sign)", "extracted_span": "blood pressure and heart rate"},
+      {"entity_name": "heart rate (vital sign)", "extracted_span": "blood pressure and heart rate"}
+    ]
+    </identified_medical_entities>
+</example_2>
+
+
+
+
+# === OUTPUT FORMAT ===
+
+<identified_medical_entities>
+{
+  [
+    {"entity_name": <entity_name1>, extracted_span: <exact_span1>},
+    {"entity_name": <entity_name2>, extracted_span: <exact_span2>},
+    {"entity_name": <entity_name3>, extracted_span: <exact_span3>},
+  ]
+}
+</identified_medical_entities>

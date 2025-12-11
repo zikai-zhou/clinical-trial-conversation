@@ -1,0 +1,1186 @@
+{
+  "trial_id": "NCT01173666",
+  "original_variables": [
+    "trial_helps_treat_aortic_aneurysm_inthefuture",
+    "trial_helps_treat_ischemic_heart_disease_inthefuture",
+    "trial_helps_treat_left_ventricular_hypertrophy_inthefuture",
+    "trial_helps_treat_renal_artery_stenosis_inthefuture",
+    "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+    "trial_helps_treat_single_functional_kidney_inthefuture",
+    "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+    "trial_measures_change_in_renal_function_inthefuture5years",
+    "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years",
+    "trial_uses_control_drug_therapy_inthefuture",
+    "trial_uses_control_medical_therapy_inthefuture",
+    "trial_uses_drug_therapy",
+    "trial_uses_insertion_of_renal_artery_stent",
+    "trial_uses_medical_therapy"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_helps_treat_stenosis_of_artery_inthefuture",
+      "base_name": "trial_helps_treat_stenosis_of_artery",
+      "conceptId": "726490008",
+      "preferred_term": "Stenosis of artery",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_peripheral_arterial_occlusive_disease_inthefuture",
+      "base_name": "trial_helps_treat_peripheral_arterial_occlusive_disease",
+      "conceptId": "399957001",
+      "preferred_term": "Peripheral arterial occlusive disease",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_renal_vascular_disorder_inthefuture",
+      "base_name": "trial_helps_treat_renal_vascular_disorder",
+      "conceptId": "16934004",
+      "preferred_term": "Renal vascular disorder",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+      "base_name": "trial_helps_treat_peripheral_arterial_disease",
+      "conceptId": "840580004",
+      "preferred_term": "Peripheral arterial disease",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_abdominopelvic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_abdominopelvic_segment_of_trunk",
+      "conceptId": "822988000",
+      "preferred_term": "Disorder of abdominopelvic segment of trunk",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_retroperitoneum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_retroperitoneum",
+      "conceptId": "734045002",
+      "preferred_term": "Disorder of retroperitoneum",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_of_non_coronary_systemic_artery_inthefuture",
+      "base_name": "trial_helps_treat_disease_of_non_coronary_systemic_artery",
+      "conceptId": "473449006",
+      "preferred_term": "Disease of non-coronary systemic artery",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_peripheral_vascular_disease_inthefuture",
+      "base_name": "trial_helps_treat_peripheral_vascular_disease",
+      "conceptId": "400047006",
+      "preferred_term": "Peripheral vascular disease",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_artery_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_artery",
+      "conceptId": "359557001",
+      "preferred_term": "Disorder of artery",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_soft_tissue_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_soft_tissue_of_trunk",
+      "conceptId": "280133005",
+      "preferred_term": "Disorder of soft tissue of trunk",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_soft_tissue_of_abdominal_cavity_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_soft_tissue_of_abdominal_cavity",
+      "conceptId": "280130008",
+      "preferred_term": "Disorder of soft tissue of abdominal cavity",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_soft_tissue_of_body_cavity_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_soft_tissue_of_body_cavity",
+      "conceptId": "280128006",
+      "preferred_term": "Disorder of soft tissue of body cavity",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_lesion_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_treat_lesion_of_soft_tissue",
+      "conceptId": "239953001",
+      "preferred_term": "Lesion of soft tissue",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_trunk",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_retroperitoneal_region_excluding_major_organs_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_retroperitoneal_region_excluding_major_organs",
+      "conceptId": "128071005",
+      "preferred_term": "Disorder of retroperitoneal region, excluding major organs",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_vascular_disease_of_abdomen_inthefuture",
+      "base_name": "trial_helps_treat_vascular_disease_of_abdomen",
+      "conceptId": "128052008",
+      "preferred_term": "Vascular disease of abdomen",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_abdomen_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_abdomen",
+      "conceptId": "118948005",
+      "preferred_term": "Disorder of abdomen",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_vascular_disorder_inthefuture",
+      "base_name": "trial_helps_treat_vascular_disorder",
+      "conceptId": "27550009",
+      "preferred_term": "Vascular disorder",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_soft_tissue_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_soft_tissue",
+      "conceptId": "19660004",
+      "preferred_term": "Disorder of soft tissue",
+      "source_variable": "trial_helps_treat_renal_artery_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_retroperitoneal_tissue_operations",
+      "base_name": "trial_uses_retroperitoneal_tissue_operations",
+      "conceptId": "288017008",
+      "preferred_term": "Retroperitoneal tissue operations",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_insertion_of_arterial_stent",
+      "base_name": "trial_uses_insertion_of_arterial_stent",
+      "conceptId": "233404000",
+      "preferred_term": "Insertion of arterial stent",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_branches_of_abdominal_aorta_operations",
+      "base_name": "trial_uses_branches_of_abdominal_aorta_operations",
+      "conceptId": "175472009",
+      "preferred_term": "Branches of abdominal aorta operations",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_insertion_of_stent",
+      "base_name": "trial_uses_insertion_of_stent",
+      "conceptId": "1296925008",
+      "preferred_term": "Insertion of stent",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_insertion_procedure",
+      "base_name": "trial_uses_insertion_procedure",
+      "conceptId": "782901001",
+      "preferred_term": "Insertion procedure",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_body_region",
+      "base_name": "trial_uses_procedure_on_body_region",
+      "conceptId": "771329004",
+      "preferred_term": "Procedure on body region",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_surgical_procedure",
+      "base_name": "trial_uses_surgical_procedure",
+      "conceptId": "387713003",
+      "preferred_term": "Surgical procedure",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_surgical_procedure_on_soft_tissue",
+      "base_name": "trial_uses_surgical_procedure_on_soft_tissue",
+      "conceptId": "373351007",
+      "preferred_term": "Surgical procedure on soft tissue",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_by_site",
+      "base_name": "trial_uses_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_by_method",
+      "base_name": "trial_uses_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_retroperitoneum",
+      "base_name": "trial_uses_procedure_on_retroperitoneum",
+      "conceptId": "118849003",
+      "preferred_term": "Procedure on retroperitoneum",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_artery_of_abdomen",
+      "base_name": "trial_uses_procedure_on_artery_of_abdomen",
+      "conceptId": "118811002",
+      "preferred_term": "Procedure on artery of abdomen",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_artery_of_thorax_and_abdomen",
+      "base_name": "trial_uses_procedure_on_artery_of_thorax_and_abdomen",
+      "conceptId": "118808003",
+      "preferred_term": "Procedure on artery of thorax and abdomen",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_artery",
+      "base_name": "trial_uses_procedure_on_artery",
+      "conceptId": "118805000",
+      "preferred_term": "Procedure on artery",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_blood_vessel",
+      "base_name": "trial_uses_procedure_on_blood_vessel",
+      "conceptId": "118804001",
+      "preferred_term": "Procedure on blood vessel",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_soft_tissue",
+      "base_name": "trial_uses_procedure_on_soft_tissue",
+      "conceptId": "118738001",
+      "preferred_term": "Procedure on soft tissue",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_organ",
+      "base_name": "trial_uses_procedure_on_organ",
+      "conceptId": "118717007",
+      "preferred_term": "Procedure on organ",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_abdomen",
+      "base_name": "trial_uses_procedure_on_abdomen",
+      "conceptId": "118698009",
+      "preferred_term": "Procedure on abdomen",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_trunk",
+      "base_name": "trial_uses_procedure_on_trunk",
+      "conceptId": "118694006",
+      "preferred_term": "Procedure on trunk",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_cardiovascular_system",
+      "base_name": "trial_uses_procedure_on_cardiovascular_system",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_body_system",
+      "base_name": "trial_uses_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_cardiovascular_surgical_procedure",
+      "base_name": "trial_uses_cardiovascular_surgical_procedure",
+      "conceptId": "112802009",
+      "preferred_term": "Cardiovascular surgical procedure",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_introduction_procedure",
+      "base_name": "trial_uses_introduction_procedure",
+      "conceptId": "107733003",
+      "preferred_term": "Introduction procedure",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_operation_on_trunk",
+      "base_name": "trial_uses_operation_on_trunk",
+      "conceptId": "74943008",
+      "preferred_term": "Operation on trunk",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_operative_procedure_on_the_arteries_of_the_thorax_and_abdomen",
+      "base_name": "trial_uses_operative_procedure_on_the_arteries_of_the_thorax_and_abdomen",
+      "conceptId": "38629001",
+      "preferred_term": "Operative procedure on the arteries of the thorax and abdomen",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_operation_on_retroperitoneum",
+      "base_name": "trial_uses_operation_on_retroperitoneum",
+      "conceptId": "34969007",
+      "preferred_term": "Operation on retroperitoneum",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_vascular_surgery_procedure",
+      "base_name": "trial_uses_vascular_surgery_procedure",
+      "conceptId": "30904006",
+      "preferred_term": "Vascular surgery procedure",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_operation_on_abdominal_region",
+      "base_name": "trial_uses_operation_on_abdominal_region",
+      "conceptId": "21371007",
+      "preferred_term": "Operation on abdominal region",
+      "source_variable": "trial_uses_insertion_of_renal_artery_stent",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_following_clinical_procedure_inthefuture5years",
+      "base_name": "trial_measures_rate_of_disorder_following_clinical_procedure_5years",
+      "conceptId": "312087002",
+      "preferred_term": "Disorder following clinical procedure",
+      "source_variable": "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_cardiovascular_system_inthefuture5years",
+      "base_name": "trial_measures_rate_of_disorder_of_cardiovascular_system_5years",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disorder_of_body_system_inthefuture5years",
+      "base_name": "trial_measures_rate_of_disorder_of_body_system_5years",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_rate_of_disease_inthefuture5years",
+      "base_name": "trial_measures_rate_of_disease_5years",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_measures_rate_of_cardiovascular_morbidity_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_structural_disorder_of_heart",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_heart_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_heart",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_intrathoracic_organ",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chest_injury_inthefuture",
+      "base_name": "trial_helps_treat_chest_injury",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_thorax",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_internal_organ",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "base_name": "trial_helps_treat_heart_disease",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_mediastinum",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_trunk",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "source_variable": "trial_helps_treat_ischemic_heart_disease_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_kidney_present_inthefuture",
+      "base_name": "trial_helps_treat_kidney_present",
+      "conceptId": "300440002",
+      "preferred_term": "Kidney present",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_abdominopelvic_segment_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_abdominopelvic_segment_of_trunk",
+      "conceptId": "822987005",
+      "preferred_term": "Finding of abdominopelvic segment of trunk",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_abdomen_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_abdomen",
+      "conceptId": "609624008",
+      "preferred_term": "Finding of abdomen",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_viscus_structure_finding_inthefuture",
+      "base_name": "trial_helps_treat_viscus_structure_finding",
+      "conceptId": "406123005",
+      "preferred_term": "Viscus structure finding",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_finding_of_trunk_structure_inthefuture",
+      "base_name": "trial_helps_treat_finding_of_trunk_structure",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_kidney_finding_inthefuture",
+      "base_name": "trial_helps_treat_kidney_finding",
+      "conceptId": "249578005",
+      "preferred_term": "Kidney finding",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_abdominal_organ_finding_inthefuture",
+      "base_name": "trial_helps_treat_abdominal_organ_finding",
+      "conceptId": "249561001",
+      "preferred_term": "Abdominal organ finding",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_urogenital_finding_inthefuture",
+      "base_name": "trial_helps_treat_urogenital_finding",
+      "conceptId": "118238000",
+      "preferred_term": "Urogenital finding",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_urinary_system_finding_inthefuture",
+      "base_name": "trial_helps_treat_urinary_system_finding",
+      "conceptId": "106098005",
+      "preferred_term": "Urinary system finding",
+      "source_variable": "trial_helps_treat_single_functional_kidney_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_aortic_valve_stenosis_inthefuture",
+      "base_name": "trial_helps_treat_aortic_valve_stenosis",
+      "conceptId": "60573004",
+      "preferred_term": "Aortic valve stenosis",
+      "source_variable": "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_abnormality_of_aortic_valve_inthefuture",
+      "base_name": "trial_helps_treat_abnormality_of_aortic_valve",
+      "conceptId": "448743001",
+      "preferred_term": "Abnormality of aortic valve",
+      "source_variable": "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_valve_stenosis_inthefuture",
+      "base_name": "trial_helps_treat_heart_valve_stenosis",
+      "conceptId": "44241007",
+      "preferred_term": "Heart valve stenosis",
+      "source_variable": "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_aortic_valve_disorder_inthefuture",
+      "base_name": "trial_helps_treat_aortic_valve_disorder",
+      "conceptId": "8722008",
+      "preferred_term": "Aortic valve disorder",
+      "source_variable": "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_heart_valve_disorder_inthefuture",
+      "base_name": "trial_helps_treat_heart_valve_disorder",
+      "conceptId": "368009",
+      "preferred_term": "Heart valve disorder",
+      "source_variable": "trial_helps_treat_severe_aortic_valve_stenosis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_aneurysm_of_peripheral_artery_inthefuture",
+      "base_name": "trial_helps_treat_aneurysm_of_peripheral_artery",
+      "conceptId": "29721000119101",
+      "preferred_term": "Aneurysm of peripheral artery",
+      "source_variable": "trial_helps_treat_aortic_aneurysm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_aneurysm_of_artery_of_trunk_inthefuture",
+      "base_name": "trial_helps_treat_aneurysm_of_artery_of_trunk",
+      "conceptId": "301433005",
+      "preferred_term": "Aneurysm of artery of trunk",
+      "source_variable": "trial_helps_treat_aortic_aneurysm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_dilatation_of_aorta_inthefuture",
+      "base_name": "trial_helps_treat_dilatation_of_aorta",
+      "conceptId": "26660001",
+      "preferred_term": "Dilatation of aorta",
+      "source_variable": "trial_helps_treat_aortic_aneurysm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_aneurysm_inthefuture",
+      "base_name": "trial_helps_treat_aneurysm",
+      "conceptId": "432119003",
+      "preferred_term": "Aneurysm",
+      "source_variable": "trial_helps_treat_aortic_aneurysm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_arterial_aneurysm_inthefuture",
+      "base_name": "trial_helps_treat_arterial_aneurysm",
+      "conceptId": "233981004",
+      "preferred_term": "Arterial aneurysm",
+      "source_variable": "trial_helps_treat_aortic_aneurysm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_aorta_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_aorta",
+      "conceptId": "47040006",
+      "preferred_term": "Disorder of aorta",
+      "source_variable": "trial_helps_treat_aortic_aneurysm_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_ventricular_hypertrophy_inthefuture",
+      "base_name": "trial_helps_treat_ventricular_hypertrophy",
+      "conceptId": "266249003",
+      "preferred_term": "Ventricular hypertrophy",
+      "source_variable": "trial_helps_treat_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_left_ventricular_abnormality_inthefuture",
+      "base_name": "trial_helps_treat_left_ventricular_abnormality",
+      "conceptId": "253535002",
+      "preferred_term": "Left ventricular abnormality",
+      "source_variable": "trial_helps_treat_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_left_cardiac_ventricle_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_left_cardiac_ventricle",
+      "conceptId": "415993000",
+      "preferred_term": "Disorder of left cardiac ventricle",
+      "source_variable": "trial_helps_treat_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiac_ventricle_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiac_ventricle",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "source_variable": "trial_helps_treat_left_ventricular_hypertrophy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_finding_of_left_ventricle_inthefuture1year",
+      "base_name": "trial_measures_change_in_finding_of_left_ventricle_1year",
+      "conceptId": "301096006",
+      "preferred_term": "Finding of left ventricle",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mass_of_cardiovascular_structure_inthefuture1year",
+      "base_name": "trial_measures_change_in_mass_of_cardiovascular_structure_1year",
+      "conceptId": "300852003",
+      "preferred_term": "Mass of cardiovascular structure",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mediastinal_mass_inthefuture1year",
+      "base_name": "trial_measures_change_in_mediastinal_mass_1year",
+      "conceptId": "94147001",
+      "preferred_term": "Mediastinal mass",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_finding_of_left_side_of_heart_inthefuture1year",
+      "base_name": "trial_measures_change_in_finding_of_left_side_of_heart_1year",
+      "conceptId": "471511000124109",
+      "preferred_term": "Finding of left side of heart",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_finding_of_upper_trunk_inthefuture1year",
+      "base_name": "trial_measures_change_in_finding_of_upper_trunk_1year",
+      "conceptId": "609623002",
+      "preferred_term": "Finding of upper trunk",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mass_of_thoracic_structure_inthefuture1year",
+      "base_name": "trial_measures_change_in_mass_of_thoracic_structure_1year",
+      "conceptId": "440299000",
+      "preferred_term": "Mass of thoracic structure",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_viscus_structure_finding_inthefuture1year",
+      "base_name": "trial_measures_change_in_viscus_structure_finding_1year",
+      "conceptId": "406123005",
+      "preferred_term": "Viscus structure finding",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mass_of_trunk_inthefuture1year",
+      "base_name": "trial_measures_change_in_mass_of_trunk_1year",
+      "conceptId": "309524007",
+      "preferred_term": "Mass of trunk",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_finding_of_trunk_structure_inthefuture1year",
+      "base_name": "trial_measures_change_in_finding_of_trunk_structure_1year",
+      "conceptId": "302292003",
+      "preferred_term": "Finding of trunk structure",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mediastinal_finding_inthefuture1year",
+      "base_name": "trial_measures_change_in_mediastinal_finding_1year",
+      "conceptId": "301296002",
+      "preferred_term": "Mediastinal finding",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiac_finding_inthefuture1year",
+      "base_name": "trial_measures_change_in_cardiac_finding_1year",
+      "conceptId": "301095005",
+      "preferred_term": "Cardiac finding",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mass_of_body_region_inthefuture1year",
+      "base_name": "trial_measures_change_in_mass_of_body_region_1year",
+      "conceptId": "300862005",
+      "preferred_term": "Mass of body region",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_mass_of_body_structure_inthefuture1year",
+      "base_name": "trial_measures_change_in_mass_of_body_structure_1year",
+      "conceptId": "300848003",
+      "preferred_term": "Mass of body structure",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_finding_of_region_of_thorax_inthefuture1year",
+      "base_name": "trial_measures_change_in_finding_of_region_of_thorax_1year",
+      "conceptId": "298705000",
+      "preferred_term": "Finding of region of thorax",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiovascular_finding_inthefuture1year",
+      "base_name": "trial_measures_change_in_cardiovascular_finding_1year",
+      "conceptId": "106063007",
+      "preferred_term": "Cardiovascular finding",
+      "source_variable": "trial_measures_change_in_left_ventricular_mass_inthefuture1year",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_urinary_system_function_inthefuture5years",
+      "base_name": "trial_measures_change_in_urinary_system_function_5years",
+      "conceptId": "1149388004",
+      "preferred_term": "Urinary system function",
+      "source_variable": "trial_measures_change_in_renal_function_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_urogenital_function_inthefuture5years",
+      "base_name": "trial_measures_change_in_urogenital_function_5years",
+      "conceptId": "302249008",
+      "preferred_term": "Urogenital function",
+      "source_variable": "trial_measures_change_in_renal_function_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_function_inthefuture5years",
+      "base_name": "trial_measures_change_in_function_5years",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "source_variable": "trial_measures_change_in_renal_function_inthefuture5years",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_therapeutic_procedure",
+      "base_name": "trial_uses_therapeutic_procedure",
+      "conceptId": "277132007",
+      "preferred_term": "Therapeutic procedure",
+      "source_variable": "trial_uses_drug_therapy",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_administration_of_medication",
+      "base_name": "trial_uses_administration_of_medication",
+      "conceptId": "18629005",
+      "preferred_term": "Administration of medication",
+      "source_variable": "trial_uses_drug_therapy",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_by_intent",
+      "base_name": "trial_uses_procedure_by_intent",
+      "conceptId": "362961001",
+      "preferred_term": "Procedure by intent",
+      "source_variable": "trial_uses_drug_therapy",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_control_therapeutic_procedure_inthefuture",
+      "base_name": "trial_uses_control_therapeutic_procedure",
+      "conceptId": "277132007",
+      "preferred_term": "Therapeutic procedure",
+      "source_variable": "trial_uses_control_drug_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_control_administration_of_medication_inthefuture",
+      "base_name": "trial_uses_control_administration_of_medication",
+      "conceptId": "18629005",
+      "preferred_term": "Administration of medication",
+      "source_variable": "trial_uses_control_drug_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_control_procedure_by_intent_inthefuture",
+      "base_name": "trial_uses_control_procedure_by_intent",
+      "conceptId": "362961001",
+      "preferred_term": "Procedure by intent",
+      "source_variable": "trial_uses_control_drug_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_control_procedure_by_method_inthefuture",
+      "base_name": "trial_uses_control_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "source_variable": "trial_uses_control_drug_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_uses_control_introduction_procedure_inthefuture",
+      "base_name": "trial_uses_control_introduction_procedure",
+      "conceptId": "107733003",
+      "preferred_term": "Introduction procedure",
+      "source_variable": "trial_uses_control_drug_therapy_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 14,
+    "entailed_count": 116,
+    "total_count": 130
+  }
+}

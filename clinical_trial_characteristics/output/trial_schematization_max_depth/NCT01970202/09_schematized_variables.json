@@ -1,0 +1,342 @@
+{
+  "trial_id": "NCT01970202",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_venous_thromboembolism_inthefuture": {
+        "conceptId": "421728001",
+        "preferred_term": "Administration of prophylactic anticoagulant",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "venous_thromboembolism"
+      },
+      "trial_helps_prevent_administration_of_prophylactic_drug_or_medicament_inthefuture": {
+        "conceptId": "182929008",
+        "preferred_term": "Administration of prophylactic drug or medicament",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_prophylactic_drug_or_medicament"
+      },
+      "trial_helps_prevent_anticoagulant_therapy_inthefuture": {
+        "conceptId": "182764009",
+        "preferred_term": "Anticoagulant therapy",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "anticoagulant_therapy"
+      },
+      "trial_helps_prevent_drug_therapy_inthefuture": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_helps_prevent_administration_of_anticoagulant_inthefuture": {
+        "conceptId": "71788004",
+        "preferred_term": "Administration of anticoagulant",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_anticoagulant"
+      },
+      "trial_helps_prevent_administration_of_prophylactic_treatment_inthefuture": {
+        "conceptId": "710170000",
+        "preferred_term": "Administration of prophylactic treatment",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_prophylactic_treatment"
+      },
+      "trial_helps_prevent_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_prevent_preventive_procedure_inthefuture": {
+        "conceptId": "169443000",
+        "preferred_term": "Preventive procedure",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "preventive_procedure"
+      },
+      "trial_helps_prevent_administration_of_medication_inthefuture": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_venous_thromboembolism_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_medication"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture": {
+        "conceptId": "427074001",
+        "preferred_term": "Laparoscopic sleeve gastrectomy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "laparoscopic_sleeve_gastrectomy"
+      },
+      "trial_helps_treat_sleeve_resection_of_stomach_inthefuture": {
+        "conceptId": "87604009",
+        "preferred_term": "Sleeve resection of stomach",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sleeve_resection_of_stomach"
+      },
+      "trial_helps_treat_laparoscopy_inthefuture": {
+        "conceptId": "73632009",
+        "preferred_term": "Laparoscopy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "laparoscopy"
+      },
+      "trial_helps_treat_incision_of_abdominal_wall_inthefuture": {
+        "conceptId": "112978005",
+        "preferred_term": "Incision of abdominal wall",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "incision_of_abdominal_wall"
+      },
+      "trial_helps_treat_endoscopy_of_abdomen_inthefuture": {
+        "conceptId": "108191006",
+        "preferred_term": "Endoscopy of abdomen",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "endoscopy_of_abdomen"
+      },
+      "trial_helps_treat_subtotal_gastrectomy_inthefuture": {
+        "conceptId": "49209004",
+        "preferred_term": "Subtotal gastrectomy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "subtotal_gastrectomy"
+      },
+      "trial_helps_treat_gastrectomy_inthefuture": {
+        "conceptId": "53442002",
+        "preferred_term": "Gastrectomy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "gastrectomy"
+      },
+      "trial_helps_treat_abdominal_wall_procedure_inthefuture": {
+        "conceptId": "177853001",
+        "preferred_term": "Abdominal wall procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abdominal_wall_procedure"
+      },
+      "trial_helps_treat_abdomen_incision_inthefuture": {
+        "conceptId": "108188006",
+        "preferred_term": "Abdomen incision",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abdomen_incision"
+      },
+      "trial_helps_treat_endoscopy_inthefuture": {
+        "conceptId": "423827005",
+        "preferred_term": "Endoscopy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "endoscopy"
+      },
+      "trial_helps_treat_examination_of_abdomen_inthefuture": {
+        "conceptId": "225162003",
+        "preferred_term": "Examination of abdomen",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_laparoscopic_sleeve_gastrectomy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "examination_of_abdomen"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_anti_factor_xa_measurement_inthefuture3days": {
+        "conceptId": "250363000",
+        "preferred_term": "Anti factor Xa measurement",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3days",
+        "entity_canonical_form": "anti_factor_xa_measurement"
+      },
+      "trial_measures_change_in_factor_x_inhibitor_assay_inthefuture3days": {
+        "conceptId": "103806008",
+        "preferred_term": "Factor X inhibitor assay",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_anti_factor_xa_measurement_inthefuture3days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3days",
+        "entity_canonical_form": "factor_x_inhibitor_assay"
+      },
+      "trial_measures_change_in_immunology_laboratory_test_inthefuture3days": {
+        "conceptId": "252318005",
+        "preferred_term": "Immunology laboratory test",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_anti_factor_xa_measurement_inthefuture3days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3days",
+        "entity_canonical_form": "immunology_laboratory_test"
+      },
+      "trial_measures_change_in_circulating_anticoagulant_assay_inthefuture3days": {
+        "conceptId": "86236002",
+        "preferred_term": "Circulating anticoagulant assay",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_anti_factor_xa_measurement_inthefuture3days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3days",
+        "entity_canonical_form": "circulating_anticoagulant_assay"
+      },
+      "trial_measures_change_in_laboratory_test_inthefuture3days": {
+        "conceptId": "15220000",
+        "preferred_term": "Laboratory test",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_anti_factor_xa_measurement_inthefuture3days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3days",
+        "entity_canonical_form": "laboratory_test"
+      },
+      "trial_measures_change_in_coagulation_factor_assay_inthefuture3days": {
+        "conceptId": "103800002",
+        "preferred_term": "Coagulation factor assay",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_anti_factor_xa_measurement_inthefuture3days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3days",
+        "entity_canonical_form": "coagulation_factor_assay"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_enoxaparin_containing_product": {
+        "conceptId": "108984007",
+        "preferred_term": "Enoxaparin-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "enoxaparin_containing_product"
+      },
+      "trial_uses_low_molecular_weight_heparin_containing_product": {
+        "conceptId": "87233003",
+        "preferred_term": "Low molecular weight heparin-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_enoxaparin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "low_molecular_weight_heparin_containing_product"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_enoxaparin_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 9,
+      "original_variables": 1,
+      "entailed_variables": 8
+    },
+    "secondary_goal": {
+      "total_variables": 11,
+      "original_variables": 1,
+      "entailed_variables": 10
+    },
+    "endpoint": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    },
+    "active_intervention": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    }
+  }
+}

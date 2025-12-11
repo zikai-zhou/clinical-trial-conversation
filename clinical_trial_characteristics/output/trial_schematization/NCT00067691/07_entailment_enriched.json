@@ -1,0 +1,2378 @@
+{
+  "trial_id": "NCT00067691",
+  "original_count": 10,
+  "enriched_count": 71,
+  "variables": [
+    {
+      "entity_variable_name": "trial_uses_acupuncture",
+      "conceptId": "44868003",
+      "preferred_term": "Acupuncture",
+      "fully_specified_name": "Acupuncture (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "acupuncture",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "782901001",
+          "preferred_term": "Insertion procedure",
+          "fully_specified_name": "Insertion procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "782901001",
+          "preferred_term": "Insertion procedure",
+          "fully_specified_name": "Insertion procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "107733003",
+          "preferred_term": "Introduction procedure",
+          "fully_specified_name": "Introduction procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_dyspnea_inthefuture",
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dyspnea",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366139009",
+          "preferred_term": "Ease of respiration - finding",
+          "fully_specified_name": "Finding of ease of respiration (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301282008",
+          "preferred_term": "Finding of respiration",
+          "fully_specified_name": "Finding of respiration (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_dyspnea_inthefuture",
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dyspnea",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366139009",
+          "preferred_term": "Ease of respiration - finding",
+          "fully_specified_name": "Finding of ease of respiration (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301282008",
+          "preferred_term": "Finding of respiration",
+          "fully_specified_name": "Finding of respiration (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "230145002",
+          "preferred_term": "Difficulty breathing",
+          "fully_specified_name": "Difficulty breathing (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "conceptId": "363358000",
+      "preferred_term": "Malignant neoplasm of lung",
+      "fully_specified_name": "Malignant neoplasm of lung (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malignant_neoplasm_of_lung",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "430621000",
+          "preferred_term": "Malignant neoplasm of lower respiratory tract",
+          "fully_specified_name": "Malignant neoplasm of lower respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "188361007",
+          "preferred_term": "Malignant neoplasm of thorax",
+          "fully_specified_name": "Malignant neoplasm of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126713003",
+          "preferred_term": "Neoplasm of lung",
+          "fully_specified_name": "Neoplasm of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "449096009",
+          "preferred_term": "Malignant neoplasm of respiratory system",
+          "fully_specified_name": "Malignant neoplasm of respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "448708002",
+          "preferred_term": "Tumor of respiratory system",
+          "fully_specified_name": "Neoplasm of respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "440299000",
+          "preferred_term": "Mass of thoracic structure",
+          "fully_specified_name": "Mass of thoracic structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "430621000",
+          "preferred_term": "Malignant neoplasm of lower respiratory tract",
+          "fully_specified_name": "Malignant neoplasm of lower respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "399981008",
+          "preferred_term": "Neoplasm and/or hamartoma",
+          "fully_specified_name": "Neoplasm and/or hamartoma (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363346000",
+          "preferred_term": "Malignant neoplastic disease",
+          "fully_specified_name": "Malignant neoplastic disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "309529002",
+          "preferred_term": "Lung mass",
+          "fully_specified_name": "Lung mass (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "309524007",
+          "preferred_term": "Mass of trunk",
+          "fully_specified_name": "Mass of trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301232003",
+          "preferred_term": "Lesion of lung",
+          "fully_specified_name": "Lesion of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301230006",
+          "preferred_term": "Lung finding",
+          "fully_specified_name": "Lung finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301226008",
+          "preferred_term": "Lower respiratory tract finding",
+          "fully_specified_name": "Lower respiratory tract finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300862005",
+          "preferred_term": "Mass of body region",
+          "fully_specified_name": "Mass of body region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300851005",
+          "preferred_term": "Mass of respiratory structure",
+          "fully_specified_name": "Mass of respiratory structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300848003",
+          "preferred_term": "Mass of body structure",
+          "fully_specified_name": "Mass of body structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "255058005",
+          "preferred_term": "Neoplasm of thorax",
+          "fully_specified_name": "Neoplasm of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "254618003",
+          "preferred_term": "Neoplasm of lower respiratory tract",
+          "fully_specified_name": "Neoplasm of lower respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "188361007",
+          "preferred_term": "Malignant neoplasm of thorax",
+          "fully_specified_name": "Malignant neoplasm of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128272009",
+          "preferred_term": "Disorder of lower respiratory system",
+          "fully_specified_name": "Disorder of lower respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126713003",
+          "preferred_term": "Neoplasm of lung",
+          "fully_specified_name": "Neoplasm of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126667002",
+          "preferred_term": "Neoplasm of respiratory tract",
+          "fully_specified_name": "Neoplasm of respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126638003",
+          "preferred_term": "Neoplasm of intrathoracic organs",
+          "fully_specified_name": "Neoplasm of intrathoracic organs (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126637008",
+          "preferred_term": "Neoplasm of trunk",
+          "fully_specified_name": "Neoplasm of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "55342001",
+          "preferred_term": "Neoplastic disease",
+          "fully_specified_name": "Neoplastic disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "50043002",
+          "preferred_term": "Disorder of respiratory system",
+          "fully_specified_name": "Disorder of respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "19829001",
+          "preferred_term": "Disorder of lung",
+          "fully_specified_name": "Disorder of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_lung_inthefuture",
+      "conceptId": "126713003",
+      "preferred_term": "Neoplasm of lung",
+      "fully_specified_name": "Neoplasm of lung (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_lung",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "309529002",
+          "preferred_term": "Lung mass",
+          "fully_specified_name": "Lung mass (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301232003",
+          "preferred_term": "Lesion of lung",
+          "fully_specified_name": "Lesion of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "254618003",
+          "preferred_term": "Neoplasm of lower respiratory tract",
+          "fully_specified_name": "Neoplasm of lower respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126638003",
+          "preferred_term": "Neoplasm of intrathoracic organs",
+          "fully_specified_name": "Neoplasm of intrathoracic organs (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "448708002",
+          "preferred_term": "Tumor of respiratory system",
+          "fully_specified_name": "Neoplasm of respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "440299000",
+          "preferred_term": "Mass of thoracic structure",
+          "fully_specified_name": "Mass of thoracic structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "399981008",
+          "preferred_term": "Neoplasm and/or hamartoma",
+          "fully_specified_name": "Neoplasm and/or hamartoma (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "309529002",
+          "preferred_term": "Lung mass",
+          "fully_specified_name": "Lung mass (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "309524007",
+          "preferred_term": "Mass of trunk",
+          "fully_specified_name": "Mass of trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301232003",
+          "preferred_term": "Lesion of lung",
+          "fully_specified_name": "Lesion of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301230006",
+          "preferred_term": "Lung finding",
+          "fully_specified_name": "Lung finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301226008",
+          "preferred_term": "Lower respiratory tract finding",
+          "fully_specified_name": "Lower respiratory tract finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300862005",
+          "preferred_term": "Mass of body region",
+          "fully_specified_name": "Mass of body region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300851005",
+          "preferred_term": "Mass of respiratory structure",
+          "fully_specified_name": "Mass of respiratory structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300848003",
+          "preferred_term": "Mass of body structure",
+          "fully_specified_name": "Mass of body structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "255058005",
+          "preferred_term": "Neoplasm of thorax",
+          "fully_specified_name": "Neoplasm of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "254618003",
+          "preferred_term": "Neoplasm of lower respiratory tract",
+          "fully_specified_name": "Neoplasm of lower respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128272009",
+          "preferred_term": "Disorder of lower respiratory system",
+          "fully_specified_name": "Disorder of lower respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126667002",
+          "preferred_term": "Neoplasm of respiratory tract",
+          "fully_specified_name": "Neoplasm of respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126638003",
+          "preferred_term": "Neoplasm of intrathoracic organs",
+          "fully_specified_name": "Neoplasm of intrathoracic organs (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126637008",
+          "preferred_term": "Neoplasm of trunk",
+          "fully_specified_name": "Neoplasm of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "55342001",
+          "preferred_term": "Neoplastic disease",
+          "fully_specified_name": "Neoplastic disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "50043002",
+          "preferred_term": "Disorder of respiratory system",
+          "fully_specified_name": "Disorder of respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "19829001",
+          "preferred_term": "Disorder of lung",
+          "fully_specified_name": "Disorder of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_breast_inthefuture",
+      "conceptId": "126926005",
+      "preferred_term": "Neoplasm of breast",
+      "fully_specified_name": "Neoplasm of breast (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_breast",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "290073004",
+          "preferred_term": "Lesion of breast",
+          "fully_specified_name": "Lesion of breast (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "255058005",
+          "preferred_term": "Neoplasm of thorax",
+          "fully_specified_name": "Neoplasm of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "89164003",
+          "preferred_term": "Breast lump",
+          "fully_specified_name": "Breast lump (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "440299000",
+          "preferred_term": "Mass of thoracic structure",
+          "fully_specified_name": "Mass of thoracic structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "399981008",
+          "preferred_term": "Neoplasm and/or hamartoma",
+          "fully_specified_name": "Neoplasm and/or hamartoma (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "309524007",
+          "preferred_term": "Mass of trunk",
+          "fully_specified_name": "Mass of trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300862005",
+          "preferred_term": "Mass of body region",
+          "fully_specified_name": "Mass of body region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "300848003",
+          "preferred_term": "Mass of body structure",
+          "fully_specified_name": "Mass of body structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "290073004",
+          "preferred_term": "Lesion of breast",
+          "fully_specified_name": "Lesion of breast (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "255058005",
+          "preferred_term": "Neoplasm of thorax",
+          "fully_specified_name": "Neoplasm of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126637008",
+          "preferred_term": "Neoplasm of trunk",
+          "fully_specified_name": "Neoplasm of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "116339002",
+          "preferred_term": "Breast finding",
+          "fully_specified_name": "Breast finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "89164003",
+          "preferred_term": "Breast lump",
+          "fully_specified_name": "Breast lump (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "79604008",
+          "preferred_term": "Disorder of breast",
+          "fully_specified_name": "Disorder of breast (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "55342001",
+          "preferred_term": "Neoplastic disease",
+          "fully_specified_name": "Neoplastic disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "pneumonia",
+      "context_role": "adverse_effect",
+      "parents_inferred": [
+        {
+          "conceptId": "205237003",
+          "preferred_term": "Pneumonitis",
+          "fully_specified_name": "Pneumonitis (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128601007",
+          "preferred_term": "Infectious disease of lung",
+          "fully_specified_name": "Infectious disease of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373405005",
+          "preferred_term": "Inflammatory disorder of the respiratory system",
+          "fully_specified_name": "Inflammatory disorder of the respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363180009",
+          "preferred_term": "Inflammatory disorder of the respiratory tract",
+          "fully_specified_name": "Inflammatory disorder of the respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363171009",
+          "preferred_term": "Inflammation of specific body systems",
+          "fully_specified_name": "Inflammation of specific body systems (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363170005",
+          "preferred_term": "Inflammation of specific body structures or tissue",
+          "fully_specified_name": "Inflammation of specific body structures or tissue (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363169009",
+          "preferred_term": "Inflammation of specific body organs",
+          "fully_specified_name": "Inflammation of specific body organs (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301230006",
+          "preferred_term": "Lung finding",
+          "fully_specified_name": "Lung finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301226008",
+          "preferred_term": "Lower respiratory tract finding",
+          "fully_specified_name": "Lower respiratory tract finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "275498002",
+          "preferred_term": "Respiratory tract infection",
+          "fully_specified_name": "Respiratory tract infection (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "205237003",
+          "preferred_term": "Pneumonitis",
+          "fully_specified_name": "Pneumonitis (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128997002",
+          "preferred_term": "Inflammatory disorder of lower respiratory tract",
+          "fully_specified_name": "Inflammatory disorder of lower respiratory tract (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128601007",
+          "preferred_term": "Infectious disease of lung",
+          "fully_specified_name": "Infectious disease of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128272009",
+          "preferred_term": "Disorder of lower respiratory system",
+          "fully_specified_name": "Disorder of lower respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128139000",
+          "preferred_term": "Inflammatory disorder",
+          "fully_specified_name": "Inflammatory disorder (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106048009",
+          "preferred_term": "Respiratory finding",
+          "fully_specified_name": "Respiratory finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "50417007",
+          "preferred_term": "Lower respiratory tract infection",
+          "fully_specified_name": "Lower respiratory tract infection (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "50043002",
+          "preferred_term": "Disorder of respiratory system",
+          "fully_specified_name": "Disorder of respiratory system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "40733004",
+          "preferred_term": "Infectious disease",
+          "fully_specified_name": "Infectious disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "19829001",
+          "preferred_term": "Disorder of lung",
+          "fully_specified_name": "Disorder of lung (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_obesity_unknown_inthefuture",
+      "conceptId": "414916001",
+      "preferred_term": "Obesity",
+      "fully_specified_name": "Obesity (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "obesity",
+      "context_role": "adverse_effect",
+      "parents_inferred": [
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365605003",
+          "preferred_term": "Body measurement finding",
+          "fully_specified_name": "Body measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "107647005",
+          "preferred_term": "Weight finding",
+          "fully_specified_name": "Weight finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_anemia_unknown_inthefuture",
+      "conceptId": "271737000",
+      "preferred_term": "Anemia",
+      "fully_specified_name": "Anemia (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "anemia",
+      "context_role": "adverse_effect",
+      "parents_inferred": [
+        {
+          "conceptId": "414022008",
+          "preferred_term": "Disorder of cellular component of blood",
+          "fully_specified_name": "Disorder of cellular component of blood (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "414022008",
+          "preferred_term": "Disorder of cellular component of blood",
+          "fully_specified_name": "Disorder of cellular component of blood (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "299691001",
+          "preferred_term": "Finding of blood, lymphatics and immune system",
+          "fully_specified_name": "Finding of blood, lymphatics and immune system (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+      "conceptId": "14040001000004109",
+      "preferred_term": "Uncontrolled pain",
+      "fully_specified_name": "Uncontrolled pain (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "uncontrolled_pain",
+      "context_role": "adverse_effect",
+      "parents_inferred": [
+        {
+          "conceptId": "408949005",
+          "preferred_term": "Finding related to pain control behavior",
+          "fully_specified_name": "Finding related to pain control behavior (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "408949005",
+          "preferred_term": "Finding related to pain control behavior",
+          "fully_specified_name": "Finding related to pain control behavior (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "276435006",
+          "preferred_term": "Pain / sensation finding",
+          "fully_specified_name": "Pain / sensation finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106147001",
+          "preferred_term": "Sensory nervous system finding",
+          "fully_specified_name": "Sensory nervous system finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "102957003",
+          "preferred_term": "Neurological finding",
+          "fully_specified_name": "Neurological finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "22253000",
+          "preferred_term": "Pain",
+          "fully_specified_name": "Pain (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_insertion_procedure",
+      "conceptId": "782901001",
+      "preferred_term": "Insertion procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "insertion_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_acupuncture",
+      "source_conceptId": "44868003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_procedure_by_method",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_acupuncture",
+      "source_conceptId": "44868003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_introduction_procedure",
+      "conceptId": "107733003",
+      "preferred_term": "Introduction procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "introduction_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_acupuncture",
+      "source_conceptId": "44868003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_difficulty_breathing_inthefuture",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "difficulty_breathing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_ease_of_respiration_finding_inthefuture",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ease_of_respiration_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_finding_of_respiration_inthefuture",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_respiration",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_respiratory_finding_inthefuture",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "respiratory_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_difficulty_breathing_inthefuture",
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "difficulty_breathing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_ease_of_respiration_finding_inthefuture",
+      "conceptId": "366139009",
+      "preferred_term": "Ease of respiration - finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ease_of_respiration_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_finding_of_respiration_inthefuture",
+      "conceptId": "301282008",
+      "preferred_term": "Finding of respiration",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "finding_of_respiration",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_respiratory_finding_inthefuture",
+      "conceptId": "106048009",
+      "preferred_term": "Respiratory finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "respiratory_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_dyspnea_inthefuture",
+      "source_conceptId": "267036007",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_malignant_neoplasm_of_lower_respiratory_tract_inthefuture",
+      "conceptId": "430621000",
+      "preferred_term": "Malignant neoplasm of lower respiratory tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malignant_neoplasm_of_lower_respiratory_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_malignant_neoplasm_of_thorax_inthefuture",
+      "conceptId": "188361007",
+      "preferred_term": "Malignant neoplasm of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malignant_neoplasm_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_lung_inthefuture",
+      "conceptId": "126713003",
+      "preferred_term": "Neoplasm of lung",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_lung",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_malignant_neoplasm_of_respiratory_system_inthefuture",
+      "conceptId": "449096009",
+      "preferred_term": "Malignant neoplasm of respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malignant_neoplasm_of_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_tumor_of_respiratory_system_inthefuture",
+      "conceptId": "448708002",
+      "preferred_term": "Tumor of respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "tumor_of_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_and_or_hamartoma_inthefuture",
+      "conceptId": "399981008",
+      "preferred_term": "Neoplasm and/or hamartoma",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_and_or_hamartoma",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_malignant_neoplastic_disease_inthefuture",
+      "conceptId": "363346000",
+      "preferred_term": "Malignant neoplastic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malignant_neoplastic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_lesion_of_lung_inthefuture",
+      "conceptId": "301232003",
+      "preferred_term": "Lesion of lung",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "lesion_of_lung",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_thorax_inthefuture",
+      "conceptId": "255058005",
+      "preferred_term": "Neoplasm of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_lower_respiratory_tract_inthefuture",
+      "conceptId": "254618003",
+      "preferred_term": "Neoplasm of lower respiratory tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_lower_respiratory_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture",
+      "conceptId": "128272009",
+      "preferred_term": "Disorder of lower respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lower_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_respiratory_tract_inthefuture",
+      "conceptId": "126667002",
+      "preferred_term": "Neoplasm of respiratory tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_respiratory_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_intrathoracic_organs_inthefuture",
+      "conceptId": "126638003",
+      "preferred_term": "Neoplasm of intrathoracic organs",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_intrathoracic_organs",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplasm_of_trunk_inthefuture",
+      "conceptId": "126637008",
+      "preferred_term": "Neoplasm of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplasm_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_neoplastic_disease_inthefuture",
+      "conceptId": "55342001",
+      "preferred_term": "Neoplastic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "neoplastic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_respiratory_system_inthefuture",
+      "conceptId": "50043002",
+      "preferred_term": "Disorder of respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_lung_inthefuture",
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lung",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_malignant_neoplasm_of_lung_inthefuture",
+      "source_conceptId": "363358000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_lesion_of_breast_inthefuture",
+      "conceptId": "290073004",
+      "preferred_term": "Lesion of breast",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "lesion_of_breast",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_neoplasm_of_breast_inthefuture",
+      "source_conceptId": "126926005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_breast_inthefuture",
+      "conceptId": "79604008",
+      "preferred_term": "Disorder of breast",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_breast",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_neoplasm_of_breast_inthefuture",
+      "source_conceptId": "126926005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_pneumonitis_{likelihood}_inthefuture",
+      "conceptId": "205237003",
+      "preferred_term": "Pneumonitis",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "pneumonitis",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_infectious_disease_of_lung_{likelihood}_inthefuture",
+      "conceptId": "128601007",
+      "preferred_term": "Infectious disease of lung",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "infectious_disease_of_lung",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_thoracic_segment_of_trunk_{likelihood}_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammatory_disorder_of_the_respiratory_system_{likelihood}_inthefuture",
+      "conceptId": "373405005",
+      "preferred_term": "Inflammatory disorder of the respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammatory_disorder_of_the_respiratory_tract_{likelihood}_inthefuture",
+      "conceptId": "363180009",
+      "preferred_term": "Inflammatory disorder of the respiratory tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammatory_disorder_of_the_respiratory_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammation_of_specific_body_systems_{likelihood}_inthefuture",
+      "conceptId": "363171009",
+      "preferred_term": "Inflammation of specific body systems",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammation_of_specific_body_systems",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammation_of_specific_body_structures_or_tissue_{likelihood}_inthefuture",
+      "conceptId": "363170005",
+      "preferred_term": "Inflammation of specific body structures or tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammation_of_specific_body_structures_or_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammation_of_specific_body_organs_{likelihood}_inthefuture",
+      "conceptId": "363169009",
+      "preferred_term": "Inflammation of specific body organs",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammation_of_specific_body_organs",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_body_system_{likelihood}_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_respiratory_tract_infection_{likelihood}_inthefuture",
+      "conceptId": "275498002",
+      "preferred_term": "Respiratory tract infection",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "respiratory_tract_infection",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammatory_disorder_of_lower_respiratory_tract_{likelihood}_inthefuture",
+      "conceptId": "128997002",
+      "preferred_term": "Inflammatory disorder of lower respiratory tract",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammatory_disorder_of_lower_respiratory_tract",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_lower_respiratory_system_{likelihood}_inthefuture",
+      "conceptId": "128272009",
+      "preferred_term": "Disorder of lower respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lower_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_inflammatory_disorder_{likelihood}_inthefuture",
+      "conceptId": "128139000",
+      "preferred_term": "Inflammatory disorder",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "inflammatory_disorder",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_trunk_{likelihood}_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_thorax_{likelihood}_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disease_{likelihood}_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_lower_respiratory_tract_infection_{likelihood}_inthefuture",
+      "conceptId": "50417007",
+      "preferred_term": "Lower respiratory tract infection",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "lower_respiratory_tract_infection",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_respiratory_system_{likelihood}_inthefuture",
+      "conceptId": "50043002",
+      "preferred_term": "Disorder of respiratory system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_respiratory_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_infectious_disease_{likelihood}_inthefuture",
+      "conceptId": "40733004",
+      "preferred_term": "Infectious disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "infectious_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_lung_{likelihood}_inthefuture",
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lung",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_pneumonia_unknown_inthefuture",
+      "source_conceptId": "233604007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_cellular_component_of_blood_{likelihood}_inthefuture",
+      "conceptId": "414022008",
+      "preferred_term": "Disorder of cellular component of blood",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cellular_component_of_blood",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_anemia_unknown_inthefuture",
+      "source_conceptId": "271737000",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_finding_related_to_pain_control_behavior_{likelihood}_inthefuture",
+      "conceptId": "408949005",
+      "preferred_term": "Finding related to pain control behavior",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "finding_related_to_pain_control_behavior",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+      "source_conceptId": "14040001000004109",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_pain_sensation_finding_{likelihood}_inthefuture",
+      "conceptId": "276435006",
+      "preferred_term": "Pain / sensation finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "pain_sensation_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+      "source_conceptId": "14040001000004109",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_sensory_nervous_system_finding_{likelihood}_inthefuture",
+      "conceptId": "106147001",
+      "preferred_term": "Sensory nervous system finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "sensory_nervous_system_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+      "source_conceptId": "14040001000004109",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_neurological_finding_{likelihood}_inthefuture",
+      "conceptId": "102957003",
+      "preferred_term": "Neurological finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "neurological_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+      "source_conceptId": "14040001000004109",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_pain_{likelihood}_inthefuture",
+      "conceptId": "22253000",
+      "preferred_term": "Pain",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "pain",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_uncontrolled_pain_unknown_inthefuture",
+      "source_conceptId": "14040001000004109",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    }
+  ]
+}

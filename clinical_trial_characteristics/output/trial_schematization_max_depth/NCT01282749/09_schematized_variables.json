@@ -1,0 +1,405 @@
+{
+  "trial_id": "NCT01282749",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_weight_loss_inthefuture2years": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_helps_treat_weight_loss_amount_inthefuture2years": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_helps_treat_weight_change_inthefuture2years": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_helps_treat_weight_trend_inthefuture2years": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_trend"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_weight_loss_inthefuture2years": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_measures_change_in_body_mass_index_inthefuture2years": {
+        "conceptId": "60621009",
+        "preferred_term": "Body mass index",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_mass_index"
+      },
+      "trial_measures_incidence_of_overweight_inthefuture2years": {
+        "conceptId": "238131007",
+        "preferred_term": "Overweight",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "overweight"
+      },
+      "trial_measures_incidence_of_obesity_inthefuture2years": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_measures_rate_of_walking_inthefuture2years": {
+        "conceptId": "129006008",
+        "preferred_term": "Walking",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "walking"
+      },
+      "trial_measures_incidence_of_eating_disorder_inthefuture2years": {
+        "conceptId": "72366004",
+        "preferred_term": "Eating disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_anorexia_nervosa_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "eating_disorder"
+      },
+      "trial_measures_incidence_of_anorexia_nervosa_inthefuture2years": {
+        "conceptId": "56882008",
+        "preferred_term": "Anorexia nervosa",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "anorexia_nervosa"
+      },
+      "trial_measures_rate_of_weight_loss_amount_inthefuture2years": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_weight_loss_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_measures_rate_of_weight_change_inthefuture2years": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_weight_loss_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_measures_rate_of_weight_trend_inthefuture2years": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_weight_loss_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_trend"
+      },
+      "trial_measures_change_in_body_measure_inthefuture2years": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_nutritional_status_inthefuture2years": {
+        "conceptId": "87276001",
+        "preferred_term": "Nutritional status",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "nutritional_status"
+      },
+      "trial_measures_change_in_nutritional_observable_inthefuture2years": {
+        "conceptId": "364393001",
+        "preferred_term": "Nutritional observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "nutritional_observable"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture2years": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture2years": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_mass_index_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_incidence_of_high_body_weight_inthefuture2years": {
+        "conceptId": "840358001",
+        "preferred_term": "High body weight",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_overweight_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "high_body_weight"
+      },
+      "trial_measures_incidence_of_weight_finding_inthefuture2years": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_overweight_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "weight_finding"
+      },
+      "trial_measures_incidence_of_body_measurement_finding_inthefuture2years": {
+        "conceptId": "365605003",
+        "preferred_term": "Body measurement finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_overweight_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_measurement_finding"
+      },
+      "trial_measures_rate_of_self_propelled_locomotion_activity_inthefuture2years": {
+        "conceptId": "418305009",
+        "preferred_term": "Self-propelled locomotion activity",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_walking_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "self_propelled_locomotion_activity"
+      },
+      "trial_measures_rate_of_moving_in_the_environment_inthefuture2years": {
+        "conceptId": "301439009",
+        "preferred_term": "Moving in the environment",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_walking_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "moving_in_the_environment"
+      },
+      "trial_measures_rate_of_motor_behavior_inthefuture2years": {
+        "conceptId": "48761009",
+        "preferred_term": "Motor behavior",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_walking_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "motor_behavior"
+      },
+      "trial_measures_rate_of_activity_inthefuture2years": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_walking_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "activity"
+      },
+      "trial_measures_rate_of_activity_of_daily_living_inthefuture2years": {
+        "conceptId": "129025006",
+        "preferred_term": "Activity of daily living",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_walking_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "activity_of_daily_living"
+      },
+      "trial_measures_rate_of_active_movement_inthefuture2years": {
+        "conceptId": "35897007",
+        "preferred_term": "Active movement",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_walking_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "active_movement"
+      },
+      "trial_measures_incidence_of_behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors_inthefuture2years": {
+        "conceptId": "231520001",
+        "preferred_term": "Behavioral syndrome associated with physiological disturbance and physical factors",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_eating_disorder_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors"
+      },
+      "trial_measures_incidence_of_mental_disorder_inthefuture2years": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_eating_disorder_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "mental_disorder"
+      }
+    },
+    "active_intervention": {
+      "trial_includes_procedure_lifestyle_education_inthefuture": {
+        "conceptId": "313204009",
+        "preferred_term": "Lifestyle education",
+        "is_original": true,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lifestyle_education"
+      },
+      "trial_includes_procedure_education_inthefuture": {
+        "conceptId": "409073007",
+        "preferred_term": "Education",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_lifestyle_education_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "education"
+      },
+      "trial_includes_procedure_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_includes_procedure_lifestyle_education_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_lifestyle_education_inthefuture": {
+        "conceptId": "313204009",
+        "preferred_term": "Lifestyle education",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lifestyle_education"
+      },
+      "trial_uses_control_education_inthefuture": {
+        "conceptId": "409073007",
+        "preferred_term": "Education",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_lifestyle_education_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "education"
+      },
+      "trial_uses_control_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_lifestyle_education_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 26,
+      "original_variables": 6,
+      "entailed_variables": 20
+    },
+    "active_intervention": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    },
+    "comparator_intervention": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    }
+  }
+}

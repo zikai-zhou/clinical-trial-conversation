@@ -1,0 +1,1028 @@
+{
+  "trial_id": "NCT00915642",
+  "original_count": 9,
+  "enriched_count": 37,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "conceptId": "816160009",
+      "preferred_term": "Weight loss",
+      "fully_specified_name": "Measured weight loss (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "weight_loss",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "363806002",
+          "preferred_term": "Weight loss (amount)",
+          "fully_specified_name": "Weight loss (amount) (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363806002",
+          "preferred_term": "Weight loss (amount)",
+          "fully_specified_name": "Weight loss (amount) (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363804004",
+          "preferred_term": "Body weight characteristic",
+          "fully_specified_name": "Body weight characteristic (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363789004",
+          "preferred_term": "General characteristic of patient",
+          "fully_specified_name": "General characteristic of patient (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248346009",
+          "preferred_term": "Weight change",
+          "fully_specified_name": "Weight change (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248343001",
+          "preferred_term": "Weight trend",
+          "fully_specified_name": "Weight trend (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_polysomnography_inthefuture",
+      "conceptId": "60554003",
+      "preferred_term": "Polysomnography",
+      "fully_specified_name": "Polysomnography (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "polysomnography",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "103749000",
+          "preferred_term": "Sleep disorder assessment",
+          "fully_specified_name": "Sleep disorder assessment (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "103749000",
+          "preferred_term": "Sleep disorder assessment",
+          "fully_specified_name": "Sleep disorder assessment (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_sleep_inthefuture",
+      "conceptId": "258158006",
+      "preferred_term": "Sleep",
+      "fully_specified_name": "Sleep, function (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "sleep",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "246464006",
+          "preferred_term": "Function",
+          "fully_specified_name": "Function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "246464006",
+          "preferred_term": "Function",
+          "fully_specified_name": "Function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_obesity_inthefuture",
+      "conceptId": "414916001",
+      "preferred_term": "Obesity",
+      "fully_specified_name": "Obesity (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "obesity",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365605003",
+          "preferred_term": "Body measurement finding",
+          "fully_specified_name": "Body measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "107647005",
+          "preferred_term": "Weight finding",
+          "fully_specified_name": "Weight finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_polysomnography_inthefuture8hours@@adaptation_first_night",
+      "conceptId": "60554003",
+      "preferred_term": "Polysomnography",
+      "fully_specified_name": "Polysomnography (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@adaptation_first_night",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "polysomnography",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "103749000",
+          "preferred_term": "Sleep disorder assessment",
+          "fully_specified_name": "Sleep disorder assessment (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "103749000",
+          "preferred_term": "Sleep disorder assessment",
+          "fully_specified_name": "Sleep disorder assessment (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_polysomnography_inthefuture8hours@@experimental",
+      "conceptId": "60554003",
+      "preferred_term": "Polysomnography",
+      "fully_specified_name": "Polysomnography (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@experimental",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "polysomnography",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "103749000",
+          "preferred_term": "Sleep disorder assessment",
+          "fully_specified_name": "Sleep disorder assessment (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "103749000",
+          "preferred_term": "Sleep disorder assessment",
+          "fully_specified_name": "Sleep disorder assessment (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_body_weight_inthefuture8hours@@continuous_register",
+      "conceptId": "27113001",
+      "preferred_term": "Body weight",
+      "fully_specified_name": "Body weight (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@continuous_register",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_weight",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "363804004",
+          "preferred_term": "Body weight characteristic",
+          "fully_specified_name": "Body weight characteristic (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363804004",
+          "preferred_term": "Body weight characteristic",
+          "fully_specified_name": "Body weight characteristic (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363789004",
+          "preferred_term": "General characteristic of patient",
+          "fully_specified_name": "General characteristic of patient (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_evaluation_of_sleep_pattern_using_actigraphy_inthefuture24hours@@nighttime_daytime",
+      "conceptId": "1149129000",
+      "preferred_term": "Evaluation of sleep pattern using actigraphy",
+      "fully_specified_name": "Evaluation of sleep pattern using actigraphy (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture24hours@@nighttime_daytime",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_of_sleep_pattern_using_actigraphy",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "445221009",
+          "preferred_term": "Assessment of sleep pattern",
+          "fully_specified_name": "Assessment of sleep pattern (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "445221009",
+          "preferred_term": "Assessment of sleep pattern",
+          "fully_specified_name": "Assessment of sleep pattern (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_temperature_of_skin_inthefuture8hours@@plot",
+      "conceptId": "364537001",
+      "preferred_term": "Temperature of skin",
+      "fully_specified_name": "Temperature of skin (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@plot",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "temperature_of_skin",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "386725007",
+          "preferred_term": "Body temperature",
+          "fully_specified_name": "Body temperature (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386725007",
+          "preferred_term": "Body temperature",
+          "fully_specified_name": "Body temperature (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363789004",
+          "preferred_term": "General characteristic of patient",
+          "fully_specified_name": "General characteristic of patient (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_weight_loss_amount_inthefuture",
+      "conceptId": "363806002",
+      "preferred_term": "Weight loss (amount)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "weight_loss_amount",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_body_weight_characteristic_inthefuture",
+      "conceptId": "363804004",
+      "preferred_term": "Body weight characteristic",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_weight_characteristic",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_general_characteristic_of_patient_inthefuture",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_characteristic_of_patient",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_clinical_history_examination_observable_inthefuture",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_weight_change_inthefuture",
+      "conceptId": "248346009",
+      "preferred_term": "Weight change",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "weight_change",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_weight_trend_inthefuture",
+      "conceptId": "248343001",
+      "preferred_term": "Weight trend",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "weight_trend",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_understand_body_measure_inthefuture",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_understand_weight_loss_inthefuture",
+      "source_conceptId": "816160009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_sleep_disorder_assessment_inthefuture",
+      "conceptId": "103749000",
+      "preferred_term": "Sleep disorder assessment",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "sleep_disorder_assessment",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_polysomnography_inthefuture",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_polysomnography_inthefuture",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_polysomnography_inthefuture",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_function_inthefuture",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_sleep_inthefuture",
+      "source_conceptId": "258158006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_obesity_inthefuture",
+      "source_conceptId": "414916001",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_sleep_disorder_assessment_inthefuture8hours@@adaptation_first_night",
+      "conceptId": "103749000",
+      "preferred_term": "Sleep disorder assessment",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@adaptation_first_night",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "sleep_disorder_assessment",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_polysomnography_inthefuture8hours@@adaptation_first_night",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_evaluation_procedure_inthefuture8hours@@adaptation_first_night",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@adaptation_first_night",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_polysomnography_inthefuture8hours@@adaptation_first_night",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_by_method_inthefuture8hours@@adaptation_first_night",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@adaptation_first_night",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_polysomnography_inthefuture8hours@@adaptation_first_night",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_sleep_disorder_assessment_inthefuture8hours@@experimental",
+      "conceptId": "103749000",
+      "preferred_term": "Sleep disorder assessment",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@experimental",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "sleep_disorder_assessment",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_polysomnography_inthefuture8hours@@experimental",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_evaluation_procedure_inthefuture8hours@@experimental",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@experimental",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_polysomnography_inthefuture8hours@@experimental",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_by_method_inthefuture8hours@@experimental",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@experimental",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_polysomnography_inthefuture8hours@@experimental",
+      "source_conceptId": "60554003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_body_weight_characteristic_inthefuture8hours@@continuous_register",
+      "conceptId": "363804004",
+      "preferred_term": "Body weight characteristic",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@continuous_register",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_weight_characteristic",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_body_weight_inthefuture8hours@@continuous_register",
+      "source_conceptId": "27113001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_general_characteristic_of_patient_inthefuture8hours@@continuous_register",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@continuous_register",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_characteristic_of_patient",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_body_weight_inthefuture8hours@@continuous_register",
+      "source_conceptId": "27113001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_clinical_history_examination_observable_inthefuture8hours@@continuous_register",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@continuous_register",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_body_weight_inthefuture8hours@@continuous_register",
+      "source_conceptId": "27113001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_body_measure_inthefuture8hours@@continuous_register",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@continuous_register",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_body_weight_inthefuture8hours@@continuous_register",
+      "source_conceptId": "27113001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_assessment_of_sleep_pattern_inthefuture24hours@@nighttime_daytime",
+      "conceptId": "445221009",
+      "preferred_term": "Assessment of sleep pattern",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture24hours@@nighttime_daytime",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "assessment_of_sleep_pattern",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_evaluation_of_sleep_pattern_using_actigraphy_inthefuture24hours@@nighttime_daytime",
+      "source_conceptId": "1149129000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_evaluation_procedure_inthefuture24hours@@nighttime_daytime",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture24hours@@nighttime_daytime",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_evaluation_of_sleep_pattern_using_actigraphy_inthefuture24hours@@nighttime_daytime",
+      "source_conceptId": "1149129000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_procedure_by_method_inthefuture24hours@@nighttime_daytime",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture24hours@@nighttime_daytime",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_evaluation_of_sleep_pattern_using_actigraphy_inthefuture24hours@@nighttime_daytime",
+      "source_conceptId": "1149129000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_body_temperature_inthefuture8hours@@plot",
+      "conceptId": "386725007",
+      "preferred_term": "Body temperature",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@plot",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_temperature",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_temperature_of_skin_inthefuture8hours@@plot",
+      "source_conceptId": "364537001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_general_characteristic_of_patient_inthefuture8hours@@plot",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@plot",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_characteristic_of_patient",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_temperature_of_skin_inthefuture8hours@@plot",
+      "source_conceptId": "364537001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_clinical_history_examination_observable_inthefuture8hours@@plot",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture8hours@@plot",
+      "template": "trial_measures_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_temperature_of_skin_inthefuture8hours@@plot",
+      "source_conceptId": "364537001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    }
+  ]
+}

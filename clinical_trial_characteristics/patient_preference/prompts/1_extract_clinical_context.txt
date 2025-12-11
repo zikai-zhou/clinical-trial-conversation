@@ -1,0 +1,28 @@
+Given this patient description:
+{patient_description}
+
+Extract the clinical context in the following JSON format:
+
+{
+  "primary_condition": "primary medical issue being evaluated",
+  "stage_of_care": "acute/diagnostic/chronic management/preventive",
+  "key_uncertainties": ["list of diagnostic or prognostic uncertainties"],
+  "comorbidities": ["existing conditions"],
+  "risk_factors": ["modifiable and non-modifiable risk factors"],
+  "current_treatments": ["medications or interventions patient is on"],
+  "plausible_interventions": [
+    "list of interventions that would be reasonable for this condition",
+    "include: diagnostic tests, medications, procedures, behavioral interventions"
+  ],
+  "relevant_outcomes": [
+    "outcomes that would be meaningful to measure",
+    "include: symptoms, biomarkers, clinical events, quality of life measures"
+  ],
+  "time_sensitive_concerns": ["issues requiring immediate vs long-term attention"]
+}
+
+
+Be specific and clinically grounded. Only include interventions and outcomes that are 
+medically appropriate for this patient's presentation.
+
+Output directly in the JSON format:

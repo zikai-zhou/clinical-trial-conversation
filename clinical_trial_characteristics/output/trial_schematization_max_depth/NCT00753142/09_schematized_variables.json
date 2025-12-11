@@ -1,0 +1,220 @@
+{
+  "trial_id": "NCT00753142",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_newly_diagnosed_diabetes_inthefuture": {
+        "conceptId": "405749004",
+        "preferred_term": "Newly diagnosed diabetes",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "newly_diagnosed_diabetes"
+      },
+      "trial_helps_treat_diabetic_ketoacidosis_inthefuture": {
+        "conceptId": "420422005",
+        "preferred_term": "Diabetic ketoacidosis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetic_ketoacidosis"
+      },
+      "trial_helps_treat_ketoacidosis_inthefuture": {
+        "conceptId": "56051008",
+        "preferred_term": "Ketoacidosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ketoacidosis"
+      },
+      "trial_helps_treat_type_2_diabetes_mellitus_inthefuture": {
+        "conceptId": "44054006",
+        "preferred_term": "Type 2 diabetes mellitus",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "trial_helps_treat_hyperglycemia_inthefuture": {
+        "conceptId": "80394007",
+        "preferred_term": "Hyperglycemia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hyperglycemia"
+      },
+      "trial_helps_treat_diabetes_mellitus_inthefuture": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_newly_diagnosed_diabetes_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_helps_treat_disorder_of_endocrine_system_inthefuture": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_newly_diagnosed_diabetes_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_newly_diagnosed_diabetes_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_newly_diagnosed_diabetes_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_newly_diagnosed_diabetes_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_helps_treat_metabolic_acidosis_due_to_diabetes_mellitus_inthefuture": {
+        "conceptId": "735539005",
+        "preferred_term": "Metabolic acidosis due to diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_acidosis_due_to_diabetes_mellitus"
+      },
+      "trial_helps_treat_abnormal_metabolic_state_due_to_diabetes_mellitus_inthefuture": {
+        "conceptId": "237620003",
+        "preferred_term": "Abnormal metabolic state due to diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "abnormal_metabolic_state_due_to_diabetes_mellitus"
+      },
+      "trial_helps_treat_metabolic_acidosis_inthefuture": {
+        "conceptId": "59455009",
+        "preferred_term": "Metabolic acidosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_acidosis"
+      },
+      "trial_helps_treat_metabolic_acidosis_iag_accumulation_of_organic_acids_inthefuture": {
+        "conceptId": "51294009",
+        "preferred_term": "Metabolic acidosis, IAG, accumulation of organic acids",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_acidosis_iag_accumulation_of_organic_acids"
+      },
+      "trial_helps_treat_metabolic_disease_inthefuture": {
+        "conceptId": "75934005",
+        "preferred_term": "Metabolic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_disease"
+      },
+      "trial_helps_treat_complication_due_to_diabetes_mellitus_inthefuture": {
+        "conceptId": "74627003",
+        "preferred_term": "Complication due to diabetes mellitus",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "complication_due_to_diabetes_mellitus"
+      },
+      "trial_helps_treat_metabolic_acidosis_increased_anion_gap_iag_inthefuture": {
+        "conceptId": "25998009",
+        "preferred_term": "Metabolic acidosis, increased anion gap (IAG)",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_acidosis_increased_anion_gap_iag"
+      },
+      "trial_helps_treat_acidosis_inthefuture": {
+        "conceptId": "51387008",
+        "preferred_term": "Acidosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_diabetic_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acidosis"
+      },
+      "trial_helps_treat_increased_anion_gap_inthefuture": {
+        "conceptId": "237854004",
+        "preferred_term": "Increased anion gap",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ketoacidosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "increased_anion_gap"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 20,
+      "original_variables": 5,
+      "entailed_variables": 15
+    }
+  }
+}

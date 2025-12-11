@@ -1,0 +1,92 @@
+[
+  {
+    "variable_name": "trial_uses_amlodipine_containing_product",
+    "template": "trial_uses_{intervention_entity}",
+    "slot_values": {
+      "intervention_entity": "amlodipine_containing_product"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Amlodipine-containing product",
+    "conceptId": "108537001",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_compares_amlodipine_containing_product_to_isosorbide_mononitrate_containing_product",
+    "template": "trial_compares_{intervention_A_entity}_to_{intervention_B_entity}",
+    "slot_values": {
+      "intervention_A_entity": "amlodipine_containing_product",
+      "intervention_B_entity": "isosorbide_mononitrate_containing_product"
+    },
+    "timeframe": "",
+    "likelihood": "",
+    "preferred_term": "Isosorbide mononitrate-containing product",
+    "conceptId": "108484003",
+    "context_role": "comparator_intervention"
+  },
+  {
+    "variable_name": "trial_includes_procedure_blood_test_inthefuture",
+    "template": "trial_includes_procedure_{procedure_entity}_{timeframe}",
+    "slot_values": {
+      "procedure_entity": "blood_test",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Blood test",
+    "conceptId": "396550006",
+    "context_role": "active_intervention"
+  },
+  {
+    "variable_name": "trial_helps_treat_myocardial_ischemia_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "myocardial_ischemia",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Myocardial ischemia",
+    "conceptId": "414795007",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_angina_pectoris_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "angina_pectoris",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Angina pectoris",
+    "conceptId": "194828000",
+    "context_role": "primary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_congestive_heart_failure_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "congestive_heart_failure",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Congestive heart failure",
+    "conceptId": "42343007",
+    "context_role": "secondary_goal"
+  },
+  {
+    "variable_name": "trial_helps_treat_antianginal_therapy_inthefuture",
+    "template": "trial_helps_treat_{target_entity}_{timeframe}",
+    "slot_values": {
+      "target_entity": "antianginal_therapy",
+      "timeframe": "inthefuture"
+    },
+    "timeframe": "inthefuture",
+    "likelihood": "",
+    "preferred_term": "Antianginal therapy",
+    "conceptId": "308117007",
+    "context_role": "secondary_goal"
+  }
+]

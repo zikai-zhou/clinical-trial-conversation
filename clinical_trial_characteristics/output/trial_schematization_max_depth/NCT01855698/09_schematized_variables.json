@@ -1,0 +1,659 @@
+{
+  "trial_id": "NCT01855698",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_administration_of_prophylactic_treatment_inthefuture": {
+        "conceptId": "710170000",
+        "preferred_term": "Administration of prophylactic treatment",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "administration_of_prophylactic_treatment"
+      },
+      "trial_helps_treat_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_prevent_thromboembolism_of_vein_inthefuture": {
+        "conceptId": "429098002",
+        "preferred_term": "Thromboembolism of vein",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thromboembolism_of_vein"
+      },
+      "trial_helps_treat_hematologic_neoplasm_inthefuture": {
+        "conceptId": "129154003",
+        "preferred_term": "Hematologic neoplasm",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hematologic_neoplasm"
+      },
+      "trial_helps_prevent_therapeutic_procedure_inthefuture": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_administration_of_prophylactic_treatment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_helps_prevent_preventive_procedure_inthefuture": {
+        "conceptId": "169443000",
+        "preferred_term": "Preventive procedure",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_administration_of_prophylactic_treatment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "preventive_procedure"
+      },
+      "trial_helps_prevent_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_administration_of_prophylactic_treatment_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_treat_procedure_by_intent_inthefuture": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_therapeutic_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_helps_prevent_thromboembolic_disorder_inthefuture": {
+        "conceptId": "371039008",
+        "preferred_term": "Thromboembolic disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thromboembolic_disorder"
+      },
+      "trial_helps_prevent_venous_embolism_inthefuture": {
+        "conceptId": "234049002",
+        "preferred_term": "Venous embolism",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "venous_embolism"
+      },
+      "trial_helps_prevent_venous_thrombosis_inthefuture": {
+        "conceptId": "111293003",
+        "preferred_term": "Venous thrombosis",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "venous_thrombosis"
+      },
+      "trial_helps_prevent_thrombosis_of_blood_vessel_inthefuture": {
+        "conceptId": "439129009",
+        "preferred_term": "Thrombosis of blood vessel",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thrombosis_of_blood_vessel"
+      },
+      "trial_helps_prevent_disorder_of_vein_inthefuture": {
+        "conceptId": "90507008",
+        "preferred_term": "Disorder of vein",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_vein"
+      },
+      "trial_helps_prevent_embolism_inthefuture": {
+        "conceptId": "414086009",
+        "preferred_term": "Embolism",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "embolism"
+      },
+      "trial_helps_prevent_thrombosis_inthefuture": {
+        "conceptId": "439127006",
+        "preferred_term": "Thrombosis",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "thrombosis"
+      },
+      "trial_helps_prevent_lesion_of_soft_tissue_inthefuture": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_helps_prevent_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_thromboembolism_of_vein_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hematologic_neoplasm_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_neoplastic_disease_inthefuture": {
+        "conceptId": "55342001",
+        "preferred_term": "Neoplastic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hematologic_neoplasm_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplastic_disease"
+      },
+      "trial_helps_treat_neoplasm_and_or_hamartoma_inthefuture": {
+        "conceptId": "399981008",
+        "preferred_term": "Neoplasm and/or hamartoma",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_hematologic_neoplasm_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neoplasm_and_or_hamartoma"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_administration_of_prophylactic_treatment_inthefuture3months": {
+        "conceptId": "710170000",
+        "preferred_term": "Administration of prophylactic treatment",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "administration_of_prophylactic_treatment"
+      },
+      "trial_measures_rate_of_therapeutic_procedure_inthefuture3months": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_administration_of_prophylactic_treatment_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months": {
+        "conceptId": "429098002",
+        "preferred_term": "Thromboembolism of vein",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "thromboembolism_of_vein"
+      },
+      "trial_measures_incidence_of_hematologic_neoplasm_inthefuture3months": {
+        "conceptId": "129154003",
+        "preferred_term": "Hematologic neoplasm",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "hematologic_neoplasm"
+      },
+      "trial_measures_rate_of_preventive_procedure_inthefuture3months": {
+        "conceptId": "169443000",
+        "preferred_term": "Preventive procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_administration_of_prophylactic_treatment_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "preventive_procedure"
+      },
+      "trial_measures_rate_of_procedure_by_intent_inthefuture3months": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_administration_of_prophylactic_treatment_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_measures_incidence_of_thromboembolic_disorder_inthefuture3months": {
+        "conceptId": "371039008",
+        "preferred_term": "Thromboembolic disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "thromboembolic_disorder"
+      },
+      "trial_measures_incidence_of_venous_embolism_inthefuture3months": {
+        "conceptId": "234049002",
+        "preferred_term": "Venous embolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "venous_embolism"
+      },
+      "trial_measures_incidence_of_venous_thrombosis_inthefuture3months": {
+        "conceptId": "111293003",
+        "preferred_term": "Venous thrombosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "venous_thrombosis"
+      },
+      "trial_measures_incidence_of_thrombosis_of_blood_vessel_inthefuture3months": {
+        "conceptId": "439129009",
+        "preferred_term": "Thrombosis of blood vessel",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "thrombosis_of_blood_vessel"
+      },
+      "trial_measures_incidence_of_disorder_of_vein_inthefuture3months": {
+        "conceptId": "90507008",
+        "preferred_term": "Disorder of vein",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "disorder_of_vein"
+      },
+      "trial_measures_incidence_of_embolism_inthefuture3months": {
+        "conceptId": "414086009",
+        "preferred_term": "Embolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "embolism"
+      },
+      "trial_measures_incidence_of_thrombosis_inthefuture3months": {
+        "conceptId": "439127006",
+        "preferred_term": "Thrombosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "thrombosis"
+      },
+      "trial_measures_incidence_of_lesion_of_soft_tissue_inthefuture3months": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_measures_incidence_of_vascular_disorder_inthefuture3months": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_thromboembolism_of_vein_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture3months": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hematologic_neoplasm_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_neoplastic_disease_inthefuture3months": {
+        "conceptId": "55342001",
+        "preferred_term": "Neoplastic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hematologic_neoplasm_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "neoplastic_disease"
+      },
+      "trial_measures_incidence_of_neoplasm_and_or_hamartoma_inthefuture3months": {
+        "conceptId": "399981008",
+        "preferred_term": "Neoplasm and/or hamartoma",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hematologic_neoplasm_inthefuture3months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture3months",
+        "entity_canonical_form": "neoplasm_and_or_hamartoma"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_fondaparinux": {
+        "conceptId": "708189008",
+        "preferred_term": "Fondaparinux",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "fondaparinux"
+      },
+      "trial_uses_platelet_aggregation_inhibitor": {
+        "conceptId": "771452004",
+        "preferred_term": "Platelet aggregation inhibitor",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "platelet_aggregation_inhibitor"
+      },
+      "trial_uses_thrombolytic_agent": {
+        "conceptId": "372742009",
+        "preferred_term": "Thrombolytic agent",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "thrombolytic_agent"
+      },
+      "trial_uses_platelet_transfusion": {
+        "conceptId": "12719002",
+        "preferred_term": "Platelet transfusion",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "platelet_transfusion"
+      },
+      "trial_uses_observation_regime": {
+        "conceptId": "225308005",
+        "preferred_term": "Observation regime",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "observation_regime"
+      },
+      "trial_uses_coagulation_factor_xa_inhibitor": {
+        "conceptId": "385577009",
+        "preferred_term": "Coagulation factor Xa inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "coagulation_factor_xa_inhibitor"
+      },
+      "trial_uses_oligosaccharide": {
+        "conceptId": "46075000",
+        "preferred_term": "Oligosaccharide",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "oligosaccharide"
+      },
+      "trial_uses_direct_acting_anticoagulant": {
+        "conceptId": "372636002",
+        "preferred_term": "Direct acting anticoagulant",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "direct_acting_anticoagulant"
+      },
+      "trial_uses_coagulation_factor_inhibitor": {
+        "conceptId": "1091008",
+        "preferred_term": "Coagulation factor inhibitor",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "coagulation_factor_inhibitor"
+      },
+      "trial_uses_complex_carbohydrate": {
+        "conceptId": "226374001",
+        "preferred_term": "Complex carbohydrate",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "complex_carbohydrate"
+      },
+      "trial_uses_carbohydrate": {
+        "conceptId": "2331003",
+        "preferred_term": "Carbohydrate",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "carbohydrate"
+      },
+      "trial_uses_substance_categorized_by_disposition": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_uses_coagulation_related_substance": {
+        "conceptId": "443017007",
+        "preferred_term": "Coagulation related substance",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "coagulation_related_substance"
+      },
+      "trial_uses_anticoagulant": {
+        "conceptId": "372862008",
+        "preferred_term": "Anticoagulant",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_fondaparinux",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anticoagulant"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_aggregation_inhibitor",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_hematologic_agent": {
+        "conceptId": "373708006",
+        "preferred_term": "Hematologic agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_thrombolytic_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hematologic_agent"
+      },
+      "trial_uses_cardiovascular_agent": {
+        "conceptId": "373247007",
+        "preferred_term": "Cardiovascular agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_thrombolytic_agent",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "cardiovascular_agent"
+      },
+      "trial_uses_transfusion_of_blood_component": {
+        "conceptId": "54790000",
+        "preferred_term": "Transfusion of blood component",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_transfusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "transfusion_of_blood_component"
+      },
+      "trial_uses_transfusion_of_blood_product": {
+        "conceptId": "116859006",
+        "preferred_term": "Transfusion of blood product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_transfusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "transfusion_of_blood_product"
+      },
+      "trial_uses_administration_of_blood_product": {
+        "conceptId": "116762002",
+        "preferred_term": "Administration of blood product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_transfusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_blood_product"
+      },
+      "trial_uses_transfusion": {
+        "conceptId": "5447007",
+        "preferred_term": "Transfusion",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_platelet_transfusion",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "transfusion"
+      },
+      "trial_uses_personal_and_environmental_management_regime": {
+        "conceptId": "225318000",
+        "preferred_term": "Personal and environmental management regime",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_observation_regime",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "personal_and_environmental_management_regime"
+      },
+      "trial_uses_regimes_and_therapies": {
+        "conceptId": "243120004",
+        "preferred_term": "Regimes and therapies",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_observation_regime",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "regimes_and_therapies"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 20,
+      "original_variables": 4,
+      "entailed_variables": 16
+    },
+    "endpoint": {
+      "total_variables": 18,
+      "original_variables": 3,
+      "entailed_variables": 15
+    },
+    "active_intervention": {
+      "total_variables": 23,
+      "original_variables": 5,
+      "entailed_variables": 18
+    }
+  }
+}

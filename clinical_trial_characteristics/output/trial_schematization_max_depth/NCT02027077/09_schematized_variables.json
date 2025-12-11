@@ -1,0 +1,1070 @@
+{
+  "trial_id": "NCT02027077",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_obesity_inthefuture": {
+        "conceptId": "414916001",
+        "preferred_term": "Obesity",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "obesity"
+      },
+      "trial_helps_treat_disease_inthefuture": {
+        "conceptId": "64572001",
+        "preferred_term": "Disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "trial_helps_treat_overweight_inthefuture": {
+        "conceptId": "238131007",
+        "preferred_term": "Overweight",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "overweight"
+      },
+      "trial_helps_treat_weight_loss_inthefuture": {
+        "conceptId": "816160009",
+        "preferred_term": "Weight loss",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss"
+      },
+      "trial_helps_treat_exercise_inthefuture": {
+        "conceptId": "256235009",
+        "preferred_term": "Exercise",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "exercise"
+      },
+      "trial_helps_treat_eating_behavior_and_appetite_inthefuture": {
+        "conceptId": "248113009",
+        "preferred_term": "Eating behavior and appetite",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_behavior_and_appetite"
+      },
+      "trial_helps_treat_aspect_of_behavior_inthefuture": {
+        "conceptId": "363909008",
+        "preferred_term": "Aspect of behavior",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "aspect_of_behavior"
+      },
+      "trial_helps_treat_eating_inthefuture": {
+        "conceptId": "48263008",
+        "preferred_term": "Eating",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating"
+      },
+      "trial_helps_treat_weight_change_inthefuture": {
+        "conceptId": "248346009",
+        "preferred_term": "Weight change",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_change"
+      },
+      "trial_helps_treat_eating_routine_inthefuture": {
+        "conceptId": "162549003",
+        "preferred_term": "Eating routine",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_routine"
+      },
+      "trial_helps_treat_myocardial_infarction_inthefuture": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_helps_treat_peripheral_arterial_disease_inthefuture": {
+        "conceptId": "840580004",
+        "preferred_term": "Peripheral arterial disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_arterial_disease"
+      },
+      "trial_helps_treat_ischemia_inthefuture": {
+        "conceptId": "52674009",
+        "preferred_term": "Ischemia",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemia"
+      },
+      "trial_helps_treat_high_body_weight_inthefuture": {
+        "conceptId": "840358001",
+        "preferred_term": "High body weight",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "high_body_weight"
+      },
+      "trial_helps_treat_weight_finding_inthefuture": {
+        "conceptId": "107647005",
+        "preferred_term": "Weight finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_finding"
+      },
+      "trial_helps_treat_body_measurement_finding_inthefuture": {
+        "conceptId": "365605003",
+        "preferred_term": "Body measurement finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_overweight_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measurement_finding"
+      },
+      "trial_helps_treat_weight_loss_amount_inthefuture": {
+        "conceptId": "363806002",
+        "preferred_term": "Weight loss (amount)",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_loss_amount"
+      },
+      "trial_helps_treat_weight_trend_inthefuture": {
+        "conceptId": "248343001",
+        "preferred_term": "Weight trend",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_loss_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "weight_trend"
+      },
+      "trial_helps_treat_activity_inthefuture": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_exercise_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "activity"
+      },
+      "trial_helps_treat_process_inthefuture": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_exercise_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "process"
+      },
+      "trial_helps_treat_finding_of_eating_pattern_inthefuture": {
+        "conceptId": "289136006",
+        "preferred_term": "Finding of eating pattern",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_behavior_and_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_eating_pattern"
+      },
+      "trial_helps_treat_eating_finding_inthefuture": {
+        "conceptId": "225525008",
+        "preferred_term": "Eating finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_behavior_and_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_finding"
+      },
+      "trial_helps_treat_eating_feeding_drinking_finding_inthefuture": {
+        "conceptId": "116336009",
+        "preferred_term": "Eating / feeding / drinking finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_behavior_and_appetite_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_feeding_drinking_finding"
+      },
+      "trial_helps_treat_behavior_observable_inthefuture": {
+        "conceptId": "363896009",
+        "preferred_term": "Behavior observable",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_aspect_of_behavior_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavior_observable"
+      },
+      "trial_helps_treat_mental_state_behavior_psychosocial_function_observable_inthefuture": {
+        "conceptId": "363870007",
+        "preferred_term": "Mental state, behavior / psychosocial function observable",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_aspect_of_behavior_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable"
+      },
+      "trial_helps_treat_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_aspect_of_behavior_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_treat_eating_drinking_and_or_feeding_activity_inthefuture": {
+        "conceptId": "414071003",
+        "preferred_term": "Eating, drinking and/or feeding activity",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_activity"
+      },
+      "trial_helps_treat_basic_activity_of_daily_living_inthefuture": {
+        "conceptId": "413634008",
+        "preferred_term": "Basic activity of daily living",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "basic_activity_of_daily_living"
+      },
+      "trial_helps_treat_eating_drinking_and_or_feeding_function_inthefuture": {
+        "conceptId": "288844004",
+        "preferred_term": "Eating, drinking and/or feeding function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_drinking_and_or_feeding_function"
+      },
+      "trial_helps_treat_activity_of_daily_living_inthefuture": {
+        "conceptId": "129025006",
+        "preferred_term": "Activity of daily living",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "activity_of_daily_living"
+      },
+      "trial_helps_treat_digestive_system_function_inthefuture": {
+        "conceptId": "106079008",
+        "preferred_term": "Digestive system function",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "digestive_system_function"
+      },
+      "trial_helps_treat_body_weight_characteristic_inthefuture": {
+        "conceptId": "363804004",
+        "preferred_term": "Body weight characteristic",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_change_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_weight_characteristic"
+      },
+      "trial_helps_treat_body_measure_inthefuture": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_weight_change_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_helps_treat_characteristic_of_eating_pattern_inthefuture": {
+        "conceptId": "364647007",
+        "preferred_term": "Characteristic of eating pattern",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_routine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "characteristic_of_eating_pattern"
+      },
+      "trial_helps_treat_characteristics_of_eating_inthefuture": {
+        "conceptId": "364646003",
+        "preferred_term": "Characteristics of eating",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_routine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "characteristics_of_eating"
+      },
+      "trial_helps_treat_eating_feeding_drinking_observable_inthefuture": {
+        "conceptId": "364645004",
+        "preferred_term": "Eating feeding / drinking observable",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_eating_routine_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_feeding_drinking_observable"
+      },
+      "trial_helps_treat_ischemic_heart_disease_inthefuture": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_helps_treat_myocardial_necrosis_inthefuture": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_helps_treat_structural_disorder_of_heart_inthefuture": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_helps_treat_injury_of_heart_inthefuture": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_helps_treat_necrosis_of_anatomical_site_inthefuture": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_helps_treat_myocardial_lesion_inthefuture": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_helps_treat_myocardial_disease_inthefuture": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_helps_treat_heart_disease_inthefuture": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_helps_treat_cardiovascular_injury_inthefuture": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_myocardial_infarction_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_helps_treat_disease_of_non_coronary_systemic_artery_inthefuture": {
+        "conceptId": "473449006",
+        "preferred_term": "Disease of non-coronary systemic artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease_of_non_coronary_systemic_artery"
+      },
+      "trial_helps_treat_peripheral_vascular_disease_inthefuture": {
+        "conceptId": "400047006",
+        "preferred_term": "Peripheral vascular disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "peripheral_vascular_disease"
+      },
+      "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_helps_treat_disorder_of_artery_inthefuture": {
+        "conceptId": "359557001",
+        "preferred_term": "Disorder of artery",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_artery"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_vascular_disorder_inthefuture": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_peripheral_arterial_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_disorder"
+      },
+      "trial_helps_treat_vascular_insufficiency_inthefuture": {
+        "conceptId": "86341008",
+        "preferred_term": "Vascular insufficiency",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vascular_insufficiency"
+      },
+      "trial_helps_treat_disorder_of_soft_tissue_inthefuture": {
+        "conceptId": "19660004",
+        "preferred_term": "Disorder of soft tissue",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_ischemia_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_soft_tissue"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_body_weight_inthefuture2years": {
+        "conceptId": "27113001",
+        "preferred_term": "Body weight",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_weight"
+      },
+      "trial_measures_change_in_waist_circumference_inthefuture2years": {
+        "conceptId": "276361009",
+        "preferred_term": "Waist circumference",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "waist_circumference"
+      },
+      "trial_measures_change_in_physical_activity_inthefuture2years": {
+        "conceptId": "68130003",
+        "preferred_term": "Physical activity",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "physical_activity"
+      },
+      "trial_measures_change_in_body_composition_measure_inthefuture2years": {
+        "conceptId": "363810004",
+        "preferred_term": "Body composition measure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_composition_measure"
+      },
+      "trial_measures_change_in_insulin_inthefuture2years": {
+        "conceptId": "67866001",
+        "preferred_term": "Insulin",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "insulin"
+      },
+      "trial_measures_change_in_glucose_inthefuture2years": {
+        "conceptId": "67079006",
+        "preferred_term": "Glucose",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "glucose"
+      },
+      "trial_measures_change_in_c_reactive_protein_inthefuture2years": {
+        "conceptId": "61425002",
+        "preferred_term": "C reactive protein",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "c_reactive_protein"
+      },
+      "trial_measures_change_in_interleukin_6_inthefuture2years": {
+        "conceptId": "30965005",
+        "preferred_term": "Interleukin-6",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "interleukin_6"
+      },
+      "trial_measures_change_in_tumor_necrosis_factor_alpha_inthefuture2years": {
+        "conceptId": "39525005",
+        "preferred_term": "Tumor necrosis factor alpha",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "tumor_necrosis_factor_alpha"
+      },
+      "trial_measures_change_in_adiponectin_inthefuture2years": {
+        "conceptId": "413451007",
+        "preferred_term": "Adiponectin",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "adiponectin"
+      },
+      "trial_measures_change_in_body_weight_characteristic_inthefuture2years": {
+        "conceptId": "363804004",
+        "preferred_term": "Body weight characteristic",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_weight_characteristic"
+      },
+      "trial_measures_change_in_body_measure_inthefuture2years": {
+        "conceptId": "248326004",
+        "preferred_term": "Body measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "body_measure"
+      },
+      "trial_measures_change_in_general_characteristic_of_patient_inthefuture2years": {
+        "conceptId": "363789004",
+        "preferred_term": "General characteristic of patient",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_weight_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "general_characteristic_of_patient"
+      },
+      "trial_measures_change_in_circumference_measure_inthefuture2years": {
+        "conceptId": "248365001",
+        "preferred_term": "Circumference measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_waist_circumference_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "circumference_measure"
+      },
+      "trial_measures_change_in_motor_behavior_inthefuture2years": {
+        "conceptId": "48761009",
+        "preferred_term": "Motor behavior",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "motor_behavior"
+      },
+      "trial_measures_change_in_activity_inthefuture2years": {
+        "conceptId": "257733005",
+        "preferred_term": "Activity",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "activity"
+      },
+      "trial_measures_change_in_process_inthefuture2years": {
+        "conceptId": "415178003",
+        "preferred_term": "Process",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_physical_activity_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "process"
+      },
+      "trial_measures_change_in_clinical_history_examination_observable_inthefuture2years": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_body_composition_measure_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_measures_change_in_pancreatic_hormone_inthefuture2years": {
+        "conceptId": "39933002",
+        "preferred_term": "Pancreatic hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "pancreatic_hormone"
+      },
+      "trial_measures_change_in_polypeptide_hormone_inthefuture2years": {
+        "conceptId": "37276002",
+        "preferred_term": "Polypeptide hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "polypeptide_hormone"
+      },
+      "trial_measures_change_in_substituted_amide_inthefuture2years": {
+        "conceptId": "415664003",
+        "preferred_term": "Substituted amide",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "substituted_amide"
+      },
+      "trial_measures_change_in_hormone_inthefuture2years": {
+        "conceptId": "87568004",
+        "preferred_term": "Hormone",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "hormone"
+      },
+      "trial_measures_change_in_polypeptide_inthefuture2years": {
+        "conceptId": "70354003",
+        "preferred_term": "Polypeptide",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "polypeptide"
+      },
+      "trial_measures_change_in_amide_and_or_amide_derivative_inthefuture2years": {
+        "conceptId": "299987008",
+        "preferred_term": "Amide and/or amide derivative",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "amide_and_or_amide_derivative"
+      },
+      "trial_measures_change_in_biological_substance_inthefuture2years": {
+        "conceptId": "115668003",
+        "preferred_term": "Biological substance",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "biological_substance"
+      },
+      "trial_measures_change_in_molecular_messenger_inthefuture2years": {
+        "conceptId": "771388005",
+        "preferred_term": "Molecular messenger",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "molecular_messenger"
+      },
+      "trial_measures_change_in_drug_or_medicament_inthefuture2years": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_insulin_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_measures_change_in_hexose_inthefuture2years": {
+        "conceptId": "116259001",
+        "preferred_term": "Hexose",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_glucose_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "hexose"
+      },
+      "trial_measures_change_in_monosaccharide_inthefuture2years": {
+        "conceptId": "116257004",
+        "preferred_term": "Monosaccharide",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_glucose_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "monosaccharide"
+      },
+      "trial_measures_change_in_simple_carbohydrate_inthefuture2years": {
+        "conceptId": "74801000",
+        "preferred_term": "Simple carbohydrate",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_glucose_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "simple_carbohydrate"
+      },
+      "trial_measures_change_in_acute_phase_reactant_inthefuture2years": {
+        "conceptId": "91309004",
+        "preferred_term": "Acute phase reactant",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "acute_phase_reactant"
+      },
+      "trial_measures_change_in_globulin_inthefuture2years": {
+        "conceptId": "81905004",
+        "preferred_term": "Globulin",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "globulin"
+      },
+      "trial_measures_change_in_plasma_protein_inthefuture2years": {
+        "conceptId": "395835001",
+        "preferred_term": "Plasma protein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "plasma_protein"
+      },
+      "trial_measures_change_in_immunomodulator_inthefuture2years": {
+        "conceptId": "372558009",
+        "preferred_term": "Immunomodulator",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "immunomodulator"
+      },
+      "trial_measures_change_in_protein_inthefuture2years": {
+        "conceptId": "88878007",
+        "preferred_term": "Protein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "protein"
+      },
+      "trial_measures_change_in_substance_categorized_by_disposition_inthefuture2years": {
+        "conceptId": "766739005",
+        "preferred_term": "Substance categorized by disposition",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "substance_categorized_by_disposition"
+      },
+      "trial_measures_change_in_protein_and_or_protein_derivative_inthefuture2years": {
+        "conceptId": "735252001",
+        "preferred_term": "Protein and/or protein derivative",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "protein_and_or_protein_derivative"
+      },
+      "trial_measures_change_in_blood_component_inthefuture2years": {
+        "conceptId": "261226001",
+        "preferred_term": "Blood component",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_c_reactive_protein_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "blood_component"
+      },
+      "trial_measures_change_in_interleukin_inthefuture2years": {
+        "conceptId": "38476002",
+        "preferred_term": "Interleukin",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_interleukin_6_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "interleukin"
+      },
+      "trial_measures_change_in_cytokine_inthefuture2years": {
+        "conceptId": "75777003",
+        "preferred_term": "Cytokine",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_interleukin_6_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "cytokine"
+      },
+      "trial_measures_change_in_glycoprotein_inthefuture2years": {
+        "conceptId": "59804006",
+        "preferred_term": "Glycoprotein",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_interleukin_6_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "glycoprotein"
+      },
+      "trial_measures_change_in_mediator_of_immune_response_inthefuture2years": {
+        "conceptId": "44719008",
+        "preferred_term": "Mediator of immune response",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_interleukin_6_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "mediator_of_immune_response"
+      },
+      "trial_measures_change_in_tumor_necrosis_factor_inthefuture2years": {
+        "conceptId": "8612007",
+        "preferred_term": "Tumor necrosis factor",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_tumor_necrosis_factor_alpha_inthefuture2years",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture2years",
+        "entity_canonical_form": "tumor_necrosis_factor"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_healthy_diet": {
+        "conceptId": "226234005",
+        "preferred_term": "Healthy diet",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "healthy_diet"
+      },
+      "trial_uses_dietary_finding": {
+        "conceptId": "41829006",
+        "preferred_term": "Dietary finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_healthy_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "dietary_finding"
+      },
+      "trial_uses_nutritional_finding": {
+        "conceptId": "300893006",
+        "preferred_term": "Nutritional finding",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_healthy_diet",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nutritional_finding"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 55,
+      "original_variables": 12,
+      "entailed_variables": 43
+    },
+    "endpoint": {
+      "total_variables": 43,
+      "original_variables": 10,
+      "entailed_variables": 33
+    },
+    "active_intervention": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    }
+  }
+}

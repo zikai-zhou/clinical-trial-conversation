@@ -1,0 +1,265 @@
+{
+  "primary_goal": [],
+  "secondary_goal": [
+    {
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_helps_monitor_acute_coronary_syndrome_foradurationof6months",
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "rationale": "My second priority is to closely monitor for signs of acute coronary syndrome recurrence or progression. Ongoing surveillance helps ensure that any new or worsening issues are detected early, supporting my long-term prevention strategy.",
+      "conceptID": "394659003",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    }
+  ],
+  "endpoint": [
+    {
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_incidence_of_myocardial_infarction_inthefuture1year",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Tracking the incidence of myocardial infarction over the next year is crucial to evaluate whether interventions are truly reducing my risk of future heart attacks.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_change_in_low_density_lipoprotein_cholesterol_measurement_inthefuture3months",
+      "entity_canonical_form": "low_density_lipoprotein_cholesterol_measurement",
+      "rationale": "I want to see changes in LDL cholesterol as a marker of cardiovascular risk reduction, since lowering LDL is strongly linked to prevention of future cardiac events.",
+      "conceptID": "113079009",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_measures_rate_of_hospital_re_admission_inthefuture1year",
+      "entity_canonical_form": "hospital_re_admission",
+      "rationale": "I want to know the rate of hospital readmission for cardiac causes, as frequent readmissions signal poor long-term control and higher risk.",
+      "conceptID": "417005",
+      "preference_label": 1,
+      "timeframe": "inthefuture1year",
+      "likelihood": "unknown"
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "template": "trial_can_prevent_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_prevent_myocardial_infarction_common_inthefuture5years",
+      "entity_canonical_form": "myocardial_infarction",
+      "rationale": "Preventing myocardial infarction is a major motivator for me to join a trial, even if the benefit is only common and not very common, because the long-term impact is so significant.",
+      "conceptID": "22298006",
+      "preference_label": 1,
+      "timeframe": "inthefuture5years",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_can_reduce_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_reduce_ldl_cholesterol_very_common_inthefuture3months",
+      "entity_canonical_form": "ldl_cholesterol",
+      "rationale": "A very common reduction in LDL cholesterol is attractive because it is a proven surrogate for lowering future cardiac risk.",
+      "conceptID": "102739008",
+      "preference_label": 1,
+      "timeframe": "inthefuture3months",
+      "likelihood": "very_common"
+    },
+    {
+      "template": "trial_can_improve_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_can_improve_quality_of_life_satisfaction_common_inthefuture6months",
+      "entity_canonical_form": "quality_of_life_satisfaction",
+      "rationale": "Improving my health-related quality of life is important, as it means that prevention efforts are not just reducing risk but also helping me feel and function better.",
+      "conceptID": "405152002",
+      "preference_label": 1,
+      "timeframe": "inthefuture6months",
+      "likelihood": "common"
+    }
+  ],
+  "adverse_effect": [
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_bleeding_common_foradurationof6months",
+      "entity_canonical_form": "bleeding",
+      "rationale": "While I accept some risk, common bleeding as a side effect of antiplatelet or anticoagulant therapy is concerning because it can lead to serious complications and may offset the preventive benefits.",
+      "conceptID": "131148009",
+      "preference_label": -1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "common"
+    },
+    {
+      "template": "trial_may_result_in_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_may_result_in_toxic_liver_disease_uncommon_foradurationof1year",
+      "entity_canonical_form": "toxic_liver_disease",
+      "rationale": "Uncommon hepatotoxicity from statins or other medications is a concern, but I am willing to accept this risk if the preventive benefit is substantial and monitoring is in place.",
+      "conceptID": "197354009",
+      "preference_label": -1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "uncommon"
+    },
+    {
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "instantiation": "trial_has_side_effect_muscle_pain_common_foradurationof6months",
+      "entity_canonical_form": "muscle_pain",
+      "rationale": "Common muscle pain from statins or other drugs is bothersome, but I would tolerate it if the long-term risk reduction is clear and manageable.",
+      "conceptID": "68962001",
+      "preference_label": -1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "common"
+    }
+  ],
+  "active_intervention": [
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_troponin_i_measurement",
+      "entity_canonical_form": "troponin_i_measurement",
+      "rationale": "I strongly prefer serial cardiac troponin I measurements to detect myocardial injury early and guide aggressive prevention.",
+      "conceptID": "121870001",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_electrocardiographic_monitoring",
+      "entity_canonical_form": "electrocardiographic_monitoring",
+      "rationale": "I want repeat EKGs to monitor for dynamic ischemic changes, supporting rapid risk stratification and proactive management.",
+      "conceptID": "46825001",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_echocardiography",
+      "entity_canonical_form": "echocardiography",
+      "rationale": "Early echocardiography helps assess cardiac function and identify structural issues that may influence long-term risk.",
+      "conceptID": "40701008",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_plain_x_ray_of_chest",
+      "entity_canonical_form": "plain_x_ray_of_chest",
+      "rationale": "I am willing to have a chest X-ray to rule out other causes of chest pain, though my main focus is on cardiac prevention.",
+      "conceptID": "399208008",
+      "preference_label": 0,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_product_containing_aspirin",
+      "entity_canonical_form": "product_containing_aspirin",
+      "rationale": "I actively want aspirin as antiplatelet therapy, given its strong evidence for reducing future cardiac events.",
+      "conceptID": "7947003",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_product_containing_atorvastatin",
+      "entity_canonical_form": "product_containing_atorvastatin",
+      "rationale": "I strongly prefer statin therapy for long-term LDL reduction and prevention of major adverse cardiac events.",
+      "conceptID": "108600003",
+      "preference_label": 1,
+      "timeframe": "foradurationof5years",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_product_containing_beta_adrenergic_receptor_antagonist",
+      "entity_canonical_form": "product_containing_beta_adrenergic_receptor_antagonist",
+      "rationale": "I want beta-blockers if not contraindicated, as they reduce cardiac workload and lower risk of future events.",
+      "conceptID": "33252009",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_{entity_canonical_form}",
+      "instantiation": "trial_uses_anticoagulant",
+      "entity_canonical_form": "anticoagulant",
+      "rationale": "I am willing to accept anticoagulation if ACS is confirmed, understanding the bleeding risk but prioritizing prevention.",
+      "conceptID": "372862008",
+      "preference_label": 0,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_angiography_of_coronary_artery_inthefuture48hours",
+      "entity_canonical_form": "angiography_of_coronary_artery",
+      "rationale": "I actively want coronary angiography if risk stratification suggests benefit, as it enables targeted intervention to prevent future events.",
+      "conceptID": "33367005",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_procedure_percutaneous_coronary_intervention_inthefuture48hours",
+      "entity_canonical_form": "percutaneous_coronary_intervention",
+      "rationale": "I prefer PCI if indicated, as it can restore blood flow and reduce risk of recurrent ischemia or infarction.",
+      "conceptID": "415070008",
+      "preference_label": 1,
+      "timeframe": "inthefuture48hours",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_modification_of_nutritional_regime_foradurationof1year",
+      "entity_canonical_form": "modification_of_nutritional_regime",
+      "rationale": "I strongly prefer evidence-based dietary modification, such as a Mediterranean diet, to address obesity and hypertension for long-term prevention.",
+      "conceptID": "445341000124100",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_aerobic_exercises_foradurationof1year",
+      "entity_canonical_form": "aerobic_exercises",
+      "rationale": "I actively want a structured aerobic exercise program to improve cardiovascular fitness and reduce future risk.",
+      "conceptID": "229072005",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_includes_behavioral_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_includes_behavioral_weight_management_program_foradurationof1year",
+      "entity_canonical_form": "weight_management_program",
+      "rationale": "I prefer a comprehensive weight loss program to address obesity, a key modifiable risk factor for future cardiac events.",
+      "conceptID": "718361005",
+      "preference_label": 1,
+      "timeframe": "foradurationof1year",
+      "likelihood": "unknown"
+    }
+  ],
+  "comparator_intervention": [
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_anticoagulant_therapy_foradurationof6months",
+      "entity_canonical_form": "anticoagulant_therapy",
+      "rationale": "I am interested in comparing novel anticoagulant therapies to established agents, as new options may offer better long-term prevention even if risks are not fully known.",
+      "conceptID": "182764009",
+      "preference_label": 1,
+      "timeframe": "foradurationof6months",
+      "likelihood": "unknown"
+    },
+    {
+      "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+      "instantiation": "trial_uses_control_angiography_of_coronary_artery_now",
+      "entity_canonical_form": "angiography_of_coronary_artery",
+      "rationale": "I am interested in comparing different diagnostic strategies, such as coronary angiography versus non-invasive imaging, to ensure the most effective risk stratification and prevention.",
+      "conceptID": "33367005",
+      "preference_label": 1,
+      "timeframe": "now",
+      "likelihood": "unknown"
+    }
+  ]
+}

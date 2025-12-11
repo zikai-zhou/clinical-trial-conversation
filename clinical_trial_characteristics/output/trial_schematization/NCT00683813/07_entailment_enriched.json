@@ -1,0 +1,1662 @@
+{
+  "trial_id": "NCT00683813",
+  "original_count": 9,
+  "enriched_count": 53,
+  "variables": [
+    {
+      "entity_variable_name": "trial_uses_cardiac_rehabilitation",
+      "conceptId": "313395003",
+      "preferred_term": "Cardiac rehabilitation",
+      "fully_specified_name": "Cardiac rehabilitation (regime/therapy)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "cardiac_rehabilitation",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "49763002",
+          "preferred_term": "Cardiovascular rehabilitation procedure",
+          "fully_specified_name": "Cardiovascular rehabilitation procedure (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "718348005",
+          "preferred_term": "Cardiovascular care",
+          "fully_specified_name": "Cardiovascular care (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "385715006",
+          "preferred_term": "Cardiac care",
+          "fully_specified_name": "Cardiac care (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276239002",
+          "preferred_term": "Therapy",
+          "fully_specified_name": "Therapy (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "243120004",
+          "preferred_term": "Regimes and therapies",
+          "fully_specified_name": "Regimes and therapies (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "225365006",
+          "preferred_term": "Care regime",
+          "fully_specified_name": "Care regime (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "118672003",
+          "preferred_term": "Procedure on cardiovascular system",
+          "fully_specified_name": "Procedure on cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "52052004",
+          "preferred_term": "Rehabilitation therapy",
+          "fully_specified_name": "Rehabilitation therapy (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "49763002",
+          "preferred_term": "Cardiovascular rehabilitation procedure",
+          "fully_specified_name": "Cardiovascular rehabilitation procedure (regime/therapy)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "fully_specified_name": "Ischemic heart disease (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ischemic_heart_disease",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "128599005",
+          "preferred_term": "Structural disorder of heart",
+          "fully_specified_name": "Structural disorder of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "86175003",
+          "preferred_term": "Injury of heart",
+          "fully_specified_name": "Injury of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "733217006",
+          "preferred_term": "Injury of intrathoracic organ",
+          "fully_specified_name": "Injury of intrathoracic organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "417163006",
+          "preferred_term": "Traumatic or non-traumatic injury",
+          "fully_specified_name": "Traumatic or non-traumatic injury (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "282728007",
+          "preferred_term": "Cardiovascular injury",
+          "fully_specified_name": "Cardiovascular injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "262525000",
+          "preferred_term": "Chest injury",
+          "fully_specified_name": "Chest injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128599005",
+          "preferred_term": "Structural disorder of heart",
+          "fully_specified_name": "Structural disorder of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105612003",
+          "preferred_term": "Injury of internal organ",
+          "fully_specified_name": "Injury of internal organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "86175003",
+          "preferred_term": "Injury of heart",
+          "fully_specified_name": "Injury of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48125009",
+          "preferred_term": "Injury of trunk",
+          "fully_specified_name": "Injury of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_healthy_diet_inthefuture4months",
+      "conceptId": "226234005",
+      "preferred_term": "Healthy diet",
+      "fully_specified_name": "Healthy diet (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "healthy_diet",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "41829006",
+          "preferred_term": "Dietary finding",
+          "fully_specified_name": "Dietary finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "300893006",
+          "preferred_term": "Nutritional finding",
+          "fully_specified_name": "Nutritional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "41829006",
+          "preferred_term": "Dietary finding",
+          "fully_specified_name": "Dietary finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "conceptId": "440012000",
+      "preferred_term": "Smoking cessation behavior",
+      "fully_specified_name": "Smoking cessation behavior (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "smoking_cessation_behavior",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "229819007",
+          "preferred_term": "Tobacco use and exposure",
+          "fully_specified_name": "Tobacco use and exposure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363896009",
+          "preferred_term": "Behavior observable",
+          "fully_specified_name": "Behavior observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363870007",
+          "preferred_term": "Mental state, behavior / psychosocial function observable",
+          "fully_specified_name": "Mental state, behavior / psychosocial function observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "229819007",
+          "preferred_term": "Tobacco use and exposure",
+          "fully_specified_name": "Tobacco use and exposure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "228272008",
+          "preferred_term": "Health-related behavior",
+          "fully_specified_name": "Health-related behavior (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "conceptId": "13644009",
+      "preferred_term": "Hypercholesterolemia",
+      "fully_specified_name": "Hypercholesterolemia (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hypercholesterolemia",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "166830008",
+          "preferred_term": "Serum cholesterol above reference range",
+          "fully_specified_name": "Serum cholesterol above reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "55822004",
+          "preferred_term": "Hyperlipidemia",
+          "fully_specified_name": "Hyperlipidemia (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "67991000119104",
+          "preferred_term": "Serum cholesterol outside reference range",
+          "fully_specified_name": "Serum cholesterol outside reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "1217346007",
+          "preferred_term": "Blood substance level above reference range",
+          "fully_specified_name": "Blood substance level above reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "1217344005",
+          "preferred_term": "Finding of blood substance level",
+          "fully_specified_name": "Finding of blood substance level (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "785671009",
+          "preferred_term": "Finding of substance level",
+          "fully_specified_name": "Finding of substance level (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "442756004",
+          "preferred_term": "Measurement finding above reference range",
+          "fully_specified_name": "Measurement finding above reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "442096005",
+          "preferred_term": "Measurement finding outside reference range",
+          "fully_specified_name": "Measurement finding outside reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "441742003",
+          "preferred_term": "Evaluation finding",
+          "fully_specified_name": "Evaluation finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365798004",
+          "preferred_term": "Serum lipid levels - finding",
+          "fully_specified_name": "Finding of serum lipid levels (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "365794002",
+          "preferred_term": "Serum cholesterol level - finding",
+          "fully_specified_name": "Finding of serum cholesterol level (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "365793008",
+          "preferred_term": "Cholesterol level - finding",
+          "fully_specified_name": "Finding of cholesterol level (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "365791005",
+          "preferred_term": "Lipid level - finding",
+          "fully_specified_name": "Finding of lipid level (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "238037008",
+          "preferred_term": "Disorder of lipoprotein storage and metabolism",
+          "fully_specified_name": "Disorder of lipoprotein storage and metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "166830008",
+          "preferred_term": "Serum cholesterol above reference range",
+          "fully_specified_name": "Serum cholesterol above reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "166818002",
+          "preferred_term": "Lipids outside reference range",
+          "fully_specified_name": "Lipids outside reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "166816003",
+          "preferred_term": "Serum lipids above reference range",
+          "fully_specified_name": "Serum lipids above reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "127325009",
+          "preferred_term": "Procedure related finding",
+          "fully_specified_name": "Procedure related finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "124042003",
+          "preferred_term": "Lipid above reference range",
+          "fully_specified_name": "Lipid above reference range (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118245000",
+          "preferred_term": "Measurement finding",
+          "fully_specified_name": "Measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "55822004",
+          "preferred_term": "Hyperlipidemia",
+          "fully_specified_name": "Hyperlipidemia (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "48286001",
+          "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+          "fully_specified_name": "Disorder of lipoprotein AND/OR lipid metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_hypertensive_disorder_inthefuture4months",
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hypertensive_disorder",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "366157005",
+          "preferred_term": "Cardiovascular measurement - finding",
+          "fully_specified_name": "Finding of cardiovascular measurement (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366157005",
+          "preferred_term": "Cardiovascular measurement - finding",
+          "fully_specified_name": "Finding of cardiovascular measurement (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_obesity_inthefuture4months",
+      "conceptId": "414916001",
+      "preferred_term": "Obesity",
+      "fully_specified_name": "Obesity (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "obesity",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365605003",
+          "preferred_term": "Body measurement finding",
+          "fully_specified_name": "Body measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "107647005",
+          "preferred_term": "Weight finding",
+          "fully_specified_name": "Weight finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "conceptId": "44054006",
+      "preferred_term": "Type 2 diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus type 2 (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "type_2_diabetes_mellitus",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "73211009",
+          "preferred_term": "Diabetes mellitus",
+          "fully_specified_name": "Diabetes mellitus (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "73211009",
+          "preferred_term": "Diabetes mellitus",
+          "fully_specified_name": "Diabetes mellitus (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture4months",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_cardiovascular_rehabilitation_procedure",
+      "conceptId": "49763002",
+      "preferred_term": "Cardiovascular rehabilitation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "cardiovascular_rehabilitation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_cardiovascular_care",
+      "conceptId": "718348005",
+      "preferred_term": "Cardiovascular care",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "cardiovascular_care",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_cardiac_care",
+      "conceptId": "385715006",
+      "preferred_term": "Cardiac care",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "cardiac_care",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "procedure_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_therapy",
+      "conceptId": "276239002",
+      "preferred_term": "Therapy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "therapy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_regimes_and_therapies",
+      "conceptId": "243120004",
+      "preferred_term": "Regimes and therapies",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "regimes_and_therapies",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_care_regime",
+      "conceptId": "225365006",
+      "preferred_term": "Care regime",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "care_regime",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_procedure_on_cardiovascular_system",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "procedure_on_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "procedure_on_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_rehabilitation_therapy",
+      "conceptId": "52052004",
+      "preferred_term": "Rehabilitation therapy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "rehabilitation_therapy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_cardiac_rehabilitation",
+      "source_conceptId": "313395003",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture4months",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "structural_disorder_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_heart_inthefuture4months",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture4months",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_intrathoracic_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture4months",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture4months",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "traumatic_or_non_traumatic_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture4months",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture4months",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chest_injury_inthefuture4months",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chest_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture4months",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture4months",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture4months",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_internal_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture4months",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_heart_disease_inthefuture4months",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture4months",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture4months",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_trunk_inthefuture4months",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture4months",
+      "source_conceptId": "414545008",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_dietary_finding_inthefuture4months",
+      "conceptId": "41829006",
+      "preferred_term": "Dietary finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dietary_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_healthy_diet_inthefuture4months",
+      "source_conceptId": "226234005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_nutritional_finding_inthefuture4months",
+      "conceptId": "300893006",
+      "preferred_term": "Nutritional finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nutritional_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_healthy_diet_inthefuture4months",
+      "source_conceptId": "226234005",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_tobacco_use_and_exposure_inthefuture4months",
+      "conceptId": "229819007",
+      "preferred_term": "Tobacco use and exposure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "tobacco_use_and_exposure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "source_conceptId": "440012000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_behavior_observable_inthefuture4months",
+      "conceptId": "363896009",
+      "preferred_term": "Behavior observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "behavior_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "source_conceptId": "440012000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_mental_state_behavior_psychosocial_function_observable_inthefuture4months",
+      "conceptId": "363870007",
+      "preferred_term": "Mental state, behavior / psychosocial function observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "source_conceptId": "440012000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_clinical_history_examination_observable_inthefuture4months",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "source_conceptId": "440012000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_patient_reported_health_related_behavior_inthefuture4months",
+      "conceptId": "228272008",
+      "preferred_term": "Health-related behavior",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_patient_reported_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "health_related_behavior",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_patient_reported_smoking_cessation_behavior_inthefuture4months",
+      "source_conceptId": "440012000",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_hyperlipidemia_inthefuture4months",
+      "conceptId": "55822004",
+      "preferred_term": "Hyperlipidemia",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hyperlipidemia",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "source_conceptId": "13644009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_lipoprotein_storage_and_metabolism_inthefuture4months",
+      "conceptId": "238037008",
+      "preferred_term": "Disorder of lipoprotein storage and metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lipoprotein_storage_and_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "source_conceptId": "13644009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_metabolic_disease_inthefuture4months",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "source_conceptId": "13644009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disease_inthefuture4months",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "source_conceptId": "13644009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_lipoprotein_and_or_lipid_metabolism_inthefuture4months",
+      "conceptId": "48286001",
+      "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lipoprotein_and_or_lipid_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypercholesterolemia_inthefuture4months",
+      "source_conceptId": "13644009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture4months",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypertensive_disorder_inthefuture4months",
+      "source_conceptId": "38341003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_body_system_inthefuture4months",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_hypertensive_disorder_inthefuture4months",
+      "source_conceptId": "38341003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_diabetes_mellitus_inthefuture4months",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diabetes_mellitus",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture4months",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_endocrine_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_glucose_metabolism_inthefuture4months",
+      "conceptId": "126877002",
+      "preferred_term": "Disorder of glucose metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture4months",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture4months",
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture4months",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    }
+  ]
+}

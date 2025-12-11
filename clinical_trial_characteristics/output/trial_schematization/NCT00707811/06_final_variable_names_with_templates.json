@@ -1,0 +1,575 @@
+{
+  "original_text": "{\"id\": \"NCT00707811\", \"title\": \"Evaluation of ST2 and IL-33 in Patients Presenting to the Emergency Department With Trouble Breathing\", \"summary\": \"Trouble breathing (dyspnea) is a nonspecific symptom associated with many diseases such as chronic obstructive pulmonary disease (lung disorder in which the flow of air to the lungs is blocked), asthma, pneumonia, pulmonary hypertension (high blood pressure in the lungs), congestive heart failure (fluid build-up in the lungs because the heart is not pumping normally) and pulmonary embolism (blood clot in the lungs). The purpose of this study is to test two blood markers called ST2 and IL-33. Blood markers are proteins or other compounds in your blood that physicians use to diagnose different diseases and to determine what the course of an illness will be. In preliminary research studies, ST2 and IL-33 have been elevated in patients with a wide variety of diseases where the lungs are the primary organs involved. This research study will further investigate the ability of ST2 and IL-33 to predict the severity of disease and the possible use of ST2 and IL-33 in the diagnosis of various lung diseases.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Presenting to the Emergency Department with signs and symptoms of dyspnea (short of breath, tachypnea, hyperventilation, etc) within the last 24 hours\\n* Normal cardiac output as measured by noninvasive bioimpedance\\n* Greater than or equal to 18 years of age\\n* Patient or legal representative willing and able to provide informed consent and comply with study procedures\\n\\nExclusion Criteria:\\n\\n* ECG changes diagnostic of acute myocardial ischemia/infarction\\n* Ischemic chest pain within the prior 24 hours by history\\n* Obvious chest trauma\\n\\nExclusion Criteria for Blood Draw:\\n\\n* A history of congestive heart failure and a BNP \\\\> 500pg/mL (or NTproBNP \\\\> 900pg/mL) if obtained by the treating physician\\n* Treating physician suspects patient has new onset congestive heart failure\", \"conditions\": [\"Chronic Obstructive Pulmonary Disease\", \"Asthma\", \"Pulmonary Embolism\", \"Pneumonia\", \"Congestive Heart Failure\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"The Cleveland Clinic\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"The Cleveland Clinic\", \"city\": \"Cleveland\", \"state\": \"Ohio\", \"zip\": \"44195\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 41.4995, \"lon\": -81.69541}}], \"phases\": [], \"enrollment\": 82, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Any cause of mortality\", \"timeFrame\": \"180 days\"}], \"secondaryOutcomes\": [{\"measure\": \"Rehospitalization of a pulmonary etiology and/or significant lung morbidity (transplant, intubation, ARDS, pneumonia, pulmonary hypertension, etc)\", \"timeFrame\": \"180 days\"}, {\"measure\": \"Mortality with a pulmonary specific etiology\", \"timeFrame\": \"180 days\"}, {\"measure\": \"Any cause morbidity\", \"timeFrame\": \"180 days\"}]}, \"intervention_types\": [], \"risk\": null, \"interventions\": []}",
+  "coded_variables": {
+    "trial_helps_diagnose_dyspnea_inthefuture": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "dyspnea",
+      "entity_name": "dyspnea",
+      "type": "Clinical finding",
+      "offset": [
+        167,
+        174
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "entity_canonical_form": "dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_difficulty_breathing_inthefuture": {
+      "conceptId": "230145002",
+      "preferred_term": "Difficulty breathing",
+      "fully_specified_name": "Difficulty breathing (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "Trouble breathing",
+      "entity_name": "Trouble breathing",
+      "type": "Clinical finding",
+      "offset": [
+        116,
+        133
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "difficulty_breathing"
+      },
+      "entity_canonical_form": "difficulty_breathing",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_chronic_obstructive_pulmonary_disease_inthefuture": {
+      "conceptId": "13645005",
+      "preferred_term": "Chronic obstructive pulmonary disease",
+      "fully_specified_name": "Chronic obstructive pulmonary disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "chronic obstructive pulmonary disease",
+      "entity_name": "chronic obstructive pulmonary disease",
+      "type": "Clinical finding",
+      "offset": [
+        239,
+        276
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_obstructive_pulmonary_disease"
+      },
+      "entity_canonical_form": "chronic_obstructive_pulmonary_disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_disorder_of_lung_inthefuture": {
+      "conceptId": "19829001",
+      "preferred_term": "Disorder of lung",
+      "fully_specified_name": "Disorder of lung (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "lung disorder",
+      "entity_name": "lung disorder",
+      "type": "Clinical finding",
+      "offset": [
+        278,
+        291
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lung"
+      },
+      "entity_canonical_form": "disorder_of_lung",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_asthma_inthefuture": {
+      "conceptId": "195967001",
+      "preferred_term": "Asthma",
+      "fully_specified_name": "Asthma (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "asthma",
+      "entity_name": "asthma",
+      "type": "Clinical finding",
+      "offset": [
+        343,
+        349
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "asthma"
+      },
+      "entity_canonical_form": "asthma",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_pneumonia_inthefuture": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "pneumonia",
+      "entity_name": "pneumonia",
+      "type": "Clinical finding",
+      "offset": [
+        351,
+        360
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pneumonia"
+      },
+      "entity_canonical_form": "pneumonia",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_pneumonia_inthefuture180days": {
+      "conceptId": "233604007",
+      "preferred_term": "Pneumonia",
+      "fully_specified_name": "Pneumonia (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "pneumonia",
+      "entity_name": "pneumonia",
+      "type": "Clinical finding",
+      "offset": [
+        2780,
+        2789
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture180days",
+        "entity_canonical_form": "pneumonia"
+      },
+      "entity_canonical_form": "pneumonia",
+      "timeframe": "inthefuture180days",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_pulmonary_hypertension_inthefuture": {
+      "conceptId": "70995007",
+      "preferred_term": "Pulmonary hypertension",
+      "fully_specified_name": "Pulmonary hypertension (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "pulmonary hypertension",
+      "entity_name": "pulmonary hypertension",
+      "type": "Clinical finding",
+      "offset": [
+        362,
+        384
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_hypertension"
+      },
+      "entity_canonical_form": "pulmonary_hypertension",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_pulmonary_hypertension_inthefuture180days": {
+      "conceptId": "70995007",
+      "preferred_term": "Pulmonary hypertension",
+      "fully_specified_name": "Pulmonary hypertension (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "pulmonary hypertension",
+      "entity_name": "pulmonary hypertension",
+      "type": "Clinical finding",
+      "offset": [
+        2791,
+        2813
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture180days",
+        "entity_canonical_form": "pulmonary_hypertension"
+      },
+      "entity_canonical_form": "pulmonary_hypertension",
+      "timeframe": "inthefuture180days",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_congestive_heart_failure_inthefuture": {
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "congestive heart failure",
+      "entity_name": "congestive heart failure",
+      "type": "Clinical finding",
+      "offset": [
+        421,
+        445
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "congestive_heart_failure"
+      },
+      "entity_canonical_form": "congestive_heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_pulmonary_edema_inthefuture": {
+      "conceptId": "19242006",
+      "preferred_term": "Pulmonary edema",
+      "fully_specified_name": "Pulmonary edema (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "fluid build-up in the lungs",
+      "entity_name": "fluid build-up in the lungs",
+      "type": "Clinical finding",
+      "offset": [
+        447,
+        474
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_edema"
+      },
+      "entity_canonical_form": "pulmonary_edema",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_pulmonary_embolism_inthefuture": {
+      "conceptId": "59282003",
+      "preferred_term": "Pulmonary embolism",
+      "fully_specified_name": "Pulmonary embolism (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "pulmonary embolism",
+      "entity_name": "pulmonary embolism",
+      "type": "Clinical finding",
+      "offset": [
+        522,
+        540
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_embolism"
+      },
+      "entity_canonical_form": "pulmonary_embolism",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_pulmonary_thromboembolism_inthefuture": {
+      "conceptId": "233935004",
+      "preferred_term": "Pulmonary thromboembolism",
+      "fully_specified_name": "Pulmonary thromboembolism (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "blood clot in the lungs",
+      "entity_name": "blood clot in the lungs",
+      "type": "Clinical finding",
+      "offset": [
+        542,
+        565
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pulmonary_thromboembolism"
+      },
+      "entity_canonical_form": "pulmonary_thromboembolism",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_disease_inthefuture": {
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "fully_specified_name": "Disease (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "diseases",
+      "entity_name": "diseases",
+      "type": "Clinical finding",
+      "offset": [
+        222,
+        230
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disease"
+      },
+      "entity_canonical_form": "disease",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_protein_inthefuture": {
+      "conceptId": "88878007",
+      "preferred_term": "Protein",
+      "fully_specified_name": "Protein (substance)",
+      "context_role": "primary_goal",
+      "extracted_span": "proteins",
+      "entity_name": "proteins",
+      "type": "Substance",
+      "offset": [
+        663,
+        671
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "protein"
+      },
+      "entity_canonical_form": "protein",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_organic_compound_inthefuture": {
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "fully_specified_name": "Organic compound (substance)",
+      "context_role": "primary_goal",
+      "extracted_span": "compounds",
+      "entity_name": "compounds",
+      "type": "Substance",
+      "offset": [
+        681,
+        690
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_compound"
+      },
+      "entity_canonical_form": "organic_compound",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_illness_inthefuture": {
+      "conceptId": "39104002",
+      "preferred_term": "Illness",
+      "fully_specified_name": "Illness (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "illness",
+      "entity_name": "illness",
+      "type": "Clinical finding",
+      "offset": [
+        795,
+        802
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "illness"
+      },
+      "entity_canonical_form": "illness",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_tachypnea_inthefuture": {
+      "conceptId": "271823003",
+      "preferred_term": "Tachypnea",
+      "fully_specified_name": "Tachypnea (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "tachypnea",
+      "entity_name": "tachypnea",
+      "type": "Clinical finding",
+      "offset": [
+        1305,
+        1314
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tachypnea"
+      },
+      "entity_canonical_form": "tachypnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_hyperventilation_inthefuture": {
+      "conceptId": "68978004",
+      "preferred_term": "Hyperventilation",
+      "fully_specified_name": "Hyperventilation (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "hyperventilation",
+      "entity_name": "hyperventilation",
+      "type": "Clinical finding",
+      "offset": [
+        1316,
+        1332
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hyperventilation"
+      },
+      "entity_canonical_form": "hyperventilation",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_cardiac_output_inthefuture": {
+      "conceptId": "82799009",
+      "preferred_term": "Cardiac output",
+      "fully_specified_name": "Cardiac output (observable entity)",
+      "context_role": "primary_goal",
+      "extracted_span": "cardiac output",
+      "entity_name": "cardiac output",
+      "type": "Observable entity",
+      "offset": [
+        1374,
+        1388
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cardiac_output"
+      },
+      "entity_canonical_form": "cardiac_output",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_electrocardiogram_abnormal_inthefuture": {
+      "conceptId": "102594003",
+      "preferred_term": "Electrocardiogram abnormal",
+      "fully_specified_name": "Electrocardiogram abnormal (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "ECG changes",
+      "entity_name": "ECG changes",
+      "type": "Clinical finding",
+      "offset": [
+        1614,
+        1625
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrocardiogram_abnormal"
+      },
+      "entity_canonical_form": "electrocardiogram_abnormal",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_chest_injury_inthefuture": {
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "fully_specified_name": "Chest injury (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "chest trauma",
+      "entity_name": "chest trauma",
+      "type": "Clinical finding",
+      "offset": [
+        1748,
+        1760
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_injury"
+      },
+      "entity_canonical_form": "chest_injury",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_phlebotomy_inthefuture": {
+      "conceptId": "396540005",
+      "preferred_term": "Phlebotomy",
+      "fully_specified_name": "Phlebotomy (procedure)",
+      "context_role": "primary_goal",
+      "extracted_span": "Blood Draw",
+      "entity_name": "blood draw",
+      "type": "Procedure",
+      "offset": [
+        1787,
+        1797
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "phlebotomy"
+      },
+      "entity_canonical_form": "phlebotomy",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_acute_congestive_heart_failure_inthefuture": {
+      "conceptId": "10633002",
+      "preferred_term": "Acute congestive heart failure",
+      "fully_specified_name": "Acute congestive heart failure (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "new onset congestive heart failure",
+      "entity_name": "new onset congestive heart failure",
+      "type": "Clinical finding",
+      "offset": [
+        1973,
+        2007
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_congestive_heart_failure"
+      },
+      "entity_canonical_form": "acute_congestive_heart_failure",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_transplantation_to_recipient_inthefuture180days": {
+      "conceptId": "77465005",
+      "preferred_term": "Transplantation to recipient",
+      "fully_specified_name": "Transplantation to recipient (procedure)",
+      "context_role": "endpoint",
+      "extracted_span": "transplant",
+      "entity_name": "transplant",
+      "type": "Procedure",
+      "offset": [
+        2750,
+        2760
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture180days",
+        "entity_canonical_form": "transplantation_to_recipient"
+      },
+      "entity_canonical_form": "transplantation_to_recipient",
+      "timeframe": "inthefuture180days",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_intubation_inthefuture180days": {
+      "conceptId": "52765003",
+      "preferred_term": "Intubation",
+      "fully_specified_name": "Intubation (procedure)",
+      "context_role": "endpoint",
+      "extracted_span": "intubation",
+      "entity_name": "intubation",
+      "type": "Procedure",
+      "offset": [
+        2762,
+        2772
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture180days",
+        "entity_canonical_form": "intubation"
+      },
+      "entity_canonical_form": "intubation",
+      "timeframe": "inthefuture180days",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_acute_respiratory_distress_syndrome_inthefuture180days": {
+      "conceptId": "67782005",
+      "preferred_term": "Acute respiratory distress syndrome",
+      "fully_specified_name": "Acute respiratory distress syndrome (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "ARDS",
+      "entity_name": "ARDS",
+      "type": "Clinical finding",
+      "offset": [
+        2774,
+        2778
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture180days",
+        "entity_canonical_form": "acute_respiratory_distress_syndrome"
+      },
+      "entity_canonical_form": "acute_respiratory_distress_syndrome",
+      "timeframe": "inthefuture180days",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 27
+  }
+}

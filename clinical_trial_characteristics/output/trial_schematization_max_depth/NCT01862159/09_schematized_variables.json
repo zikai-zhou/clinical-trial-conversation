@@ -1,0 +1,716 @@
+{
+  "trial_id": "NCT01862159",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_complication_of_medical_care_inthefuture": {
+        "conceptId": "35688006",
+        "preferred_term": "Complication of medical care",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "complication_of_medical_care"
+      },
+      "trial_helps_understand_bariatric_operative_procedure_inthefuture": {
+        "conceptId": "430715008",
+        "preferred_term": "Bariatric operative procedure",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "bariatric_operative_procedure"
+      },
+      "trial_helps_understand_risk_factor_inthefuture": {
+        "conceptId": "80943009",
+        "preferred_term": "Risk factor",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "risk_factor"
+      },
+      "trial_helps_understand_postoperative_complication_inthefuture": {
+        "conceptId": "385486001",
+        "preferred_term": "Postoperative complication",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "postoperative_complication"
+      },
+      "trial_helps_understand_complication_of_health_care_inthefuture": {
+        "conceptId": "706912001",
+        "preferred_term": "Complication of health care",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_complication_of_medical_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "complication_of_health_care"
+      },
+      "trial_helps_understand_complication_of_procedure_inthefuture": {
+        "conceptId": "116224001",
+        "preferred_term": "Complication of procedure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_complication_of_medical_care_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "complication_of_procedure"
+      },
+      "trial_helps_understand_operative_procedure_on_digestive_system_inthefuture": {
+        "conceptId": "107907001",
+        "preferred_term": "Operative procedure on digestive system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_bariatric_operative_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operative_procedure_on_digestive_system"
+      },
+      "trial_helps_understand_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_bariatric_operative_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_helps_understand_procedure_by_method_inthefuture": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_bariatric_operative_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_helps_understand_procedure_on_digestive_system_inthefuture": {
+        "conceptId": "118673008",
+        "preferred_term": "Procedure on digestive system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_bariatric_operative_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_digestive_system"
+      },
+      "trial_helps_understand_procedure_on_body_system_inthefuture": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_bariatric_operative_procedure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_body_system"
+      },
+      "trial_helps_understand_clinical_history_examination_observable_inthefuture": {
+        "conceptId": "363788007",
+        "preferred_term": "Clinical history/examination observable",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_risk_factor_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "clinical_history_examination_observable"
+      },
+      "trial_helps_understand_perioperative_complication_inthefuture": {
+        "conceptId": "738668004",
+        "preferred_term": "Perioperative complication",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_postoperative_complication_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "perioperative_complication"
+      },
+      "trial_helps_understand_disorder_following_clinical_procedure_inthefuture": {
+        "conceptId": "312087002",
+        "preferred_term": "Disorder following clinical procedure",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_postoperative_complication_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_following_clinical_procedure"
+      }
+    },
+    "endpoint": {
+      "trial_measures_rate_of_complication_of_medical_care_inthefuture30days": {
+        "conceptId": "35688006",
+        "preferred_term": "Complication of medical care",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "complication_of_medical_care"
+      },
+      "trial_measures_rate_of_postoperative_complication_inthefuture30days": {
+        "conceptId": "385486001",
+        "preferred_term": "Postoperative complication",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "postoperative_complication"
+      },
+      "trial_measures_duration_of_inpatient_stay_inthefuture30days": {
+        "conceptId": "183797002",
+        "preferred_term": "Duration of inpatient stay",
+        "is_original": true
+      },
+      "trial_measures_rate_of_gastrointestinal_anastomotic_leak_inthefuture30days": {
+        "conceptId": "236085004",
+        "preferred_term": "Gastrointestinal anastomotic leak",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "gastrointestinal_anastomotic_leak"
+      },
+      "trial_measures_rate_of_abscess_inthefuture30days": {
+        "conceptId": "128477000",
+        "preferred_term": "Abscess",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "abscess"
+      },
+      "trial_measures_rate_of_bleeding_inthefuture30days": {
+        "conceptId": "131148009",
+        "preferred_term": "Bleeding",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "bleeding"
+      },
+      "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days": {
+        "conceptId": "281255004",
+        "preferred_term": "Small bowel obstruction",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "small_bowel_obstruction"
+      },
+      "trial_measures_rate_of_respiratory_complication_inthefuture30days": {
+        "conceptId": "62907002",
+        "preferred_term": "Respiratory complication",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "respiratory_complication"
+      },
+      "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days": {
+        "conceptId": "429098002",
+        "preferred_term": "Thromboembolism of vein",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "thromboembolism_of_vein"
+      },
+      "trial_measures_rate_of_complication_of_health_care_inthefuture30days": {
+        "conceptId": "706912001",
+        "preferred_term": "Complication of health care",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_complication_of_medical_care_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "complication_of_health_care"
+      },
+      "trial_measures_rate_of_complication_of_procedure_inthefuture30days": {
+        "conceptId": "116224001",
+        "preferred_term": "Complication of procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_complication_of_medical_care_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "complication_of_procedure"
+      },
+      "trial_measures_rate_of_perioperative_complication_inthefuture30days": {
+        "conceptId": "738668004",
+        "preferred_term": "Perioperative complication",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_postoperative_complication_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "perioperative_complication"
+      },
+      "trial_measures_rate_of_disorder_following_clinical_procedure_inthefuture30days": {
+        "conceptId": "312087002",
+        "preferred_term": "Disorder following clinical procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_postoperative_complication_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_following_clinical_procedure"
+      },
+      "trial_measures_rate_of_disorder_of_gastrointestinal_anastomosis_inthefuture30days": {
+        "conceptId": "302971009",
+        "preferred_term": "Disorder of gastrointestinal anastomosis",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_gastrointestinal_anastomotic_leak_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_gastrointestinal_anastomosis"
+      },
+      "trial_measures_rate_of_disorder_of_gastrointestinal_tract_inthefuture30days": {
+        "conceptId": "119292006",
+        "preferred_term": "Disorder of gastrointestinal tract",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_gastrointestinal_anastomotic_leak_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_gastrointestinal_tract"
+      },
+      "trial_measures_rate_of_disorder_of_digestive_tract_inthefuture30days": {
+        "conceptId": "84410009",
+        "preferred_term": "Disorder of digestive tract",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_gastrointestinal_anastomotic_leak_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_digestive_tract"
+      },
+      "trial_measures_rate_of_disorder_of_small_intestine_inthefuture30days": {
+        "conceptId": "119522002",
+        "preferred_term": "Disorder of small intestine",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_small_intestine"
+      },
+      "trial_measures_rate_of_intestinal_obstruction_inthefuture30days": {
+        "conceptId": "81060008",
+        "preferred_term": "Intestinal obstruction",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "intestinal_obstruction"
+      },
+      "trial_measures_rate_of_gastrointestinal_obstruction_inthefuture30days": {
+        "conceptId": "126765001",
+        "preferred_term": "Gastrointestinal obstruction",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "gastrointestinal_obstruction"
+      },
+      "trial_measures_rate_of_disorder_of_intestine_inthefuture30days": {
+        "conceptId": "85919009",
+        "preferred_term": "Disorder of intestine",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_intestine"
+      },
+      "trial_measures_rate_of_disorder_of_abdomen_inthefuture30days": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_measures_rate_of_disorder_of_digestive_organ_inthefuture30days": {
+        "conceptId": "76712006",
+        "preferred_term": "Disorder of digestive organ",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_small_bowel_obstruction_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_digestive_organ"
+      },
+      "trial_measures_rate_of_disorder_of_respiratory_system_inthefuture30days": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_respiratory_complication_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_measures_rate_of_disorder_of_body_system_inthefuture30days": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_respiratory_complication_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_rate_of_thromboembolic_disorder_inthefuture30days": {
+        "conceptId": "371039008",
+        "preferred_term": "Thromboembolic disorder",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "thromboembolic_disorder"
+      },
+      "trial_measures_rate_of_venous_embolism_inthefuture30days": {
+        "conceptId": "234049002",
+        "preferred_term": "Venous embolism",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "venous_embolism"
+      },
+      "trial_measures_rate_of_venous_thrombosis_inthefuture30days": {
+        "conceptId": "111293003",
+        "preferred_term": "Venous thrombosis",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "venous_thrombosis"
+      },
+      "trial_measures_rate_of_thrombosis_of_blood_vessel_inthefuture30days": {
+        "conceptId": "439129009",
+        "preferred_term": "Thrombosis of blood vessel",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "thrombosis_of_blood_vessel"
+      },
+      "trial_measures_rate_of_disorder_of_vein_inthefuture30days": {
+        "conceptId": "90507008",
+        "preferred_term": "Disorder of vein",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_vein"
+      },
+      "trial_measures_rate_of_embolism_inthefuture30days": {
+        "conceptId": "414086009",
+        "preferred_term": "Embolism",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "embolism"
+      },
+      "trial_measures_rate_of_thrombosis_inthefuture30days": {
+        "conceptId": "439127006",
+        "preferred_term": "Thrombosis",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "thrombosis"
+      },
+      "trial_measures_rate_of_lesion_of_soft_tissue_inthefuture30days": {
+        "conceptId": "239953001",
+        "preferred_term": "Lesion of soft tissue",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "lesion_of_soft_tissue"
+      },
+      "trial_measures_rate_of_vascular_disorder_inthefuture30days": {
+        "conceptId": "27550009",
+        "preferred_term": "Vascular disorder",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_thromboembolism_of_vein_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "vascular_disorder"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_laparoscopic_bypass_of_stomach": {
+        "conceptId": "708983005",
+        "preferred_term": "Laparoscopic bypass of stomach",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "laparoscopic_bypass_of_stomach"
+      },
+      "trial_uses_bariatric_operative_procedure": {
+        "conceptId": "430715008",
+        "preferred_term": "Bariatric operative procedure",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "bariatric_operative_procedure"
+      },
+      "trial_uses_bypass_of_stomach": {
+        "conceptId": "442338001",
+        "preferred_term": "Bypass of stomach",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "bypass_of_stomach"
+      },
+      "trial_uses_laparoscopy": {
+        "conceptId": "73632009",
+        "preferred_term": "Laparoscopy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "laparoscopy"
+      },
+      "trial_uses_incision_of_abdominal_wall": {
+        "conceptId": "112978005",
+        "preferred_term": "Incision of abdominal wall",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "incision_of_abdominal_wall"
+      },
+      "trial_uses_endoscopy_of_abdomen": {
+        "conceptId": "108191006",
+        "preferred_term": "Endoscopy of abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "endoscopy_of_abdomen"
+      },
+      "trial_uses_anastomosis_of_stomach": {
+        "conceptId": "128400002",
+        "preferred_term": "Anastomosis of stomach",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "anastomosis_of_stomach"
+      },
+      "trial_uses_bypass_graft": {
+        "conceptId": "48537004",
+        "preferred_term": "Bypass graft",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "bypass_graft"
+      },
+      "trial_uses_abdominal_wall_procedure": {
+        "conceptId": "177853001",
+        "preferred_term": "Abdominal wall procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "abdominal_wall_procedure"
+      },
+      "trial_uses_abdomen_incision": {
+        "conceptId": "108188006",
+        "preferred_term": "Abdomen incision",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "abdomen_incision"
+      },
+      "trial_uses_construction_of_anastomosis": {
+        "conceptId": "78817002",
+        "preferred_term": "Construction of anastomosis",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "construction_of_anastomosis"
+      },
+      "trial_uses_endoscopy": {
+        "conceptId": "423827005",
+        "preferred_term": "Endoscopy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "endoscopy"
+      },
+      "trial_uses_examination_of_abdomen": {
+        "conceptId": "225162003",
+        "preferred_term": "Examination of abdomen",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "examination_of_abdomen"
+      },
+      "trial_uses_gastrointestinal_anastomosis_procedure": {
+        "conceptId": "274026006",
+        "preferred_term": "Gastrointestinal anastomosis procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "gastrointestinal_anastomosis_procedure"
+      },
+      "trial_uses_repair_of_stomach": {
+        "conceptId": "3041000",
+        "preferred_term": "Repair of stomach",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_laparoscopic_bypass_of_stomach",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "repair_of_stomach"
+      },
+      "trial_uses_operative_procedure_on_digestive_system": {
+        "conceptId": "107907001",
+        "preferred_term": "Operative procedure on digestive system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "operative_procedure_on_digestive_system"
+      },
+      "trial_uses_surgical_procedure": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      },
+      "trial_uses_procedure_on_digestive_system": {
+        "conceptId": "118673008",
+        "preferred_term": "Procedure on digestive system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_digestive_system"
+      },
+      "trial_uses_procedure_on_body_system": {
+        "conceptId": "118664000",
+        "preferred_term": "Procedure on body system",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_bariatric_operative_procedure",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_on_body_system"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 14,
+      "original_variables": 4,
+      "entailed_variables": 10
+    },
+    "endpoint": {
+      "total_variables": 33,
+      "original_variables": 9,
+      "entailed_variables": 24
+    },
+    "active_intervention": {
+      "total_variables": 20,
+      "original_variables": 2,
+      "entailed_variables": 18
+    }
+  }
+}

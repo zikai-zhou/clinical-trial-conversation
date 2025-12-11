@@ -1,0 +1,2508 @@
+{
+  "trial_id": "NCT00015626",
+  "original_count": 14,
+  "enriched_count": 85,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "conceptId": "763325000",
+      "preferred_term": "Insulin resistance",
+      "fully_specified_name": "Insulin resistance (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "insulin_resistance",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "267426009",
+          "preferred_term": "Malabsorption of glucose",
+          "fully_specified_name": "Malabsorption of glucose (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "237597000",
+          "preferred_term": "Disorder of glucose regulation",
+          "fully_specified_name": "Disorder of glucose regulation (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "267426009",
+          "preferred_term": "Malabsorption of glucose",
+          "fully_specified_name": "Malabsorption of glucose (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "237972006",
+          "preferred_term": "Disorder of carbohydrate absorption",
+          "fully_specified_name": "Disorder of carbohydrate absorption (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "237597000",
+          "preferred_term": "Disorder of glucose regulation",
+          "fully_specified_name": "Disorder of glucose regulation (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "54905006",
+          "preferred_term": "Disorder of carbohydrate transport",
+          "fully_specified_name": "Disorder of carbohydrate transport (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "conceptId": "44054006",
+      "preferred_term": "Type 2 diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus type 2 (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "type_2_diabetes_mellitus",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "73211009",
+          "preferred_term": "Diabetes mellitus",
+          "fully_specified_name": "Diabetes mellitus (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "73211009",
+          "preferred_term": "Diabetes mellitus",
+          "fully_specified_name": "Diabetes mellitus (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_impaired_glucose_tolerance_inthefuture",
+      "conceptId": "9414007",
+      "preferred_term": "Impaired glucose tolerance",
+      "fully_specified_name": "Impaired glucose tolerance (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "impaired_glucose_tolerance",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "237597000",
+          "preferred_term": "Disorder of glucose regulation",
+          "fully_specified_name": "Disorder of glucose regulation (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "237597000",
+          "preferred_term": "Disorder of glucose regulation",
+          "fully_specified_name": "Disorder of glucose regulation (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_obesity_inthefuture",
+      "conceptId": "414916001",
+      "preferred_term": "Obesity",
+      "fully_specified_name": "Obesity (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "obesity",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414915002",
+          "preferred_term": "Obese",
+          "fully_specified_name": "Obese (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365605003",
+          "preferred_term": "Body measurement finding",
+          "fully_specified_name": "Body measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "107647005",
+          "preferred_term": "Weight finding",
+          "fully_specified_name": "Weight finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_body_mass_index_inthefuture",
+      "conceptId": "60621009",
+      "preferred_term": "Body mass index",
+      "fully_specified_name": "Body mass index (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_mass_index",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "87276001",
+          "preferred_term": "Nutritional status",
+          "fully_specified_name": "Nutritional status (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "364393001",
+          "preferred_term": "Nutritional observable",
+          "fully_specified_name": "Nutritional observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363789004",
+          "preferred_term": "General characteristic of patient",
+          "fully_specified_name": "General characteristic of patient (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "87276001",
+          "preferred_term": "Nutritional status",
+          "fully_specified_name": "Nutritional status (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_acanthosis_nigricans_inthefuture",
+      "conceptId": "402599005",
+      "preferred_term": "Acanthosis nigricans",
+      "fully_specified_name": "Acanthosis nigricans (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "acanthosis_nigricans",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "277905003",
+          "preferred_term": "Disorder of keratinization",
+          "fully_specified_name": "Disorder of keratinization (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "277905003",
+          "preferred_term": "Disorder of keratinization",
+          "fully_specified_name": "Disorder of keratinization (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128598002",
+          "preferred_term": "Disorder of integument",
+          "fully_specified_name": "Disorder of integument (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106077005",
+          "preferred_term": "Integumentary system finding",
+          "fully_specified_name": "Integumentary system finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "69707008",
+          "preferred_term": "Abnormal keratinization",
+          "fully_specified_name": "Abnormal keratinization (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_dyslipidemia_inthefuture",
+      "conceptId": "370992007",
+      "preferred_term": "Dyslipidemia",
+      "fully_specified_name": "Dyslipidemia (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dyslipidemia",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "48286001",
+          "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+          "fully_specified_name": "Disorder of lipoprotein AND/OR lipid metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "48286001",
+          "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+          "fully_specified_name": "Disorder of lipoprotein AND/OR lipid metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "conceptId": "113076002",
+      "preferred_term": "Glucose tolerance test",
+      "fully_specified_name": "Glucose tolerance test (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "glucose_tolerance_test",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "252243002",
+          "preferred_term": "Pancreatic function test",
+          "fully_specified_name": "Pancreatic function test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "252171003",
+          "preferred_term": "Dynamic endocrine function test",
+          "fully_specified_name": "Dynamic endocrine function test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "36048009",
+          "preferred_term": "Glucose measurement",
+          "fully_specified_name": "Glucose measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "430925007",
+          "preferred_term": "Measurement of substance",
+          "fully_specified_name": "Measurement of substance (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "252243002",
+          "preferred_term": "Pancreatic function test",
+          "fully_specified_name": "Pancreatic function test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "252171003",
+          "preferred_term": "Dynamic endocrine function test",
+          "fully_specified_name": "Dynamic endocrine function test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "122869004",
+          "preferred_term": "Measurement",
+          "fully_specified_name": "Measurement procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "108252007",
+          "preferred_term": "Laboratory procedure",
+          "fully_specified_name": "Laboratory procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "36048009",
+          "preferred_term": "Glucose measurement",
+          "fully_specified_name": "Glucose measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "15220000",
+          "preferred_term": "Laboratory test",
+          "fully_specified_name": "Laboratory test (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "5638008",
+          "preferred_term": "Carbohydrate measurement",
+          "fully_specified_name": "Carbohydrate measurement (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "conceptId": "42343007",
+      "preferred_term": "Congestive heart failure",
+      "fully_specified_name": "Congestive heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "congestive_heart_failure",
+      "context_role": "adverse_effect",
+      "parents_inferred": [
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "415991003",
+          "preferred_term": "Disorder of cardiac ventricle",
+          "fully_specified_name": "Disorder of cardiac ventricle (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "84114007",
+          "preferred_term": "Heart failure",
+          "fully_specified_name": "Heart failure (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_metformin_containing_product",
+      "conceptId": "109081006",
+      "preferred_term": "Metformin-containing product",
+      "fully_specified_name": "Product containing metformin (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "metformin_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "109082004",
+          "preferred_term": "Biguanide-containing product",
+          "fully_specified_name": "Product containing biguanide (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "109082004",
+          "preferred_term": "Biguanide-containing product",
+          "fully_specified_name": "Product containing biguanide (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "conceptId": "240977001",
+      "preferred_term": "Biopsy of skin",
+      "fully_specified_name": "Biopsy of skin (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "biopsy_of_skin",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "118718002",
+          "preferred_term": "Procedure on skin",
+          "fully_specified_name": "Procedure on skin (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "75016008",
+          "preferred_term": "Biopsy of soft tissue",
+          "fully_specified_name": "Biopsy of soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "771329004",
+          "preferred_term": "Procedure on body region",
+          "fully_specified_name": "Procedure on body region (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363285009",
+          "preferred_term": "Removal of soft tissue",
+          "fully_specified_name": "Removal of soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118738001",
+          "preferred_term": "Procedure on soft tissue",
+          "fully_specified_name": "Procedure on soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118718002",
+          "preferred_term": "Procedure on skin",
+          "fully_specified_name": "Procedure on skin (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118717007",
+          "preferred_term": "Procedure on organ",
+          "fully_specified_name": "Procedure on organ (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118665004",
+          "preferred_term": "Procedure on integumentary system",
+          "fully_specified_name": "Procedure on integumentary system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118292001",
+          "preferred_term": "Removal",
+          "fully_specified_name": "Removal (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "86273004",
+          "preferred_term": "Biopsy",
+          "fully_specified_name": "Biopsy (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "75016008",
+          "preferred_term": "Biopsy of soft tissue",
+          "fully_specified_name": "Biopsy of soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_pioglitazone_containing_product",
+      "conceptId": "326058001",
+      "preferred_term": "Pioglitazone-containing product",
+      "fully_specified_name": "Product containing pioglitazone (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "pioglitazone_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "109086001",
+          "preferred_term": "Thiazolidinedione-containing product",
+          "fully_specified_name": "Product containing thiazolidinedione (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "1172677005",
+          "preferred_term": "Peroxisome proliferator-activated receptor agonist-containing product",
+          "fully_specified_name": "Product containing peroxisome proliferator-activated receptor agonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768624005",
+          "preferred_term": "Thiazole-containing product",
+          "fully_specified_name": "Product containing thiazole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768610006",
+          "preferred_term": "Sulfur and/or sulfur compound-containing product",
+          "fully_specified_name": "Product containing sulfur and/or sulfur compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764135009",
+          "preferred_term": "Peroxisome proliferator-activated gamma receptor agonist-containing product",
+          "fully_specified_name": "Product containing peroxisome proliferator-activated gamma receptor agonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "109086001",
+          "preferred_term": "Thiazolidinedione-containing product",
+          "fully_specified_name": "Product containing thiazolidinedione (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "conceptId": "326053005",
+      "preferred_term": "Rosiglitazone-containing product",
+      "fully_specified_name": "Product containing rosiglitazone (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "rosiglitazone_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "109086001",
+          "preferred_term": "Thiazolidinedione-containing product",
+          "fully_specified_name": "Product containing thiazolidinedione (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "1172677005",
+          "preferred_term": "Peroxisome proliferator-activated receptor agonist-containing product",
+          "fully_specified_name": "Product containing peroxisome proliferator-activated receptor agonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768624005",
+          "preferred_term": "Thiazole-containing product",
+          "fully_specified_name": "Product containing thiazole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768610006",
+          "preferred_term": "Sulfur and/or sulfur compound-containing product",
+          "fully_specified_name": "Product containing sulfur and/or sulfur compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764135009",
+          "preferred_term": "Peroxisome proliferator-activated gamma receptor agonist-containing product",
+          "fully_specified_name": "Product containing peroxisome proliferator-activated gamma receptor agonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "109086001",
+          "preferred_term": "Thiazolidinedione-containing product",
+          "fully_specified_name": "Product containing thiazolidinedione (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_diabetes_mellitus_inthefuture",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diabetes_mellitus",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_endocrine_system_inthefuture",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_endocrine_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_malabsorption_of_glucose_inthefuture",
+      "conceptId": "267426009",
+      "preferred_term": "Malabsorption of glucose",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "malabsorption_of_glucose",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_glucose_regulation_inthefuture",
+      "conceptId": "237597000",
+      "preferred_term": "Disorder of glucose regulation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_regulation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_carbohydrate_absorption_inthefuture",
+      "conceptId": "237972006",
+      "preferred_term": "Disorder of carbohydrate absorption",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_absorption",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_metabolic_disease_inthefuture",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_carbohydrate_transport_inthefuture",
+      "conceptId": "54905006",
+      "preferred_term": "Disorder of carbohydrate transport",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_transport",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_insulin_resistance_inthefuture",
+      "source_conceptId": "763325000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_diabetes_mellitus_inthefuture",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diabetes_mellitus",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_disorder_of_endocrine_system_inthefuture",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_endocrine_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_disorder_of_glucose_metabolism_inthefuture",
+      "conceptId": "126877002",
+      "preferred_term": "Disorder of glucose metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_metabolic_disease_inthefuture",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_disorder_of_carbohydrate_metabolism_inthefuture",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_prevent_disorder_of_glucose_regulation_inthefuture",
+      "conceptId": "237597000",
+      "preferred_term": "Disorder of glucose regulation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_regulation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_prevent_impaired_glucose_tolerance_inthefuture",
+      "source_conceptId": "9414007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_body_measure_inthefuture",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_mass_index_inthefuture",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_nutritional_status_inthefuture",
+      "conceptId": "87276001",
+      "preferred_term": "Nutritional status",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nutritional_status",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_mass_index_inthefuture",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_nutritional_observable_inthefuture",
+      "conceptId": "364393001",
+      "preferred_term": "Nutritional observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nutritional_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_mass_index_inthefuture",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_general_characteristic_of_patient_inthefuture",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_characteristic_of_patient",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_mass_index_inthefuture",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_clinical_history_examination_observable_inthefuture",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_body_mass_index_inthefuture",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_disorder_of_keratinization_inthefuture",
+      "conceptId": "277905003",
+      "preferred_term": "Disorder of keratinization",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_keratinization",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_acanthosis_nigricans_inthefuture",
+      "source_conceptId": "402599005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_acanthosis_nigricans_inthefuture",
+      "source_conceptId": "402599005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_disorder_of_integument_inthefuture",
+      "conceptId": "128598002",
+      "preferred_term": "Disorder of integument",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_integument",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_acanthosis_nigricans_inthefuture",
+      "source_conceptId": "402599005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_acanthosis_nigricans_inthefuture",
+      "source_conceptId": "402599005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_disorder_of_lipoprotein_and_or_lipid_metabolism_inthefuture",
+      "conceptId": "48286001",
+      "preferred_term": "Disorder of lipoprotein AND/OR lipid metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_lipoprotein_and_or_lipid_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_dyslipidemia_inthefuture",
+      "source_conceptId": "370992007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_metabolic_disease_inthefuture",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_dyslipidemia_inthefuture",
+      "source_conceptId": "370992007",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_pancreatic_function_test_inthefuture",
+      "conceptId": "252243002",
+      "preferred_term": "Pancreatic function test",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "pancreatic_function_test",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_dynamic_endocrine_function_test_inthefuture",
+      "conceptId": "252171003",
+      "preferred_term": "Dynamic endocrine function test",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dynamic_endocrine_function_test",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_glucose_measurement_inthefuture",
+      "conceptId": "36048009",
+      "preferred_term": "Glucose measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "glucose_measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_measurement_of_substance_inthefuture",
+      "conceptId": "430925007",
+      "preferred_term": "Measurement of substance",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "measurement_of_substance",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_measurement_inthefuture",
+      "conceptId": "122869004",
+      "preferred_term": "Measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_laboratory_procedure_inthefuture",
+      "conceptId": "108252007",
+      "preferred_term": "Laboratory procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "laboratory_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_laboratory_test_inthefuture",
+      "conceptId": "15220000",
+      "preferred_term": "Laboratory test",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "laboratory_test",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_monitor_carbohydrate_measurement_inthefuture",
+      "conceptId": "5638008",
+      "preferred_term": "Carbohydrate measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_monitor_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "carbohydrate_measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_monitor_glucose_tolerance_test_inthefuture",
+      "source_conceptId": "113076002",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_cardiac_ventricle_{likelihood}_inthefuture",
+      "conceptId": "415991003",
+      "preferred_term": "Disorder of cardiac ventricle",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_ventricle",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_heart_failure_{likelihood}_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_thoracic_segment_of_trunk_{likelihood}_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_body_system_{likelihood}_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_trunk_{likelihood}_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_thorax_{likelihood}_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_cardiac_function_{likelihood}_inthefuture",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disease_{likelihood}_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_heart_disease_{likelihood}_inthefuture",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_cardiovascular_system_{likelihood}_inthefuture",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_has_side_effect_disorder_of_mediastinum_{likelihood}_inthefuture",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_has_side_effect_{entity_canonical_form}_{likelihood}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_has_side_effect_congestive_heart_failure_unknown_inthefuture",
+      "source_conceptId": "42343007",
+      "derivation_rule": "isa",
+      "context_role": "adverse_effect"
+    },
+    {
+      "entity_variable_name": "trial_uses_biguanide_containing_product",
+      "conceptId": "109082004",
+      "preferred_term": "Biguanide-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "biguanide_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_metformin_containing_product",
+      "source_conceptId": "109081006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_metformin_containing_product",
+      "source_conceptId": "109081006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_metformin_containing_product",
+      "source_conceptId": "109081006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_metformin_containing_product",
+      "source_conceptId": "109081006",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_on_skin_inthefuture",
+      "conceptId": "118718002",
+      "preferred_term": "Procedure on skin",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_skin",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_biopsy_of_soft_tissue_inthefuture",
+      "conceptId": "75016008",
+      "preferred_term": "Biopsy of soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "biopsy_of_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_on_body_region_inthefuture",
+      "conceptId": "771329004",
+      "preferred_term": "Procedure on body region",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_region",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_removal_of_soft_tissue_inthefuture",
+      "conceptId": "363285009",
+      "preferred_term": "Removal of soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "removal_of_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_by_site_inthefuture",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_on_soft_tissue_inthefuture",
+      "conceptId": "118738001",
+      "preferred_term": "Procedure on soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_on_organ_inthefuture",
+      "conceptId": "118717007",
+      "preferred_term": "Procedure on organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_on_integumentary_system_inthefuture",
+      "conceptId": "118665004",
+      "preferred_term": "Procedure on integumentary system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_integumentary_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_procedure_on_body_system_inthefuture",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_removal_inthefuture",
+      "conceptId": "118292001",
+      "preferred_term": "Removal",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "removal",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_includes_procedure_biopsy_inthefuture",
+      "conceptId": "86273004",
+      "preferred_term": "Biopsy",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_includes_procedure_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "biopsy",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_includes_procedure_biopsy_of_skin_inthefuture",
+      "source_conceptId": "240977001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_thiazolidinedione_containing_product",
+      "conceptId": "109086001",
+      "preferred_term": "Thiazolidinedione-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "thiazolidinedione_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_pioglitazone_containing_product",
+      "source_conceptId": "326058001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_peroxisome_proliferator_activated_receptor_agonist_containing_product",
+      "conceptId": "1172677005",
+      "preferred_term": "Peroxisome proliferator-activated receptor agonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "peroxisome_proliferator_activated_receptor_agonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_pioglitazone_containing_product",
+      "source_conceptId": "326058001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_thiazole_containing_product",
+      "conceptId": "768624005",
+      "preferred_term": "Thiazole-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "thiazole_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_pioglitazone_containing_product",
+      "source_conceptId": "326058001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_sulfur_and_or_sulfur_compound_containing_product",
+      "conceptId": "768610006",
+      "preferred_term": "Sulfur and/or sulfur compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "sulfur_and_or_sulfur_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_pioglitazone_containing_product",
+      "source_conceptId": "326058001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_pioglitazone_containing_product",
+      "source_conceptId": "326058001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_peroxisome_proliferator_activated_gamma_receptor_agonist_containing_product",
+      "conceptId": "764135009",
+      "preferred_term": "Peroxisome proliferator-activated gamma receptor agonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "peroxisome_proliferator_activated_gamma_receptor_agonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_pioglitazone_containing_product",
+      "source_conceptId": "326058001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    }
+  ]
+}

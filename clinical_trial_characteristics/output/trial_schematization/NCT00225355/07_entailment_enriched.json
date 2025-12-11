@@ -1,0 +1,4333 @@
+{
+  "trial_id": "NCT00225355",
+  "original_count": 18,
+  "enriched_count": 145,
+  "variables": [
+    {
+      "entity_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "conceptId": "326053005",
+      "preferred_term": "Rosiglitazone-containing product",
+      "fully_specified_name": "Product containing rosiglitazone (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "rosiglitazone_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "109086001",
+          "preferred_term": "Thiazolidinedione-containing product",
+          "fully_specified_name": "Product containing thiazolidinedione (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "1172677005",
+          "preferred_term": "Peroxisome proliferator-activated receptor agonist-containing product",
+          "fully_specified_name": "Product containing peroxisome proliferator-activated receptor agonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768624005",
+          "preferred_term": "Thiazole-containing product",
+          "fully_specified_name": "Product containing thiazole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768610006",
+          "preferred_term": "Sulfur and/or sulfur compound-containing product",
+          "fully_specified_name": "Product containing sulfur and/or sulfur compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764135009",
+          "preferred_term": "Peroxisome proliferator-activated gamma receptor agonist-containing product",
+          "fully_specified_name": "Product containing peroxisome proliferator-activated gamma receptor agonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "109086001",
+          "preferred_term": "Thiazolidinedione-containing product",
+          "fully_specified_name": "Product containing thiazolidinedione (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "conceptId": "233819005",
+      "preferred_term": "Stable angina",
+      "fully_specified_name": "Stable angina (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "stable_angina",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "434011000124101",
+          "preferred_term": "Chronic chest pain",
+          "fully_specified_name": "Chronic chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "413838009",
+          "preferred_term": "Chronic ischemic heart disease",
+          "fully_specified_name": "Chronic ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "194828000",
+          "preferred_term": "Angina pectoris",
+          "fully_specified_name": "Angina (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "434011000124101",
+          "preferred_term": "Chronic chest pain",
+          "fully_specified_name": "Chronic chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "733217006",
+          "preferred_term": "Injury of intrathoracic organ",
+          "fully_specified_name": "Injury of intrathoracic organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "699697007",
+          "preferred_term": "Finding of sensation by site",
+          "fully_specified_name": "Finding of sensation by site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "417163006",
+          "preferred_term": "Traumatic or non-traumatic injury",
+          "fully_specified_name": "Traumatic or non-traumatic injury (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "413838009",
+          "preferred_term": "Chronic ischemic heart disease",
+          "fully_specified_name": "Chronic ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301366005",
+          "preferred_term": "Pain of truncal structure",
+          "fully_specified_name": "Pain of truncal structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301358001",
+          "preferred_term": "Pain of cardiovascular structure",
+          "fully_specified_name": "Pain of cardiovascular structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "282728007",
+          "preferred_term": "Cardiovascular injury",
+          "fully_specified_name": "Cardiovascular injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "279001004",
+          "preferred_term": "Pain finding at anatomical site",
+          "fully_specified_name": "Pain finding at anatomical site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276435006",
+          "preferred_term": "Pain / sensation finding",
+          "fully_specified_name": "Pain / sensation finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "262525000",
+          "preferred_term": "Chest injury",
+          "fully_specified_name": "Chest injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "194828000",
+          "preferred_term": "Angina pectoris",
+          "fully_specified_name": "Angina (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128599005",
+          "preferred_term": "Structural disorder of heart",
+          "fully_specified_name": "Structural disorder of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128292002",
+          "preferred_term": "Chronic disease of cardiovascular system",
+          "fully_specified_name": "Chronic disease of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128238001",
+          "preferred_term": "Chronic heart disease",
+          "fully_specified_name": "Chronic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106147001",
+          "preferred_term": "Sensory nervous system finding",
+          "fully_specified_name": "Sensory nervous system finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105612003",
+          "preferred_term": "Injury of internal organ",
+          "fully_specified_name": "Injury of internal organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "102957003",
+          "preferred_term": "Neurological finding",
+          "fully_specified_name": "Neurological finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "86175003",
+          "preferred_term": "Injury of heart",
+          "fully_specified_name": "Injury of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "82423001",
+          "preferred_term": "Chronic pain",
+          "fully_specified_name": "Chronic pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48125009",
+          "preferred_term": "Injury of trunk",
+          "fully_specified_name": "Injury of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "27624003",
+          "preferred_term": "Chronic disease",
+          "fully_specified_name": "Chronic disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "22253000",
+          "preferred_term": "Pain",
+          "fully_specified_name": "Pain (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "conceptId": "44054006",
+      "preferred_term": "Type 2 diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus type 2 (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "type_2_diabetes_mellitus",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "73211009",
+          "preferred_term": "Diabetes mellitus",
+          "fully_specified_name": "Diabetes mellitus (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "73211009",
+          "preferred_term": "Diabetes mellitus",
+          "fully_specified_name": "Diabetes mellitus (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "fully_specified_name": "Diabetes mellitus (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diabetes_mellitus",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362969004",
+          "preferred_term": "Disorder of endocrine system",
+          "fully_specified_name": "Disorder of endocrine system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "126877002",
+          "preferred_term": "Disorder of glucose metabolism",
+          "fully_specified_name": "Disorder of glucose metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "20957000",
+          "preferred_term": "Disorder of carbohydrate metabolism",
+          "fully_specified_name": "Disorder of carbohydrate metabolism (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_overweight_inthefuture",
+      "conceptId": "238131007",
+      "preferred_term": "Overweight",
+      "fully_specified_name": "Overweight (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "overweight",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "840358001",
+          "preferred_term": "High body weight",
+          "fully_specified_name": "High body weight (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "365605003",
+          "preferred_term": "Body measurement finding",
+          "fully_specified_name": "Body measurement finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "107647005",
+          "preferred_term": "Weight finding",
+          "fully_specified_name": "Weight finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "conceptId": "165079009",
+      "preferred_term": "Exercise tolerance test",
+      "fully_specified_name": "Exercise tolerance test (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "exercise_tolerance_test",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "276341003",
+          "preferred_term": "Cardiovascular investigation",
+          "fully_specified_name": "Cardiovascular investigation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276341003",
+          "preferred_term": "Cardiovascular investigation",
+          "fully_specified_name": "Cardiovascular investigation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118672003",
+          "preferred_term": "Procedure on cardiovascular system",
+          "fully_specified_name": "Procedure on cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "conceptId": "232717009",
+      "preferred_term": "Coronary artery bypass graft",
+      "fully_specified_name": "Coronary artery bypass grafting (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "coronary_artery_bypass_graft",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "713689002",
+          "preferred_term": "Repair of coronary artery",
+          "fully_specified_name": "Repair of coronary artery (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "116360008",
+          "preferred_term": "Arterial bypass graft",
+          "fully_specified_name": "Arterial bypass graft (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "771329004",
+          "preferred_term": "Procedure on body region",
+          "fully_specified_name": "Procedure on body region (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "713689002",
+          "preferred_term": "Repair of coronary artery",
+          "fully_specified_name": "Repair of coronary artery (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "413528009",
+          "preferred_term": "Anastomosis of blood vessel",
+          "fully_specified_name": "Anastomosis of blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "410614008",
+          "preferred_term": "Construction",
+          "fully_specified_name": "Construction (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "392242000",
+          "preferred_term": "Repair of artery",
+          "fully_specified_name": "Repair of artery (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "387713003",
+          "preferred_term": "Surgical procedure",
+          "fully_specified_name": "Surgical procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "386765006",
+          "preferred_term": "Operation on mediastinum",
+          "fully_specified_name": "Operation on mediastinum (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "385487005",
+          "preferred_term": "Surgical procedure on thorax",
+          "fully_specified_name": "Surgical procedure on thorax (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373351007",
+          "preferred_term": "Surgical procedure on soft tissue",
+          "fully_specified_name": "Surgical procedure on soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "123679006",
+          "preferred_term": "Arterial anastomosis",
+          "fully_specified_name": "Arterial anastomosis (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "120166004",
+          "preferred_term": "Mediastinum repair",
+          "fully_specified_name": "Mediastinum repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "120155006",
+          "preferred_term": "Thorax repair",
+          "fully_specified_name": "Thorax repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "119809001",
+          "preferred_term": "Thoracic artery repair",
+          "fully_specified_name": "Thoracic artery repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "119761008",
+          "preferred_term": "Cardiovascular system repair",
+          "fully_specified_name": "Cardiovascular system repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "119593002",
+          "preferred_term": "Repair of trunk",
+          "fully_specified_name": "Repair of trunk (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118810001",
+          "preferred_term": "Procedure on artery of thorax",
+          "fully_specified_name": "Procedure on artery of thorax (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118808003",
+          "preferred_term": "Procedure on artery of thorax and abdomen",
+          "fully_specified_name": "Procedure on artery of thorax and abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118806004",
+          "preferred_term": "Procedure on coronary arteries",
+          "fully_specified_name": "Procedure on coronary arteries (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118805000",
+          "preferred_term": "Procedure on artery",
+          "fully_specified_name": "Procedure on artery (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118804001",
+          "preferred_term": "Procedure on blood vessel",
+          "fully_specified_name": "Procedure on blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118797008",
+          "preferred_term": "Procedure on heart",
+          "fully_specified_name": "Procedure on heart (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118738001",
+          "preferred_term": "Procedure on soft tissue",
+          "fully_specified_name": "Procedure on soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118717007",
+          "preferred_term": "Procedure on organ",
+          "fully_specified_name": "Procedure on organ (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118696008",
+          "preferred_term": "Procedure on mediastinum",
+          "fully_specified_name": "Procedure on mediastinum (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118695007",
+          "preferred_term": "Procedure on thorax",
+          "fully_specified_name": "Procedure on thorax (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118694006",
+          "preferred_term": "Procedure on trunk",
+          "fully_specified_name": "Procedure on trunk (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118672003",
+          "preferred_term": "Procedure on cardiovascular system",
+          "fully_specified_name": "Procedure on cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "116360008",
+          "preferred_term": "Arterial bypass graft",
+          "fully_specified_name": "Arterial bypass graft (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "112802009",
+          "preferred_term": "Cardiovascular surgical procedure",
+          "fully_specified_name": "Cardiovascular operative procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "78817002",
+          "preferred_term": "Construction of anastomosis",
+          "fully_specified_name": "Construction of anastomosis (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "74943008",
+          "preferred_term": "Operation on trunk",
+          "fully_specified_name": "Operation on trunk (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64915003",
+          "preferred_term": "Operation on heart",
+          "fully_specified_name": "Operation on heart (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48537004",
+          "preferred_term": "Bypass graft",
+          "fully_specified_name": "Bypass graft (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "38629001",
+          "preferred_term": "Operative procedure on the arteries of the thorax and abdomen",
+          "fully_specified_name": "Operative procedure on the arteries of the thorax and abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "37884009",
+          "preferred_term": "Repair of artery of thorax and abdomen",
+          "fully_specified_name": "Repair of artery of thorax and abdomen (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "31413008",
+          "preferred_term": "Operative procedure on coronary artery",
+          "fully_specified_name": "Operative procedure on coronary artery (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "30904006",
+          "preferred_term": "Vascular surgery procedure",
+          "fully_specified_name": "Vascular surgery procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "23075000",
+          "preferred_term": "Creation of vascular bypass",
+          "fully_specified_name": "Creation of vascular bypass (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "22953008",
+          "preferred_term": "Repair of heart",
+          "fully_specified_name": "Repair of heart (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "4365001",
+          "preferred_term": "Surgical repair",
+          "fully_specified_name": "Surgical repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "2119009",
+          "preferred_term": "Repair of blood vessel",
+          "fully_specified_name": "Repair of blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "conceptId": "418285008",
+      "preferred_term": "Angioplasty of blood vessel",
+      "fully_specified_name": "Percutaneous transluminal angioplasty of blood vessel using imaging guidance with contrast (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "angioplasty_of_blood_vessel",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "446878003",
+          "preferred_term": "Transluminal angioplasty",
+          "fully_specified_name": "Transluminal angioplasty of blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "258174001",
+          "preferred_term": "Imaging guidance",
+          "fully_specified_name": "Imaging guidance procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "240938004",
+          "preferred_term": "Percutaneous endovascular device procedure",
+          "fully_specified_name": "Percutaneous endovascular device procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "77343006",
+          "preferred_term": "Angiography",
+          "fully_specified_name": "Angiography (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "1344997009",
+          "preferred_term": "Cannula or catheter procedure",
+          "fully_specified_name": "Cannula or catheter procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "1337998006",
+          "preferred_term": "Imaging of cardiovascular system",
+          "fully_specified_name": "Imaging of cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "1230010003",
+          "preferred_term": "Percutaneous transluminal procedure on blood vessel",
+          "fully_specified_name": "Percutaneous transluminal procedure on blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "446878003",
+          "preferred_term": "Transluminal angioplasty",
+          "fully_specified_name": "Transluminal angioplasty of blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "414457001",
+          "preferred_term": "Imaging of soft tissue",
+          "fully_specified_name": "Imaging of soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "387713003",
+          "preferred_term": "Surgical procedure",
+          "fully_specified_name": "Surgical procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373351007",
+          "preferred_term": "Surgical procedure on soft tissue",
+          "fully_specified_name": "Surgical procedure on soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "363679005",
+          "preferred_term": "Imaging",
+          "fully_specified_name": "Imaging (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362961001",
+          "preferred_term": "Procedure by intent",
+          "fully_specified_name": "Procedure by intent (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276341003",
+          "preferred_term": "Cardiovascular investigation",
+          "fully_specified_name": "Cardiovascular investigation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "258174001",
+          "preferred_term": "Imaging guidance",
+          "fully_specified_name": "Imaging guidance procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "240938004",
+          "preferred_term": "Percutaneous endovascular device procedure",
+          "fully_specified_name": "Percutaneous endovascular device procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "119761008",
+          "preferred_term": "Cardiovascular system repair",
+          "fully_specified_name": "Cardiovascular system repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118804001",
+          "preferred_term": "Procedure on blood vessel",
+          "fully_specified_name": "Procedure on blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118738001",
+          "preferred_term": "Procedure on soft tissue",
+          "fully_specified_name": "Procedure on soft tissue (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118717007",
+          "preferred_term": "Procedure on organ",
+          "fully_specified_name": "Procedure on organ (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118672003",
+          "preferred_term": "Procedure on cardiovascular system",
+          "fully_specified_name": "Procedure on cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "112802009",
+          "preferred_term": "Cardiovascular surgical procedure",
+          "fully_specified_name": "Cardiovascular operative procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "77343006",
+          "preferred_term": "Angiography",
+          "fully_specified_name": "Angiography (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71025006",
+          "preferred_term": "Dilation procedure",
+          "fully_specified_name": "Dilation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "30904006",
+          "preferred_term": "Vascular surgery procedure",
+          "fully_specified_name": "Vascular surgery procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "4365001",
+          "preferred_term": "Surgical repair",
+          "fully_specified_name": "Surgical repair (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "2119009",
+          "preferred_term": "Repair of blood vessel",
+          "fully_specified_name": "Repair of blood vessel (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_body_mass_index_inthefuture3months",
+      "conceptId": "60621009",
+      "preferred_term": "Body mass index",
+      "fully_specified_name": "Body mass index (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_mass_index",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "87276001",
+          "preferred_term": "Nutritional status",
+          "fully_specified_name": "Nutritional status (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "364393001",
+          "preferred_term": "Nutritional observable",
+          "fully_specified_name": "Nutritional observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363789004",
+          "preferred_term": "General characteristic of patient",
+          "fully_specified_name": "General characteristic of patient (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "248326004",
+          "preferred_term": "Body measure",
+          "fully_specified_name": "Body measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "87276001",
+          "preferred_term": "Nutritional status",
+          "fully_specified_name": "Nutritional status (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "conceptId": "84114007",
+      "preferred_term": "Heart failure",
+      "fully_specified_name": "Heart failure (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_failure",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118228005",
+          "preferred_term": "Functional finding",
+          "fully_specified_name": "Functional finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105981003",
+          "preferred_term": "Disorder of cardiac function",
+          "fully_specified_name": "Disorder of cardiac function (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_cardiovascular_stress_test_using_treadmill_now",
+      "conceptId": "80635001",
+      "preferred_term": "Cardiovascular stress test using treadmill",
+      "fully_specified_name": "Cardiovascular stress test using treadmill (procedure)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_stress_test_using_treadmill",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "122869004",
+          "preferred_term": "Measurement",
+          "fully_specified_name": "Measurement procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "76746007",
+          "preferred_term": "Cardiovascular stress testing",
+          "fully_specified_name": "Cardiovascular stress testing (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "386053000",
+          "preferred_term": "Evaluation procedure",
+          "fully_specified_name": "Evaluation procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362958002",
+          "preferred_term": "Procedure by site",
+          "fully_specified_name": "Procedure by site (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276341003",
+          "preferred_term": "Cardiovascular investigation",
+          "fully_specified_name": "Cardiovascular investigation (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128927009",
+          "preferred_term": "Procedure by method",
+          "fully_specified_name": "Procedure by method (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "122869004",
+          "preferred_term": "Measurement",
+          "fully_specified_name": "Measurement procedure (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118672003",
+          "preferred_term": "Procedure on cardiovascular system",
+          "fully_specified_name": "Procedure on cardiovascular system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118664000",
+          "preferred_term": "Procedure on body system",
+          "fully_specified_name": "Procedure on body system (procedure)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "76746007",
+          "preferred_term": "Cardiovascular stress testing",
+          "fully_specified_name": "Cardiovascular stress testing (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "71388002",
+          "preferred_term": "Procedure",
+          "fully_specified_name": "Procedure (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "55574009",
+          "preferred_term": "Cardiac function testing",
+          "fully_specified_name": "Cardiac function testing (procedure)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_female_of_child_bearing_age_inthefuture",
+      "conceptId": "427504007",
+      "preferred_term": "Female of child bearing age",
+      "fully_specified_name": "Female of child bearing age (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "female_of_child_bearing_age",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_breastfeeding_mother_inthefuture",
+      "conceptId": "413712001",
+      "preferred_term": "Breastfeeding (mother)",
+      "fully_specified_name": "Breastfeeding (mother) (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "breastfeeding_mother",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "272513004",
+          "preferred_term": "Physiological action",
+          "fully_specified_name": "Physiological action (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "33769005",
+          "preferred_term": "Breast function",
+          "fully_specified_name": "Breast function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "415178003",
+          "preferred_term": "Process",
+          "fully_specified_name": "Process (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "272513004",
+          "preferred_term": "Physiological action",
+          "fully_specified_name": "Physiological action (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "246464006",
+          "preferred_term": "Function",
+          "fully_specified_name": "Function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "33769005",
+          "preferred_term": "Breast function",
+          "fully_specified_name": "Breast function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_angina_pectoris_inthefuture3months",
+      "conceptId": "194828000",
+      "preferred_term": "Angina pectoris",
+      "fully_specified_name": "Angina (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "angina_pectoris",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301358001",
+          "preferred_term": "Pain of cardiovascular structure",
+          "fully_specified_name": "Pain of cardiovascular structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "733217006",
+          "preferred_term": "Injury of intrathoracic organ",
+          "fully_specified_name": "Injury of intrathoracic organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "699697007",
+          "preferred_term": "Finding of sensation by site",
+          "fully_specified_name": "Finding of sensation by site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609623002",
+          "preferred_term": "Finding of upper trunk",
+          "fully_specified_name": "Finding of upper trunk (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "609622007",
+          "preferred_term": "Disorder of thoracic segment of trunk",
+          "fully_specified_name": "Disorder of thoracic segment of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "417163006",
+          "preferred_term": "Traumatic or non-traumatic injury",
+          "fully_specified_name": "Traumatic or non-traumatic injury (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "414545008",
+          "preferred_term": "Ischemic heart disease",
+          "fully_specified_name": "Ischemic heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "406123005",
+          "preferred_term": "Viscus structure finding",
+          "fully_specified_name": "Viscus structure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "302292003",
+          "preferred_term": "Finding of trunk structure",
+          "fully_specified_name": "Finding of trunk structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301366005",
+          "preferred_term": "Pain of truncal structure",
+          "fully_specified_name": "Pain of truncal structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301358001",
+          "preferred_term": "Pain of cardiovascular structure",
+          "fully_specified_name": "Pain of cardiovascular structure (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301296002",
+          "preferred_term": "Mediastinal finding",
+          "fully_specified_name": "Mediastinal finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "301095005",
+          "preferred_term": "Cardiac finding",
+          "fully_specified_name": "Cardiac finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "298705000",
+          "preferred_term": "Finding of region of thorax",
+          "fully_specified_name": "Finding of thoracic region (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "282728007",
+          "preferred_term": "Cardiovascular injury",
+          "fully_specified_name": "Cardiovascular injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "279001004",
+          "preferred_term": "Pain finding at anatomical site",
+          "fully_specified_name": "Pain finding at anatomical site (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "276435006",
+          "preferred_term": "Pain / sensation finding",
+          "fully_specified_name": "Pain / sensation finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "262525000",
+          "preferred_term": "Chest injury",
+          "fully_specified_name": "Chest injury (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "128599005",
+          "preferred_term": "Structural disorder of heart",
+          "fully_specified_name": "Structural disorder of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "128121009",
+          "preferred_term": "Disorder of trunk",
+          "fully_specified_name": "Disorder of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "118946009",
+          "preferred_term": "Disorder of thorax",
+          "fully_specified_name": "Disorder of thorax (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "106147001",
+          "preferred_term": "Sensory nervous system finding",
+          "fully_specified_name": "Sensory nervous system finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105612003",
+          "preferred_term": "Injury of internal organ",
+          "fully_specified_name": "Injury of internal organ (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "102957003",
+          "preferred_term": "Neurological finding",
+          "fully_specified_name": "Neurological finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "86175003",
+          "preferred_term": "Injury of heart",
+          "fully_specified_name": "Injury of heart (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "56265001",
+          "preferred_term": "Heart disease",
+          "fully_specified_name": "Heart disease (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49483002",
+          "preferred_term": "Disorder of mediastinum",
+          "fully_specified_name": "Disorder of mediastinum (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "48125009",
+          "preferred_term": "Injury of trunk",
+          "fully_specified_name": "Injury of trunk (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "29857009",
+          "preferred_term": "Chest pain",
+          "fully_specified_name": "Chest pain (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "22253000",
+          "preferred_term": "Pain",
+          "fully_specified_name": "Pain (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_metabolic_syndrome_x_inthefuture",
+      "conceptId": "237602007",
+      "preferred_term": "Metabolic syndrome X",
+      "fully_specified_name": "Metabolic syndrome X (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_syndrome_x",
+      "context_role": "secondary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75934005",
+          "preferred_term": "Metabolic disease",
+          "fully_specified_name": "Metabolic disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_vascular_function_inthefuture3months",
+      "conceptId": "106075002",
+      "preferred_term": "Vascular function",
+      "fully_specified_name": "Vascular function (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "vascular_function",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "70337006",
+          "preferred_term": "Cardiovascular function",
+          "fully_specified_name": "Cardiovascular function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "246464006",
+          "preferred_term": "Function",
+          "fully_specified_name": "Function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "70337006",
+          "preferred_term": "Cardiovascular function",
+          "fully_specified_name": "Cardiovascular function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_hemostatic_function_inthefuture3months",
+      "conceptId": "74848003",
+      "preferred_term": "Hemostatic function",
+      "fully_specified_name": "Hemostatic function (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hemostatic_function",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "86084001",
+          "preferred_term": "Hematologic function",
+          "fully_specified_name": "Hematologic function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "246464006",
+          "preferred_term": "Function",
+          "fully_specified_name": "Function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "86084001",
+          "preferred_term": "Hematologic function",
+          "fully_specified_name": "Hematologic function (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_blood_pressure_inthefuture3months",
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "fully_specified_name": "Blood pressure (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_pressure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "310611001",
+          "preferred_term": "Cardiovascular measure",
+          "fully_specified_name": "Cardiovascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "364066008",
+          "preferred_term": "Cardiovascular observable",
+          "fully_specified_name": "Cardiovascular observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "310611001",
+          "preferred_term": "Cardiovascular measure",
+          "fully_specified_name": "Cardiovascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_thiazolidinedione_containing_product",
+      "conceptId": "109086001",
+      "preferred_term": "Thiazolidinedione-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "thiazolidinedione_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_peroxisome_proliferator_activated_receptor_agonist_containing_product",
+      "conceptId": "1172677005",
+      "preferred_term": "Peroxisome proliferator-activated receptor agonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "peroxisome_proliferator_activated_receptor_agonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_thiazole_containing_product",
+      "conceptId": "768624005",
+      "preferred_term": "Thiazole-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "thiazole_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_sulfur_and_or_sulfur_compound_containing_product",
+      "conceptId": "768610006",
+      "preferred_term": "Sulfur and/or sulfur compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "sulfur_and_or_sulfur_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_peroxisome_proliferator_activated_gamma_receptor_agonist_containing_product",
+      "conceptId": "764135009",
+      "preferred_term": "Peroxisome proliferator-activated gamma receptor agonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "peroxisome_proliferator_activated_gamma_receptor_agonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_rosiglitazone_containing_product",
+      "source_conceptId": "326053005",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chronic_ischemic_heart_disease_inthefuture3months",
+      "conceptId": "413838009",
+      "preferred_term": "Chronic ischemic heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chronic_ischemic_heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_angina_pectoris_inthefuture3months",
+      "conceptId": "194828000",
+      "preferred_term": "Angina pectoris",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "angina_pectoris",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_intrathoracic_organ_inthefuture3months",
+      "conceptId": "733217006",
+      "preferred_term": "Injury of intrathoracic organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_intrathoracic_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture3months",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture3months",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "traumatic_or_non_traumatic_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_ischemic_heart_disease_inthefuture3months",
+      "conceptId": "414545008",
+      "preferred_term": "Ischemic heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "ischemic_heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture3months",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture3months",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chest_injury_inthefuture3months",
+      "conceptId": "262525000",
+      "preferred_term": "Chest injury",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chest_injury",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_structural_disorder_of_heart_inthefuture3months",
+      "conceptId": "128599005",
+      "preferred_term": "Structural disorder of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "structural_disorder_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chronic_disease_of_cardiovascular_system_inthefuture3months",
+      "conceptId": "128292002",
+      "preferred_term": "Chronic disease of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chronic_disease_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chronic_heart_disease_inthefuture3months",
+      "conceptId": "128238001",
+      "preferred_term": "Chronic heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chronic_heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture3months",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture3months",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_internal_organ_inthefuture3months",
+      "conceptId": "105612003",
+      "preferred_term": "Injury of internal organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_internal_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_heart_inthefuture3months",
+      "conceptId": "86175003",
+      "preferred_term": "Injury of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture3months",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_heart_disease_inthefuture3months",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture3months",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture3months",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_injury_of_trunk_inthefuture3months",
+      "conceptId": "48125009",
+      "preferred_term": "Injury of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "injury_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_chronic_disease_inthefuture3months",
+      "conceptId": "27624003",
+      "preferred_term": "Chronic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chronic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_stable_angina_inthefuture3months",
+      "source_conceptId": "233819005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_diabetes_mellitus_inthefuture",
+      "conceptId": "73211009",
+      "preferred_term": "Diabetes mellitus",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diabetes_mellitus",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_endocrine_system_inthefuture",
+      "conceptId": "362969004",
+      "preferred_term": "Disorder of endocrine system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_endocrine_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_glucose_metabolism_inthefuture",
+      "conceptId": "126877002",
+      "preferred_term": "Disorder of glucose metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_glucose_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_metabolic_disease_inthefuture",
+      "conceptId": "75934005",
+      "preferred_term": "Metabolic disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "metabolic_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_carbohydrate_metabolism_inthefuture",
+      "conceptId": "20957000",
+      "preferred_term": "Disorder of carbohydrate metabolism",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_carbohydrate_metabolism",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_type_2_diabetes_mellitus_inthefuture",
+      "source_conceptId": "44054006",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_high_body_weight_inthefuture",
+      "conceptId": "840358001",
+      "preferred_term": "High body weight",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "high_body_weight",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_overweight_inthefuture",
+      "source_conceptId": "238131007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_body_measurement_finding_inthefuture",
+      "conceptId": "365605003",
+      "preferred_term": "Body measurement finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_measurement_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_overweight_inthefuture",
+      "source_conceptId": "238131007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_weight_finding_inthefuture",
+      "conceptId": "107647005",
+      "preferred_term": "Weight finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "weight_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_overweight_inthefuture",
+      "source_conceptId": "238131007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_cardiovascular_investigation_now",
+      "conceptId": "276341003",
+      "preferred_term": "Cardiovascular investigation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_investigation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "source_conceptId": "165079009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_evaluation_procedure_now",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "source_conceptId": "165079009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_procedure_by_site_now",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "source_conceptId": "165079009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_procedure_by_method_now",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "source_conceptId": "165079009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_procedure_on_cardiovascular_system_now",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "source_conceptId": "165079009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_procedure_on_body_system_now",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_exercise_tolerance_test_now",
+      "source_conceptId": "165079009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_coronary_artery_inthefuture",
+      "conceptId": "713689002",
+      "preferred_term": "Repair of coronary artery",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_coronary_artery",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_arterial_bypass_graft_inthefuture",
+      "conceptId": "116360008",
+      "preferred_term": "Arterial bypass graft",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "arterial_bypass_graft",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_body_region_inthefuture",
+      "conceptId": "771329004",
+      "preferred_term": "Procedure on body region",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_region",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_anastomosis_of_blood_vessel_inthefuture",
+      "conceptId": "413528009",
+      "preferred_term": "Anastomosis of blood vessel",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "anastomosis_of_blood_vessel",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_construction_inthefuture",
+      "conceptId": "410614008",
+      "preferred_term": "Construction",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "construction",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_artery_inthefuture",
+      "conceptId": "392242000",
+      "preferred_term": "Repair of artery",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_artery",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_surgical_procedure_inthefuture",
+      "conceptId": "387713003",
+      "preferred_term": "Surgical procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "surgical_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_mediastinum_inthefuture",
+      "conceptId": "386765006",
+      "preferred_term": "Operation on mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_surgical_procedure_on_thorax_inthefuture",
+      "conceptId": "385487005",
+      "preferred_term": "Surgical procedure on thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "surgical_procedure_on_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_surgical_procedure_on_soft_tissue_inthefuture",
+      "conceptId": "373351007",
+      "preferred_term": "Surgical procedure on soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "surgical_procedure_on_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_by_site_inthefuture",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_site",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_by_method_inthefuture",
+      "conceptId": "128927009",
+      "preferred_term": "Procedure by method",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_method",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_arterial_anastomosis_inthefuture",
+      "conceptId": "123679006",
+      "preferred_term": "Arterial anastomosis",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "arterial_anastomosis",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_mediastinum_repair_inthefuture",
+      "conceptId": "120166004",
+      "preferred_term": "Mediastinum repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "mediastinum_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_thorax_repair_inthefuture",
+      "conceptId": "120155006",
+      "preferred_term": "Thorax repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "thorax_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_thoracic_artery_repair_inthefuture",
+      "conceptId": "119809001",
+      "preferred_term": "Thoracic artery repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "thoracic_artery_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_system_repair_inthefuture",
+      "conceptId": "119761008",
+      "preferred_term": "Cardiovascular system repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_system_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_trunk_inthefuture",
+      "conceptId": "119593002",
+      "preferred_term": "Repair of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_artery_of_thorax_inthefuture",
+      "conceptId": "118810001",
+      "preferred_term": "Procedure on artery of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_artery_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_artery_of_thorax_and_abdomen_inthefuture",
+      "conceptId": "118808003",
+      "preferred_term": "Procedure on artery of thorax and abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_artery_of_thorax_and_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_coronary_arteries_inthefuture",
+      "conceptId": "118806004",
+      "preferred_term": "Procedure on coronary arteries",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_coronary_arteries",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_artery_inthefuture",
+      "conceptId": "118805000",
+      "preferred_term": "Procedure on artery",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_artery",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_blood_vessel_inthefuture",
+      "conceptId": "118804001",
+      "preferred_term": "Procedure on blood vessel",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_blood_vessel",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_heart_inthefuture",
+      "conceptId": "118797008",
+      "preferred_term": "Procedure on heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_soft_tissue_inthefuture",
+      "conceptId": "118738001",
+      "preferred_term": "Procedure on soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_organ_inthefuture",
+      "conceptId": "118717007",
+      "preferred_term": "Procedure on organ",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_organ",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_mediastinum_inthefuture",
+      "conceptId": "118696008",
+      "preferred_term": "Procedure on mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_thorax_inthefuture",
+      "conceptId": "118695007",
+      "preferred_term": "Procedure on thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_trunk_inthefuture",
+      "conceptId": "118694006",
+      "preferred_term": "Procedure on trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_cardiovascular_system_inthefuture",
+      "conceptId": "118672003",
+      "preferred_term": "Procedure on cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_on_body_system_inthefuture",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_on_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_surgical_procedure_inthefuture",
+      "conceptId": "112802009",
+      "preferred_term": "Cardiovascular surgical procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_surgical_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_construction_of_anastomosis_inthefuture",
+      "conceptId": "78817002",
+      "preferred_term": "Construction of anastomosis",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "construction_of_anastomosis",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_trunk_inthefuture",
+      "conceptId": "74943008",
+      "preferred_term": "Operation on trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operation_on_heart_inthefuture",
+      "conceptId": "64915003",
+      "preferred_term": "Operation on heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operation_on_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_bypass_graft_inthefuture",
+      "conceptId": "48537004",
+      "preferred_term": "Bypass graft",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "bypass_graft",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operative_procedure_on_the_arteries_of_the_thorax_and_abdomen_inthefuture",
+      "conceptId": "38629001",
+      "preferred_term": "Operative procedure on the arteries of the thorax and abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operative_procedure_on_the_arteries_of_the_thorax_and_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_artery_of_thorax_and_abdomen_inthefuture",
+      "conceptId": "37884009",
+      "preferred_term": "Repair of artery of thorax and abdomen",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_artery_of_thorax_and_abdomen",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_operative_procedure_on_coronary_artery_inthefuture",
+      "conceptId": "31413008",
+      "preferred_term": "Operative procedure on coronary artery",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "operative_procedure_on_coronary_artery",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_vascular_surgery_procedure_inthefuture",
+      "conceptId": "30904006",
+      "preferred_term": "Vascular surgery procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "vascular_surgery_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_creation_of_vascular_bypass_inthefuture",
+      "conceptId": "23075000",
+      "preferred_term": "Creation of vascular bypass",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "creation_of_vascular_bypass",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_heart_inthefuture",
+      "conceptId": "22953008",
+      "preferred_term": "Repair of heart",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_heart",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_surgical_repair_inthefuture",
+      "conceptId": "4365001",
+      "preferred_term": "Surgical repair",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "surgical_repair",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_repair_of_blood_vessel_inthefuture",
+      "conceptId": "2119009",
+      "preferred_term": "Repair of blood vessel",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "repair_of_blood_vessel",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_coronary_artery_bypass_graft_inthefuture",
+      "source_conceptId": "232717009",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_transluminal_angioplasty_inthefuture",
+      "conceptId": "446878003",
+      "preferred_term": "Transluminal angioplasty",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "transluminal_angioplasty",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_imaging_guidance_inthefuture",
+      "conceptId": "258174001",
+      "preferred_term": "Imaging guidance",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "imaging_guidance",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_percutaneous_endovascular_device_procedure_inthefuture",
+      "conceptId": "240938004",
+      "preferred_term": "Percutaneous endovascular device procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "percutaneous_endovascular_device_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_angiography_inthefuture",
+      "conceptId": "77343006",
+      "preferred_term": "Angiography",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "angiography",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cannula_or_catheter_procedure_inthefuture",
+      "conceptId": "1344997009",
+      "preferred_term": "Cannula or catheter procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cannula_or_catheter_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_imaging_of_cardiovascular_system_inthefuture",
+      "conceptId": "1337998006",
+      "preferred_term": "Imaging of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "imaging_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_percutaneous_transluminal_procedure_on_blood_vessel_inthefuture",
+      "conceptId": "1230010003",
+      "preferred_term": "Percutaneous transluminal procedure on blood vessel",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "percutaneous_transluminal_procedure_on_blood_vessel",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_imaging_of_soft_tissue_inthefuture",
+      "conceptId": "414457001",
+      "preferred_term": "Imaging of soft tissue",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "imaging_of_soft_tissue",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_evaluation_procedure_inthefuture",
+      "conceptId": "386053000",
+      "preferred_term": "Evaluation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "evaluation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_imaging_inthefuture",
+      "conceptId": "363679005",
+      "preferred_term": "Imaging",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "imaging",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_procedure_by_intent_inthefuture",
+      "conceptId": "362961001",
+      "preferred_term": "Procedure by intent",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "procedure_by_intent",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_cardiovascular_investigation_inthefuture",
+      "conceptId": "276341003",
+      "preferred_term": "Cardiovascular investigation",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_investigation",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_dilation_procedure_inthefuture",
+      "conceptId": "71025006",
+      "preferred_term": "Dilation procedure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "dilation_procedure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_angioplasty_of_blood_vessel_inthefuture",
+      "source_conceptId": "418285008",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_body_measure_inthefuture3months",
+      "conceptId": "248326004",
+      "preferred_term": "Body measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "body_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_body_mass_index_inthefuture3months",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_nutritional_status_inthefuture3months",
+      "conceptId": "87276001",
+      "preferred_term": "Nutritional status",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nutritional_status",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_body_mass_index_inthefuture3months",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_nutritional_observable_inthefuture3months",
+      "conceptId": "364393001",
+      "preferred_term": "Nutritional observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nutritional_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_body_mass_index_inthefuture3months",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_general_characteristic_of_patient_inthefuture3months",
+      "conceptId": "363789004",
+      "preferred_term": "General characteristic of patient",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "general_characteristic_of_patient",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_body_mass_index_inthefuture3months",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture3months",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_body_mass_index_inthefuture3months",
+      "source_conceptId": "60621009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiac_function_inthefuture",
+      "conceptId": "105981003",
+      "preferred_term": "Disorder of cardiac function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiac_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thoracic_segment_of_trunk_inthefuture",
+      "conceptId": "609622007",
+      "preferred_term": "Disorder of thoracic segment of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thoracic_segment_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_trunk_inthefuture",
+      "conceptId": "128121009",
+      "preferred_term": "Disorder of trunk",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_trunk",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_thorax_inthefuture",
+      "conceptId": "118946009",
+      "preferred_term": "Disorder of thorax",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_thorax",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_heart_disease_inthefuture",
+      "conceptId": "56265001",
+      "preferred_term": "Heart disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "heart_disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_mediastinum_inthefuture",
+      "conceptId": "49483002",
+      "preferred_term": "Disorder of mediastinum",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_mediastinum",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_heart_failure_inthefuture",
+      "source_conceptId": "84114007",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_measurement_now",
+      "conceptId": "122869004",
+      "preferred_term": "Measurement",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "measurement",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_cardiovascular_stress_test_using_treadmill_now",
+      "source_conceptId": "80635001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_cardiovascular_stress_testing_now",
+      "conceptId": "76746007",
+      "preferred_term": "Cardiovascular stress testing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_stress_testing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_cardiovascular_stress_test_using_treadmill_now",
+      "source_conceptId": "80635001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_score_on_cardiac_function_testing_now",
+      "conceptId": "55574009",
+      "preferred_term": "Cardiac function testing",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiac_function_testing",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_score_on_cardiovascular_stress_test_using_treadmill_now",
+      "source_conceptId": "80635001",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_physiological_action_inthefuture",
+      "conceptId": "272513004",
+      "preferred_term": "Physiological action",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "physiological_action",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_breastfeeding_mother_inthefuture",
+      "source_conceptId": "413712001",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_breast_function_inthefuture",
+      "conceptId": "33769005",
+      "preferred_term": "Breast function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "breast_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_breastfeeding_mother_inthefuture",
+      "source_conceptId": "413712001",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_process_inthefuture",
+      "conceptId": "415178003",
+      "preferred_term": "Process",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "process",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_breastfeeding_mother_inthefuture",
+      "source_conceptId": "413712001",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_function_inthefuture",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_breastfeeding_mother_inthefuture",
+      "source_conceptId": "413712001",
+      "derivation_rule": "isa",
+      "context_role": "secondary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_cardiovascular_function_inthefuture3months",
+      "conceptId": "70337006",
+      "preferred_term": "Cardiovascular function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_vascular_function_inthefuture3months",
+      "source_conceptId": "106075002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_function_inthefuture3months",
+      "conceptId": "246464006",
+      "preferred_term": "Function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_vascular_function_inthefuture3months",
+      "source_conceptId": "106075002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_hematologic_function_inthefuture3months",
+      "conceptId": "86084001",
+      "preferred_term": "Hematologic function",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hematologic_function",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_hemostatic_function_inthefuture3months",
+      "source_conceptId": "74848003",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_cardiovascular_measure_inthefuture3months",
+      "conceptId": "310611001",
+      "preferred_term": "Cardiovascular measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_inthefuture3months",
+      "source_conceptId": "75367002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_cardiovascular_observable_inthefuture3months",
+      "conceptId": "364066008",
+      "preferred_term": "Cardiovascular observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture3months",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_inthefuture3months",
+      "source_conceptId": "75367002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    }
+  ]
+}

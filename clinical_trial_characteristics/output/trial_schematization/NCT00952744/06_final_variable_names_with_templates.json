@@ -1,0 +1,281 @@
+{
+  "original_text": "{\"id\": \"NCT00952744\", \"title\": \"Investigation of the Biomarker Copeptin in Patients With Acute Myocardial Infarction\", \"summary\": \"While troponin is not detectable until several hours after an Acute Myocardial Infarction (AMI), copeptin is expected to be elevated very early after an AMI. A combination of both markers for the diagnosis of AMI early after the event is therefore expected to be advantageous.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* The subject must be 18 years of age or older.\\n* The subject must present to the Emergency Department with symptoms consistent with acute coronary syndromes (e.g., chest discomfort/pain, squeezing/fullness in the chest, pain radiating to left or both arms, jaw pain, pain in the back/neck/stomach, shortness of breath, cold sweat, nausea/vomiting, lightheadedness).\\n* The subject must present to the Emergency Department within 6 hours of the onset of the most recent symptoms that prompted the subject to seek medical attention in the Emergency Department.\\n* The patient agrees to abide by all aspects of the protocol, including all telephone follow-up.\\n\\nExclusion Criteria:\\n\\n* The patient is unable to provide consent or understand the consent form.\\n* The ACS symptoms are clearly not the result of ACS (i.e., penetrating wounds, crush injury, etc.)\", \"conditions\": [\"Acute Coronary Syndromes\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"Brahms AG\", \"sponsor_class\": \"INDUSTRY\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Stanford University Hospital\", \"city\": \"Palo Alto\", \"state\": \"California\", \"zip\": \"94304\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 37.44188, \"lon\": -122.14302}}, {\"facility\": \"University of California, San Diego\", \"city\": \"San Diego\", \"state\": \"California\", \"zip\": \"92103\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 32.71571, \"lon\": -117.16472}}, {\"facility\": \"University of California, San Francisco\", \"city\": \"San Francisco\", \"state\": \"California\", \"zip\": \"94110\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 37.77493, \"lon\": -122.41942}}, {\"facility\": \"Kansas University Medical Center\", \"city\": \"Kansas City\", \"state\": \"Kansas\", \"zip\": \"66160\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 39.11417, \"lon\": -94.62746}}, {\"facility\": \"University of Maryland\", \"city\": \"Baltimore\", \"state\": \"Maryland\", \"zip\": \"21201-1595\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 39.29038, \"lon\": -76.61219}}, {\"facility\": \"Massachusetts General Hospital\", \"city\": \"Boston\", \"state\": \"Massachusetts\", \"zip\": \"02114\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 42.35843, \"lon\": -71.05977}}, {\"facility\": \"Henry Ford Hospital\", \"city\": \"Detroit\", \"state\": \"Michigan\", \"zip\": \"48202-2689\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 42.33143, \"lon\": -83.04575}}, {\"facility\": \"Hennepin County Medical Center\", \"city\": \"Minneapolis\", \"state\": \"Minnesota\", \"zip\": \"55404\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 44.97997, \"lon\": -93.26384}}, {\"facility\": \"The Cleveland Clinic\", \"city\": \"Cleveland\", \"state\": \"Ohio\", \"zip\": \"44195\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 41.4995, \"lon\": -81.69541}}, {\"facility\": \"University of Pennsylvania\", \"city\": \"Philadelphia\", \"state\": \"Pennsylvania\", \"zip\": \"19104-4283\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 39.95238, \"lon\": -75.16362}}, {\"facility\": \"Virginia Commonwealth University\", \"city\": \"Richmond\", \"state\": \"Virginia\", \"zip\": \"23298-0401\", \"country\": \"United States\", \"geoPoint\": {\"lat\": 37.55376, \"lon\": -77.46026}}], \"phases\": [], \"enrollment\": 2071, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Copeptin improves early diagnostic performance for AMI when used in combination with troponin for the initial blood draw in patients presenting to the emergency department with symptoms consistent with acute coronary syndromes.\", \"timeFrame\": \"at initial presentation, at 2 hours, at 6 hours\"}], \"secondaryOutcomes\": [{\"measure\": \"Copeptin improves AMI diag and is prog for outcome. Risk MACE > for 4th qrt. of MR-proADM than 1st. Copeptin adds to phys. assessment for AMI diag. Copeptin >18 pmol/l distinguishes between AMI and UA or other. Copeptin < 18 pmol/l excludes NSTEMI.\", \"timeFrame\": \"within 180 days after enrollment\"}]}, \"intervention_types\": [], \"risk\": null, \"interventions\": []}",
+  "coded_variables": {
+    "trial_helps_diagnose_troponin_inthefuture": {
+      "conceptId": "102680009",
+      "preferred_term": "Troponin",
+      "fully_specified_name": "Troponin (substance)",
+      "context_role": "primary_goal",
+      "extracted_span": "troponin",
+      "entity_name": "Troponin",
+      "type": "Substance",
+      "offset": [
+        137,
+        145
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "troponin"
+      },
+      "entity_canonical_form": "troponin",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_change_in_troponin_now": {
+      "conceptId": "102680009",
+      "preferred_term": "Troponin",
+      "fully_specified_name": "Troponin (substance)",
+      "context_role": "endpoint",
+      "extracted_span": "troponin",
+      "entity_name": "Troponin",
+      "type": "Substance",
+      "offset": [
+        3755,
+        3763
+      ],
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "troponin"
+      },
+      "entity_canonical_form": "troponin",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_acute_myocardial_infarction_inthefuture": {
+      "conceptId": "57054005",
+      "preferred_term": "Acute myocardial infarction",
+      "fully_specified_name": "Acute myocardial infarction (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "Acute Myocardial Infarction (AMI)",
+      "entity_name": "AMI",
+      "type": "Clinical finding",
+      "offset": [
+        193,
+        226
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_myocardial_infarction"
+      },
+      "entity_canonical_form": "acute_myocardial_infarction",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_acute_myocardial_infarction_now": {
+      "conceptId": "57054005",
+      "preferred_term": "Acute myocardial infarction",
+      "fully_specified_name": "Acute myocardial infarction (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "AMI",
+      "entity_name": "Acute Myocardial Infarction",
+      "type": "Clinical finding",
+      "offset": [
+        3721,
+        3724
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "acute_myocardial_infarction"
+      },
+      "entity_canonical_form": "acute_myocardial_infarction",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_acute_myocardial_infarction_inthefuture180days": {
+      "conceptId": "57054005",
+      "preferred_term": "Acute myocardial infarction",
+      "fully_specified_name": "Acute myocardial infarction (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "AMI",
+      "entity_name": "Acute Myocardial Infarction",
+      "type": "Clinical finding",
+      "offset": [
+        4019,
+        4022
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture180days",
+        "entity_canonical_form": "acute_myocardial_infarction"
+      },
+      "entity_canonical_form": "acute_myocardial_infarction",
+      "timeframe": "inthefuture180days",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_acute_coronary_syndrome_inthefuture": {
+      "conceptId": "394659003",
+      "preferred_term": "Acute coronary syndrome",
+      "fully_specified_name": "Acute coronary syndrome (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "acute coronary syndromes",
+      "entity_name": "Acute Coronary Syndromes",
+      "type": "Clinical finding",
+      "offset": [
+        592,
+        616
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_measures_incidence_of_acute_coronary_syndrome_now": {
+      "conceptId": "394659003",
+      "preferred_term": "Acute coronary syndrome",
+      "fully_specified_name": "Acute coronary syndrome (disorder)",
+      "context_role": "endpoint",
+      "extracted_span": "acute coronary syndromes",
+      "entity_name": "Acute Coronary Syndromes",
+      "type": "Clinical finding",
+      "offset": [
+        3872,
+        3896
+      ],
+      "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "now",
+        "entity_canonical_form": "acute_coronary_syndrome"
+      },
+      "entity_canonical_form": "acute_coronary_syndrome",
+      "timeframe": "now",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_jaw_pain_inthefuture": {
+      "conceptId": "274667000",
+      "preferred_term": "Jaw pain",
+      "fully_specified_name": "Jaw pain (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "jaw pain",
+      "entity_name": "jaw pain",
+      "type": "Clinical finding",
+      "offset": [
+        717,
+        725
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "jaw_pain"
+      },
+      "entity_canonical_form": "jaw_pain",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_dyspnea_inthefuture": {
+      "conceptId": "267036007",
+      "preferred_term": "Dyspnea",
+      "fully_specified_name": "Dyspnea (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "shortness of breath",
+      "entity_name": "shortness of breath",
+      "type": "Clinical finding",
+      "offset": [
+        758,
+        777
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "dyspnea"
+      },
+      "entity_canonical_form": "dyspnea",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_cold_sweat_inthefuture": {
+      "conceptId": "83547004",
+      "preferred_term": "Cold sweat",
+      "fully_specified_name": "Cold sweat (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "cold sweat",
+      "entity_name": "cold sweat",
+      "type": "Clinical finding",
+      "offset": [
+        779,
+        789
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cold_sweat"
+      },
+      "entity_canonical_form": "cold_sweat",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_lightheadedness_inthefuture": {
+      "conceptId": "386705008",
+      "preferred_term": "Lightheadedness",
+      "fully_specified_name": "Lightheadedness (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "lightheadedness",
+      "entity_name": "lightheadedness",
+      "type": "Clinical finding",
+      "offset": [
+        808,
+        823
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "lightheadedness"
+      },
+      "entity_canonical_form": "lightheadedness",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_penetrating_wound_inthefuture": {
+      "conceptId": "262560006",
+      "preferred_term": "Penetrating wound",
+      "fully_specified_name": "Penetrating wound (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "penetrating wounds",
+      "entity_name": "penetrating wounds",
+      "type": "Clinical finding",
+      "offset": [
+        1279,
+        1297
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "penetrating_wound"
+      },
+      "entity_canonical_form": "penetrating_wound",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    },
+    "trial_helps_diagnose_crushing_injury_inthefuture": {
+      "conceptId": "125665001",
+      "preferred_term": "Crushing injury",
+      "fully_specified_name": "Crushing injury (disorder)",
+      "context_role": "primary_goal",
+      "extracted_span": "crush injury",
+      "entity_name": "crush injury",
+      "type": "Clinical finding",
+      "offset": [
+        1299,
+        1311
+      ],
+      "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+      "slot_values": {
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "crushing_injury"
+      },
+      "entity_canonical_form": "crushing_injury",
+      "timeframe": "inthefuture",
+      "likelihood": ""
+    }
+  },
+  "stats": {
+    "total_variables": 13
+  }
+}

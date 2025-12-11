@@ -1,0 +1,572 @@
+[
+  {
+    "extracted_span": "renal fractional flow reserve",
+    "entity_name": "Renal Fractional Flow Reserve",
+    "offset": [32, 61],
+    "decision": "REJECT",
+    "preferred_term": "Fractional flow reserve",
+    "synonyms": [
+      "Fractional flow reserve",
+      "Fractional flow reserve (observable entity)"
+    ],
+    "definition": "A lesion-specific measure of stenosis severity within a blood vessel.",
+    "why": "The extracted span specifies 'renal fractional flow reserve', which refers specifically to the fractional flow reserve measured in the renal artery. The SNOMED concept is for 'Fractional flow reserve' in general, not specifically renal. Therefore, the match is not exact in this context."
+  },
+  {
+    "extracted_span": "renal fractional flow reserve",
+    "entity_name": "Renal Fractional Flow Reserve",
+    "offset": [163, 192],
+    "decision": "REJECT",
+    "preferred_term": "Fractional flow reserve",
+    "synonyms": [
+      "Fractional flow reserve",
+      "Fractional flow reserve (observable entity)"
+    ],
+    "definition": "A lesion-specific measure of stenosis severity within a blood vessel.",
+    "why": "The extracted span refers specifically to the renal fractional flow reserve, but the SNOMED concept is for fractional flow reserve in general, not specifically for the renal artery. The match is not exact."
+  },
+  {
+    "extracted_span": "renal artery stenting",
+    "entity_name": "Renal artery stenting",
+    "offset": [65, 86],
+    "decision": "KEEP",
+    "preferred_term": "Insertion of renal artery stent",
+    "synonyms": [
+      "Insertion of renal artery stent",
+      "Insertion of renal artery stent (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span and the SNOMED concept both refer to the procedure of inserting a stent into the renal artery. The match is semantically and contextually appropriate."
+  },
+  {
+    "extracted_span": "renal artery stenting",
+    "entity_name": "Renal artery stenting",
+    "offset": [1742, 1763],
+    "decision": "KEEP",
+    "preferred_term": "Insertion of renal artery stent",
+    "synonyms": [
+      "Insertion of renal artery stent",
+      "Insertion of renal artery stent (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the procedure of placing a stent in the renal artery, which matches the SNOMED concept exactly."
+  },
+  {
+    "extracted_span": "renal stent implantation",
+    "entity_name": "Renal stent implantation",
+    "offset": [223, 247],
+    "decision": "KEEP",
+    "preferred_term": "Insertion of renal artery stent",
+    "synonyms": [
+      "Insertion of renal artery stent",
+      "Insertion of renal artery stent (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the implantation of a stent in the renal artery, which is equivalent to the SNOMED concept."
+  },
+  {
+    "extracted_span": "renal artery stenosis",
+    "entity_name": "artery stenosis",
+    "offset": [333, 354],
+    "decision": "REJECT",
+    "preferred_term": "Stenosis of artery",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span specifies 'renal artery stenosis', but the SNOMED concept is for 'stenosis of artery' in general, not specifically the renal artery. The match is not exact."
+  },
+  {
+    "extracted_span": "renal artery stenosis",
+    "entity_name": "artery stenosis",
+    "offset": [541, 562],
+    "decision": "REJECT",
+    "preferred_term": "Stenosis of artery",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span is specific to the renal artery, while the SNOMED concept is generic for any artery. The match is not exact."
+  },
+  {
+    "extracted_span": "renal artery stenosis",
+    "entity_name": "artery stenosis",
+    "offset": [578, 599],
+    "decision": "REJECT",
+    "preferred_term": "Stenosis of artery",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to stenosis of the renal artery, but the SNOMED concept is for any artery. The match is not specific enough."
+  },
+  {
+    "extracted_span": "renal artery stenosis",
+    "entity_name": "artery stenosis",
+    "offset": [986, 1007],
+    "decision": "REJECT",
+    "preferred_term": "Stenosis of artery",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span is specific to the renal artery, but the SNOMED concept is for stenosis of any artery. The match is not exact."
+  },
+  {
+    "extracted_span": "atheromatic appearance",
+    "entity_name": "atheromatic appearance",
+    "offset": [360, 382],
+    "decision": "REJECT",
+    "preferred_term": "Atheroma of artery",
+    "synonyms": [
+      "Atheroma of artery",
+      "Atheroma of artery (disorder)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the appearance of atheroma (suggestive of atheromatous changes) on imaging, not the diagnosis of atheroma itself. The SNOMED concept is for the disorder, not the appearance."
+  },
+  {
+    "extracted_span": "angiography",
+    "entity_name": "angiography",
+    "offset": [386, 397],
+    "decision": "KEEP",
+    "preferred_term": "Angiography",
+    "synonyms": [
+      "Angiogram",
+      "Angiography",
+      "Angiography (procedure)",
+      "Diagnostic angiogram",
+      "Diagnostic angiography"
+    ],
+    "definition": "Radiography of blood vessels after injection of a contrast medium.",
+    "why": "The extracted span refers to the procedure of angiography, which matches the SNOMED concept exactly."
+  },
+  {
+    "extracted_span": "Hypertension",
+    "entity_name": "Hypertension",
+    "offset": [401, 413],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The extracted span and the SNOMED concept both refer to hypertension as a clinical finding. The match is exact."
+  },
+  {
+    "extracted_span": "Hypertension",
+    "entity_name": "Hypertension",
+    "offset": [784, 796],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The extracted span and the SNOMED concept both refer to hypertension as a clinical finding. The match is exact."
+  },
+  {
+    "extracted_span": "Hypertension",
+    "entity_name": "Hypertension",
+    "offset": [1011, 1023],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The extracted span and the SNOMED concept both refer to hypertension as a clinical finding. The match is exact."
+  },
+  {
+    "extracted_span": "Bilateral renal artery stenosis",
+    "entity_name": "Bilateral renal artery stenosis",
+    "offset": [531, 562],
+    "decision": "KEEP",
+    "preferred_term": "Bilateral renal artery stenosis",
+    "synonyms": [
+      "Bilateral renal artery stenosis",
+      "Bilateral renal artery stenosis (disorder)"
+    ],
+    "definition": null,
+    "why": "The extracted span and the SNOMED concept both refer to bilateral renal artery stenosis. The match is exact."
+  },
+  {
+    "extracted_span": "significant renal artery stenosis",
+    "entity_name": "significant renal artery stenosis",
+    "offset": [566, 599],
+    "decision": "REJECT",
+    "preferred_term": "Renal artery stenosis",
+    "synonyms": [
+      "RAS - Renal artery stenosis",
+      "Renal artery stenosis",
+      "Renal artery stenosis (disorder)"
+    ],
+    "definition": "Narrowing of a main artery in the kidney.",
+    "why": "The extracted span includes the qualifier 'significant', which is not captured by the SNOMED concept for 'renal artery stenosis' alone. The match is not exact."
+  },
+  {
+    "extracted_span": "solitary kidney",
+    "entity_name": "solitary kidney",
+    "offset": [603, 618],
+    "decision": "KEEP",
+    "preferred_term": "Single functional kidney",
+    "synonyms": [
+      "Single functional kidney",
+      "Single functional kidney (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a solitary kidney, which matches the SNOMED concept for a single functional kidney."
+  },
+  {
+    "extracted_span": "Contraindications to percutaneous renal angioplasty with stenting",
+    "entity_name": "Contraindications to percutaneous renal angioplasty with stenting",
+    "offset": [622, 687],
+    "decision": "REJECT",
+    "preferred_term": "Fluoroscopy guided renal artery stent procedure with contrast",
+    "synonyms": [
+      "Fluoroscopy guided renal artery stent procedure",
+      "Fluoroscopy guided renal artery stent procedure with contrast",
+      "Renal artery stent procedure using fluoroscopic angiography",
+      "Renal artery stent procedure using fluoroscopic angiography (procedure)",
+      "Renal artery stent procedure using fluoroscopic guidance with contrast",
+      "Renal artery stent procedure using fluoroscopic guidance with contrast (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to contraindications to a procedure, not the procedure itself. The SNOMED concept is for the procedure, not for contraindications."
+  },
+  {
+    "extracted_span": "percutaneous renal angioplasty",
+    "entity_name": "percutaneous renal angioplasty",
+    "offset": [643, 673],
+    "decision": "KEEP",
+    "preferred_term": "Fluoroscopy guided percutaneous transluminal angioplasty of renal artery with contrast",
+    "synonyms": [
+      "Fluoroscopy guided percutaneous transluminal angioplasty of renal artery with contrast",
+      "PTA - Percutaneous angioplasty of renal artery",
+      "Percutaneous angioplasty of renal artery",
+      "Percutaneous transluminal angioplasty of renal artery",
+      "Percutaneous transluminal angioplasty of renal artery (procedure)",
+      "Percutaneous transluminal angioplasty of renal artery using fluoroscopic guidance with contrast",
+      "Percutaneous transluminal angioplasty of renal artery using fluoroscopic guidance with contrast (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to percutaneous renal angioplasty, which matches the SNOMED concept for this procedure."
+  },
+  {
+    "extracted_span": "stenting",
+    "entity_name": "stenting",
+    "offset": [78, 86],
+    "decision": "REJECT",
+    "preferred_term": "Insertion of arterial stent",
+    "synonyms": [
+      "Arterial stenting procedure",
+      "Insertion of arterial stent",
+      "Insertion of arterial stent (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'stenting', which is a general term and not specific to arteries. The SNOMED concept is for arterial stenting specifically. The match is not exact."
+  },
+  {
+    "extracted_span": "stenting",
+    "entity_name": "stenting",
+    "offset": [679, 687],
+    "decision": "REJECT",
+    "preferred_term": "Insertion of arterial stent",
+    "synonyms": [
+      "Arterial stenting procedure",
+      "Insertion of arterial stent",
+      "Insertion of arterial stent (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'stenting', which is a general term and not specific to arteries. The SNOMED concept is for arterial stenting specifically. The match is not exact."
+  },
+  {
+    "extracted_span": "stenting",
+    "entity_name": "stenting",
+    "offset": [1755, 1763],
+    "decision": "REJECT",
+    "preferred_term": "Insertion of arterial stent",
+    "synonyms": [
+      "Arterial stenting procedure",
+      "Insertion of arterial stent",
+      "Insertion of arterial stent (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'stenting', which is a general term and not specific to arteries. The SNOMED concept is for arterial stenting specifically. The match is not exact."
+  },
+  {
+    "extracted_span": "Atrophy of the kidney",
+    "entity_name": "Atrophy of the kidney",
+    "offset": [691, 712],
+    "decision": "KEEP",
+    "preferred_term": "Atrophy of kidney",
+    "synonyms": [
+      "Atrophy of kidney",
+      "Atrophy of kidney (disorder)",
+      "Renal atrophy"
+    ],
+    "definition": "Atrophy of the kidney. [https://orcid.org/0000-0002-0736-9199]",
+    "why": "The extracted span and the SNOMED concept both refer to atrophy of the kidney. The match is exact."
+  },
+  {
+    "extracted_span": "kidney",
+    "entity_name": "kidney",
+    "offset": [612, 618],
+    "decision": "REJECT",
+    "preferred_term": "Kidney finding",
+    "synonyms": [
+      "Kidney finding",
+      "Kidney finding (finding)",
+      "Kidney observation"
+    ],
+    "definition": null,
+    "why": "The extracted span is just 'kidney', which is an anatomical structure, but the SNOMED concept is for a finding or observation about the kidney. The match is not exact."
+  },
+  {
+    "extracted_span": "kidney",
+    "entity_name": "kidney",
+    "offset": [706, 712],
+    "decision": "REJECT",
+    "preferred_term": "Kidney finding",
+    "synonyms": [
+      "Kidney finding",
+      "Kidney finding (finding)",
+      "Kidney observation"
+    ],
+    "definition": null,
+    "why": "The extracted span is just 'kidney', which is an anatomical structure, but the SNOMED concept is for a finding or observation about the kidney. The match is not exact."
+  },
+  {
+    "extracted_span": "kidney",
+    "entity_name": "kidney",
+    "offset": [1581, 1587],
+    "decision": "REJECT",
+    "preferred_term": "Kidney finding",
+    "synonyms": [
+      "Kidney finding",
+      "Kidney finding (finding)",
+      "Kidney observation"
+    ],
+    "definition": null,
+    "why": "The extracted span is just 'kidney', which is an anatomical structure, but the SNOMED concept is for a finding or observation about the kidney. The match is not exact."
+  },
+  {
+    "extracted_span": "stenosed artery",
+    "entity_name": "stenosed artery",
+    "offset": [727, 742],
+    "decision": "REJECT",
+    "preferred_term": "Stenosis of artery",
+    "synonyms": [
+      "Stenosis of artery",
+      "Stenosis of artery (disorder)"
+    ],
+    "definition": "A pathologic narrowing of an artery.",
+    "why": "The extracted span is 'stenosed artery', which is a description of an anatomical state, while the SNOMED concept is for the clinical finding of stenosis. The match is not exact."
+  },
+  {
+    "extracted_span": "secondary reason for hypertension",
+    "entity_name": "secondary reason for hypertension",
+    "offset": [763, 796],
+    "decision": "REJECT",
+    "preferred_term": "Secondary hypertension",
+    "synonyms": [
+      "Secondary hypertension",
+      "Secondary hypertension (disorder)"
+    ],
+    "definition": "High blood pressure caused by an underlying medical condition.",
+    "why": "The extracted span refers to a secondary cause or reason for hypertension, not the diagnosis of secondary hypertension itself. The SNOMED concept is for the diagnosis, not the cause."
+  },
+  {
+    "extracted_span": "Chronic heart failure NYHA II-IV",
+    "entity_name": "heart failure",
+    "offset": [800, 832],
+    "decision": "REJECT",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span specifies chronic heart failure with NYHA class II-IV, but the SNOMED concept is for heart failure in general, not specifically chronic or NYHA class II-IV. The match is not exact."
+  },
+  {
+    "extracted_span": "Significant valvular heart disease qualified for surgery",
+    "entity_name": "surgery",
+    "offset": [836, 892],
+    "decision": "REJECT",
+    "preferred_term": "Surgical procedure",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to valvular heart disease that is qualified for surgery, not to the surgical procedure itself. The SNOMED concept is for the procedure, not the disease."
+  },
+  {
+    "extracted_span": "Persistent atrial fibrillation",
+    "entity_name": "atrial fibrillation",
+    "offset": [896, 926],
+    "decision": "REJECT",
+    "preferred_term": "Atrial fibrillation",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span specifies 'persistent' atrial fibrillation, but the SNOMED concept is for atrial fibrillation in general, not specifically the persistent type. The match is not exact."
+  },
+  {
+    "extracted_span": "Renal failure with GFR below 30ml/min",
+    "entity_name": "Renal failure",
+    "offset": [930, 967],
+    "decision": "REJECT",
+    "preferred_term": "Renal failure syndrome",
+    "synonyms": [
+      "RF - Renal failure",
+      "Renal failure",
+      "Renal failure syndrome",
+      "Renal failure syndrome (disorder)",
+      "Renal insufficiency",
+      "Renal insufficiency syndrome"
+    ],
+    "definition": "A severe irreversible decline in the ability of kidneys to remove wastes, concentrate URINE, and maintain ELECTROLYTE BALANCE; BLOOD PRESSURE; and CALCIUM metabolism.",
+    "why": "The extracted span includes a specific criterion (GFR below 30ml/min), but the SNOMED concept is for renal failure in general. The match is not exact."
+  },
+  {
+    "extracted_span": "GFR below 30ml/min",
+    "entity_name": "GFR",
+    "offset": [949, 967],
+    "decision": "REJECT",
+    "preferred_term": "Glomerular filtration rate",
+    "synonyms": [
+      "GFR - glomerular filtration rate",
+      "Glomerular filtration rate",
+      "Glomerular filtration rate (function)",
+      "Glomerular filtration rate (observable entity)",
+      "Glomerular filtration rate, function (observable entity)"
+    ],
+    "definition": "The volume of water filtered out of plasma through glomerular capillary walls into Bowman's capsules per unit of time. It is considered to be equivalent to INULIN clearance.",
+    "why": "The extracted span refers to a specific value (GFR below 30ml/min), but the SNOMED concept is for the general measurement of GFR, not a specific value or threshold. The match is not exact."
+  },
+  {
+    "extracted_span": "Blood pressure improvement",
+    "entity_name": "blood pressure",
+    "offset": [1490, 1516],
+    "decision": "REJECT",
+    "preferred_term": "Blood pressure",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to improvement in blood pressure, not just blood pressure itself. The SNOMED concept is for the measurement, not the improvement."
+  },
+  {
+    "extracted_span": "Kidney function preservation",
+    "entity_name": "kidney function",
+    "offset": [1581, 1609],
+    "decision": "REJECT",
+    "preferred_term": "Renal function",
+    "synonyms": [],
+    "definition": "",
+    "why": "The extracted span refers to preservation of kidney function, not just kidney function itself. The SNOMED concept is for the function, not its preservation."
+  },
+  {
+    "extracted_span": "Renal Artery Stenosis",
+    "entity_name": "Renal Artery Stenosis",
+    "offset": [333, 354],
+    "decision": "KEEP",
+    "preferred_term": "Renal artery stenosis",
+    "synonyms": [
+      "RAS - Renal artery stenosis",
+      "Renal artery stenosis",
+      "Renal artery stenosis (disorder)"
+    ],
+    "definition": "Narrowing of a main artery in the kidney.",
+    "why": "The extracted span and the SNOMED concept both refer to renal artery stenosis. The match is exact."
+  },
+  {
+    "extracted_span": "Renal Artery Stenosis",
+    "entity_name": "Renal Artery Stenosis",
+    "offset": [541, 562],
+    "decision": "KEEP",
+    "preferred_term": "Renal artery stenosis",
+    "synonyms": [
+      "RAS - Renal artery stenosis",
+      "Renal artery stenosis",
+      "Renal artery stenosis (disorder)"
+    ],
+    "definition": "Narrowing of a main artery in the kidney.",
+    "why": "The extracted span and the SNOMED concept both refer to renal artery stenosis. The match is exact."
+  },
+  {
+    "extracted_span": "Renal Artery Stenosis",
+    "entity_name": "Renal Artery Stenosis",
+    "offset": [578, 599],
+    "decision": "KEEP",
+    "preferred_term": "Renal artery stenosis",
+    "synonyms": [
+      "RAS - Renal artery stenosis",
+      "Renal artery stenosis",
+      "Renal artery stenosis (disorder)"
+    ],
+    "definition": "Narrowing of a main artery in the kidney.",
+    "why": "The extracted span and the SNOMED concept both refer to renal artery stenosis. The match is exact."
+  },
+  {
+    "extracted_span": "Renal Artery Stenosis",
+    "entity_name": "Renal Artery Stenosis",
+    "offset": [986, 1007],
+    "decision": "KEEP",
+    "preferred_term": "Renal artery stenosis",
+    "synonyms": [
+      "RAS - Renal artery stenosis",
+      "Renal artery stenosis",
+      "Renal artery stenosis (disorder)"
+    ],
+    "definition": "Narrowing of a main artery in the kidney.",
+    "why": "The extracted span and the SNOMED concept both refer to renal artery stenosis. The match is exact."
+  }
+]

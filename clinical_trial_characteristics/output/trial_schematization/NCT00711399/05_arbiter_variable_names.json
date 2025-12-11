@@ -1,0 +1,74 @@
+{
+  "original_text": "{\"id\": \"NCT00711399\", \"title\": \"Assessment of Cough and Wheeze With Breath Sound Documenting Device\", \"summary\": \"The study goal is to create a database of respiratory sounds recordings, to evaluate and validate the WIM technology and to evaluate the efficacy of a specific treatment by comparing the severity of the respiratory symptoms before and after the administration of the treatment.\", \"eligibility_criteria\": \"Inclusion Criteria:\\n\\n* Patient and/or parents/guardian signed informed consent\\n* Patients with cough or shortness of breath\\n\\nExclusion Criteria:\\n\\n* Chest tubes\\n* Skin lesions precluding attachment of sensors\\n* Respiratory distress\\n* Pregnant women\", \"conditions\": [\"Respiratory Sounds\"], \"study_type\": \"OBSERVATIONAL\", \"purpose\": null, \"status\": \"COMPLETED\", \"sponsor_name\": \"Carmel Medical Center\", \"sponsor_class\": \"OTHER\", \"ipd_shared\": null, \"ipd_sharing_details\": {}, \"locations\": [{\"facility\": \"Carmel Medical Center\", \"city\": \"Haifa\", \"zip\": \"34362\", \"country\": \"Israel\", \"geoPoint\": {\"lat\": 32.81303, \"lon\": 34.99928}}], \"phases\": [], \"enrollment\": 55, \"endpoints\": {\"primaryOutcomes\": [{\"measure\": \"Respiratory sounds recordings\", \"timeFrame\": \"1 hour\"}]}, \"intervention_types\": [\"DEVICE\"], \"risk\": \"MEDIUM\", \"interventions\": [{\"type\": \"DEVICE\", \"name\": \"PulmoTrack\\u00ae 2010 with WIM-PC\\u2122 and WIM-CC\\u2122 Technologies\", \"description\": \"wheeze and cough detection in hospitalized patients.\", \"armGroupLabels\": [\"group A\"]}]}",
+  "unique_variable_names": {
+    "trial_helps_monitor_cough_inthefuture": {
+      "conceptId": "49727002",
+      "preferred_term": "Cough",
+      "fully_specified_name": "Cough (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "cough",
+      "entity_name": "Cough (symptom)",
+      "type": "Clinical finding",
+      "offset": [
+        46,
+        51
+      ]
+    },
+    "trial_helps_monitor_wheezing_inthefuture": {
+      "conceptId": "56018004",
+      "preferred_term": "Wheezing",
+      "fully_specified_name": "Wheezing (finding)",
+      "context_role": "primary_goal",
+      "extracted_span": "wheeze",
+      "entity_name": "Wheeze (symptom)",
+      "type": "Clinical finding",
+      "offset": [
+        56,
+        62
+      ]
+    },
+    "trial_measures_change_in_respiratory_sounds_foradurationof1hour": {
+      "conceptId": "52653008",
+      "preferred_term": "Respiratory sounds",
+      "fully_specified_name": "Respiratory sounds (observable entity)",
+      "context_role": "endpoint",
+      "extracted_span": "respiratory sounds",
+      "entity_name": "Respiratory sounds (physical finding)",
+      "type": "Observable entity",
+      "offset": [
+        156,
+        174
+      ]
+    },
+    "trial_has_side_effect_skin_lesion_unknown_inthefuture": {
+      "conceptId": "95324001",
+      "preferred_term": "Skin lesion",
+      "fully_specified_name": "Skin lesion (disorder)",
+      "context_role": "adverse_effect",
+      "extracted_span": "Skin lesions",
+      "entity_name": "Skin lesions (disorder)",
+      "type": "Clinical finding",
+      "offset": [
+        589,
+        601
+      ]
+    },
+    "trial_has_side_effect_respiratory_distress_unknown_inthefuture": {
+      "conceptId": "271825005",
+      "preferred_term": "Respiratory distress",
+      "fully_specified_name": "Respiratory distress (finding)",
+      "context_role": "adverse_effect",
+      "extracted_span": "Respiratory distress",
+      "entity_name": "Respiratory distress (symptom/condition)",
+      "type": "Clinical finding",
+      "offset": [
+        638,
+        658
+      ]
+    }
+  },
+  "stats": {
+    "total_classified_entities": 15,
+    "unique_variables": 5
+  }
+}

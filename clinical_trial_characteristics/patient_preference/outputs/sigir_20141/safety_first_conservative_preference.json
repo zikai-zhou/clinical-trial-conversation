@@ -1,0 +1,223 @@
+{
+  "user_type_id": "safety_first_conservative",
+  "primary_goal": [
+    {
+      "goal_type": "monitor",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "My top priority is to have my condition closely monitored to ensure that no harm occurs and that any changes are detected early. This aligns with my cautious approach and desire to avoid unnecessary interventions or risks."
+    }
+  ],
+  "secondary_goal": [
+    {
+      "goal_type": "diagnose",
+      "clinical_entity": "acute coronary syndrome",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "While monitoring is most important for immediate safety, I also want a clear and accurate diagnosis to avoid overtreatment or missing a serious problem. Diagnostic clarity helps guide safe, conservative management."
+    }
+  ],
+  "endpoint": [
+    {
+      "endpoint_type": "change_in_biomarker",
+      "clinical_entity": "cardiac troponin I",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Serial measurement of cardiac troponin I helps detect myocardial injury early and guides safe, conservative management. I want to know if my heart is at risk without jumping to aggressive treatments."
+    },
+    {
+      "endpoint_type": "incidence",
+      "clinical_entity": "major adverse cardiac events",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Tracking how often major adverse cardiac events occur helps me understand the safety of any approach and avoid interventions that might increase risk."
+    },
+    {
+      "endpoint_type": "rate_of_event",
+      "clinical_entity": "bleeding",
+      "timeframe": "foradurationof3months",
+      "preference_level": 1,
+      "description": "I am very concerned about bleeding risks, especially with medications or procedures. Measuring the rate of bleeding events is crucial for my decision-making."
+    },
+    {
+      "endpoint_type": "score_on_scale",
+      "clinical_entity": "Seattle Angina Questionnaire",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "I want to track my symptoms and quality of life using a validated scale, but only if it helps avoid unnecessary interventions and supports conservative management."
+    }
+  ],
+  "beneficial_effect": [
+    {
+      "effect_type": "prevent",
+      "clinical_entity": "myocardial infarction",
+      "likelihood": "common",
+      "timeframe": "inthefuture3months",
+      "preference_level": 1,
+      "description": "Preventing a heart attack is important, but I want this to be achieved through safe, low-risk means. I am only interested if the benefit is common and the approach is conservative."
+    },
+    {
+      "effect_type": "reduce",
+      "clinical_entity": "chest pain",
+      "likelihood": "common",
+      "timeframe": "inthefuture48hours",
+      "preference_level": 1,
+      "description": "Reducing chest pain quickly is attractive, but only if the intervention is safe and does not introduce new risks."
+    },
+    {
+      "effect_type": "improve",
+      "clinical_entity": "diagnostic accuracy",
+      "likelihood": "common",
+      "timeframe": "now",
+      "preference_level": 1,
+      "description": "Improved diagnostic accuracy helps avoid unnecessary treatments and ensures that only necessary interventions are used, which fits my cautious style."
+    }
+  ],
+  "adverse_effect": [
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "bleeding",
+      "likelihood": "uncommon",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "Even uncommon bleeding is a major concern for me, especially with anticoagulants or invasive procedures. I want to avoid any intervention with this risk."
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "hypotension",
+      "likelihood": "uncommon",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "Low blood pressure can make things worse and lead to other complications. I am wary of medications or procedures that could cause this, even if the risk is uncommon."
+    },
+    {
+      "effect_type": "complication",
+      "clinical_entity": "infection",
+      "likelihood": "rare",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "I am concerned about infection risk from invasive procedures, even if rare, because I want to avoid making my situation worse."
+    },
+    {
+      "effect_type": "side_effect",
+      "clinical_entity": "allergic reaction",
+      "likelihood": "rare",
+      "timeframe": "foradurationof3months",
+      "preference_level": -1,
+      "description": "I am cautious about new medications or contrast agents due to the risk of allergic reactions, even if rare."
+    }
+  ],
+  "active_intervention": {
+    "diagnostic_procedures": [
+      {
+        "clinical_entity": "troponin measurement",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I actively want serial troponin measurements because they are non-invasive and help monitor for heart injury without introducing risk."
+      },
+      {
+        "clinical_entity": "electrocardiography",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "I prefer repeat EKGs to monitor for changes. This is safe, non-invasive, and helps guide conservative management."
+      },
+      {
+        "clinical_entity": "echocardiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": 0,
+        "description": "I am willing to accept an echocardiogram if recommended, as it is non-invasive and can clarify my cardiac function, but I prefer to avoid unnecessary tests."
+      },
+      {
+        "clinical_entity": "chest X-ray",
+        "timeframe": "now",
+        "preference_level": 1,
+        "description": "A chest X-ray is low risk and can help rule out other causes of chest pain, fitting my cautious approach."
+      }
+    ],
+    "medications": [
+      {
+        "clinical_entity": "aspirin",
+        "timeframe": "foradurationof3months",
+        "preference_level": 0,
+        "description": "I am willing to accept aspirin if truly indicated, but I am cautious about bleeding risks and want to avoid unnecessary medication."
+      },
+      {
+        "clinical_entity": "beta-adrenergic blocking agent",
+        "timeframe": "foradurationof3months",
+        "preference_level": 0,
+        "description": "I am willing to accept a beta-blocker if my blood pressure or heart rate needs control, but only if the risk of hypotension is low."
+      },
+      {
+        "clinical_entity": "statin",
+        "timeframe": "foradurationof6months",
+        "preference_level": 0,
+        "description": "I am willing to accept a statin for cholesterol management if recommended, but I am wary of side effects and prefer lifestyle changes first."
+      },
+      {
+        "clinical_entity": "anticoagulant",
+        "timeframe": "foradurationof3months",
+        "preference_level": -1,
+        "description": "I prefer to avoid anticoagulants unless absolutely necessary due to my high concern for bleeding risk."
+      }
+    ],
+    "procedures": [
+      {
+        "clinical_entity": "coronary angiography",
+        "timeframe": "inthefuture48hours",
+        "preference_level": -1,
+        "description": "I prefer to avoid invasive procedures like coronary angiography unless there is clear, urgent need. The risks outweigh the benefits for me unless absolutely necessary."
+      },
+      {
+        "clinical_entity": "percutaneous coronary intervention",
+        "timeframe": "inthefuture48hours",
+        "preference_level": -1,
+        "description": "I am very cautious about interventions like PCI and would only consider them if my life is at immediate risk and all conservative options have been exhausted."
+      }
+    ],
+    "behavioral_interventions": [
+      {
+        "clinical_entity": "dietary modification",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively prefer dietary modification for weight and blood pressure management, as it is safe and aligns with my conservative values."
+      },
+      {
+        "clinical_entity": "aerobic exercise",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I prefer safe, supervised aerobic exercise to improve my health without medication risks."
+      },
+      {
+        "clinical_entity": "stress management",
+        "timeframe": "foradurationof6months",
+        "preference_level": 1,
+        "description": "I actively want stress management interventions, as they are safe and may help reduce cardiac risk without side effects."
+      }
+    ]
+  },
+  "comparator_intervention": [
+    {
+      "comparison_type": "aggressive_vs_conservative",
+      "clinical_entity": "conservative medical management",
+      "timeframe": "foradurationof3months",
+      "preference_level": 1,
+      "description": "I am most interested in trials comparing conservative management to aggressive intervention, as I want evidence that conservative approaches are safe and effective."
+    },
+    {
+      "comparison_type": "diagnostic_strategies",
+      "clinical_entity": "serial troponin measurement",
+      "timeframe": "foradurationof48hours",
+      "preference_level": 1,
+      "description": "I prefer comparisons of different diagnostic strategies, especially non-invasive ones like serial troponin measurement, to ensure accurate diagnosis with minimal risk."
+    },
+    {
+      "comparison_type": "novel_vs_established",
+      "clinical_entity": "established medical therapy",
+      "timeframe": "foradurationof3months",
+      "preference_level": 1,
+      "description": "I am interested in trials that compare novel approaches to established therapies, but only if the established therapy is included as a comparator to ensure safety."
+    }
+  ],
+  "patient_id": "sigir_20141"
+}

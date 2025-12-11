@@ -1,0 +1,2185 @@
+{
+  "trial_id": "NCT00141583",
+  "original_count": 15,
+  "enriched_count": 63,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_treat_essential_hypertension_inthefuture",
+      "conceptId": "59621000",
+      "preferred_term": "Essential hypertension",
+      "fully_specified_name": "Essential hypertension (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "essential_hypertension",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "38341003",
+          "preferred_term": "Hypertensive disorder",
+          "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366157005",
+          "preferred_term": "Cardiovascular measurement - finding",
+          "fully_specified_name": "Finding of cardiovascular measurement (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "38341003",
+          "preferred_term": "Hypertensive disorder",
+          "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "conceptId": "41549009",
+      "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+      "fully_specified_name": "Product containing angiotensin-converting enzyme inhibitor (product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "422745008",
+          "preferred_term": "Peptide hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing peptide hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "427395002",
+          "preferred_term": "Hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "422745008",
+          "preferred_term": "Peptide hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing peptide hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "conceptId": "96308008",
+      "preferred_term": "Angiotensin II receptor antagonist-containing product",
+      "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "327298003",
+          "preferred_term": "Hormone receptor antagonist-containing product",
+          "fully_specified_name": "Product containing hormone receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "327298003",
+          "preferred_term": "Hormone receptor antagonist-containing product",
+          "fully_specified_name": "Product containing hormone receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_hypotensive_agent",
+      "conceptId": "372586001",
+      "preferred_term": "Hypotensive agent",
+      "fully_specified_name": "Hypotensive agent (substance)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "hypotensive_agent",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "373247007",
+          "preferred_term": "Cardiovascular agent",
+          "fully_specified_name": "Cardiovascular agent (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "410942007",
+          "preferred_term": "Drug or medicament",
+          "fully_specified_name": "Drug or medicament (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "373247007",
+          "preferred_term": "Cardiovascular agent",
+          "fully_specified_name": "Cardiovascular agent (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "105590001",
+          "preferred_term": "Substance",
+          "fully_specified_name": "Substance (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_blood_pressure_inthefuture",
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "fully_specified_name": "Blood pressure (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_pressure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "310611001",
+          "preferred_term": "Cardiovascular measure",
+          "fully_specified_name": "Cardiovascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "364066008",
+          "preferred_term": "Cardiovascular observable",
+          "fully_specified_name": "Cardiovascular observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "310611001",
+          "preferred_term": "Cardiovascular measure",
+          "fully_specified_name": "Cardiovascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "conceptId": "42605004",
+      "preferred_term": "Aldosterone",
+      "fully_specified_name": "Aldosterone (substance)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "aldosterone",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "1345280002",
+          "preferred_term": "Adrenal mineralocorticoid hormone",
+          "fully_specified_name": "Adrenal mineralocorticoid hormone (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "103036003",
+          "preferred_term": "11-oxycorticosteroid",
+          "fully_specified_name": "11-oxycorticosteroid (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "1345280002",
+          "preferred_term": "Adrenal mineralocorticoid hormone",
+          "fully_specified_name": "Adrenal mineralocorticoid hormone (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "771388005",
+          "preferred_term": "Molecular messenger",
+          "fully_specified_name": "Substance with molecular messenger mechanism of action (substance)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "767844004",
+          "preferred_term": "Organic cyclic compound",
+          "fully_specified_name": "Organic cyclic compound (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "766739005",
+          "preferred_term": "Substance categorized by disposition",
+          "fully_specified_name": "Substance categorized by disposition (substance)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "441900009",
+          "preferred_term": "Chemical",
+          "fully_specified_name": "Chemical (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "419478000",
+          "preferred_term": "Mineralocorticoid",
+          "fully_specified_name": "Mineralocorticoid (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "417174002",
+          "preferred_term": "Polycyclic compound",
+          "fully_specified_name": "Polycyclic compound (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "410942007",
+          "preferred_term": "Drug or medicament",
+          "fully_specified_name": "Drug or medicament (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "312415009",
+          "preferred_term": "Chemical categorized by structure",
+          "fully_specified_name": "Chemical categorized by structure (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "312413002",
+          "preferred_term": "Substance categorized by structure",
+          "fully_specified_name": "Substance categorized by structure (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "304275008",
+          "preferred_term": "Corticosteroid and/or corticosteroid derivative",
+          "fully_specified_name": "Corticosteroid and/or corticosteroid derivative (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "116566001",
+          "preferred_term": "Steroid",
+          "fully_specified_name": "Steroid (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "112113009",
+          "preferred_term": "Steroid hormone",
+          "fully_specified_name": "Steroid hormone (substance)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "105590001",
+          "preferred_term": "Substance",
+          "fully_specified_name": "Substance (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "103036003",
+          "preferred_term": "11-oxycorticosteroid",
+          "fully_specified_name": "11-oxycorticosteroid (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "87568004",
+          "preferred_term": "Hormone",
+          "fully_specified_name": "Hormone (substance)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "79580006",
+          "preferred_term": "Adrenal hormone",
+          "fully_specified_name": "Adrenal hormone (substance)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "41175001",
+          "preferred_term": "Organic compound",
+          "fully_specified_name": "Organic compound (substance)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "21568003",
+          "preferred_term": "Adrenal cortex hormone",
+          "fully_specified_name": "Adrenal cortex hormone (substance)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_enalapril_containing_product",
+      "conceptId": "15222008",
+      "preferred_term": "Enalapril-containing product",
+      "fully_specified_name": "Product containing enalapril (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "enalapril_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "768599000",
+          "preferred_term": "Peptide-containing product",
+          "fully_specified_name": "Product containing peptide (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "41549009",
+          "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing angiotensin-converting enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768599000",
+          "preferred_term": "Peptide-containing product",
+          "fully_specified_name": "Product containing peptide (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "427395002",
+          "preferred_term": "Hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "422745008",
+          "preferred_term": "Peptide hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing peptide hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "41549009",
+          "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing angiotensin-converting enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_uses_candesartan_containing_product",
+      "conceptId": "108587008",
+      "preferred_term": "Candesartan-containing product",
+      "fully_specified_name": "Product containing candesartan (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "candesartan_containing_product",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "768626007",
+          "preferred_term": "Carboxylic acid and/or carboxylic acid derivative-containing product",
+          "fully_specified_name": "Product containing carboxylic acid and/or carboxylic acid derivative (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764889008",
+          "preferred_term": "Benzimidazole-containing product",
+          "fully_specified_name": "Product containing benzimidazole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "96308008",
+          "preferred_term": "Angiotensin II receptor antagonist-containing product",
+          "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "771260001",
+          "preferred_term": "Organic acid and/or organic acid derivative-containing product",
+          "fully_specified_name": "Product containing organic acid and/or organic acid derivative (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768626007",
+          "preferred_term": "Carboxylic acid and/or carboxylic acid derivative-containing product",
+          "fully_specified_name": "Product containing carboxylic acid and/or carboxylic acid derivative (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764889008",
+          "preferred_term": "Benzimidazole-containing product",
+          "fully_specified_name": "Product containing benzimidazole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "327298003",
+          "preferred_term": "Hormone receptor antagonist-containing product",
+          "fully_specified_name": "Product containing hormone receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "96308008",
+          "preferred_term": "Angiotensin II receptor antagonist-containing product",
+          "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_benign_essential_hypertension_inthefuture",
+      "conceptId": "1201005",
+      "preferred_term": "Benign essential hypertension",
+      "fully_specified_name": "Benign essential hypertension (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "benign_essential_hypertension",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "59621000",
+          "preferred_term": "Essential hypertension",
+          "fully_specified_name": "Essential hypertension (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "10725009",
+          "preferred_term": "Benign hypertension",
+          "fully_specified_name": "Benign hypertension (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366157005",
+          "preferred_term": "Cardiovascular measurement - finding",
+          "fully_specified_name": "Finding of cardiovascular measurement (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "59621000",
+          "preferred_term": "Essential hypertension",
+          "fully_specified_name": "Essential hypertension (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "38341003",
+          "preferred_term": "Hypertensive disorder",
+          "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "10725009",
+          "preferred_term": "Benign hypertension",
+          "fully_specified_name": "Benign hypertension (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+      "conceptId": "271649006",
+      "preferred_term": "Systolic blood pressure",
+      "fully_specified_name": "Systolic blood pressure (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "systolic_blood_pressure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "252059006",
+          "preferred_term": "Vascular measure",
+          "fully_specified_name": "Vascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75367002",
+          "preferred_term": "Blood pressure",
+          "fully_specified_name": "Blood pressure (observable entity)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "364087003",
+          "preferred_term": "Blood vessel feature",
+          "fully_specified_name": "Blood vessel feature (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "364066008",
+          "preferred_term": "Cardiovascular observable",
+          "fully_specified_name": "Cardiovascular observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "310611001",
+          "preferred_term": "Cardiovascular measure",
+          "fully_specified_name": "Cardiovascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "252059006",
+          "preferred_term": "Vascular measure",
+          "fully_specified_name": "Vascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75367002",
+          "preferred_term": "Blood pressure",
+          "fully_specified_name": "Blood pressure (observable entity)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_diastolic_blood_pressure_inthefuture",
+      "conceptId": "271650006",
+      "preferred_term": "Diastolic blood pressure",
+      "fully_specified_name": "Diastolic blood pressure (observable entity)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "diastolic_blood_pressure",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "252059006",
+          "preferred_term": "Vascular measure",
+          "fully_specified_name": "Vascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75367002",
+          "preferred_term": "Blood pressure",
+          "fully_specified_name": "Blood pressure (observable entity)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "364087003",
+          "preferred_term": "Blood vessel feature",
+          "fully_specified_name": "Blood vessel feature (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "364066008",
+          "preferred_term": "Cardiovascular observable",
+          "fully_specified_name": "Cardiovascular observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363788007",
+          "preferred_term": "Clinical history/examination observable",
+          "fully_specified_name": "Clinical history/examination observable (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "363787002",
+          "preferred_term": "Observable entity",
+          "fully_specified_name": "Observable entity (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "310611001",
+          "preferred_term": "Cardiovascular measure",
+          "fully_specified_name": "Cardiovascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "252059006",
+          "preferred_term": "Vascular measure",
+          "fully_specified_name": "Vascular measure (observable entity)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "75367002",
+          "preferred_term": "Blood pressure",
+          "fully_specified_name": "Blood pressure (observable entity)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "fully_specified_name": "Hypertensive disorder, systemic arterial (disorder)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hypertensive_disorder",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "366157005",
+          "preferred_term": "Cardiovascular measurement - finding",
+          "fully_specified_name": "Finding of cardiovascular measurement (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "366157005",
+          "preferred_term": "Cardiovascular measurement - finding",
+          "fully_specified_name": "Finding of cardiovascular measurement (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "362965005",
+          "preferred_term": "Disorder of body system",
+          "fully_specified_name": "Disorder of body system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "106063007",
+          "preferred_term": "Cardiovascular finding",
+          "fully_specified_name": "Cardiovascular finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "64572001",
+          "preferred_term": "Disease",
+          "fully_specified_name": "Disease (disorder)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "49601007",
+          "preferred_term": "Disorder of cardiovascular system",
+          "fully_specified_name": "Disorder of cardiovascular system (disorder)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_administers_enalapril_maleate_20_mg_oral_tablet",
+      "conceptId": "318855006",
+      "preferred_term": "Enalapril maleate 20 mg oral tablet",
+      "fully_specified_name": "Product containing precisely enalapril maleate 20 milligram/1 each conventional release oral tablet (clinical drug)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "",
+      "entity_canonical_form": "",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "779115005",
+          "preferred_term": "Enalapril only product in oral dose form",
+          "fully_specified_name": "Product containing only enalapril in oral dose form (medicinal product form)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "779115005",
+          "preferred_term": "Enalapril only product in oral dose form",
+          "fully_specified_name": "Product containing only enalapril in oral dose form (medicinal product form)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "775758007",
+          "preferred_term": "Enalapril only product",
+          "fully_specified_name": "Product containing only enalapril (medicinal product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768599000",
+          "preferred_term": "Peptide-containing product",
+          "fully_specified_name": "Product containing peptide (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "714571001",
+          "preferred_term": "Enalapril-containing product in oral dose form",
+          "fully_specified_name": "Product containing enalapril in oral dose form (medicinal product form)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "440131009",
+          "preferred_term": "Product manufactured as oral dose form",
+          "fully_specified_name": "Product manufactured as oral dose form (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "427395002",
+          "preferred_term": "Hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "422745008",
+          "preferred_term": "Peptide hydrolase inhibitor-containing product",
+          "fully_specified_name": "Product containing peptide hydrolase inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "41549009",
+          "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing angiotensin-converting enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "15222008",
+          "preferred_term": "Enalapril-containing product",
+          "fully_specified_name": "Product containing enalapril (medicinal product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_administers_candesartan_cilexetil_8_mg_oral_tablet",
+      "conceptId": "318979007",
+      "preferred_term": "Candesartan cilexetil 8 mg oral tablet",
+      "fully_specified_name": "Product containing precisely candesartan cilexetil 8 milligram/1 each conventional release oral tablet (clinical drug)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "",
+      "template": "",
+      "entity_canonical_form": "",
+      "context_role": "active_intervention",
+      "parents_inferred": [
+        {
+          "conceptId": "778625005",
+          "preferred_term": "Candesartan only product in oral dose form",
+          "fully_specified_name": "Product containing only candesartan in oral dose form (medicinal product form)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "778625005",
+          "preferred_term": "Candesartan only product in oral dose form",
+          "fully_specified_name": "Product containing only candesartan in oral dose form (medicinal product form)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "775028007",
+          "preferred_term": "Candesartan only product",
+          "fully_specified_name": "Product containing only candesartan (medicinal product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "771260001",
+          "preferred_term": "Organic acid and/or organic acid derivative-containing product",
+          "fully_specified_name": "Product containing organic acid and/or organic acid derivative (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768626007",
+          "preferred_term": "Carboxylic acid and/or carboxylic acid derivative-containing product",
+          "fully_specified_name": "Product containing carboxylic acid and/or carboxylic acid derivative (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "768046003",
+          "preferred_term": "Candesartan-containing product in oral dose form",
+          "fully_specified_name": "Product containing candesartan in oral dose form (medicinal product form)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764889008",
+          "preferred_term": "Benzimidazole-containing product",
+          "fully_specified_name": "Product containing benzimidazole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "440131009",
+          "preferred_term": "Product manufactured as oral dose form",
+          "fully_specified_name": "Product manufactured as oral dose form (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "327298003",
+          "preferred_term": "Hormone receptor antagonist-containing product",
+          "fully_specified_name": "Product containing hormone receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "108587008",
+          "preferred_term": "Candesartan-containing product",
+          "fully_specified_name": "Product containing candesartan (medicinal product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "96308008",
+          "preferred_term": "Angiotensin II receptor antagonist-containing product",
+          "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_blood_pressure_alteration_inthefuture",
+      "conceptId": "129899009",
+      "preferred_term": "Blood pressure alteration",
+      "fully_specified_name": "Blood pressure alteration (finding)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_pressure_alteration",
+      "context_role": "endpoint",
+      "parents_inferred": [
+        {
+          "conceptId": "392570002",
+          "preferred_term": "Blood pressure finding",
+          "fully_specified_name": "Blood pressure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "404684003",
+          "preferred_term": "Clinical finding",
+          "fully_specified_name": "Clinical finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "392570002",
+          "preferred_term": "Blood pressure finding",
+          "fully_specified_name": "Blood pressure finding (finding)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "118227000",
+          "preferred_term": "Vital signs finding",
+          "fully_specified_name": "Vital signs finding (finding)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hypertensive_disorder",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_essential_hypertension_inthefuture",
+      "source_conceptId": "59621000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_body_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_essential_hypertension_inthefuture",
+      "source_conceptId": "59621000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disease_inthefuture",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disease",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_essential_hypertension_inthefuture",
+      "source_conceptId": "59621000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "disorder_of_cardiovascular_system",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_essential_hypertension_inthefuture",
+      "source_conceptId": "59621000",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_uses_peptide_hydrolase_inhibitor_containing_product",
+      "conceptId": "422745008",
+      "preferred_term": "Peptide hydrolase inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "peptide_hydrolase_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "source_conceptId": "41549009",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_disposition",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "source_conceptId": "41549009",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "source_conceptId": "41549009",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_hydrolase_inhibitor_containing_product",
+      "conceptId": "427395002",
+      "preferred_term": "Hydrolase inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "hydrolase_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "source_conceptId": "41549009",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_enzyme_inhibitor_containing_product",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "enzyme_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "source_conceptId": "41549009",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_hormone_receptor_antagonist_containing_product",
+      "conceptId": "327298003",
+      "preferred_term": "Hormone receptor antagonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "hormone_receptor_antagonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "source_conceptId": "96308008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_cardiovascular_agent",
+      "conceptId": "373247007",
+      "preferred_term": "Cardiovascular agent",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "cardiovascular_agent",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_hypotensive_agent",
+      "source_conceptId": "372586001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "drug_or_medicament",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_hypotensive_agent",
+      "source_conceptId": "372586001",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_cardiovascular_measure_inthefuture",
+      "conceptId": "310611001",
+      "preferred_term": "Cardiovascular measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_inthefuture",
+      "source_conceptId": "75367002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_cardiovascular_observable_inthefuture",
+      "conceptId": "364066008",
+      "preferred_term": "Cardiovascular observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "cardiovascular_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_inthefuture",
+      "source_conceptId": "75367002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "clinical_history_examination_observable",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_inthefuture",
+      "source_conceptId": "75367002",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_adrenal_mineralocorticoid_hormone_inthefuture",
+      "conceptId": "1345280002",
+      "preferred_term": "Adrenal mineralocorticoid hormone",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "adrenal_mineralocorticoid_hormone",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_11_oxycorticosteroid_inthefuture",
+      "conceptId": "103036003",
+      "preferred_term": "11-oxycorticosteroid",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "11_oxycorticosteroid",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_molecular_messenger_inthefuture",
+      "conceptId": "771388005",
+      "preferred_term": "Molecular messenger",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "molecular_messenger",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_organic_cyclic_compound_inthefuture",
+      "conceptId": "767844004",
+      "preferred_term": "Organic cyclic compound",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "organic_cyclic_compound",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_substance_categorized_by_disposition_inthefuture",
+      "conceptId": "766739005",
+      "preferred_term": "Substance categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "substance_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_chemical_inthefuture",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chemical",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_mineralocorticoid_inthefuture",
+      "conceptId": "419478000",
+      "preferred_term": "Mineralocorticoid",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "mineralocorticoid",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_polycyclic_compound_inthefuture",
+      "conceptId": "417174002",
+      "preferred_term": "Polycyclic compound",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "polycyclic_compound",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_drug_or_medicament_inthefuture",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "drug_or_medicament",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_chemical_categorized_by_structure_inthefuture",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "chemical_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_substance_categorized_by_structure_inthefuture",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "substance_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_corticosteroid_and_or_corticosteroid_derivative_inthefuture",
+      "conceptId": "304275008",
+      "preferred_term": "Corticosteroid and/or corticosteroid derivative",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "corticosteroid_and_or_corticosteroid_derivative",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_steroid_inthefuture",
+      "conceptId": "116566001",
+      "preferred_term": "Steroid",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "steroid",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_steroid_hormone_inthefuture",
+      "conceptId": "112113009",
+      "preferred_term": "Steroid hormone",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "steroid_hormone",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_hormone_inthefuture",
+      "conceptId": "87568004",
+      "preferred_term": "Hormone",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hormone",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_adrenal_hormone_inthefuture",
+      "conceptId": "79580006",
+      "preferred_term": "Adrenal hormone",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "adrenal_hormone",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_organic_compound_inthefuture",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "organic_compound",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_adrenal_cortex_hormone_inthefuture",
+      "conceptId": "21568003",
+      "preferred_term": "Adrenal cortex hormone",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "adrenal_cortex_hormone",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_aldosterone_inthefuture",
+      "source_conceptId": "42605004",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_uses_peptide_containing_product",
+      "conceptId": "768599000",
+      "preferred_term": "Peptide-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "peptide_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_enalapril_containing_product",
+      "source_conceptId": "15222008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_angiotensin_converting_enzyme_inhibitor_containing_product",
+      "conceptId": "41549009",
+      "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "angiotensin_converting_enzyme_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_enalapril_containing_product",
+      "source_conceptId": "15222008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_enalapril_containing_product",
+      "source_conceptId": "15222008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_medicinal_product_categorized_by_structure",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_enalapril_containing_product",
+      "source_conceptId": "15222008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_carboxylic_acid_and_or_carboxylic_acid_derivative_containing_product",
+      "conceptId": "768626007",
+      "preferred_term": "Carboxylic acid and/or carboxylic acid derivative-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "carboxylic_acid_and_or_carboxylic_acid_derivative_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_candesartan_containing_product",
+      "source_conceptId": "108587008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_benzimidazole_containing_product",
+      "conceptId": "764889008",
+      "preferred_term": "Benzimidazole-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "benzimidazole_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_candesartan_containing_product",
+      "source_conceptId": "108587008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_angiotensin_ii_receptor_antagonist_containing_product",
+      "conceptId": "96308008",
+      "preferred_term": "Angiotensin II receptor antagonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_candesartan_containing_product",
+      "source_conceptId": "108587008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_uses_organic_acid_and_or_organic_acid_derivative_containing_product",
+      "conceptId": "771260001",
+      "preferred_term": "Organic acid and/or organic acid derivative-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "now",
+      "template": "trial_uses_{entity_canonical_form}",
+      "entity_canonical_form": "organic_acid_and_or_organic_acid_derivative_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_uses_candesartan_containing_product",
+      "source_conceptId": "108587008",
+      "derivation_rule": "isa",
+      "context_role": "active_intervention"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_essential_hypertension_inthefuture",
+      "conceptId": "59621000",
+      "preferred_term": "Essential hypertension",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "essential_hypertension",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_benign_essential_hypertension_inthefuture",
+      "source_conceptId": "1201005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_benign_hypertension_inthefuture",
+      "conceptId": "10725009",
+      "preferred_term": "Benign hypertension",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "benign_hypertension",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_benign_essential_hypertension_inthefuture",
+      "source_conceptId": "1201005",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_vascular_measure_inthefuture",
+      "conceptId": "252059006",
+      "preferred_term": "Vascular measure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "vascular_measure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+      "source_conceptId": "271649006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_blood_pressure_inthefuture",
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_pressure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+      "source_conceptId": "271649006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_blood_vessel_feature_inthefuture",
+      "conceptId": "364087003",
+      "preferred_term": "Blood vessel feature",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_vessel_feature",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_systolic_blood_pressure_inthefuture",
+      "source_conceptId": "271649006",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_blood_pressure_finding_inthefuture",
+      "conceptId": "392570002",
+      "preferred_term": "Blood pressure finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "blood_pressure_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_alteration_inthefuture",
+      "source_conceptId": "129899009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    },
+    {
+      "entity_variable_name": "trial_measures_change_in_vital_signs_finding_inthefuture",
+      "conceptId": "118227000",
+      "preferred_term": "Vital signs finding",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "vital_signs_finding",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_measures_change_in_blood_pressure_alteration_inthefuture",
+      "source_conceptId": "129899009",
+      "derivation_rule": "isa",
+      "context_role": "endpoint"
+    }
+  ]
+}

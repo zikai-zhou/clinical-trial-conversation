@@ -1,0 +1,869 @@
+[
+  {
+    "extracted_span": "chronic cardiovascular disease",
+    "entity_name": "chronic cardiovascular disease",
+    "offset": [180, 210],
+    "decision": "KEEP",
+    "preferred_term": "Chronic disease of cardiovascular system",
+    "synonyms": [
+      "Chronic disease of cardiovascular system",
+      "Chronic disease of cardiovascular system (disorder)",
+      "Chronic disorder of cardiovascular system"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to chronic diseases affecting the cardiovascular system, which matches the SNOMED concept in both meaning and type."
+  },
+  {
+    "extracted_span": "chronic cardiovascular disease",
+    "entity_name": "chronic cardiovascular disease",
+    "offset": [3205, 3235],
+    "decision": "KEEP",
+    "preferred_term": "Chronic disease of cardiovascular system",
+    "synonyms": [
+      "Chronic disease of cardiovascular system",
+      "Chronic disease of cardiovascular system (disorder)",
+      "Chronic disorder of cardiovascular system"
+    ],
+    "definition": null,
+    "why": "The context again refers to chronic cardiovascular diseases, and the SNOMED concept is a direct match."
+  },
+  {
+    "extracted_span": "congestive heart failure (CHF)",
+    "entity_name": "CHF",
+    "offset": [492, 522],
+    "decision": "KEEP",
+    "preferred_term": "Congestive heart failure",
+    "synonyms": [
+      "CCF - Congestive cardiac failure",
+      "CHF - Congestive heart failure",
+      "Congestive cardiac failure",
+      "Congestive heart disease",
+      "Congestive heart failure",
+      "Congestive heart failure (disorder)"
+    ],
+    "definition": "Heart failure accompanied by EDEMA, such as swelling of the legs and ankles and congestion in the lungs.",
+    "why": "The extracted span explicitly refers to congestive heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ischemic heart disease (IHD)",
+    "entity_name": "IHD",
+    "offset": [526, 554],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The extracted span refers to ischemic heart disease, which is exactly what the SNOMED concept represents."
+  },
+  {
+    "extracted_span": "morbidity",
+    "entity_name": "morbidity",
+    "offset": [646, 655],
+    "decision": "REJECT",
+    "preferred_term": "Illness",
+    "synonyms": [
+      "Illness",
+      "Illness (finding)",
+      "Sickness"
+    ],
+    "definition": "A state of ill health, bodily malfunction, or discomfort.",
+    "why": "In this context, 'morbidity' refers to the rate or incidence of disease, not to the general concept of 'illness'. The SNOMED concept does not capture the epidemiological aspect implied here."
+  },
+  {
+    "extracted_span": "mortality",
+    "entity_name": "mortality",
+    "offset": [660, 669],
+    "decision": "KEEP",
+    "preferred_term": "Mortality rate",
+    "synonyms": [
+      "Death rate",
+      "Mortality rate",
+      "Mortality rate (observable entity)"
+    ],
+    "definition": "All deaths reported in a given population.",
+    "why": "The context refers to mortality as an outcome measure, which matches the SNOMED concept of 'mortality rate'."
+  },
+  {
+    "extracted_span": "quality of care",
+    "entity_name": "quality of care",
+    "offset": [700, 715],
+    "decision": "REJECT",
+    "preferred_term": "Quality of care procedure",
+    "synonyms": [
+      "Medical evaluation, quality of care",
+      "Quality of care procedure",
+      "Quality of care procedure (procedure)"
+    ],
+    "definition": "A procedure that assesses the quality of health care service delivery",
+    "why": "The extracted span refers to the general concept of quality of care, not to a procedure for assessing it. The SNOMED concept is a procedure, which does not match the intended meaning here."
+  },
+  {
+    "extracted_span": "Practice audits",
+    "entity_name": "practice audits",
+    "offset": [744, 759],
+    "decision": "KEEP",
+    "preferred_term": "Medical audit procedure",
+    "synonyms": [
+      "Medical audit procedure",
+      "Medical audit procedure (procedure)"
+    ],
+    "definition": "A detailed review and evaluation of selected clinical records by qualified professional personnel for evaluating quality of medical care.",
+    "why": "The extracted span refers to audits of clinical practice, which matches the SNOMED concept of medical audit procedure."
+  },
+  {
+    "extracted_span": "ACE inhibitors",
+    "entity_name": "ACE inhibitors",
+    "offset": [834, 848],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+    "synonyms": [
+      "ACE inhibitor",
+      "ACE inhibitor product",
+      "Angiotensin-converting enzyme inhibitor",
+      "Angiotensin-converting enzyme inhibitor agent",
+      "Angiotensin-converting enzyme inhibitor agent (product)",
+      "Angiotensin-converting enzyme inhibitor agent (substance)",
+      "Angiotensin-converting enzyme inhibitor product",
+      "Angiotensin-converting enzyme inhibitor-containing product",
+      "Product containing angiotensin-converting enzyme inhibitor",
+      "Product containing angiotensin-converting enzyme inhibitor (product)"
+    ],
+    "definition": "A class of drugs whose main indications are the treatment of hypertension and heart failure. They exert their hemodynamic effect mainly by inhibiting the renin-angiotensin system. They also modulate sympathetic nervous system activity and increase prostaglandin synthesis. They cause mainly vasodilation and mild natriuresis without affecting heart rate and contractility.",
+    "why": "The extracted span refers to ACE inhibitors as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ACE inhibitors",
+    "entity_name": "ACE inhibitors",
+    "offset": [1600, 1614],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+    "synonyms": [
+      "ACE inhibitor",
+      "ACE inhibitor product",
+      "Angiotensin-converting enzyme inhibitor",
+      "Angiotensin-converting enzyme inhibitor agent",
+      "Angiotensin-converting enzyme inhibitor agent (product)",
+      "Angiotensin-converting enzyme inhibitor agent (substance)",
+      "Angiotensin-converting enzyme inhibitor product",
+      "Angiotensin-converting enzyme inhibitor-containing product",
+      "Product containing angiotensin-converting enzyme inhibitor",
+      "Product containing angiotensin-converting enzyme inhibitor (product)"
+    ],
+    "definition": "A class of drugs whose main indications are the treatment of hypertension and heart failure. They exert their hemodynamic effect mainly by inhibiting the renin-angiotensin system. They also modulate sympathetic nervous system activity and increase prostaglandin synthesis. They cause mainly vasodilation and mild natriuresis without affecting heart rate and contractility.",
+    "why": "The context refers to ACE inhibitors as a medication class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ACE inhibitors",
+    "entity_name": "ACE inhibitors",
+    "offset": [1818, 1832],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+    "synonyms": [
+      "ACE inhibitor",
+      "ACE inhibitor product",
+      "Angiotensin-converting enzyme inhibitor",
+      "Angiotensin-converting enzyme inhibitor agent",
+      "Angiotensin-converting enzyme inhibitor agent (product)",
+      "Angiotensin-converting enzyme inhibitor agent (substance)",
+      "Angiotensin-converting enzyme inhibitor product",
+      "Angiotensin-converting enzyme inhibitor-containing product",
+      "Product containing angiotensin-converting enzyme inhibitor",
+      "Product containing angiotensin-converting enzyme inhibitor (product)"
+    ],
+    "definition": "A class of drugs whose main indications are the treatment of hypertension and heart failure. They exert their hemodynamic effect mainly by inhibiting the renin-angiotensin system. They also modulate sympathetic nervous system activity and increase prostaglandin synthesis. They cause mainly vasodilation and mild natriuresis without affecting heart rate and contractility.",
+    "why": "The extracted span refers to ACE inhibitors as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ACE inhibitors",
+    "entity_name": "ACE inhibitors",
+    "offset": [2028, 2042],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+    "synonyms": [
+      "ACE inhibitor",
+      "ACE inhibitor product",
+      "Angiotensin-converting enzyme inhibitor",
+      "Angiotensin-converting enzyme inhibitor agent",
+      "Angiotensin-converting enzyme inhibitor agent (product)",
+      "Angiotensin-converting enzyme inhibitor agent (substance)",
+      "Angiotensin-converting enzyme inhibitor product",
+      "Angiotensin-converting enzyme inhibitor-containing product",
+      "Product containing angiotensin-converting enzyme inhibitor",
+      "Product containing angiotensin-converting enzyme inhibitor (product)"
+    ],
+    "definition": "A class of drugs whose main indications are the treatment of hypertension and heart failure. They exert their hemodynamic effect mainly by inhibiting the renin-angiotensin system. They also modulate sympathetic nervous system activity and increase prostaglandin synthesis. They cause mainly vasodilation and mild natriuresis without affecting heart rate and contractility.",
+    "why": "The extracted span refers to ACE inhibitors as a medication class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "ACE inhibitors",
+    "entity_name": "ACE inhibitors",
+    "offset": [3475, 3489],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin-converting enzyme inhibitor-containing product",
+    "synonyms": [
+      "ACE inhibitor",
+      "ACE inhibitor product",
+      "Angiotensin-converting enzyme inhibitor",
+      "Angiotensin-converting enzyme inhibitor agent",
+      "Angiotensin-converting enzyme inhibitor agent (product)",
+      "Angiotensin-converting enzyme inhibitor agent (substance)",
+      "Angiotensin-converting enzyme inhibitor product",
+      "Angiotensin-converting enzyme inhibitor-containing product",
+      "Product containing angiotensin-converting enzyme inhibitor",
+      "Product containing angiotensin-converting enzyme inhibitor (product)"
+    ],
+    "definition": "A class of drugs whose main indications are the treatment of hypertension and heart failure. They exert their hemodynamic effect mainly by inhibiting the renin-angiotensin system. They also modulate sympathetic nervous system activity and increase prostaglandin synthesis. They cause mainly vasodilation and mild natriuresis without affecting heart rate and contractility.",
+    "why": "The extracted span refers to ACE inhibitors as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "statins",
+    "entity_name": "statins",
+    "offset": [973, 980],
+    "decision": "KEEP",
+    "preferred_term": "HMG-CoA reductase inhibitor-containing product",
+    "synonyms": [
+      "3-hydroxy-3-methylglutaryl coenzyme A reductase inhibitor",
+      "3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor product",
+      "HMG COA reductase inhibitor",
+      "HMG-CoA reductase inhibitor",
+      "HMG-CoA reductase inhibitor (product)",
+      "HMG-CoA reductase inhibitor (substance)",
+      "HMG-CoA reductase inhibitor product",
+      "HMG-CoA reductase inhibitor-containing product",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Statin-containing product",
+      "Statins"
+    ],
+    "definition": "Compounds that inhibit HYDROXYMETHYLGLUTARYL COA REDUCTASES. They have been shown to directly lower CHOLESTEROL synthesis.",
+    "why": "The extracted span refers to statins as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "statins",
+    "entity_name": "statins",
+    "offset": [1618, 1625],
+    "decision": "KEEP",
+    "preferred_term": "HMG-CoA reductase inhibitor-containing product",
+    "synonyms": [
+      "3-hydroxy-3-methylglutaryl coenzyme A reductase inhibitor",
+      "3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor product",
+      "HMG COA reductase inhibitor",
+      "HMG-CoA reductase inhibitor",
+      "HMG-CoA reductase inhibitor (product)",
+      "HMG-CoA reductase inhibitor (substance)",
+      "HMG-CoA reductase inhibitor product",
+      "HMG-CoA reductase inhibitor-containing product",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Statin-containing product",
+      "Statins"
+    ],
+    "definition": "Compounds that inhibit HYDROXYMETHYLGLUTARYL COA REDUCTASES. They have been shown to directly lower CHOLESTEROL synthesis.",
+    "why": "The extracted span refers to statins as a medication class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "statins",
+    "entity_name": "statins",
+    "offset": [1842, 1849],
+    "decision": "KEEP",
+    "preferred_term": "HMG-CoA reductase inhibitor-containing product",
+    "synonyms": [
+      "3-hydroxy-3-methylglutaryl coenzyme A reductase inhibitor",
+      "3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor product",
+      "HMG COA reductase inhibitor",
+      "HMG-CoA reductase inhibitor",
+      "HMG-CoA reductase inhibitor (product)",
+      "HMG-CoA reductase inhibitor (substance)",
+      "HMG-CoA reductase inhibitor product",
+      "HMG-CoA reductase inhibitor-containing product",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Statin-containing product",
+      "Statins"
+    ],
+    "definition": "Compounds that inhibit HYDROXYMETHYLGLUTARYL COA REDUCTASES. They have been shown to directly lower CHOLESTEROL synthesis.",
+    "why": "The extracted span refers to statins as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "statins",
+    "entity_name": "statins",
+    "offset": [2083, 2090],
+    "decision": "KEEP",
+    "preferred_term": "HMG-CoA reductase inhibitor-containing product",
+    "synonyms": [
+      "3-hydroxy-3-methylglutaryl coenzyme A reductase inhibitor",
+      "3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor product",
+      "HMG COA reductase inhibitor",
+      "HMG-CoA reductase inhibitor",
+      "HMG-CoA reductase inhibitor (product)",
+      "HMG-CoA reductase inhibitor (substance)",
+      "HMG-CoA reductase inhibitor product",
+      "HMG-CoA reductase inhibitor-containing product",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Statin-containing product",
+      "Statins"
+    ],
+    "definition": "Compounds that inhibit HYDROXYMETHYLGLUTARYL COA REDUCTASES. They have been shown to directly lower CHOLESTEROL synthesis.",
+    "why": "The extracted span refers to statins as a medication class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "statins",
+    "entity_name": "statins",
+    "offset": [3527, 3534],
+    "decision": "KEEP",
+    "preferred_term": "HMG-CoA reductase inhibitor-containing product",
+    "synonyms": [
+      "3-hydroxy-3-methylglutaryl coenzyme A reductase inhibitor",
+      "3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor product",
+      "HMG COA reductase inhibitor",
+      "HMG-CoA reductase inhibitor",
+      "HMG-CoA reductase inhibitor (product)",
+      "HMG-CoA reductase inhibitor (substance)",
+      "HMG-CoA reductase inhibitor product",
+      "HMG-CoA reductase inhibitor-containing product",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor",
+      "Hydroxymethylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor",
+      "Product containing 3-hydroxy-3-methylglutaryl-coenzyme A reductase inhibitor (product)",
+      "Statin-containing product",
+      "Statins"
+    ],
+    "definition": "Compounds that inhibit HYDROXYMETHYLGLUTARYL COA REDUCTASES. They have been shown to directly lower CHOLESTEROL synthesis.",
+    "why": "The extracted span refers to statins as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "cholesterol",
+    "entity_name": "cholesterol",
+    "offset": [1019, 1030],
+    "decision": "REJECT",
+    "preferred_term": "Cholesterol level - finding",
+    "synonyms": [
+      "Cholesterol level",
+      "Cholesterol level - finding",
+      "Finding of cholesterol level",
+      "Finding of cholesterol level (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to cholesterol as a substance, not to a measured level or finding. The SNOMED concept is about the finding of cholesterol level, which does not match the intended meaning here."
+  },
+  {
+    "extracted_span": "prescribing practices",
+    "entity_name": "prescribing practices",
+    "offset": [1301, 1322],
+    "decision": "REJECT",
+    "preferred_term": "Prescription of drug",
+    "synonyms": [
+      "Medication prescribing",
+      "Medication prescription",
+      "Medication prescription treatments and procedures",
+      "Prescription of drug",
+      "Prescription of drug (procedure)"
+    ],
+    "definition": "Prescribing medication for health promotion",
+    "why": "The extracted span refers to the general practices or habits of prescribing, not to the act of prescribing a drug. The SNOMED concept is a procedure, which does not match the broader meaning here."
+  },
+  {
+    "extracted_span": "randomized controlled trial",
+    "entity_name": "randomized controlled trial",
+    "offset": [1394, 1421],
+    "decision": "KEEP",
+    "preferred_term": "Randomized clinical trial",
+    "synonyms": [
+      "Randomised clinical trial",
+      "Randomized clinical trial",
+      "Randomized clinical trial (procedure)"
+    ],
+    "definition": "Assignment of subjects by chance to groups that receive different treatments.",
+    "why": "The extracted span refers to a randomized controlled trial, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "prescription of proven efficacious therapies",
+    "entity_name": "prescription of proven efficacious therapies",
+    "offset": [1764, 1808],
+    "decision": "KEEP",
+    "preferred_term": "Prescription of therapeutic regimen",
+    "synonyms": [
+      "Prescription of therapeutic regimen",
+      "Prescription of therapeutic regimen (procedure)",
+      "Prescription of treatment plan"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the act of prescribing effective therapies, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [519, 521],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' is an abbreviation for heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [807, 809],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [1575, 1577],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [1814, 1816],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [1954, 1956],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [2077, 2079],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "HF",
+    "entity_name": "HF",
+    "offset": [2464, 2466],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span 'HF' refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "angiotensin receptor blockers",
+    "entity_name": "angiotensin receptor blockers",
+    "offset": [2043, 2072],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin II receptor antagonist-containing product",
+    "synonyms": [
+      "Angiotensin II receptor antagonist",
+      "Angiotensin II receptor antagonist (product)",
+      "Angiotensin II receptor antagonist (substance)",
+      "Angiotensin II receptor antagonist product",
+      "Angiotensin II receptor antagonist-containing product",
+      "Product containing angiotensin II receptor antagonist",
+      "Product containing angiotensin II receptor antagonist (product)"
+    ],
+    "definition": "A class of agents that act by selectively inhibiting angiotensin II receptor activation in the renin-angiotensin-aldosterone system. Angiotensin II receptor antagonists bind to and block the activation of angiotensin II type 1 (AT1) receptors, thereby reducing production and secretion of aldosterone, amongst other actions. The combined effects result in reduction of blood pressure. Although this class of agents is also used in diabetic nephropathy (kidney damage due to diabetes) and congestive heart failure, it is primarily used for the treatment of hypertension in cases where the patient is intolerant of ACE inhibitor therapy.",
+    "why": "The extracted span refers to angiotensin receptor blockers as a drug class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "angiotensin receptor blockers",
+    "entity_name": "angiotensin receptor blockers",
+    "offset": [3493, 3522],
+    "decision": "KEEP",
+    "preferred_term": "Angiotensin II receptor antagonist-containing product",
+    "synonyms": [
+      "Angiotensin II receptor antagonist",
+      "Angiotensin II receptor antagonist (product)",
+      "Angiotensin II receptor antagonist (substance)",
+      "Angiotensin II receptor antagonist product",
+      "Angiotensin II receptor antagonist-containing product",
+      "Product containing angiotensin II receptor antagonist",
+      "Product containing angiotensin II receptor antagonist (product)"
+    ],
+    "definition": "A class of agents that act by selectively inhibiting angiotensin II receptor activation in the renin-angiotensin-aldosterone system. Angiotensin II receptor antagonists bind to and block the activation of angiotensin II type 1 (AT1) receptors, thereby reducing production and secretion of aldosterone, amongst other actions. The combined effects result in reduction of blood pressure. Although this class of agents is also used in diabetic nephropathy (kidney damage due to diabetes) and congestive heart failure, it is primarily used for the treatment of hypertension in cases where the patient is intolerant of ACE inhibitor therapy.",
+    "why": "The extracted span refers to angiotensin receptor blockers as a medication class, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "informed consent",
+    "entity_name": "informed consent",
+    "offset": [2240, 2256],
+    "decision": "KEEP",
+    "preferred_term": "Informed consent for procedure",
+    "synonyms": [
+      "Informed consent for procedure",
+      "Informed consent for procedure (procedure)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to informed consent, which matches the SNOMED concept for informed consent for procedure."
+  },
+  {
+    "extracted_span": "dispensing records",
+    "entity_name": "dispensing records",
+    "offset": [2313, 2331],
+    "decision": "REJECT",
+    "preferred_term": "Dispensing medication",
+    "synonyms": [
+      "Dispensing medication",
+      "Dispensing medication (procedure)",
+      "Medication care",
+      "Medication coordination/ordering treatments and procedures"
+    ],
+    "definition": "The dispensing of a drug to be self-administered by a patient or to be administered by a healthcare provider.",
+    "why": "The extracted span refers to records of dispensing, not the act of dispensing medication. The SNOMED concept is a procedure, which does not match the intended meaning."
+  },
+  {
+    "extracted_span": "allergy",
+    "entity_name": "allergy",
+    "offset": [2335, 2342],
+    "decision": "KEEP",
+    "preferred_term": "Allergic disposition",
+    "synonyms": [
+      "Allergic disposition",
+      "Allergic disposition (disorder)",
+      "Allergic disposition (finding)",
+      "Allergy"
+    ],
+    "definition": "The disposition to develop an allergic reaction.",
+    "why": "The extracted span refers to allergy, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "intolerance",
+    "entity_name": "intolerance",
+    "offset": [2346, 2357],
+    "decision": "KEEP",
+    "preferred_term": "Intolerance",
+    "synonyms": [
+      "Intolerance",
+      "Intolerance (function)",
+      "Intolerance, function",
+      "Intolerance, function (observable entity)"
+    ],
+    "definition": "extreme sensitivity or allergy to a drug, food, or other stuffs",
+    "why": "The extracted span refers to intolerance, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "long-term care facilities",
+    "entity_name": "long-term care facilities",
+    "offset": [2395, 2420],
+    "decision": "REJECT",
+    "preferred_term": "Long term custodial care facility patient",
+    "synonyms": [
+      "Long term custodial care facility patient",
+      "Long term custodial care facility patient (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to the facilities themselves, not to the patients residing in them. The SNOMED concept is about the patient, not the facility."
+  },
+  {
+    "extracted_span": "diagnosis",
+    "entity_name": "diagnosis",
+    "offset": [2444, 2453],
+    "decision": "KEEP",
+    "preferred_term": "Diagnosis",
+    "synonyms": [
+      "Diagnosis",
+      "Diagnosis (observable entity)"
+    ],
+    "definition": "The determination of the nature of a disease or condition, or the distinguishing of one disease or condition from another. Assessment may be made through physical examination, laboratory tests, or the likes. Computerized programs may be used to enhance the decision-making process.",
+    "why": "The extracted span refers to diagnosis, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Coronary Disease",
+    "entity_name": "Coronary Disease",
+    "offset": [2566, 2582],
+    "decision": "KEEP",
+    "preferred_term": "Disorder of coronary artery",
+    "synonyms": [
+      "Disorder of coronary artery",
+      "Disorder of coronary artery (disorder)"
+    ],
+    "definition": "Pathological processes of CORONARY ARTERIES that may derive from a congenital abnormality, atherosclerotic, or non-atherosclerotic cause.",
+    "why": "The extracted span refers to coronary disease, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Ischemic Heart Disease",
+    "entity_name": "Ischemic Heart Disease",
+    "offset": [526, 548],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The extracted span refers to ischemic heart disease, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Ischemic Heart Disease",
+    "entity_name": "Ischemic Heart Disease",
+    "offset": [2586, 2608],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The extracted span refers to ischemic heart disease, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Heart Failure",
+    "entity_name": "Heart Failure",
+    "offset": [503, 516],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Heart Failure",
+    "entity_name": "Heart Failure",
+    "offset": [2612, 2625],
+    "decision": "KEEP",
+    "preferred_term": "Heart failure",
+    "synonyms": [
+      "Cardiac failure",
+      "Cardiac insufficiency",
+      "HF - Heart failure",
+      "Heart failure",
+      "Heart failure (disorder)",
+      "Myocardial failure",
+      "Weak heart"
+    ],
+    "definition": "A heterogeneous condition in which the heart is unable to pump out sufficient blood to meet the metabolic need of the body. Heart failure can be caused by structural defects, functional abnormalities (VENTRICULAR DYSFUNCTION), or a sudden overload beyond its capacity. Chronic heart failure is more common than acute heart failure which results from sudden insult to cardiac function, such as MYOCARDIAL INFARCTION.",
+    "why": "The extracted span refers to heart failure, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "Patient adherence",
+    "entity_name": "Patient adherence",
+    "offset": [3556, 3573],
+    "decision": "KEEP",
+    "preferred_term": "Medication compliance",
+    "synonyms": [
+      "Medication adherence",
+      "Medication compliance",
+      "Medication compliance (observable entity)",
+      "Medication concordance"
+    ],
+    "definition": "Voluntary cooperation of the patient in taking drugs or medicine as prescribed. This includes timing, dosage, and frequency.",
+    "why": "The extracted span refers to patient adherence to medication, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "condition",
+    "entity_name": "condition",
+    "offset": [473, 482],
+    "decision": "KEEP",
+    "preferred_term": "Disease condition finding",
+    "synonyms": [
+      "Disease condition finding",
+      "Disease condition finding (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a disease condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "condition",
+    "entity_name": "condition",
+    "offset": [566, 575],
+    "decision": "KEEP",
+    "preferred_term": "Disease condition finding",
+    "synonyms": [
+      "Disease condition finding",
+      "Disease condition finding (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a disease condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "condition",
+    "entity_name": "condition",
+    "offset": [2551, 2560],
+    "decision": "KEEP",
+    "preferred_term": "Disease condition finding",
+    "synonyms": [
+      "Disease condition finding",
+      "Disease condition finding (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a disease condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "condition",
+    "entity_name": "condition",
+    "offset": [3317, 3326],
+    "decision": "KEEP",
+    "preferred_term": "Disease condition finding",
+    "synonyms": [
+      "Disease condition finding",
+      "Disease condition finding (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a disease condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "condition",
+    "entity_name": "condition",
+    "offset": [3620, 3629],
+    "decision": "KEEP",
+    "preferred_term": "Disease condition finding",
+    "synonyms": [
+      "Disease condition finding",
+      "Disease condition finding (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to a disease condition, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "age",
+    "entity_name": "age",
+    "offset": [1200, 1203],
+    "decision": "KEEP",
+    "preferred_term": "Current chronological age",
+    "synonyms": [
+      "Age",
+      "Current chronological age",
+      "Current chronological age (observable entity)"
+    ],
+    "definition": "How long something has existed; elapsed time since birth.",
+    "why": "The extracted span refers to age, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "age",
+    "entity_name": "age",
+    "offset": [3425, 3428],
+    "decision": "KEEP",
+    "preferred_term": "Current chronological age",
+    "synonyms": [
+      "Age",
+      "Current chronological age",
+      "Current chronological age (observable entity)"
+    ],
+    "definition": "How long something has existed; elapsed time since birth.",
+    "why": "The extracted span refers to age, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "age",
+    "entity_name": "age",
+    "offset": [3631, 3634],
+    "decision": "KEEP",
+    "preferred_term": "Current chronological age",
+    "synonyms": [
+      "Age",
+      "Current chronological age",
+      "Current chronological age (observable entity)"
+    ],
+    "definition": "How long something has existed; elapsed time since birth.",
+    "why": "The extracted span refers to age, which matches the SNOMED concept."
+  },
+  {
+    "extracted_span": "sex",
+    "entity_name": "sex",
+    "offset": [3640, 3643],
+    "decision": "KEEP",
+    "preferred_term": "Patient sex",
+    "synonyms": [
+      "Patient sex",
+      "Patient sex (observable entity)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to sex as a patient characteristic, which matches the SNOMED concept."
+  }
+]

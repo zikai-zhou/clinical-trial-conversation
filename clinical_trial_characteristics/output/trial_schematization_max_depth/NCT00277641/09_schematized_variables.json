@@ -1,0 +1,173 @@
+{
+  "trial_id": "NCT00277641",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_binge_eating_disorder_inthefuture": {
+        "conceptId": "439960005",
+        "preferred_term": "Binge eating disorder",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "binge_eating_disorder"
+      },
+      "trial_helps_treat_eating_disorder_inthefuture": {
+        "conceptId": "72366004",
+        "preferred_term": "Eating disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_binge_eating_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "eating_disorder"
+      },
+      "trial_helps_treat_behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors_inthefuture": {
+        "conceptId": "231520001",
+        "preferred_term": "Behavioral syndrome associated with physiological disturbance and physical factors",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_binge_eating_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors"
+      },
+      "trial_helps_treat_mental_disorder_inthefuture": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_binge_eating_disorder_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mental_disorder"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_binge_eating_disorder_inthefuture17weeks": {
+        "conceptId": "439960005",
+        "preferred_term": "Binge eating disorder",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture17weeks",
+        "entity_canonical_form": "binge_eating_disorder"
+      },
+      "trial_measures_incidence_of_eating_disorder_inthefuture17weeks": {
+        "conceptId": "72366004",
+        "preferred_term": "Eating disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_binge_eating_disorder_inthefuture17weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture17weeks",
+        "entity_canonical_form": "eating_disorder"
+      },
+      "trial_measures_incidence_of_behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors_inthefuture17weeks": {
+        "conceptId": "231520001",
+        "preferred_term": "Behavioral syndrome associated with physiological disturbance and physical factors",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_binge_eating_disorder_inthefuture17weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture17weeks",
+        "entity_canonical_form": "behavioral_syndrome_associated_with_physiological_disturbance_and_physical_factors"
+      },
+      "trial_measures_incidence_of_mental_disorder_inthefuture17weeks": {
+        "conceptId": "74732009",
+        "preferred_term": "Mental disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_binge_eating_disorder_inthefuture17weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture17weeks",
+        "entity_canonical_form": "mental_disorder"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_lamotrigine_containing_product": {
+        "conceptId": "96195007",
+        "preferred_term": "Lamotrigine-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "lamotrigine_containing_product"
+      },
+      "trial_uses_sodium_channel_blocker_containing_product": {
+        "conceptId": "782817006",
+        "preferred_term": "Sodium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lamotrigine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "sodium_channel_blocker_containing_product"
+      },
+      "trial_uses_triazine_derivative_containing_product": {
+        "conceptId": "771345002",
+        "preferred_term": "Triazine derivative-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lamotrigine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "triazine_derivative_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lamotrigine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lamotrigine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_lamotrigine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "active_intervention": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

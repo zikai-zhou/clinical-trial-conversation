@@ -1,0 +1,104 @@
+{
+  "trial_id": "NCT02068885",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_understand_energy_expenditure_inthefuture": {
+        "conceptId": "251833007",
+        "preferred_term": "Energy expenditure",
+        "is_original": true,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_expenditure"
+      },
+      "trial_helps_understand_energy_observable_inthefuture": {
+        "conceptId": "406202006",
+        "preferred_term": "Energy observable",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_energy_expenditure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_observable"
+      },
+      "trial_helps_understand_energy_stamina_inthefuture": {
+        "conceptId": "359755007",
+        "preferred_term": "Energy / stamina",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_energy_expenditure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "energy_stamina"
+      },
+      "trial_helps_understand_metabolic_observable_inthefuture": {
+        "conceptId": "364392006",
+        "preferred_term": "Metabolic observable",
+        "is_original": false,
+        "template": "trial_helps_understand_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_understand_energy_expenditure_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_observable"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_energy_expenditure_inthefuture20weeks": {
+        "conceptId": "251833007",
+        "preferred_term": "Energy expenditure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "energy_expenditure"
+      },
+      "trial_measures_change_in_energy_observable_inthefuture20weeks": {
+        "conceptId": "406202006",
+        "preferred_term": "Energy observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_energy_expenditure_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "energy_observable"
+      },
+      "trial_measures_change_in_energy_stamina_inthefuture20weeks": {
+        "conceptId": "359755007",
+        "preferred_term": "Energy / stamina",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_energy_expenditure_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "energy_stamina"
+      },
+      "trial_measures_change_in_metabolic_observable_inthefuture20weeks": {
+        "conceptId": "364392006",
+        "preferred_term": "Metabolic observable",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_energy_expenditure_inthefuture20weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture20weeks",
+        "entity_canonical_form": "metabolic_observable"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    },
+    "endpoint": {
+      "total_variables": 4,
+      "original_variables": 1,
+      "entailed_variables": 3
+    }
+  }
+}

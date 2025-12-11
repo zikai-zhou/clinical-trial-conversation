@@ -1,0 +1,848 @@
+{
+  "trial_id": "NCT00881985",
+  "original_variables": [
+    "trial_helps_monitor_apnea_hypopnea_index_inthefuture",
+    "trial_helps_monitor_glomerular_filtration_rate_inthefuture",
+    "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+    "trial_helps_monitor_patients_condition_unstable_inthefuture",
+    "trial_helps_treat_cerebrovascular_accident_inthefuture",
+    "trial_helps_treat_hypertensive_disorder_inthefuture",
+    "trial_helps_treat_hypotensive_agent_inthefuture",
+    "trial_helps_treat_non_steroidal_anti_inflammatory_agent_inthefuture",
+    "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+    "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+    "trial_helps_treat_secondary_hypertension_inthefuture",
+    "trial_helps_treat_steroid_inthefuture",
+    "trial_measures_change_in_arterial_blood_pressure_inthefuture8weeks",
+    "trial_measures_change_in_diastolic_blood_pressure_inthefuture8weeks",
+    "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+    "trial_uses_continuous_positive_airway_pressure_ventilation_treatment"
+  ],
+  "entailed_variables": [
+    {
+      "variable_name": "trial_uses_continuous_mandatory_ventilation",
+      "base_name": "trial_uses_continuous_mandatory_ventilation",
+      "conceptId": "1222606000",
+      "preferred_term": "Continuous mandatory ventilation",
+      "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_respiratory_tract_procedure",
+      "base_name": "trial_uses_respiratory_tract_procedure",
+      "conceptId": "387662008",
+      "preferred_term": "Respiratory tract procedure",
+      "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_by_site",
+      "base_name": "trial_uses_procedure_by_site",
+      "conceptId": "362958002",
+      "preferred_term": "Procedure by site",
+      "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_regimes_and_therapies",
+      "base_name": "trial_uses_regimes_and_therapies",
+      "conceptId": "243120004",
+      "preferred_term": "Regimes and therapies",
+      "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_respiratory_system",
+      "base_name": "trial_uses_procedure_on_respiratory_system",
+      "conceptId": "118669005",
+      "preferred_term": "Procedure on respiratory system",
+      "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_uses_procedure_on_body_system",
+      "base_name": "trial_uses_procedure_on_body_system",
+      "conceptId": "118664000",
+      "preferred_term": "Procedure on body system",
+      "source_variable": "trial_uses_continuous_positive_airway_pressure_ventilation_treatment",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "now"
+    },
+    {
+      "variable_name": "trial_helps_treat_respiratory_obstruction_inthefuture",
+      "base_name": "trial_helps_treat_respiratory_obstruction",
+      "conceptId": "79688008",
+      "preferred_term": "Respiratory obstruction",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_sleep_apnea_inthefuture",
+      "base_name": "trial_helps_treat_sleep_apnea",
+      "conceptId": "73430006",
+      "preferred_term": "Sleep apnea",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_body_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_body_system",
+      "conceptId": "362965005",
+      "preferred_term": "Disorder of body system",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_breathing_related_sleep_disorder_inthefuture",
+      "base_name": "trial_helps_treat_breathing_related_sleep_disorder",
+      "conceptId": "111489007",
+      "preferred_term": "Breathing-related sleep disorder",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disease_inthefuture",
+      "base_name": "trial_helps_treat_disease",
+      "conceptId": "64572001",
+      "preferred_term": "Disease",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_respiratory_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_respiratory_system",
+      "conceptId": "50043002",
+      "preferred_term": "Disorder of respiratory system",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_sleep_disorder_inthefuture",
+      "base_name": "trial_helps_treat_sleep_disorder",
+      "conceptId": "39898005",
+      "preferred_term": "Sleep disorder",
+      "source_variable": "trial_helps_treat_obstructive_sleep_apnea_syndrome_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_cardiovascular_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_cardiovascular_system",
+      "conceptId": "49601007",
+      "preferred_term": "Disorder of cardiovascular system",
+      "source_variable": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_agent_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_agent",
+      "conceptId": "373247007",
+      "preferred_term": "Cardiovascular agent",
+      "source_variable": "trial_helps_treat_hypotensive_agent_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_drug_or_medicament_inthefuture",
+      "base_name": "trial_helps_treat_drug_or_medicament",
+      "conceptId": "410942007",
+      "preferred_term": "Drug or medicament",
+      "source_variable": "trial_helps_treat_hypotensive_agent_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_respiratory_observable_inthefuture",
+      "base_name": "trial_helps_monitor_respiratory_observable",
+      "conceptId": "364048003",
+      "preferred_term": "Respiratory observable",
+      "source_variable": "trial_helps_monitor_apnea_hypopnea_index_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_clinical_history_examination_observable_inthefuture",
+      "base_name": "trial_helps_monitor_clinical_history_examination_observable",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_helps_monitor_apnea_hypopnea_index_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_kidney_filtration_status_inthefuture",
+      "base_name": "trial_helps_monitor_kidney_filtration_status",
+      "conceptId": "405004009",
+      "preferred_term": "Kidney filtration status",
+      "source_variable": "trial_helps_monitor_glomerular_filtration_rate_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_measure_of_kidney_inthefuture",
+      "base_name": "trial_helps_monitor_measure_of_kidney",
+      "conceptId": "364183002",
+      "preferred_term": "Measure of kidney",
+      "source_variable": "trial_helps_monitor_glomerular_filtration_rate_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_kidney_feature_inthefuture",
+      "base_name": "trial_helps_monitor_kidney_feature",
+      "conceptId": "364180004",
+      "preferred_term": "Kidney feature",
+      "source_variable": "trial_helps_monitor_glomerular_filtration_rate_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_urinary_tract_observable_inthefuture",
+      "base_name": "trial_helps_monitor_urinary_tract_observable",
+      "conceptId": "364179002",
+      "preferred_term": "Urinary tract observable",
+      "source_variable": "trial_helps_monitor_glomerular_filtration_rate_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_urogenital_observable_inthefuture",
+      "base_name": "trial_helps_monitor_urogenital_observable",
+      "conceptId": "364178005",
+      "preferred_term": "Urogenital observable",
+      "source_variable": "trial_helps_monitor_glomerular_filtration_rate_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "base_name": "trial_helps_treat_hypertensive_disorder",
+      "conceptId": "38341003",
+      "preferred_term": "Hypertensive disorder",
+      "source_variable": "trial_helps_treat_secondary_hypertension_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_non_opioid_analgesic_inthefuture",
+      "base_name": "trial_helps_treat_non_opioid_analgesic",
+      "conceptId": "373216001",
+      "preferred_term": "Non-opioid analgesic",
+      "source_variable": "trial_helps_treat_non_steroidal_anti_inflammatory_agent_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_analgesic_inthefuture",
+      "base_name": "trial_helps_treat_analgesic",
+      "conceptId": "373265006",
+      "preferred_term": "Analgesic",
+      "source_variable": "trial_helps_treat_non_steroidal_anti_inflammatory_agent_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_polycyclic_compound_inthefuture",
+      "base_name": "trial_helps_treat_polycyclic_compound",
+      "conceptId": "417174002",
+      "preferred_term": "Polycyclic compound",
+      "source_variable": "trial_helps_treat_steroid_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_organic_cyclic_compound_inthefuture",
+      "base_name": "trial_helps_treat_organic_cyclic_compound",
+      "conceptId": "767844004",
+      "preferred_term": "Organic cyclic compound",
+      "source_variable": "trial_helps_treat_steroid_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chemical_inthefuture",
+      "base_name": "trial_helps_treat_chemical",
+      "conceptId": "441900009",
+      "preferred_term": "Chemical",
+      "source_variable": "trial_helps_treat_steroid_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_chemical_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_treat_chemical_categorized_by_structure",
+      "conceptId": "312415009",
+      "preferred_term": "Chemical categorized by structure",
+      "source_variable": "trial_helps_treat_steroid_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_substance_categorized_by_structure_inthefuture",
+      "base_name": "trial_helps_treat_substance_categorized_by_structure",
+      "conceptId": "312413002",
+      "preferred_term": "Substance categorized by structure",
+      "source_variable": "trial_helps_treat_steroid_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_organic_compound_inthefuture",
+      "base_name": "trial_helps_treat_organic_compound",
+      "conceptId": "41175001",
+      "preferred_term": "Organic compound",
+      "source_variable": "trial_helps_treat_steroid_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_medication_regimen_behavior_finding_inthefuture",
+      "base_name": "trial_helps_monitor_medication_regimen_behavior_finding",
+      "conceptId": "422979000",
+      "preferred_term": "Medication regimen behavior finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_noncompliance_with_treatment_inthefuture",
+      "base_name": "trial_helps_monitor_noncompliance_with_treatment",
+      "conceptId": "7058009",
+      "preferred_term": "Noncompliance with treatment",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_related_to_compliance_with_treatment_inthefuture",
+      "base_name": "trial_helps_monitor_finding_related_to_compliance_with_treatment",
+      "conceptId": "386091000",
+      "preferred_term": "Finding related to compliance with treatment",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_mental_state_behavior_and_or_psychosocial_function_finding_inthefuture",
+      "base_name": "trial_helps_monitor_mental_state_behavior_and_or_psychosocial_function_finding",
+      "conceptId": "384821006",
+      "preferred_term": "Mental state, behavior and/or psychosocial function finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_health_related_behavior_finding_inthefuture",
+      "base_name": "trial_helps_monitor_health_related_behavior_finding",
+      "conceptId": "365949003",
+      "preferred_term": "Health-related behavior finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_related_to_ability_to_manage_medication_inthefuture",
+      "base_name": "trial_helps_monitor_finding_related_to_ability_to_manage_medication",
+      "conceptId": "365233005",
+      "preferred_term": "Finding related to ability to manage medication",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_related_to_ability_to_perform_activities_of_everyday_life_inthefuture",
+      "base_name": "trial_helps_monitor_finding_related_to_ability_to_perform_activities_of_everyday_life",
+      "conceptId": "365031000",
+      "preferred_term": "Finding related to ability to perform activities of everyday life",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_drug_therapy_finding_inthefuture",
+      "base_name": "trial_helps_monitor_drug_therapy_finding",
+      "conceptId": "309298003",
+      "preferred_term": "Drug therapy finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_relating_to_complex_and_social_behaviors_inthefuture",
+      "base_name": "trial_helps_monitor_finding_relating_to_complex_and_social_behaviors",
+      "conceptId": "284490008",
+      "preferred_term": "Finding relating to complex and social behaviors",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_non_compliant_behavior_inthefuture",
+      "base_name": "trial_helps_monitor_non_compliant_behavior",
+      "conceptId": "248043008",
+      "preferred_term": "Non-compliant behavior",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_related_to_therapeutic_regimen_management_inthefuture",
+      "base_name": "trial_helps_monitor_finding_related_to_therapeutic_regimen_management",
+      "conceptId": "129826008",
+      "preferred_term": "Finding related to therapeutic regimen management",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_instrumental_activity_of_daily_living_inthefuture",
+      "base_name": "trial_helps_monitor_instrumental_activity_of_daily_living",
+      "conceptId": "129063003",
+      "preferred_term": "Instrumental activity of daily living",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_procedure_related_finding_inthefuture",
+      "base_name": "trial_helps_monitor_procedure_related_finding",
+      "conceptId": "127325009",
+      "preferred_term": "Procedure related finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_finding_of_activity_of_daily_living_inthefuture",
+      "base_name": "trial_helps_monitor_finding_of_activity_of_daily_living",
+      "conceptId": "118233009",
+      "preferred_term": "Finding of activity of daily living",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_functional_finding_inthefuture",
+      "base_name": "trial_helps_monitor_functional_finding",
+      "conceptId": "118228005",
+      "preferred_term": "Functional finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_behavior_finding_inthefuture",
+      "base_name": "trial_helps_monitor_behavior_finding",
+      "conceptId": "844005",
+      "preferred_term": "Behavior finding",
+      "source_variable": "trial_helps_monitor_noncompliance_with_medication_regimen_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_patient_condition_finding_inthefuture",
+      "base_name": "trial_helps_monitor_patient_condition_finding",
+      "conceptId": "418138009",
+      "preferred_term": "Patient condition finding",
+      "source_variable": "trial_helps_monitor_patients_condition_unstable_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_monitor_patient_status_finding_inthefuture",
+      "base_name": "trial_helps_monitor_patient_status_finding",
+      "conceptId": "118223001",
+      "preferred_term": "Patient status finding",
+      "source_variable": "trial_helps_monitor_patients_condition_unstable_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_lesion_of_brain_inthefuture",
+      "base_name": "trial_helps_treat_lesion_of_brain",
+      "conceptId": "301766008",
+      "preferred_term": "Lesion of brain",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cardiovascular_injury_inthefuture",
+      "base_name": "trial_helps_treat_cardiovascular_injury",
+      "conceptId": "282728007",
+      "preferred_term": "Cardiovascular injury",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_nontraumatic_brain_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_nontraumatic_brain_injury",
+      "conceptId": "127294003",
+      "preferred_term": "Traumatic or nontraumatic brain injury",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_cerebrovascular_disease_inthefuture",
+      "base_name": "trial_helps_treat_cerebrovascular_disease",
+      "conceptId": "62914000",
+      "preferred_term": "Cerebrovascular disease",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_head_and_or_neck_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_head_and_or_neck",
+      "conceptId": "897601009",
+      "preferred_term": "Injury of head and/or neck",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_traumatic_or_non_traumatic_injury_inthefuture",
+      "base_name": "trial_helps_treat_traumatic_or_non_traumatic_injury",
+      "conceptId": "417163006",
+      "preferred_term": "Traumatic or non-traumatic injury",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_nervous_system_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_nervous_system",
+      "conceptId": "128239009",
+      "preferred_term": "Injury of nervous system",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_central_nervous_system",
+      "conceptId": "128126004",
+      "preferred_term": "Injury of central nervous system",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_intracranial_injury_inthefuture",
+      "base_name": "trial_helps_treat_intracranial_injury",
+      "conceptId": "127296001",
+      "preferred_term": "Intracranial injury",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_nervous_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_nervous_system",
+      "conceptId": "118940003",
+      "preferred_term": "Disorder of nervous system",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_head_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_head",
+      "conceptId": "118934005",
+      "preferred_term": "Disorder of head",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_injury_of_head_inthefuture",
+      "base_name": "trial_helps_treat_injury_of_head",
+      "conceptId": "82271004",
+      "preferred_term": "Injury of head",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_brain_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_brain",
+      "conceptId": "81308009",
+      "preferred_term": "Disorder of brain",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_the_central_nervous_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_the_central_nervous_system",
+      "conceptId": "23853001",
+      "preferred_term": "Disorder of the central nervous system",
+      "source_variable": "trial_helps_treat_cerebrovascular_accident_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_autoimmune_disease_inthefuture",
+      "base_name": "trial_helps_treat_autoimmune_disease",
+      "conceptId": "85828009",
+      "preferred_term": "Autoimmune disease",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_arthritis_inthefuture",
+      "base_name": "trial_helps_treat_arthritis",
+      "conceptId": "3723001",
+      "preferred_term": "Arthritis",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_joint_region_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_joint_region",
+      "conceptId": "785875003",
+      "preferred_term": "Disorder of joint region",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_immune_function_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_immune_function",
+      "conceptId": "414029004",
+      "preferred_term": "Disorder of immune function",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_arthropathy_inthefuture",
+      "base_name": "trial_helps_treat_arthropathy",
+      "conceptId": "399269003",
+      "preferred_term": "Arthropathy",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_inflammatory_disorder_of_musculoskeletal_system_inthefuture",
+      "base_name": "trial_helps_treat_inflammatory_disorder_of_musculoskeletal_system",
+      "conceptId": "363179006",
+      "preferred_term": "Inflammatory disorder of musculoskeletal system",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_inflammation_of_specific_body_systems_inthefuture",
+      "base_name": "trial_helps_treat_inflammation_of_specific_body_systems",
+      "conceptId": "363171009",
+      "preferred_term": "Inflammation of specific body systems",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue_inthefuture",
+      "base_name": "trial_helps_treat_inflammation_of_specific_body_structures_or_tissue",
+      "conceptId": "363170005",
+      "preferred_term": "Inflammation of specific body structures or tissue",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_inflammation_of_specific_body_organs_inthefuture",
+      "base_name": "trial_helps_treat_inflammation_of_specific_body_organs",
+      "conceptId": "363169009",
+      "preferred_term": "Inflammation of specific body organs",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_inflammatory_disorder_inthefuture",
+      "base_name": "trial_helps_treat_inflammatory_disorder",
+      "conceptId": "128139000",
+      "preferred_term": "Inflammatory disorder",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_skeletal_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_skeletal_system",
+      "conceptId": "88230002",
+      "preferred_term": "Disorder of skeletal system",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_helps_treat_disorder_of_musculoskeletal_system_inthefuture",
+      "base_name": "trial_helps_treat_disorder_of_musculoskeletal_system",
+      "conceptId": "928000",
+      "preferred_term": "Disorder of musculoskeletal system",
+      "source_variable": "trial_helps_treat_rheumatoid_arthritis_inthefuture",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_vascular_measure_inthefuture8weeks",
+      "base_name": "trial_measures_change_in_vascular_measure_8weeks",
+      "conceptId": "252059006",
+      "preferred_term": "Vascular measure",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_blood_pressure_inthefuture8weeks",
+      "base_name": "trial_measures_change_in_blood_pressure_8weeks",
+      "conceptId": "75367002",
+      "preferred_term": "Blood pressure",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_blood_vessel_feature_inthefuture8weeks",
+      "base_name": "trial_measures_change_in_blood_vessel_feature_8weeks",
+      "conceptId": "364087003",
+      "preferred_term": "Blood vessel feature",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiovascular_observable_inthefuture8weeks",
+      "base_name": "trial_measures_change_in_cardiovascular_observable_8weeks",
+      "conceptId": "364066008",
+      "preferred_term": "Cardiovascular observable",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_clinical_history_examination_observable_inthefuture8weeks",
+      "base_name": "trial_measures_change_in_clinical_history_examination_observable_8weeks",
+      "conceptId": "363788007",
+      "preferred_term": "Clinical history/examination observable",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    },
+    {
+      "variable_name": "trial_measures_change_in_cardiovascular_measure_inthefuture8weeks",
+      "base_name": "trial_measures_change_in_cardiovascular_measure_8weeks",
+      "conceptId": "310611001",
+      "preferred_term": "Cardiovascular measure",
+      "source_variable": "trial_measures_change_in_systolic_blood_pressure_inthefuture8weeks",
+      "derivation_rule": "isa",
+      "derivation_stage": "isa",
+      "timeframe": "inthefuture"
+    }
+  ],
+  "stats": {
+    "original_count": 16,
+    "entailed_count": 82,
+    "total_count": 98
+  }
+}

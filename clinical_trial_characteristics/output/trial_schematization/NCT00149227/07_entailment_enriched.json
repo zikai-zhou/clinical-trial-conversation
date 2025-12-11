@@ -1,0 +1,236 @@
+{
+  "trial_id": "NCT00149227",
+  "original_count": 1,
+  "enriched_count": 9,
+  "variables": [
+    {
+      "entity_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "conceptId": "108581009",
+      "preferred_term": "Valsartan-containing product",
+      "fully_specified_name": "Product containing valsartan (medicinal product)",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hypertensive_disorder",
+      "context_role": "primary_goal",
+      "parents_inferred": [
+        {
+          "conceptId": "764881006",
+          "preferred_term": "Azole-containing product",
+          "fully_specified_name": "Product containing azole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "96308008",
+          "preferred_term": "Angiotensin II receptor antagonist-containing product",
+          "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "ancestors_inferred": [
+        {
+          "conceptId": "768700009",
+          "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+          "fully_specified_name": "Product containing nitrogen and/or nitrogen compound (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "766779001",
+          "preferred_term": "Medicinal product categorized by disposition",
+          "fully_specified_name": "Medicinal product categorized by disposition (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "764881006",
+          "preferred_term": "Azole-containing product",
+          "fully_specified_name": "Product containing azole (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763760008",
+          "preferred_term": "Medicinal product categorized by structure",
+          "fully_specified_name": "Medicinal product categorized by structure (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "763158003",
+          "preferred_term": "Medicinal product",
+          "fully_specified_name": "Medicinal product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "407314008",
+          "preferred_term": "Enzyme inhibitor-containing product",
+          "fully_specified_name": "Product containing enzyme inhibitor (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "373873005",
+          "preferred_term": "Pharmaceutical / biologic product",
+          "fully_specified_name": "Pharmaceutical / biologic product (product)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "327298003",
+          "preferred_term": "Hormone receptor antagonist-containing product",
+          "fully_specified_name": "Product containing hormone receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        },
+        {
+          "conceptId": "138875005",
+          "preferred_term": "SNOMED CT Concept",
+          "fully_specified_name": "SNOMED CT Concept (SNOMED RT+CTV3)",
+          "active": true,
+          "definitionStatus": "PRIMITIVE"
+        },
+        {
+          "conceptId": "96308008",
+          "preferred_term": "Angiotensin II receptor antagonist-containing product",
+          "fully_specified_name": "Product containing angiotensin II receptor antagonist (product)",
+          "active": true,
+          "definitionStatus": "FULLY_DEFINED"
+        }
+      ],
+      "enrichment_mode": "ancestors"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_azole_containing_product_inthefuture",
+      "conceptId": "764881006",
+      "preferred_term": "Azole-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "azole_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_angiotensin_ii_receptor_antagonist_containing_product_inthefuture",
+      "conceptId": "96308008",
+      "preferred_term": "Angiotensin II receptor antagonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_nitrogen_and_or_nitrogen_compound_containing_product_inthefuture",
+      "conceptId": "768700009",
+      "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_medicinal_product_categorized_by_disposition_inthefuture",
+      "conceptId": "766779001",
+      "preferred_term": "Medicinal product categorized by disposition",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medicinal_product_categorized_by_disposition",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_medicinal_product_categorized_by_structure_inthefuture",
+      "conceptId": "763760008",
+      "preferred_term": "Medicinal product categorized by structure",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medicinal_product_categorized_by_structure",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_medicinal_product_inthefuture",
+      "conceptId": "763158003",
+      "preferred_term": "Medicinal product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "medicinal_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_enzyme_inhibitor_containing_product_inthefuture",
+      "conceptId": "407314008",
+      "preferred_term": "Enzyme inhibitor-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "enzyme_inhibitor_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    },
+    {
+      "entity_variable_name": "trial_helps_treat_hormone_receptor_antagonist_containing_product_inthefuture",
+      "conceptId": "327298003",
+      "preferred_term": "Hormone receptor antagonist-containing product",
+      "extracted_value": true,
+      "type": "Bool",
+      "timeframe": "inthefuture",
+      "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+      "entity_canonical_form": "hormone_receptor_antagonist_containing_product",
+      "fact_id": "isa_derived",
+      "derivation_stage": "isa",
+      "source_variable_name": "trial_helps_treat_hypertensive_disorder_inthefuture",
+      "source_conceptId": "108581009",
+      "derivation_rule": "isa",
+      "context_role": "primary_goal"
+    }
+  ]
+}

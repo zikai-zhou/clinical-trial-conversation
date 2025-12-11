@@ -1,0 +1,665 @@
+{
+  "trial_id": "NCT01892488",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_prevent_drug_resistance_to_antibacterial_agent_inthefuture": {
+        "conceptId": "713728002",
+        "preferred_term": "Drug resistance to antibacterial agent",
+        "is_original": true,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_resistance_to_antibacterial_agent"
+      },
+      "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture": {
+        "conceptId": "195951007",
+        "preferred_term": "Acute exacerbation of chronic obstructive pulmonary disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_exacerbation_of_chronic_obstructive_lung_disease"
+      },
+      "trial_helps_treat_chronic_obstructive_lung_disease_inthefuture": {
+        "conceptId": "13645005",
+        "preferred_term": "Chronic obstructive pulmonary disease",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_obstructive_lung_disease"
+      },
+      "trial_helps_prevent_drug_resistance_inthefuture": {
+        "conceptId": "31438003",
+        "preferred_term": "Drug resistance",
+        "is_original": false,
+        "template": "trial_helps_prevent_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_prevent_drug_resistance_to_antibacterial_agent_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_resistance"
+      },
+      "trial_helps_treat_acute_respiratory_disease_inthefuture": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_helps_treat_chronic_obstructive_pulmonary_disease_inthefuture": {
+        "conceptId": "13645005",
+        "preferred_term": "Chronic obstructive pulmonary disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_obstructive_pulmonary_disease"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_acute_disease_inthefuture": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_helps_treat_tracheobronchial_disorder_inthefuture": {
+        "conceptId": "233776003",
+        "preferred_term": "Tracheobronchial disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "tracheobronchial_disorder"
+      },
+      "trial_helps_treat_chronic_disease_of_respiratory_system_inthefuture": {
+        "conceptId": "17097001",
+        "preferred_term": "Chronic disease of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease_of_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_lower_respiratory_system_inthefuture": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_chronic_disease_inthefuture": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chronic_disease"
+      }
+    },
+    "endpoint": {
+      "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year": {
+        "conceptId": "13645005",
+        "preferred_term": "Chronic obstructive pulmonary disease",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "chronic_obstructive_lung_disease"
+      },
+      "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days": {
+        "conceptId": "195951007",
+        "preferred_term": "Acute exacerbation of chronic obstructive pulmonary disease",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "acute_exacerbation_of_chronic_obstructive_lung_disease"
+      },
+      "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture1year": {
+        "conceptId": "195951007",
+        "preferred_term": "Acute exacerbation of chronic obstructive pulmonary disease",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "acute_exacerbation_of_chronic_obstructive_lung_disease"
+      },
+      "trial_measures_rate_of_antibiotic_therapy_inthefuture30days": {
+        "conceptId": "281789004",
+        "preferred_term": "Antibiotic therapy",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "antibiotic_therapy"
+      },
+      "trial_measures_rate_of_antibiotic_therapy_inthefuture1year": {
+        "conceptId": "281789004",
+        "preferred_term": "Antibiotic therapy",
+        "is_original": true,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "antibiotic_therapy"
+      },
+      "trial_measures_incidence_of_tracheobronchial_disorder_inthefuture1year": {
+        "conceptId": "233776003",
+        "preferred_term": "Tracheobronchial disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "tracheobronchial_disorder"
+      },
+      "trial_measures_incidence_of_chronic_disease_of_respiratory_system_inthefuture1year": {
+        "conceptId": "17097001",
+        "preferred_term": "Chronic disease of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "chronic_disease_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture1year": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_respiratory_system_inthefuture1year": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_chronic_disease_inthefuture1year": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "chronic_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture1year": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_acute_respiratory_disease_inthefuture30days": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_measures_incidence_of_chronic_obstructive_pulmonary_disease_inthefuture30days": {
+        "conceptId": "13645005",
+        "preferred_term": "Chronic obstructive pulmonary disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "chronic_obstructive_pulmonary_disease"
+      },
+      "trial_measures_incidence_of_disorder_of_respiratory_system_inthefuture30days": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_acute_disease_inthefuture30days": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_measures_incidence_of_tracheobronchial_disorder_inthefuture30days": {
+        "conceptId": "233776003",
+        "preferred_term": "Tracheobronchial disorder",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "tracheobronchial_disorder"
+      },
+      "trial_measures_incidence_of_chronic_disease_of_respiratory_system_inthefuture30days": {
+        "conceptId": "17097001",
+        "preferred_term": "Chronic disease of respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "chronic_disease_of_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_lower_respiratory_system_inthefuture30days": {
+        "conceptId": "128272009",
+        "preferred_term": "Disorder of lower respiratory system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_lower_respiratory_system"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture30days": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_chronic_disease_inthefuture30days": {
+        "conceptId": "27624003",
+        "preferred_term": "Chronic disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "chronic_disease"
+      },
+      "trial_measures_incidence_of_acute_respiratory_disease_inthefuture1year": {
+        "conceptId": "111273006",
+        "preferred_term": "Acute respiratory disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "acute_respiratory_disease"
+      },
+      "trial_measures_incidence_of_chronic_obstructive_pulmonary_disease_inthefuture1year": {
+        "conceptId": "13645005",
+        "preferred_term": "Chronic obstructive pulmonary disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "chronic_obstructive_pulmonary_disease"
+      },
+      "trial_measures_incidence_of_acute_disease_inthefuture1year": {
+        "conceptId": "2704003",
+        "preferred_term": "Acute disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_acute_exacerbation_of_chronic_obstructive_lung_disease_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "acute_disease"
+      },
+      "trial_measures_rate_of_drug_therapy_inthefuture30days": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_measures_rate_of_administration_of_antibiotic_inthefuture30days": {
+        "conceptId": "68322007",
+        "preferred_term": "Administration of antibiotic",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "administration_of_antibiotic"
+      },
+      "trial_measures_rate_of_therapeutic_procedure_inthefuture30days": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_measures_rate_of_administration_of_medication_inthefuture30days": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_measures_rate_of_administration_of_anti_infective_agent_inthefuture30days": {
+        "conceptId": "47943005",
+        "preferred_term": "Administration of anti-infective agent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "administration_of_anti_infective_agent"
+      },
+      "trial_measures_rate_of_introduction_procedure_inthefuture30days": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_measures_rate_of_procedure_by_intent_inthefuture30days": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture30days",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture30days",
+        "entity_canonical_form": "procedure_by_intent"
+      },
+      "trial_measures_rate_of_drug_therapy_inthefuture1year": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_measures_rate_of_administration_of_antibiotic_inthefuture1year": {
+        "conceptId": "68322007",
+        "preferred_term": "Administration of antibiotic",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "administration_of_antibiotic"
+      },
+      "trial_measures_rate_of_therapeutic_procedure_inthefuture1year": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_measures_rate_of_administration_of_medication_inthefuture1year": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_measures_rate_of_administration_of_anti_infective_agent_inthefuture1year": {
+        "conceptId": "47943005",
+        "preferred_term": "Administration of anti-infective agent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "administration_of_anti_infective_agent"
+      },
+      "trial_measures_rate_of_introduction_procedure_inthefuture1year": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_measures_rate_of_procedure_by_intent_inthefuture1year": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_measures_rate_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_rate_of_antibiotic_therapy_inthefuture1year",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture1year",
+        "entity_canonical_form": "procedure_by_intent"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_antibiotic_therapy": {
+        "conceptId": "281789004",
+        "preferred_term": "Antibiotic therapy",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "antibiotic_therapy"
+      },
+      "trial_uses_drug_therapy": {
+        "conceptId": "416608005",
+        "preferred_term": "Drug therapy",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_therapy"
+      },
+      "trial_uses_administration_of_antibiotic": {
+        "conceptId": "68322007",
+        "preferred_term": "Administration of antibiotic",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_antibiotic"
+      },
+      "trial_uses_therapeutic_procedure": {
+        "conceptId": "277132007",
+        "preferred_term": "Therapeutic procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "therapeutic_procedure"
+      },
+      "trial_uses_administration_of_medication": {
+        "conceptId": "18629005",
+        "preferred_term": "Administration of medication",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_medication"
+      },
+      "trial_uses_administration_of_anti_infective_agent": {
+        "conceptId": "47943005",
+        "preferred_term": "Administration of anti-infective agent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "administration_of_anti_infective_agent"
+      },
+      "trial_uses_introduction_procedure": {
+        "conceptId": "107733003",
+        "preferred_term": "Introduction procedure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "introduction_procedure"
+      },
+      "trial_uses_procedure_by_intent": {
+        "conceptId": "362961001",
+        "preferred_term": "Procedure by intent",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_antibiotic_therapy",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_intent"
+      }
+    },
+    "comparator_intervention": {
+      "trial_uses_control_test_control_inthefuture": {
+        "conceptId": "386095009",
+        "preferred_term": "Test control",
+        "is_original": true,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "test_control"
+      },
+      "trial_uses_control_diagnostic_substance_inthefuture": {
+        "conceptId": "373782009",
+        "preferred_term": "Diagnostic substance",
+        "is_original": false,
+        "template": "trial_uses_control_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_uses_control_test_control_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "diagnostic_substance"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 13,
+      "original_variables": 3,
+      "entailed_variables": 10
+    },
+    "endpoint": {
+      "total_variables": 37,
+      "original_variables": 5,
+      "entailed_variables": 32
+    },
+    "active_intervention": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    },
+    "comparator_intervention": {
+      "total_variables": 2,
+      "original_variables": 1,
+      "entailed_variables": 1
+    }
+  }
+}

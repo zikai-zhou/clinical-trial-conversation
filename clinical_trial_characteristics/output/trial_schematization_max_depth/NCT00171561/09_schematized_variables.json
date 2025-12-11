@@ -1,0 +1,997 @@
+{
+  "trial_id": "NCT00171561",
+  "schematization_version": "1.1",
+  "families": {
+    "endpoint": {
+      "trial_measures_incidence_of_hypertensive_disorder_inthefuture24weeks": {
+        "conceptId": "38341003",
+        "preferred_term": "Hypertensive disorder",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "hypertensive_disorder"
+      },
+      "trial_measures_incidence_of_albuminuria_inthefuture24weeks": {
+        "conceptId": "274769005",
+        "preferred_term": "Albuminuria",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "albuminuria"
+      },
+      "trial_measures_incidence_of_proteinuria_inthefuture24weeks": {
+        "conceptId": "29738008",
+        "preferred_term": "Proteinuria",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "proteinuria"
+      },
+      "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture24weeks": {
+        "conceptId": "44054006",
+        "preferred_term": "Type 2 diabetes mellitus",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "type_2_diabetes_mellitus"
+      },
+      "trial_measures_incidence_of_blood_pressure_above_reference_range_inthefuture24weeks": {
+        "conceptId": "24184005",
+        "preferred_term": "Blood pressure above reference range",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "blood_pressure_above_reference_range"
+      },
+      "trial_measures_change_in_arterial_pulse_pressure_inthefuture24weeks": {
+        "conceptId": "87179004",
+        "preferred_term": "Arterial pulse pressure",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "arterial_pulse_pressure"
+      },
+      "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks": {
+        "conceptId": "230690007",
+        "preferred_term": "Cerebrovascular accident",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "cerebrovascular_accident"
+      },
+      "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks": {
+        "conceptId": "22298006",
+        "preferred_term": "Myocardial infarction",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "myocardial_infarction"
+      },
+      "trial_measures_incidence_of_heart_failure_inthefuture24weeks": {
+        "conceptId": "84114007",
+        "preferred_term": "Heart failure",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "heart_failure"
+      },
+      "trial_measures_incidence_of_chest_pain_inthefuture24weeks": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture24weeks": {
+        "conceptId": "698247007",
+        "preferred_term": "Cardiac arrhythmia",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "cardiac_arrhythmia"
+      },
+      "trial_measures_incidence_of_disorder_of_pancreas_inthefuture24weeks": {
+        "conceptId": "3855007",
+        "preferred_term": "Disorder of pancreas",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_pancreas"
+      },
+      "trial_measures_incidence_of_type_1_diabetes_mellitus_inthefuture24weeks": {
+        "conceptId": "46635009",
+        "preferred_term": "Type 1 diabetes mellitus",
+        "is_original": true,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "type_1_diabetes_mellitus"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiovascular_system_inthefuture24weeks": {
+        "conceptId": "49601007",
+        "preferred_term": "Disorder of cardiovascular system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hypertensive_disorder_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_cardiovascular_system"
+      },
+      "trial_measures_incidence_of_disorder_of_body_system_inthefuture24weeks": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_hypertensive_disorder_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_measures_incidence_of_albumin_above_reference_range_inthefuture24weeks": {
+        "conceptId": "127354003",
+        "preferred_term": "Albumin above reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "albumin_above_reference_range"
+      },
+      "trial_measures_incidence_of_measurement_finding_above_reference_range_inthefuture24weeks": {
+        "conceptId": "442756004",
+        "preferred_term": "Measurement finding above reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "measurement_finding_above_reference_range"
+      },
+      "trial_measures_incidence_of_albumin_level_finding_inthefuture24weeks": {
+        "conceptId": "365801005",
+        "preferred_term": "Albumin level - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "albumin_level_finding"
+      },
+      "trial_measures_incidence_of_urine_substance_level_above_reference_range_inthefuture24weeks": {
+        "conceptId": "1217345006",
+        "preferred_term": "Urine substance level above reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "urine_substance_level_above_reference_range"
+      },
+      "trial_measures_incidence_of_urine_protein_outside_reference_range_inthefuture24weeks": {
+        "conceptId": "167451006",
+        "preferred_term": "Urine protein outside reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "urine_protein_outside_reference_range"
+      },
+      "trial_measures_incidence_of_finding_of_urine_substance_level_inthefuture24weeks": {
+        "conceptId": "785672002",
+        "preferred_term": "Finding of urine substance level",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "finding_of_urine_substance_level"
+      },
+      "trial_measures_incidence_of_measurement_finding_outside_reference_range_inthefuture24weeks": {
+        "conceptId": "442096005",
+        "preferred_term": "Measurement finding outside reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "measurement_finding_outside_reference_range"
+      },
+      "trial_measures_incidence_of_protein_level_finding_inthefuture24weeks": {
+        "conceptId": "365799007",
+        "preferred_term": "Protein level - finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_albuminuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "protein_level_finding"
+      },
+      "trial_measures_incidence_of_measurement_finding_inthefuture24weeks": {
+        "conceptId": "118245000",
+        "preferred_term": "Measurement finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_proteinuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "measurement_finding"
+      },
+      "trial_measures_incidence_of_finding_of_substance_level_inthefuture24weeks": {
+        "conceptId": "785671009",
+        "preferred_term": "Finding of substance level",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_proteinuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "finding_of_substance_level"
+      },
+      "trial_measures_incidence_of_urine_finding_inthefuture24weeks": {
+        "conceptId": "301830001",
+        "preferred_term": "Urine finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_proteinuria_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "urine_finding"
+      },
+      "trial_measures_incidence_of_diabetes_mellitus_inthefuture24weeks": {
+        "conceptId": "73211009",
+        "preferred_term": "Diabetes mellitus",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "diabetes_mellitus"
+      },
+      "trial_measures_incidence_of_disorder_of_endocrine_system_inthefuture24weeks": {
+        "conceptId": "362969004",
+        "preferred_term": "Disorder of endocrine system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_endocrine_system"
+      },
+      "trial_measures_incidence_of_disorder_of_glucose_metabolism_inthefuture24weeks": {
+        "conceptId": "126877002",
+        "preferred_term": "Disorder of glucose metabolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_glucose_metabolism"
+      },
+      "trial_measures_incidence_of_disorder_of_carbohydrate_metabolism_inthefuture24weeks": {
+        "conceptId": "20957000",
+        "preferred_term": "Disorder of carbohydrate metabolism",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_type_2_diabetes_mellitus_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_carbohydrate_metabolism"
+      },
+      "trial_measures_incidence_of_blood_pressure_outside_reference_range_inthefuture24weeks": {
+        "conceptId": "38936003",
+        "preferred_term": "Blood pressure outside reference range",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_blood_pressure_above_reference_range_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "blood_pressure_outside_reference_range"
+      },
+      "trial_measures_incidence_of_blood_pressure_finding_inthefuture24weeks": {
+        "conceptId": "392570002",
+        "preferred_term": "Blood pressure finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_blood_pressure_above_reference_range_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "blood_pressure_finding"
+      },
+      "trial_measures_incidence_of_vital_signs_finding_inthefuture24weeks": {
+        "conceptId": "118227000",
+        "preferred_term": "Vital signs finding",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_blood_pressure_above_reference_range_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "vital_signs_finding"
+      },
+      "trial_measures_change_in_arterial_blood_pressure_inthefuture24weeks": {
+        "conceptId": "386534000",
+        "preferred_term": "Arterial blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_arterial_pulse_pressure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "arterial_blood_pressure"
+      },
+      "trial_measures_change_in_vascular_measure_inthefuture24weeks": {
+        "conceptId": "252059006",
+        "preferred_term": "Vascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_arterial_pulse_pressure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "vascular_measure"
+      },
+      "trial_measures_change_in_blood_pressure_inthefuture24weeks": {
+        "conceptId": "75367002",
+        "preferred_term": "Blood pressure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_arterial_pulse_pressure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "blood_pressure"
+      },
+      "trial_measures_change_in_blood_vessel_feature_inthefuture24weeks": {
+        "conceptId": "364087003",
+        "preferred_term": "Blood vessel feature",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_arterial_pulse_pressure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "blood_vessel_feature"
+      },
+      "trial_measures_change_in_cardiovascular_measure_inthefuture24weeks": {
+        "conceptId": "310611001",
+        "preferred_term": "Cardiovascular measure",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_arterial_pulse_pressure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "cardiovascular_measure"
+      },
+      "trial_measures_incidence_of_lesion_of_brain_inthefuture24weeks": {
+        "conceptId": "301766008",
+        "preferred_term": "Lesion of brain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "lesion_of_brain"
+      },
+      "trial_measures_incidence_of_cardiovascular_injury_inthefuture24weeks": {
+        "conceptId": "282728007",
+        "preferred_term": "Cardiovascular injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "cardiovascular_injury"
+      },
+      "trial_measures_incidence_of_traumatic_or_nontraumatic_brain_injury_inthefuture24weeks": {
+        "conceptId": "127294003",
+        "preferred_term": "Traumatic or nontraumatic brain injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "traumatic_or_nontraumatic_brain_injury"
+      },
+      "trial_measures_incidence_of_cerebrovascular_disease_inthefuture24weeks": {
+        "conceptId": "62914000",
+        "preferred_term": "Cerebrovascular disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "cerebrovascular_disease"
+      },
+      "trial_measures_incidence_of_injury_of_central_nervous_system_inthefuture24weeks": {
+        "conceptId": "128126004",
+        "preferred_term": "Injury of central nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "injury_of_central_nervous_system"
+      },
+      "trial_measures_incidence_of_intracranial_injury_inthefuture24weeks": {
+        "conceptId": "127296001",
+        "preferred_term": "Intracranial injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "intracranial_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_brain_inthefuture24weeks": {
+        "conceptId": "81308009",
+        "preferred_term": "Disorder of brain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_brain"
+      },
+      "trial_measures_incidence_of_traumatic_or_non_traumatic_injury_inthefuture24weeks": {
+        "conceptId": "417163006",
+        "preferred_term": "Traumatic or non-traumatic injury",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "traumatic_or_non_traumatic_injury"
+      },
+      "trial_measures_incidence_of_disorder_of_head_inthefuture24weeks": {
+        "conceptId": "118934005",
+        "preferred_term": "Disorder of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_head"
+      },
+      "trial_measures_incidence_of_disorder_of_the_central_nervous_system_inthefuture24weeks": {
+        "conceptId": "23853001",
+        "preferred_term": "Disorder of the central nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_the_central_nervous_system"
+      },
+      "trial_measures_incidence_of_injury_of_nervous_system_inthefuture24weeks": {
+        "conceptId": "128239009",
+        "preferred_term": "Injury of nervous system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "injury_of_nervous_system"
+      },
+      "trial_measures_incidence_of_injury_of_head_inthefuture24weeks": {
+        "conceptId": "82271004",
+        "preferred_term": "Injury of head",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cerebrovascular_accident_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "injury_of_head"
+      },
+      "trial_measures_incidence_of_ischemic_heart_disease_inthefuture24weeks": {
+        "conceptId": "414545008",
+        "preferred_term": "Ischemic heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "ischemic_heart_disease"
+      },
+      "trial_measures_incidence_of_myocardial_necrosis_inthefuture24weeks": {
+        "conceptId": "251061000",
+        "preferred_term": "Myocardial necrosis",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "myocardial_necrosis"
+      },
+      "trial_measures_incidence_of_structural_disorder_of_heart_inthefuture24weeks": {
+        "conceptId": "128599005",
+        "preferred_term": "Structural disorder of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "structural_disorder_of_heart"
+      },
+      "trial_measures_incidence_of_injury_of_heart_inthefuture24weeks": {
+        "conceptId": "86175003",
+        "preferred_term": "Injury of heart",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "injury_of_heart"
+      },
+      "trial_measures_incidence_of_necrosis_of_anatomical_site_inthefuture24weeks": {
+        "conceptId": "609410002",
+        "preferred_term": "Necrosis of anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "necrosis_of_anatomical_site"
+      },
+      "trial_measures_incidence_of_myocardial_lesion_inthefuture24weeks": {
+        "conceptId": "301122000",
+        "preferred_term": "Myocardial lesion",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "myocardial_lesion"
+      },
+      "trial_measures_incidence_of_myocardial_disease_inthefuture24weeks": {
+        "conceptId": "57809008",
+        "preferred_term": "Myocardial disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "myocardial_disease"
+      },
+      "trial_measures_incidence_of_heart_disease_inthefuture24weeks": {
+        "conceptId": "56265001",
+        "preferred_term": "Heart disease",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "heart_disease"
+      },
+      "trial_measures_incidence_of_injury_of_intrathoracic_organ_inthefuture24weeks": {
+        "conceptId": "733217006",
+        "preferred_term": "Injury of intrathoracic organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_myocardial_infarction_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "injury_of_intrathoracic_organ"
+      },
+      "trial_measures_incidence_of_disorder_of_cardiac_function_inthefuture24weeks": {
+        "conceptId": "105981003",
+        "preferred_term": "Disorder of cardiac function",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_cardiac_function"
+      },
+      "trial_measures_incidence_of_disorder_of_mediastinum_inthefuture24weeks": {
+        "conceptId": "49483002",
+        "preferred_term": "Disorder of mediastinum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_heart_failure_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_mediastinum"
+      },
+      "trial_measures_incidence_of_pain_of_truncal_structure_inthefuture24weeks": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_measures_incidence_of_finding_of_region_of_thorax_inthefuture24weeks": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_measures_incidence_of_finding_of_upper_trunk_inthefuture24weeks": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_measures_incidence_of_finding_of_trunk_structure_inthefuture24weeks": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_measures_incidence_of_pain_finding_at_anatomical_site_inthefuture24weeks": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_measures_incidence_of_finding_of_sensation_by_site_inthefuture24weeks": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_measures_incidence_of_pain_inthefuture24weeks": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_chest_pain_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_incidence_of_disorder_of_thorax_inthefuture24weeks": {
+        "conceptId": "118946009",
+        "preferred_term": "Disorder of thorax",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_cardiac_arrhythmia_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_thorax"
+      },
+      "trial_measures_incidence_of_disorder_of_retroperitoneum_inthefuture24weeks": {
+        "conceptId": "734045002",
+        "preferred_term": "Disorder of retroperitoneum",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_pancreas_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_retroperitoneum"
+      },
+      "trial_measures_incidence_of_disorder_of_digestive_organ_inthefuture24weeks": {
+        "conceptId": "76712006",
+        "preferred_term": "Disorder of digestive organ",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_pancreas_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_digestive_organ"
+      },
+      "trial_measures_incidence_of_disorder_of_digestive_system_inthefuture24weeks": {
+        "conceptId": "53619000",
+        "preferred_term": "Disorder of digestive system",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_pancreas_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_digestive_system"
+      },
+      "trial_measures_incidence_of_disorder_of_abdomen_inthefuture24weeks": {
+        "conceptId": "118948005",
+        "preferred_term": "Disorder of abdomen",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_pancreas_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_abdomen"
+      },
+      "trial_measures_incidence_of_disorder_of_abdominopelvic_segment_of_trunk_inthefuture24weeks": {
+        "conceptId": "822988000",
+        "preferred_term": "Disorder of abdominopelvic segment of trunk",
+        "is_original": false,
+        "template": "trial_measures_incidence_of_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_incidence_of_disorder_of_pancreas_inthefuture24weeks",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture24weeks",
+        "entity_canonical_form": "disorder_of_abdominopelvic_segment_of_trunk"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_hydrochlorothiazide_and_valsartan_containing_product": {
+        "conceptId": "398722002",
+        "preferred_term": "Hydrochlorothiazide- and valsartan-containing product",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "hydrochlorothiazide_and_valsartan_containing_product"
+      },
+      "trial_uses_valsartan_containing_product": {
+        "conceptId": "108581009",
+        "preferred_term": "Valsartan-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "valsartan_containing_product"
+      },
+      "trial_uses_hydrochlorothiazide_containing_product": {
+        "conceptId": "91667005",
+        "preferred_term": "Hydrochlorothiazide-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hydrochlorothiazide_containing_product"
+      },
+      "trial_uses_azole_containing_product": {
+        "conceptId": "764881006",
+        "preferred_term": "Azole-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "azole_containing_product"
+      },
+      "trial_uses_angiotensin_ii_receptor_antagonist_containing_product": {
+        "conceptId": "96308008",
+        "preferred_term": "Angiotensin II receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "angiotensin_ii_receptor_antagonist_containing_product"
+      },
+      "trial_uses_benzothiadiazine_containing_product": {
+        "conceptId": "768616000",
+        "preferred_term": "Benzothiadiazine-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "benzothiadiazine_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_uses_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_uses_enzyme_inhibitor_containing_product": {
+        "conceptId": "407314008",
+        "preferred_term": "Enzyme inhibitor-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "enzyme_inhibitor_containing_product"
+      },
+      "trial_uses_hormone_receptor_antagonist_containing_product": {
+        "conceptId": "327298003",
+        "preferred_term": "Hormone receptor antagonist-containing product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_and_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "hormone_receptor_antagonist_containing_product"
+      },
+      "trial_uses_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_valsartan_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_uses_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_hydrochlorothiazide_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    },
+    "comparator_intervention": {
+      "trial_compares_hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product": {
+        "conceptId": "108537001",
+        "preferred_term": "Amlodipine-containing product",
+        "is_original": true,
+        "template": "trial_compares_{entity_canonical_form}",
+        "entity_canonical_form": "hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product"
+      },
+      "trial_compares_nitrogen_and_or_nitrogen_compound_containing_product": {
+        "conceptId": "768700009",
+        "preferred_term": "Nitrogen and/or nitrogen compound-containing product",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nitrogen_and_or_nitrogen_compound_containing_product"
+      },
+      "trial_compares_calcium_channel_blocker_containing_product": {
+        "conceptId": "48698004",
+        "preferred_term": "Calcium channel blocker-containing product",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "calcium_channel_blocker_containing_product"
+      },
+      "trial_compares_medicinal_product_categorized_by_structure": {
+        "conceptId": "763760008",
+        "preferred_term": "Medicinal product categorized by structure",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_structure"
+      },
+      "trial_compares_medicinal_product_categorized_by_disposition": {
+        "conceptId": "766779001",
+        "preferred_term": "Medicinal product categorized by disposition",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product_categorized_by_disposition"
+      },
+      "trial_compares_medicinal_product": {
+        "conceptId": "763158003",
+        "preferred_term": "Medicinal product",
+        "is_original": false,
+        "template": "trial_compares_{entity_canonical_form}",
+        "source_variable": "trial_compares_hydrochlorothiazide_and_valsartan_containing_product_to_amlodipine_containing_product",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "medicinal_product"
+      }
+    }
+  },
+  "stats": {
+    "endpoint": {
+      "total_variables": 74,
+      "original_variables": 12,
+      "entailed_variables": 62
+    },
+    "active_intervention": {
+      "total_variables": 12,
+      "original_variables": 1,
+      "entailed_variables": 11
+    },
+    "comparator_intervention": {
+      "total_variables": 6,
+      "original_variables": 1,
+      "entailed_variables": 5
+    }
+  }
+}

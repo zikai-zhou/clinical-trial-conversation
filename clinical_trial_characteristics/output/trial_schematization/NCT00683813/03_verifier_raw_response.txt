@@ -1,0 +1,286 @@
+[
+  {
+    "extracted_span": "Cardiac rehabilitation programs (CRP)",
+    "entity_name": "Cardiac rehabilitation programs",
+    "offset": [128, 165],
+    "decision": "KEEP",
+    "preferred_term": "Cardiac rehabilitation",
+    "synonyms": [
+      "Cardiac care: rehabilitative",
+      "Cardiac rehabilitation",
+      "Cardiac rehabilitation (procedure)",
+      "Cardiac rehabilitation (regime/therapy)"
+    ],
+    "definition": "Restoration of functions to the maximum degree possible in a person or persons suffering from a CARDIOVASCULAR DISEASE. It also includes cardiac conditioning and SECONDARY PREVENTION in patients with elevated cardiovascular risk profile.",
+    "why": "The extracted span refers to cardiac rehabilitation programs, which matches the SNOMED concept for cardiac rehabilitation. The type (regime/therapy) is appropriate for the context."
+  },
+  {
+    "extracted_span": "ischemic heart disease (IHD)",
+    "entity_name": "IHD",
+    "offset": [204, 232],
+    "decision": "KEEP",
+    "preferred_term": "Ischemic heart disease",
+    "synonyms": [
+      "IHD - Ischaemic heart disease",
+      "IHD - Ischemic heart disease",
+      "Ischaemic heart disease",
+      "Ischemic heart disease",
+      "Ischemic heart disease (disorder)"
+    ],
+    "definition": "A disorder of cardiac function caused by insufficient blood flow to the muscle tissue of the heart. The decreased blood flow may be due to narrowing of the coronary arteries (CORONARY ARTERY DISEASE), to obstruction by a thrombus (CORONARY THROMBOSIS), or less commonly, to diffuse narrowing of arterioles and other small vessels within the heart. Severe interruption of the blood supply to the myocardial tissue may result in necrosis of cardiac muscle (MYOCARDIAL INFARCTION).",
+    "why": "The extracted span and SNOMED concept both refer to ischemic heart disease, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "regular physical activity",
+    "entity_name": "regular physical activity",
+    "offset": [296, 321],
+    "decision": "REJECT",
+    "preferred_term": "Regular exercise",
+    "synonyms": [
+      "Regular exercise",
+      "Regular exercise (observable entity)",
+      "Regular exercise (qualifier value)"
+    ],
+    "definition": null,
+    "why": "The extracted span refers to regular physical activity, which is broader than 'regular exercise'. Physical activity includes more than just exercise (e.g., daily movement, occupational activity). The SNOMED concept is too narrow for the extracted span."
+  },
+  {
+    "extracted_span": "healthy diet",
+    "entity_name": "healthy diet",
+    "offset": [325, 337],
+    "decision": "KEEP",
+    "preferred_term": "Healthy diet",
+    "synonyms": [
+      "Healthy diet",
+      "Healthy diet (finding)"
+    ],
+    "definition": "Dietary patterns which have been found to be important in reducing disease risk.",
+    "why": "The extracted span and SNOMED concept both refer to a healthy diet, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "smoking cessation",
+    "entity_name": "smoking cessation",
+    "offset": [342, 359],
+    "decision": "KEEP",
+    "preferred_term": "Smoking cessation behavior",
+    "synonyms": [
+      "Smoking cessation behavior",
+      "Smoking cessation behavior (observable entity)",
+      "Smoking cessation behaviour"
+    ],
+    "definition": "Personal actions to eliminate tobacco use",
+    "why": "The extracted span refers to the act of stopping smoking, which matches the SNOMED concept for smoking cessation behavior."
+  },
+  {
+    "extracted_span": "hypercholesterolemia",
+    "entity_name": "hypercholesterolemia",
+    "offset": [408, 428],
+    "decision": "KEEP",
+    "preferred_term": "Hypercholesterolemia",
+    "synonyms": [
+      "High cholesterol",
+      "Hypercholesterolaemia",
+      "Hypercholesterolemia",
+      "Hypercholesterolemia (disorder)"
+    ],
+    "definition": "A condition with abnormally high levels of CHOLESTEROL in the blood. It is defined as a cholesterol value exceeding the 95th percentile for the population.",
+    "why": "The extracted span and SNOMED concept both refer to hypercholesterolemia, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "hypertension",
+    "entity_name": "hypertension",
+    "offset": [430, 442],
+    "decision": "KEEP",
+    "preferred_term": "Hypertensive disorder",
+    "synonyms": [
+      "BP - High blood pressure",
+      "BP+ - Hypertension",
+      "Elevated blood pressure",
+      "HBP - High blood pressure",
+      "HT - Hypertension",
+      "HTN - Hypertension",
+      "High blood pressure",
+      "High blood pressure disorder",
+      "Hyperpiesia",
+      "Hyperpiesis",
+      "Hypertension",
+      "Hypertensive disorder",
+      "Hypertensive disorder, systemic arterial",
+      "Hypertensive disorder, systemic arterial (disorder)",
+      "Hypertensive vascular degeneration",
+      "Hypertensive vascular disease",
+      "Raised blood pressure",
+      "Raised blood pressure (disorder)",
+      "Systemic arterial hypertension"
+    ],
+    "definition": "Persistently high systemic arterial BLOOD PRESSURE. Based on multiple readings (BLOOD PRESSURE DETERMINATION), hypertension is currently defined as when SYSTOLIC PRESSURE is consistently greater than 140 mm Hg or when DIASTOLIC PRESSURE is consistently 90 mm Hg or more.",
+    "why": "The extracted span and SNOMED concept both refer to hypertension, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "obesity",
+    "entity_name": "obesity",
+    "offset": [444, 451],
+    "decision": "KEEP",
+    "preferred_term": "Obesity",
+    "synonyms": [
+      "Adiposis",
+      "Adiposity",
+      "Obesity",
+      "Obesity (disorder)"
+    ],
+    "definition": "The amount of fat or lipid deposit at a site or an organ in the body, an indicator of body fat status.",
+    "why": "The extracted span and SNOMED concept both refer to obesity, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "type 2 diabetes",
+    "entity_name": "type 2 diabetes",
+    "offset": [456, 471],
+    "decision": "KEEP",
+    "preferred_term": "Type 2 diabetes mellitus",
+    "synonyms": [
+      "Diabetes mellitus - adult onset",
+      "Diabetes mellitus type 2",
+      "Diabetes mellitus type 2 (disorder)",
+      "Diabetes mellitus type II",
+      "Maturity onset diabetes mellitus",
+      "NIDDM",
+      "NIDDM - Non-insulin dependent diabetes mellitus",
+      "Non-insulin dependent diabetes mellitus",
+      "Non-insulin-dependent diabetes mellitus",
+      "T2DM - diabetes mellitus type 2",
+      "Type 2 diabetes mellitus",
+      "Type II diabetes mellitus"
+    ],
+    "definition": "A subclass of DIABETES MELLITUS that is not INSULIN-responsive or dependent (NIDDM). It is characterized initially by INSULIN RESISTANCE and HYPERINSULINEMIA; and eventually by GLUCOSE INTOLERANCE; HYPERGLYCEMIA; and overt diabetes. Type II diabetes mellitus is no longer considered a disease exclusively found in adults. Patients seldom develop KETOSIS but often exhibit OBESITY.",
+    "why": "The extracted span and SNOMED concept both refer to type 2 diabetes mellitus, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "mortality",
+    "entity_name": "mortality",
+    "offset": [562, 571],
+    "decision": "REJECT",
+    "preferred_term": "Mortality rate",
+    "synonyms": [
+      "Death rate",
+      "Mortality rate",
+      "Mortality rate (observable entity)"
+    ],
+    "definition": "All deaths reported in a given population.",
+    "why": "The extracted span refers to 'mortality' (death), while the SNOMED concept refers to 'mortality rate' (a statistical measure). The concept type is not appropriate for the extracted span."
+  },
+  {
+    "extracted_span": "cardiovascular diseases",
+    "entity_name": "cardiovascular diseases",
+    "offset": [828, 851],
+    "decision": "KEEP",
+    "preferred_term": "Disorder of cardiovascular system",
+    "synonyms": [
+      "CVD",
+      "CVD - cardiovascular disease",
+      "CVS disease",
+      "CVS disease - cardiovascular system disease",
+      "Cardiovascular disease",
+      "Cardiovascular disorder",
+      "Cardiovascular system disease",
+      "Disease of cardiovascular system",
+      "Disease of cardiovascular system (disorder)",
+      "Disorder of cardiovascular system",
+      "Disorder of cardiovascular system (disorder)",
+      "Disorder of circulatory system",
+      "Disorder of the circulatory system"
+    ],
+    "definition": "Pathological conditions involving the CARDIOVASCULAR SYSTEM including the HEART; the BLOOD VESSELS; or the PERICARDIUM.",
+    "why": "The extracted span and SNOMED concept both refer to cardiovascular diseases, and the concept type (clinical finding) is appropriate."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [105, 113],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is simply 'Internet', which refers to the technology or network, not the patient characteristic of having internet service. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [1107, 1115],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'Internet', referring to the technology, not the patient characteristic. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [1463, 1471],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'Internet', referring to the technology, not the patient characteristic. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [1659, 1667],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'Internet', referring to the technology, not the patient characteristic. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [2137, 2145],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'Internet', referring to the technology, not the patient characteristic. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [2411, 2419],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'Internet', referring to the technology, not the patient characteristic. The SNOMED concept is not appropriate for this context."
+  },
+  {
+    "extracted_span": "Internet",
+    "entity_name": "Internet",
+    "offset": [4636, 4644],
+    "decision": "REJECT",
+    "preferred_term": "Has internet service",
+    "synonyms": [
+      "Has internet service",
+      "Has internet service (finding)"
+    ],
+    "definition": null,
+    "why": "The extracted span is 'Internet', referring to the technology, not the patient characteristic. The SNOMED concept is not appropriate for this context."
+  }
+]

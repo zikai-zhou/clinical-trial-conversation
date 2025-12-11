@@ -1,0 +1,761 @@
+{
+  "trial_id": "NCT01293019",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_cystic_fibrosis_inthefuture": {
+        "conceptId": "190905008",
+        "preferred_term": "Cystic fibrosis",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "cystic_fibrosis"
+      },
+      "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture": {
+        "conceptId": "168175004",
+        "preferred_term": "Sweat test outside reference range",
+        "is_original": true,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sweat_test_outside_reference_range"
+      },
+      "trial_helps_treat_chest_pain_inthefuture": {
+        "conceptId": "29857009",
+        "preferred_term": "Chest pain",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chest_pain"
+      },
+      "trial_helps_treat_neck_pain_inthefuture": {
+        "conceptId": "81680005",
+        "preferred_term": "Neck pain",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neck_pain"
+      },
+      "trial_helps_treat_backache_inthefuture": {
+        "conceptId": "161891005",
+        "preferred_term": "Backache",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "backache"
+      },
+      "trial_helps_treat_pain_inthefuture": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain"
+      },
+      "trial_helps_treat_inherited_mucociliary_clearance_defect_inthefuture": {
+        "conceptId": "233661002",
+        "preferred_term": "Inherited mucociliary clearance defect",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "inherited_mucociliary_clearance_defect"
+      },
+      "trial_helps_treat_autosomal_recessive_hereditary_disorder_inthefuture": {
+        "conceptId": "85995004",
+        "preferred_term": "Autosomal recessive hereditary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autosomal_recessive_hereditary_disorder"
+      },
+      "trial_helps_treat_autosomal_hereditary_disorder_inthefuture": {
+        "conceptId": "1899006",
+        "preferred_term": "Autosomal hereditary disorder",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "autosomal_hereditary_disorder"
+      },
+      "trial_helps_treat_hereditary_disorder_by_system_inthefuture": {
+        "conceptId": "363137000",
+        "preferred_term": "Hereditary disorder by system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_disorder_by_system"
+      },
+      "trial_helps_treat_mucociliary_clearance_defect_inthefuture": {
+        "conceptId": "233660001",
+        "preferred_term": "Mucociliary clearance defect",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "mucociliary_clearance_defect"
+      },
+      "trial_helps_treat_disorder_of_respiratory_system_inthefuture": {
+        "conceptId": "50043002",
+        "preferred_term": "Disorder of respiratory system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_respiratory_system"
+      },
+      "trial_helps_treat_disorder_of_body_system_inthefuture": {
+        "conceptId": "362965005",
+        "preferred_term": "Disorder of body system",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "disorder_of_body_system"
+      },
+      "trial_helps_treat_hereditary_disease_inthefuture": {
+        "conceptId": "32895009",
+        "preferred_term": "Hereditary disease",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_cystic_fibrosis_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "hereditary_disease"
+      },
+      "trial_helps_diagnose_chloride_level_finding_inthefuture": {
+        "conceptId": "365762007",
+        "preferred_term": "Chloride level - finding",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "chloride_level_finding"
+      },
+      "trial_helps_diagnose_electrolytes_outside_reference_range_inthefuture": {
+        "conceptId": "166686006",
+        "preferred_term": "Electrolytes outside reference range",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrolytes_outside_reference_range"
+      },
+      "trial_helps_diagnose_metabolic_function_outside_reference_range_inthefuture": {
+        "conceptId": "165106000",
+        "preferred_term": "Metabolic function outside reference range",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "metabolic_function_outside_reference_range"
+      },
+      "trial_helps_diagnose_measurement_finding_outside_reference_range_inthefuture": {
+        "conceptId": "442096005",
+        "preferred_term": "Measurement finding outside reference range",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "measurement_finding_outside_reference_range"
+      },
+      "trial_helps_diagnose_electrolyte_levels_finding_inthefuture": {
+        "conceptId": "365758001",
+        "preferred_term": "Electrolyte levels - finding",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "electrolyte_levels_finding"
+      },
+      "trial_helps_diagnose_finding_of_substance_level_inthefuture": {
+        "conceptId": "785671009",
+        "preferred_term": "Finding of substance level",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_substance_level"
+      },
+      "trial_helps_diagnose_measurement_finding_inthefuture": {
+        "conceptId": "118245000",
+        "preferred_term": "Measurement finding",
+        "is_original": false,
+        "template": "trial_helps_diagnose_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_diagnose_sweat_test_outside_reference_range_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "measurement_finding"
+      },
+      "trial_helps_treat_pain_of_truncal_structure_inthefuture": {
+        "conceptId": "301366005",
+        "preferred_term": "Pain of truncal structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_of_truncal_structure"
+      },
+      "trial_helps_treat_finding_of_region_of_thorax_inthefuture": {
+        "conceptId": "298705000",
+        "preferred_term": "Finding of region of thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_region_of_thorax"
+      },
+      "trial_helps_treat_finding_of_upper_trunk_inthefuture": {
+        "conceptId": "609623002",
+        "preferred_term": "Finding of upper trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_upper_trunk"
+      },
+      "trial_helps_treat_finding_of_trunk_structure_inthefuture": {
+        "conceptId": "302292003",
+        "preferred_term": "Finding of trunk structure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_trunk_structure"
+      },
+      "trial_helps_treat_pain_finding_at_anatomical_site_inthefuture": {
+        "conceptId": "279001004",
+        "preferred_term": "Pain finding at anatomical site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_finding_at_anatomical_site"
+      },
+      "trial_helps_treat_finding_of_sensation_by_site_inthefuture": {
+        "conceptId": "699697007",
+        "preferred_term": "Finding of sensation by site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_chest_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_sensation_by_site"
+      },
+      "trial_helps_treat_finding_of_neck_region_inthefuture": {
+        "conceptId": "298378000",
+        "preferred_term": "Finding of neck region",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_neck_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_neck_region"
+      },
+      "trial_helps_treat_pain_sensation_finding_inthefuture": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_neck_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_helps_treat_sensory_nervous_system_finding_inthefuture": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_neck_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_helps_treat_finding_of_back_inthefuture": {
+        "conceptId": "414252009",
+        "preferred_term": "Finding of back",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_backache_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_of_back"
+      },
+      "trial_helps_treat_neurological_finding_inthefuture": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pain_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "neurological_finding"
+      }
+    },
+    "secondary_goal": {
+      "trial_helps_treat_transplant_of_lung_inthefuture": {
+        "conceptId": "88039007",
+        "preferred_term": "Transplant of lung",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "transplant_of_lung"
+      },
+      "trial_helps_treat_pregnancy_inthefuture": {
+        "conceptId": "77386006",
+        "preferred_term": "Pregnancy",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy"
+      },
+      "trial_helps_treat_operation_on_lung_inthefuture": {
+        "conceptId": "387714009",
+        "preferred_term": "Operation on lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_lung"
+      },
+      "trial_helps_treat_solid_organ_transplant_to_recipient_inthefuture": {
+        "conceptId": "313039003",
+        "preferred_term": "Solid organ transplant to recipient",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "solid_organ_transplant_to_recipient"
+      },
+      "trial_helps_treat_surgical_procedure_on_thorax_inthefuture": {
+        "conceptId": "385487005",
+        "preferred_term": "Surgical procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure_on_thorax"
+      },
+      "trial_helps_treat_procedure_on_lung_inthefuture": {
+        "conceptId": "118794001",
+        "preferred_term": "Procedure on lung",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_lung"
+      },
+      "trial_helps_treat_operation_on_lower_respiratory_tract_inthefuture": {
+        "conceptId": "22123002",
+        "preferred_term": "Operation on lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_lower_respiratory_tract"
+      },
+      "trial_helps_treat_surgical_procedure_inthefuture": {
+        "conceptId": "387713003",
+        "preferred_term": "Surgical procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "surgical_procedure"
+      },
+      "trial_helps_treat_procedure_by_site_inthefuture": {
+        "conceptId": "362958002",
+        "preferred_term": "Procedure by site",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_by_site"
+      },
+      "trial_helps_treat_transplantation_to_recipient_inthefuture": {
+        "conceptId": "77465005",
+        "preferred_term": "Transplantation to recipient",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "transplantation_to_recipient"
+      },
+      "trial_helps_treat_procedure_on_thorax_inthefuture": {
+        "conceptId": "118695007",
+        "preferred_term": "Procedure on thorax",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_thorax"
+      },
+      "trial_helps_treat_operation_on_trunk_inthefuture": {
+        "conceptId": "74943008",
+        "preferred_term": "Operation on trunk",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_trunk"
+      },
+      "trial_helps_treat_procedure_on_organ_inthefuture": {
+        "conceptId": "118717007",
+        "preferred_term": "Procedure on organ",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_organ"
+      },
+      "trial_helps_treat_procedure_on_lower_respiratory_tract_inthefuture": {
+        "conceptId": "118671005",
+        "preferred_term": "Procedure on lower respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "procedure_on_lower_respiratory_tract"
+      },
+      "trial_helps_treat_implantation_procedure_inthefuture": {
+        "conceptId": "782902008",
+        "preferred_term": "Implantation procedure",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "implantation_procedure"
+      },
+      "trial_helps_treat_operation_on_respiratory_tract_inthefuture": {
+        "conceptId": "387661001",
+        "preferred_term": "Operation on respiratory tract",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_transplant_of_lung_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "operation_on_respiratory_tract"
+      },
+      "trial_helps_treat_finding_related_to_pregnancy_inthefuture": {
+        "conceptId": "118185001",
+        "preferred_term": "Finding related to pregnancy",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "finding_related_to_pregnancy"
+      },
+      "trial_helps_treat_pregnancy_childbirth_and_puerperium_finding_inthefuture": {
+        "conceptId": "248982007",
+        "preferred_term": "Pregnancy, childbirth and puerperium finding",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_pregnancy_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "pregnancy_childbirth_and_puerperium_finding"
+      }
+    },
+    "endpoint": {
+      "trial_measures_change_in_pain_inthefuture6months": {
+        "conceptId": "22253000",
+        "preferred_term": "Pain",
+        "is_original": true,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "pain"
+      },
+      "trial_measures_score_on_pain_score_inthefuture6months": {
+        "conceptId": "225908003",
+        "preferred_term": "Pain score",
+        "is_original": true,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "pain_score"
+      },
+      "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months": {
+        "conceptId": "405152002",
+        "preferred_term": "Quality of life satisfaction",
+        "is_original": true,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "quality_of_life_satisfaction"
+      },
+      "trial_measures_change_in_pain_sensation_finding_inthefuture6months": {
+        "conceptId": "276435006",
+        "preferred_term": "Pain / sensation finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_pain_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "pain_sensation_finding"
+      },
+      "trial_measures_change_in_sensory_nervous_system_finding_inthefuture6months": {
+        "conceptId": "106147001",
+        "preferred_term": "Sensory nervous system finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_pain_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "sensory_nervous_system_finding"
+      },
+      "trial_measures_change_in_neurological_finding_inthefuture6months": {
+        "conceptId": "102957003",
+        "preferred_term": "Neurological finding",
+        "is_original": false,
+        "template": "trial_measures_change_in_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_change_in_pain_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "neurological_finding"
+      },
+      "trial_measures_score_on_assessment_score_inthefuture6months": {
+        "conceptId": "782487009",
+        "preferred_term": "Assessment score",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pain_score_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "assessment_score"
+      },
+      "trial_measures_score_on_pain_intensity_inthefuture6months": {
+        "conceptId": "406127006",
+        "preferred_term": "Pain intensity",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pain_score_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "pain_intensity"
+      },
+      "trial_measures_score_on_characteristic_of_pain_inthefuture6months": {
+        "conceptId": "364625007",
+        "preferred_term": "Characteristic of pain",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pain_score_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "characteristic_of_pain"
+      },
+      "trial_measures_score_on_pain_observable_inthefuture6months": {
+        "conceptId": "406189006",
+        "preferred_term": "Pain observable",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_pain_score_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "pain_observable"
+      },
+      "trial_measures_score_on_general_wellbeing_inthefuture6months": {
+        "conceptId": "363800008",
+        "preferred_term": "General wellbeing",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "general_wellbeing"
+      },
+      "trial_measures_score_on_health_status_inthefuture6months": {
+        "conceptId": "406221003",
+        "preferred_term": "Health status",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "health_status"
+      },
+      "trial_measures_score_on_characteristic_of_psychosocial_functioning_inthefuture6months": {
+        "conceptId": "363910003",
+        "preferred_term": "Characteristic of psychosocial functioning",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "characteristic_of_psychosocial_functioning"
+      },
+      "trial_measures_score_on_mental_state_behavior_psychosocial_function_observable_inthefuture6months": {
+        "conceptId": "363870007",
+        "preferred_term": "Mental state, behavior / psychosocial function observable",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "mental_state_behavior_psychosocial_function_observable"
+      },
+      "trial_measures_score_on_psychological_function_inthefuture6months": {
+        "conceptId": "3850002",
+        "preferred_term": "Psychological function",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "psychological_function"
+      },
+      "trial_measures_score_on_general_clinical_state_inthefuture6months": {
+        "conceptId": "278844005",
+        "preferred_term": "General clinical state",
+        "is_original": false,
+        "template": "trial_measures_score_on_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_measures_score_on_quality_of_life_satisfaction_inthefuture6months",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture6months",
+        "entity_canonical_form": "general_clinical_state"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_osteopathic_manipulation": {
+        "conceptId": "16992002",
+        "preferred_term": "Osteopathic manipulation",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "osteopathic_manipulation"
+      },
+      "trial_uses_manipulation": {
+        "conceptId": "19207007",
+        "preferred_term": "Manipulation",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_osteopathic_manipulation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "manipulation"
+      },
+      "trial_uses_procedure_by_method": {
+        "conceptId": "128927009",
+        "preferred_term": "Procedure by method",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_osteopathic_manipulation",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "procedure_by_method"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 32,
+      "original_variables": 5,
+      "entailed_variables": 27
+    },
+    "secondary_goal": {
+      "total_variables": 18,
+      "original_variables": 2,
+      "entailed_variables": 16
+    },
+    "endpoint": {
+      "total_variables": 16,
+      "original_variables": 3,
+      "entailed_variables": 13
+    },
+    "active_intervention": {
+      "total_variables": 3,
+      "original_variables": 1,
+      "entailed_variables": 2
+    }
+  }
+}

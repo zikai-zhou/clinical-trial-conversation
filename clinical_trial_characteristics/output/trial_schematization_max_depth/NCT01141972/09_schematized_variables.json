@@ -1,0 +1,191 @@
+{
+  "trial_id": "NCT01141972",
+  "schematization_version": "1.1",
+  "families": {
+    "primary_goal": {
+      "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture": {
+        "conceptId": "30178006",
+        "preferred_term": "Vitamin D and/or vitamin D derivative",
+        "is_original": true,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vitamin_d_and_or_vitamin_d_derivative"
+      },
+      "trial_helps_treat_steroid_inthefuture": {
+        "conceptId": "116566001",
+        "preferred_term": "Steroid",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "steroid"
+      },
+      "trial_helps_treat_fat_soluble_vitamin_inthefuture": {
+        "conceptId": "35733004",
+        "preferred_term": "Fat-soluble vitamin",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "fat_soluble_vitamin"
+      },
+      "trial_helps_treat_vitamin_inthefuture": {
+        "conceptId": "87708000",
+        "preferred_term": "Vitamin",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "vitamin"
+      },
+      "trial_helps_treat_polycyclic_compound_inthefuture": {
+        "conceptId": "417174002",
+        "preferred_term": "Polycyclic compound",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "polycyclic_compound"
+      },
+      "trial_helps_treat_organic_cyclic_compound_inthefuture": {
+        "conceptId": "767844004",
+        "preferred_term": "Organic cyclic compound",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "organic_cyclic_compound"
+      },
+      "trial_helps_treat_drug_or_medicament_inthefuture": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_helps_treat_nutrients_inthefuture": {
+        "conceptId": "226355009",
+        "preferred_term": "Nutrients",
+        "is_original": false,
+        "template": "trial_helps_treat_{entity_canonical_form}_{timeframe}",
+        "source_variable": "trial_helps_treat_vitamin_d_and_or_vitamin_d_derivative_inthefuture",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "inthefuture",
+        "entity_canonical_form": "nutrients"
+      }
+    },
+    "active_intervention": {
+      "trial_uses_vitamin_d_and_or_vitamin_d_derivative": {
+        "conceptId": "30178006",
+        "preferred_term": "Vitamin D and/or vitamin D derivative",
+        "is_original": true,
+        "template": "trial_uses_{entity_canonical_form}",
+        "entity_canonical_form": "vitamin_d_and_or_vitamin_d_derivative"
+      },
+      "trial_uses_steroid": {
+        "conceptId": "116566001",
+        "preferred_term": "Steroid",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "steroid"
+      },
+      "trial_uses_fat_soluble_vitamin": {
+        "conceptId": "35733004",
+        "preferred_term": "Fat-soluble vitamin",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "fat_soluble_vitamin"
+      },
+      "trial_uses_vitamin": {
+        "conceptId": "87708000",
+        "preferred_term": "Vitamin",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "vitamin"
+      },
+      "trial_uses_polycyclic_compound": {
+        "conceptId": "417174002",
+        "preferred_term": "Polycyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "polycyclic_compound"
+      },
+      "trial_uses_organic_cyclic_compound": {
+        "conceptId": "767844004",
+        "preferred_term": "Organic cyclic compound",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "organic_cyclic_compound"
+      },
+      "trial_uses_drug_or_medicament": {
+        "conceptId": "410942007",
+        "preferred_term": "Drug or medicament",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "drug_or_medicament"
+      },
+      "trial_uses_nutrients": {
+        "conceptId": "226355009",
+        "preferred_term": "Nutrients",
+        "is_original": false,
+        "template": "trial_uses_{entity_canonical_form}",
+        "source_variable": "trial_uses_vitamin_d_and_or_vitamin_d_derivative",
+        "derivation_rule": "isa",
+        "derivation_stage": "isa",
+        "timeframe": "now",
+        "entity_canonical_form": "nutrients"
+      }
+    }
+  },
+  "stats": {
+    "primary_goal": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    },
+    "active_intervention": {
+      "total_variables": 8,
+      "original_variables": 1,
+      "entailed_variables": 7
+    }
+  }
+}
